@@ -178,27 +178,33 @@
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
   }
 
-  // ---------- Data Loader (V2 reads ../data/questions/ so old /data/ & /demo/ stay untouched) ----------
+  // ---------- Data Loader (Prefer cache-busted DOFIRST_BUNDLE for instant mobile load & zero stale JSON cache) ----------
+  const DATA_VERSION = "2.4";
   async function loadAllData() {
+    if (window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2) {
+      return window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2;
+    }
     if (location.protocol !== "file:") {
       try {
+        const qv = `?v=${DATA_VERSION}`;
+        const opts = { cache: "no-store" };
         const [zh, en, bankIndex, act, rew, skin, chars] = await Promise.all([
-          fetch("../i18n/zh-Hant.json").then(r => r.json()),
-          fetch("../i18n/en.json").then(r => r.json()),
-          fetch("../data/questions/bank_index.json").then(r => r.json()),
-          fetch("../data/questions/action_cards.json").then(r => r.json()),
-          fetch("../data/questions/rewards_config.json").then(r => r.json()),
-          fetch("../assets/skin_manifest.json").then(r => r.json()),
-          fetch("../assets/characters/characters.json").then(r => r.json())
+          fetch(`../i18n/zh-Hant.json${qv}`, opts).then(r => r.json()),
+          fetch(`../i18n/en.json${qv}`, opts).then(r => r.json()),
+          fetch(`../data/questions/bank_index.json${qv}`, opts).then(r => r.json()),
+          fetch(`../data/questions/action_cards.json${qv}`, opts).then(r => r.json()),
+          fetch(`../data/questions/rewards_config.json${qv}`, opts).then(r => r.json()),
+          fetch(`../assets/skin_manifest.json${qv}`, opts).then(r => r.json()),
+          fetch(`../assets/characters/characters.json${qv}`, opts).then(r => r.json())
         ]);
         const banks = {};
         await Promise.all(bankIndex.banks.map(async b => {
-          const obj = await fetch(`../data/questions/${b.file}`).then(r => r.json());
+          const obj = await fetch(`../data/questions/${b.file}${qv}`, opts).then(r => r.json());
           banks[`${b.subject}_${b.grade}`] = obj;
         }));
         return { i18n: { "zh-Hant": zh, en }, bankIndex, banks, action_cards: act, rewards: rew, skinManifest: skin, characters: chars };
       } catch (e) {
-        console.warn("Live fetch unavailable, using bundled v2 data.", e);
+        console.warn("Live fetch unavailable.", e);
       }
     }
     return window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2;
@@ -1482,6 +1488,8 @@
     const demo3dBtn = document.getElementById("dtDemo3D");
     if (demo3dBtn) {
       demo3dBtn.onclick = () => {
+        hideFeedbackOverlay();
+        closeModal();
         const pool = [];
         Object.values(DATA.banks || {}).forEach(bank => {
           (bank.questions || []).forEach(item => {
@@ -1494,7 +1502,10 @@
             }
           });
         });
-        if (pool.length === 0) return;
+        if (pool.length === 0) {
+          showToast("⚠️ 未載入 3D 圖庫，請下拉重新整理網頁再試！");
+          return;
+        }
         const picked = shuffle(pool).slice(0, 4);
         preloadSessionAssets(picked);
         const info = getAgeInfo(state);
@@ -1519,6 +1530,7 @@
         };
         view = "basic_quiz";
         render();
+        document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
         showToast(state.lang === "zh-Hant"
           ? `🖼️ 已從 ${pool.length} 張 3D 題庫隨機抽出 4 題！`
           : `🖼️ Picked 4 random 3D-illustrated questions (out of ${pool.length})!`);
@@ -1529,6 +1541,8 @@
     if (previewPlayBtn) {
       let nextPreviewLevel = 1;
       previewPlayBtn.onclick = () => {
+        hideFeedbackOverlay();
+        closeModal();
         const useLv = nextPreviewLevel;
         nextPreviewLevel = useLv === 1 ? 2 : 1;
         session = {
@@ -1552,6 +1566,7 @@
         };
         view = "play_timer";
         render();
+        document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
         showToast(useLv === 1
           ? "🎮 預覽：小魔王妹妹（Level 1 · 平板倒數）— 再撳可切換主角！"
           : "🎮 預覽：小魔王主角（Level 2–3 · 電視倒數）— 再撳可切換妹妹！");
