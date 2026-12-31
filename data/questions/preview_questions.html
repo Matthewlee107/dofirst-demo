@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>做完先玩 / DoFirst — 5 大學科 × 8 學年（800 題）題庫檢視器</title>
+  <style>
+    body { margin: 0; padding: 24px 18px 60px; font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft JhengHei", sans-serif; background: #F4FBFB; color: #1E293B; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #0F766E, #2EC4B6); color: #fff; padding: 22px 26px; border-radius: 22px; margin-bottom: 18px; }
+    header h1 { margin: 0 0 6px; font-size: 22px; }
+    header p { margin: 0; opacity: .95; font-size: 14px; line-height: 1.6; }
+    .toolbar {
+      background: #fff; border: 1px solid #E2E8F0; border-radius: 18px; padding: 14px 16px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, .04);
+    }
+    select, input {
+      padding: 8px 12px; border: 1.5px solid #CBD5E1; border-radius: 10px;
+      font-size: 14px; font-weight: 600; background: #fff; color: #1E293B;
+    }
+    input { flex: 1; min-width: 180px; }
+    .count-badge { margin-left: auto; background: #CCFBF1; color: #0F766E; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 18px; padding: 15px; box-shadow: 0 4px 12px rgba(15, 23, 42, .04); display: flex; flex-direction: column; gap: 8px; }
+    .top-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 12px; }
+    .id-tag { font-weight: 800; color: #0F766E; }
+    .tier { padding: 2px 9px; border-radius: 999px; font-weight: 800; font-size: 11px; }
+    .tier.basic { background: #CCFBF1; color: #0F766E; }
+    .tier.bonus { background: #FEF3C7; color: #B45309; }
+    .std { font-size: 11px; color: #64748B; }
+    .skill { font-size: 12px; color: #B45309; background: #FFFBEB; padding: 4px 8px; border-radius: 8px; }
+    .emoji-box { background: linear-gradient(135deg, #F0FDFA, #FFFBEB); border: 1px solid #CCFBF1; border-radius: 12px; padding: 10px; text-align: center; font-size: 19px; font-weight: 700; }
+    .svg-box { background: #F1F5F9; border: 1px solid #CBD5E1; border-radius: 12px; padding: 10px; text-align: center; }
+    .svg-box img { max-width: 100%; max-height: 150px; object-fit: contain; border-radius: 6px; display: block; margin: 0 auto; box-shadow: 0 2px 6px rgba(15,23,42,.12); }
+    .prompt { font-size: 15px; font-weight: 800; line-height: 1.5; }
+    .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .opt { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 6px 9px; font-size: 13px; }
+    .opt.correct { background: #DCFCE7; border-color: #22C55E; color: #166534; font-weight: 800; }
+    .exp { font-size: 12.5px; color: #475569; background: #F8FAFC; padding: 8px 10px; border-radius: 10px; line-height: 1.5; margin-top: auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>做完先玩 / DoFirst — 11 大學科（共 1,100 題）雙語題庫檢視器</h1>
+      <p>包含 5 大校內核心科（K1–P5 共 800 題）＋ 6 大 Level 2–3 拓展科（世界地理、50 張官方真實國旗、世界首都、推理邏輯、IQ 思維、日常生活百科，每科 50 題 ＝ 300 題）。可自由篩選並切換中英文版核對！</p>
+    </header>
+
+    <div class="toolbar">
+      <select id="fSubject">
+        <option value="flags" selected>🚩 國家國旗 L2–3（50 題真實國旗）</option>
+        <option value="daily_life">🏠 日常生活百科 L2–3（50 題）</option>
+        <option value="iq">🧠 IQ 思維挑戰 L2–3（50 題）</option>
+        <option value="geography">🗺️ 世界地理 L2–3（50 題）</option>
+        <option value="capitals">🏛️ 世界首都 L2–3（50 題）</option>
+        <option value="logic">🧩 推理邏輯 L2–3（50 題）</option>
+        <option value="math">📐 數學 K1–P5（160 題）</option>
+        <option value="chinese">📖 中文 K1–P5（160 題）</option>
+        <option value="english">🔤 英文 K1–P5（160 題）</option>
+        <option value="science">🔬 科學與自然 K1–P5（160 題）</option>
+        <option value="humanities">🌏 人文與生活 K1–P5（160 題）</option>
+        <option value="ALL">📚 全部 11 科（1,100 題）</option>
+      </select>
+      <select id="fGrade">
+        <option value="K1">K1 幼小班（3歲）</option>
+        <option value="K2">K2 幼中班（4歲）</option>
+        <option value="K3">K3 幼大班（5歲）</option>
+        <option value="P1">P1 小一（6歲）</option>
+        <option value="P2">P2 小二（7歲）</option>
+        <option value="P3">P3 小三（8歲）</option>
+        <option value="P4">P4 小四（9歲）</option>
+        <option value="P5">P5 小五（10歲）</option>
+        <option value="L2">Level 2 拓展示範</option>
+        <option value="L3">Level 3 拓展示範</option>
+        <option value="ALL" selected>全部年級／分層</option>
+      </select>
+      <select id="fTier">
+        <option value="ALL">全部難度（基礎＋期末）</option>
+        <option value="basic">只睇基礎溫習題</option>
+        <option value="bonus">只睇同級期末追加題</option>
+      </select>
+      <select id="fLang">
+        <option value="zh-Hant">繁體中文（港澳）</option>
+        <option value="en">English</option>
+      </select>
+      <input type="text" id="fSearch" placeholder="搜尋關鍵字（如：巴士、薄餅、999...）" />
+      <span class="count-badge" id="countBadge">載入中...</span>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <script src="../../demo/data_bundle.js"></script>
+  <script>
+    const bundle = window.DOFIRST_BUNDLE;
+    const allQs = [];
+    Object.values(bundle.banks).forEach(bank => {
+      bank.questions.forEach(q => allQs.push(q));
+    });
+
+    const fSubj = document.getElementById("fSubject");
+    const fGrade = document.getElementById("fGrade");
+    const fTier = document.getElementById("fTier");
+    const fLang = document.getElementById("fLang");
+    const fSearch = document.getElementById("fSearch");
+    const grid = document.getElementById("grid");
+    const badge = document.getElementById("countBadge");
+
+    function render() {
+      const subj = fSubj.value;
+      const grade = fGrade.value;
+      const tier = fTier.value;
+      const lang = fLang.value;
+      const kw = fSearch.value.trim().toLowerCase();
+
+      const list = allQs.filter(q => {
+        if (subj !== "ALL" && q.subject !== subj) return false;
+        if (grade !== "ALL" && q.grade !== grade) return false;
+        if (tier !== "ALL" && q.tier !== tier) return false;
+        if (kw) {
+          const hay = `${q.id} ${q.prompt["zh-Hant"]} ${q.prompt.en} ${q.thinkingSkill} ${q.curriculumStandard}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+
+      badge.textContent = `顯示 ${list.length} / ${allQs.length} 題`;
+      grid.innerHTML = list.map(q => {
+        const visual = q.visualAsset
+          ? `<div class="svg-box"><img src="../../assets/${q.visualAsset}" alt="${q.id}"></div>`
+          : `<div class="emoji-box">${q.visualEmoji || ""}</div>`;
+        const opts = (q.options[lang] || q.options["zh-Hant"]).map((o, i) =>
+          `<div class="opt ${i === q.correctIndex ? "correct" : ""}">${i === q.correctIndex ? "✓ " : ""}${o}</div>`
+        ).join("");
+        const tierLabel = q.tier === "bonus" ? "期末追加" : "基礎溫習";
+        return `
+          <div class="card">
+            <div class="top-row">
+              <span class="id-tag">${q.id} · ${q.gradeLabel[lang] || q.grade}</span>
+              <span class="tier ${q.tier}">${tierLabel}</span>
+            </div>
+            <div class="std">📚 ${q.curriculumStandard}</div>
+            <div class="skill">💡 ${q.thinkingSkill}</div>
+            ${visual}
+            <div class="prompt">${q.prompt[lang] || q.prompt["zh-Hant"]}</div>
+            <div class="opts">${opts}</div>
+            <div class="exp"><b>${lang === "en" ? "Why:" : "解說："}</b> ${q.explanation[lang] || q.explanation["zh-Hant"]}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    [fSubj, fGrade, fTier, fLang].forEach(el => el.onchange = render);
+    fSearch.oninput = render;
+    render();
+  </script>
+</body>
+</html>

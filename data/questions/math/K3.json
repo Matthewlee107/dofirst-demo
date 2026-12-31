@@ -1,0 +1,618 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "K3",
+  "level": 1,
+  "age": 5,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K3 幼大班：10 以內加減、單雙數直覺、ABC 規律、整點鐘面、長度與硬幣比較、兩步生活推理）",
+  "questions": [
+    {
+      "id": "MATH-K3-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學探索 / MO DSEDJ 幼兒基本學力（10 以內減法生活應用）",
+      "thinkingSkill": "拿走剩餘概念（建立減法直覺）",
+      "visualEmoji": "🍪🍪🍪🍪🍪（完整） ✂️🍪🍪🍪（食咗）",
+      "visualAsset": "question-visuals/l1_b03_cookies.svg",
+      "prompt": {
+        "zh-Hant": "茶點碟上面原本有 8 塊曲奇餅，同好朋友食咗虛線嗰 3 塊之後，仲剩幾多塊？",
+        "en": "There were 8 cookies on the snack plate. After eating the 3 dotted ones, how many cookies are left?"
+      },
+      "speechText": {
+        "zh-Hant": "茶點碟上面原本有八塊曲奇餅，食咗三塊之後，仲剩幾多塊？",
+        "en": "There were 8 cookies on the snack plate. After eating 3, how many cookies are left?"
+      },
+      "options": {
+        "zh-Hant": ["4 塊", "5 塊", "6 塊"],
+        "en": ["4 cookies", "5 cookies", "6 cookies"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "數下碟上仲完整嘅曲奇：1、2、3、4、5，仲剩低 5 塊！",
+        "en": "Count the remaining cookies: 1, 2, 3, 4, 5 — there are 5 cookies left!"
+      }
+    },
+    {
+      "id": "MATH-K3-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（幾何形狀辨識）",
+      "thinkingSkill": "日常物品與幾何形狀連結",
+      "visualEmoji": "🥪 三文治 / 🛞 單車轆 / 🟨 手帕",
+      "visualAsset": "question-visuals/l1_b04_shapes.svg",
+      "prompt": {
+        "zh-Hant": "望下圖入面三樣日常用品，邊一樣嘅外形係「三角形」（有 3 條直邊同 3 隻角）？",
+        "en": "Look at these 3 everyday objects. Which one has a TRIANGLE shape (3 straight sides and 3 corners)?"
+      },
+      "speechText": {
+        "zh-Hant": "望下圖入面三樣日常用品，邊一樣嘅外形係三角形呀？",
+        "en": "Look at these 3 everyday items. Which one is shaped like a triangle?"
+      },
+      "options": {
+        "zh-Hant": ["切開嘅三文治", "單車車轆", "正方形手帕"],
+        "en": ["Cut Sandwich", "Bicycle Wheel", "Square Handkerchief"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "切開嘅三文治有三條直邊同三隻尖角，同三角形一樣！",
+        "en": "A cut sandwich has 3 straight sides and 3 corners — just like a triangle!"
+      }
+    },
+    {
+      "id": "MATH-K3-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（10 以內加法應用）",
+      "thinkingSkill": "搭車情境由較大數接着數加起",
+      "visualEmoji": "🚌 原本 6 位乘客 ➕ 上車 3 位乘客",
+      "prompt": {
+        "zh-Hant": "雙層巴士上層原本坐咗 6 位乘客，到站後有 3 位乘客行上嚟坐低，而家上層一共有幾多位乘客？",
+        "en": "There were 6 passengers on the upper deck of the bus. Then 3 more passengers came upstairs. How many passengers are there now?"
+      },
+      "speechText": {
+        "zh-Hant": "雙層巴士上層原本坐咗六位乘客，到站後有三位乘客上嚟，而家上層一共有幾多位乘客？",
+        "en": "There were 6 passengers on the upper deck. Then 3 more came up. How many passengers are there now?"
+      },
+      "options": {
+        "zh-Hant": ["8 位", "10 位", "9 位"],
+        "en": ["8 passengers", "10 passengers", "9 passengers"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "由 6 開始再數多 3 位：7、8、9，而家上層一共有 9 位乘客！",
+        "en": "Count on 3 from 6: 7, 8, 9 — there are 9 passengers now!"
+      }
+    },
+    {
+      "id": "MATH-K3-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（10 的合成）",
+      "thinkingSkill": "湊十概念（7 同 3 合成 10）",
+      "visualEmoji": "🔵🔵🔵🔵🔵🔵🔵（7 粒） ➕ 🟢🟢🟢（3 粒）",
+      "prompt": {
+        "zh-Hant": "玻璃樽入面原本有 7 粒藍色波子，哥哥再放多 3 粒綠色波子入去。而家總共有幾多粒波子？",
+        "en": "A jar has 7 blue marbles. Big brother puts 3 green marbles inside. How many marbles are there altogether?"
+      },
+      "speechText": {
+        "zh-Hant": "玻璃樽入面原本有七粒藍色波子，哥哥再放多三粒綠色波子入去。而家總共有幾多粒波子？",
+        "en": "A jar has 7 blue marbles, and brother adds 3 green marbles. How many marbles altogether?"
+      },
+      "options": {
+        "zh-Hant": ["9 粒", "10 粒", "11 粒"],
+        "en": ["9 marbles", "10 marbles", "11 marbles"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "7 粒加 3 粒剛好湊成一組 10 粒（8、9、10），7 同 3 係好朋友！",
+        "en": "7 plus 3 makes 10 (8, 9, 10) — 7 and 3 make a ten!"
+      }
+    },
+    {
+      "id": "MATH-K3-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（10 以內減法應用）",
+      "thinkingSkill": "由 10 減去部分求剩餘",
+      "visualEmoji": "🍅×10 ➖ 食咗 4 粒 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "茶點盒裝咗 10 粒車厘茄，小息時你食咗 4 粒，盒入面仲剩低幾多粒車厘茄？",
+        "en": "Your snack box had 10 cherry tomatoes. You ate 4 at recess. How many cherry tomatoes are left?"
+      },
+      "speechText": {
+        "zh-Hant": "茶點盒裝咗十粒車厘茄，小息時你食咗四粒，盒入面仲剩低幾多粒車厘茄？",
+        "en": "Your snack box had 10 cherry tomatoes. You ate 4 at recess. How many are left?"
+      },
+      "options": {
+        "zh-Hant": ["6 粒", "5 粒", "7 粒"],
+        "en": ["6 tomatoes", "5 tomatoes", "7 tomatoes"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "伸出 10 隻手指，收起 4 隻，仲剩低 6 隻，所以盒入面仲有 6 粒車厘茄！",
+        "en": "Hold up 10 fingers and fold down 4 — you have 6 left, so 6 cherry tomatoes remain!"
+      }
+    },
+    {
+      "id": "MATH-K3-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（補數／相差概念）",
+      "thinkingSkill": "由現有數量計算仲差幾多先夠",
+      "visualEmoji": "👧×9 位小朋友 | 🪑🪑🪑🪑🪑🪑（得 6 張櫈）",
+      "prompt": {
+        "zh-Hant": "圖書角有 9 位小朋友準備聽故事，但地上只係擺咗 6 張小矮櫈。仲需要搬多幾張櫈先至一人一張？",
+        "en": "9 children want to sit at story corner, but there are only 6 small chairs. How many more chairs are needed?"
+      },
+      "speechText": {
+        "zh-Hant": "圖書角有九位小朋友準備聽故事，但地上只擺咗六張小矮櫈。仲需要搬多幾張櫈先夠坐？",
+        "en": "9 children want to sit at story corner, and there are 6 chairs. How many more chairs are needed?"
+      },
+      "options": {
+        "zh-Hant": ["2 張", "4 張", "3 張"],
+        "en": ["2 chairs", "4 chairs", "3 chairs"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "由 6 數到 9：7、8、9，仲差 3 張櫈先至夠 9 位小朋友每人坐一張！",
+        "en": "Count from 6 up to 9: 7, 8, 9 — 3 more chairs are needed!"
+      }
+    },
+    {
+      "id": "MATH-K3-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（單數與雙數直覺）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "透過「兩個兩個一對」分辨單數",
+      "visualEmoji": "🍒（2粒一對） 🍒（2粒一對） 🍒（多出 1 粒）",
+      "prompt": {
+        "zh-Hant": "碟上有 5 粒櫻桃，我哋試下 2 粒、2 粒咁配成一對，結果多咗 1 粒冇伴。咁 5 係「單數」定「雙數」？",
+        "en": "There are 5 cherries. If we group them in pairs of 2, 1 cherry is left alone without a partner. Is 5 an ODD or EVEN number?"
+      },
+      "speechText": {
+        "zh-Hant": "碟上有五粒櫻桃，兩粒兩粒咁配成一對，結果多咗一粒冇伴。咁五係單數定雙數？",
+        "en": "There are 5 cherries. When paired in twos, 1 is left without a partner. Is 5 odd or even?"
+      },
+      "options": {
+        "zh-Hant": ["雙數（啱啱配晒）", "單數（多咗 1 粒）", "唔係單數又唔係雙數"],
+        "en": ["Even (all paired)", "Odd (1 left alone)", "Neither"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "兩個兩個排隊之後仲剩低 1 個「單丁」，呢啲數字就叫做「單數」，5 係單數！",
+        "en": "When pairing by 2s leaves 1 lonely item, that number is ODD — so 5 is an odd number!"
+      }
+    },
+    {
+      "id": "MATH-K3-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（單數與雙數直覺）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "透過「成雙成對無剩餘」分辨雙數",
+      "visualEmoji": "🧤🧤  🧤🧤  🧤🧤（共 6 隻手襪）",
+      "prompt": {
+        "zh-Hant": "寒流到啦！媽媽拎咗 6 隻手襪出嚟，2 隻配成 1 對，剛好配成 3 對，完全冇剩！咁 6 係單數定雙數？",
+        "en": "Mom took out 6 mittens. Paired by 2s, they make 3 exact pairs with none left over. Is 6 ODD or EVEN?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽拎咗六隻手襪出嚟，兩隻配成一對，剛好配成三對冇剩。咁六係單數定雙數？",
+        "en": "Mom took out 6 mittens, making 3 exact pairs with none left. Is 6 odd or even?"
+      },
+      "options": {
+        "zh-Hant": ["雙數（剛好成雙）", "單數（少咗 1 隻）", "只可以配 2 對"],
+        "en": ["Even (exact pairs)", "Odd (1 missing)", "Only 2 pairs"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "6 隻手襪兩個兩個一對剛好配晒冇多冇少，所以 6 係「雙數」！",
+        "en": "6 mittens form exact pairs with none left over, so 6 is an EVEN number!"
+      }
+    },
+    {
+      "id": "MATH-K3-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量（以自選單位比較長度）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "以萬字夾作單位比較兩物長度差距",
+      "visualEmoji": "🎀 紅絲帶 ＝ 📎📎📎📎📎📎(6) | 🎗️ 黃絲帶 ＝ 📎📎📎📎(4)",
+      "prompt": {
+        "zh-Hant": "做手工用萬字夾量度絲帶長度：紅絲帶有 6 個萬字夾咁長，黃絲帶有 4 個萬字夾咁長。紅絲帶比黃絲帶長幾多個萬字夾？",
+        "en": "Measuring ribbons with paperclips: the red ribbon is 6 clips long, and the yellow ribbon is 4 clips long. How many clips longer is the red ribbon?"
+      },
+      "speechText": {
+        "zh-Hant": "用萬字夾量度絲帶長度：紅絲帶有六個萬字夾咁長，黃絲帶有四個萬字夾咁長。紅絲帶比黃絲帶長幾多個萬字夾？",
+        "en": "Measuring with paperclips: red ribbon is 6 clips long, yellow ribbon is 4 clips long. How many clips longer is the red one?"
+      },
+      "options": {
+        "zh-Hant": ["1 個萬字夾", "3 個萬字夾", "2 個萬字夾"],
+        "en": ["1 paperclip", "3 paperclips", "2 paperclips"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "6 個減去 4 個等於 2 個，所以紅絲帶比黃絲帶長 2 個萬字夾！",
+        "en": "6 minus 4 equals 2, so the red ribbon is 2 paperclips longer!"
+      }
+    },
+    {
+      "id": "MATH-K3-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒生活數學（認識香港硬幣面值）/ MO DSEDJ 幼兒生活認知",
+      "thinkingSkill": "認識並比較 $1、$2、$5 硬幣面值",
+      "visualEmoji": "🪙 $1  |  🪙 $2  |  🪙 $5",
+      "prompt": {
+        "zh-Hant": "銀包入面有三個唔同面值嘅硬幣：1 個 $1、1 個 $2 同 1 個 $5。邊一個硬幣可以買到最貴嘅貼紙（面值最大）？",
+        "en": "In your wallet are a $1 coin, a $2 coin, and a $5 coin. Which single coin has the BIGGEST value?"
+      },
+      "speechText": {
+        "zh-Hant": "銀包入面有一元、兩元同五元硬幣。邊一個硬幣嘅面值最大？",
+        "en": "In your wallet are a 1-dollar, 2-dollar, and 5-dollar coin. Which coin has the biggest value?"
+      },
+      "options": {
+        "zh-Hant": ["$2 硬幣", "$5 硬幣", "$1 硬幣"],
+        "en": ["$2 coin", "$5 coin", "$1 coin"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "5 大過 2 同 1，一個 $5 硬幣可以當 5 個 $1 用，面值最大！",
+        "en": "5 is greater than 2 and 1 — one $5 coin is worth five $1 coins, so $5 has the biggest value!"
+      }
+    },
+    {
+      "id": "MATH-K3-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（ABC 重複規律）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "觀察三元素重複規律並推理下一項",
+      "visualEmoji": "🔴 🟡 🔵 🔴 🟡 ❓",
+      "visualAsset": "question-visuals/l1_x01_beads.svg",
+      "prompt": {
+        "zh-Hant": "妹妹串緊一條靚靚手鏈（紅、黃、藍、紅、黃、＿）。睇下幅圖，問號位置應該串邊隻顏色嘅珠仔？",
+        "en": "Sister is making a bead bracelet (Red, Yellow, Blue, Red, Yellow, ?). Which color comes next?"
+      },
+      "speechText": {
+        "zh-Hant": "妹妹串緊手鏈，順序係紅、黃、藍、紅、黃，下一個問號位置應該串邊隻顏色嘅珠仔？",
+        "en": "The bracelet goes Red, Yellow, Blue, Red, Yellow. What color bead comes next?"
+      },
+      "options": {
+        "zh-Hant": ["🔴 紅色", "🟡 黃色", "🔵 藍色"],
+        "en": ["🔴 Red", "🟡 Yellow", "🔵 Blue"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "呢條手鏈係「紅→黃→藍」三個一組咁重複，黃色之後就輪到藍色啦！",
+        "en": "The pattern repeats in groups of three: Red, Yellow, Blue — so Blue comes next!"
+      }
+    },
+    {
+      "id": "MATH-K3-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（ABC 規律延續）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "辨識 ABC 三步循環規律",
+      "visualEmoji": "🍓 🍌 🍇 🍓 🍌 ❓",
+      "prompt": {
+        "zh-Hant": "派對串生果串！哥哥用「士多啤梨、香蕉、提子」三個一組咁串：🍓、🍌、🍇、🍓、🍌、＿。下一粒要串咩生果？",
+        "en": "Making fruit skewers! The pattern is Strawberry, Banana, Grape, Strawberry, Banana, __. Which fruit comes next?"
+      },
+      "speechText": {
+        "zh-Hant": "派對串生果串！順序係士多啤梨、香蕉、提子、士多啤梨、香蕉。下一粒要串咩生果？",
+        "en": "Making fruit skewers! The pattern is Strawberry, Banana, Grape, Strawberry, Banana. Which fruit comes next?"
+      },
+      "options": {
+        "zh-Hant": ["🍇 提子", "🍓 士多啤梨", "🍌 香蕉"],
+        "en": ["🍇 Grape", "🍓 Strawberry", "🍌 Banana"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "每組都係「士多啤梨 → 香蕉 → 提子」，香蕉後面就輪到提子啦！",
+        "en": "Each group goes Strawberry, Banana, Grape — so Grape comes right after Banana!"
+      }
+    },
+    {
+      "id": "MATH-K3-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒時間概念（認識整點）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "鐘面長短針觀察與整點判讀",
+      "visualEmoji": "🕗 短針指 8、長針指 12 ➡️ 🎒 返學時間",
+      "visualAsset": "question-visuals/l1_x02_clock.svg",
+      "prompt": {
+        "zh-Hant": "望下個時鐘（短針指住 8、長針指住 12），小明背起書包準備返學，而家係朝早幾點鐘？",
+        "en": "Look at the clock (short hand on 8, long hand on 12). Time for school! What time is it?"
+      },
+      "speechText": {
+        "zh-Hant": "望下個時鐘，短針指住八、長針指住十二，小明準備返學啦，而家係朝早幾點鐘？",
+        "en": "Look at the clock: the short hand points to 8 and the long hand points to 12. What time is it?"
+      },
+      "options": {
+        "zh-Hant": ["8 點鐘", "12 點鐘", "8 點半"],
+        "en": ["8:00", "12:00", "8:30"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "長針指住 12 代表整點，短針指住 8，就係朝早 8 點鐘返學時間！",
+        "en": "When the long hand points to 12 and the short hand points to 8, it's 8 o'clock!"
+      }
+    },
+    {
+      "id": "MATH-K3-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒時間概念（認識 12 點整）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "辨認兩針重疊指住 12 嘅整點鐘面",
+      "visualEmoji": "🕛 短針同長針都指住 12 ➡️ 🍱 食午飯",
+      "prompt": {
+        "zh-Hant": "午飯時間到！望下掛鐘，短針同長針兩枝針啱啱疊埋一齊指住最頂嘅「12」。而家係幾點鐘？",
+        "en": "Lunchtime! Look at the clock — both the short hand and long hand point straight up to 12. What time is it?"
+      },
+      "speechText": {
+        "zh-Hant": "午飯時間到！望下掛鐘，短針同長針都指住最頂嘅十二。而家係幾點鐘？",
+        "en": "Lunchtime! Both the short hand and long hand point straight up to 12. What time is it?"
+      },
+      "options": {
+        "zh-Hant": ["6 點鐘", "12 點鐘", "1 點鐘"],
+        "en": ["6:00", "12:00", "1:00"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "長針指 12 係整點，短針亦指住 12，就係中午 12 點鐘食飯啦！",
+        "en": "Long hand on 12 means o'clock, and short hand on 12 means 12 o'clock — lunchtime!"
+      }
+    },
+    {
+      "id": "MATH-K3-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（簡單硬幣相加與比較）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "計算兩個硬幣總額並判斷是否夠錢",
+      "visualEmoji": "🪙$5 ➕ 🪙$2 ＝ ❓ vs 🧃豆奶 $6",
+      "prompt": {
+        "zh-Hant": "你手上有 1 個 $5 硬幣同 1 個 $2 硬幣，想去買一盒 $6 嘅豆奶，夠唔夠錢買？",
+        "en": "You have a $5 coin and a $2 coin. A carton of soy milk costs $6. Do you have enough money?"
+      },
+      "speechText": {
+        "zh-Hant": "你手上有一個五元硬幣同一個兩元硬幣，想去買一盒六元嘅豆奶，夠唔夠錢買？",
+        "en": "You have a 5-dollar coin and a 2-dollar coin. A carton of soy milk costs 6 dollars. Do you have enough?"
+      },
+      "options": {
+        "zh-Hant": ["唔夠，差 $1", "剛剛好，冇剩錢", "夠買，仲有 $1 剩"],
+        "en": ["Not enough, $1 short", "Exact, $0 left", "Enough, with $1 left"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "$5 加 $2 一共有 $7，買 $6 豆奶夠晒有突，仲會找返 $1！",
+        "en": "$5 plus $2 makes $7. Paying $6 for soy milk leaves you $1 change!"
+      }
+    },
+    {
+      "id": "MATH-K3-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼大班・5歲）",
+        "en": "K3 / Kindergarten (Age 5)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（10 以內兩數相差）/ MO DSEDJ 幼兒大班要求",
+      "thinkingSkill": "一一對比求兩組物件相差幾多",
+      "visualEmoji": "哥哥：🧱×9 | 妹妹：🧱×5",
+      "prompt": {
+        "zh-Hant": "玩積木時間！哥哥疊咗 9 塊積木，妹妹疊咗 5 塊積木。哥哥比妹妹「多」幾多塊積木？",
+        "en": "Block play! Brother stacked 9 blocks and Sister stacked 5 blocks. How many MORE blocks does Brother have?"
+      },
+      "speechText": {
+        "zh-Hant": "玩積木時間！哥哥疊咗九塊積木，妹妹疊咗五塊積木。哥哥比妹妹多幾多塊積木？",
+        "en": "Block play! Brother has 9 blocks and Sister has 5 blocks. How many more blocks does Brother have?"
+      },
+      "options": {
+        "zh-Hant": ["3 塊", "4 塊", "5 塊"],
+        "en": ["3 blocks", "4 blocks", "5 blocks"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "將兩行積木排齊對比，9 減去一樣高嘅 5 塊，哥哥多出 4 塊積木！",
+        "en": "Line them up side by side: 9 minus 5 leaves 4 extra blocks for Brother!"
+      }
+    },
+    {
+      "id": "MATH-K3-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3 期末挑戰（兩步人數加減）",
+        "en": "K3 Year-End (2-Step Story)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學升小銜接 / MO DSEDJ 幼兒大班期末要求（10 以內兩步運算）",
+      "thinkingSkill": "按故事先後次序完成兩步小數目加減",
+      "visualEmoji": "🛝 5 位小朋友 ➕ 4 位 ➖ 走咗 2 位 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "公園滑梯原本有 5 位小朋友排隊，跟住又跑多 4 位小朋友加入，之後有 2 位小朋友跟媽媽返屋企。而家滑梯仲有幾多位小朋友？",
+        "en": "5 kids were at the slide. 4 more kids ran over to join, and then 2 kids went home with Mom. How many kids are at the slide now?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！滑梯原本有五位小朋友，跟住又多四位加入，之後有兩位返屋企。而家仲有幾多位小朋友？",
+        "en": "Year-end challenge! 5 kids were at the slide, 4 more joined, and then 2 went home. How many kids are left?"
+      },
+      "options": {
+        "zh-Hant": ["7 位", "8 位", "6 位"],
+        "en": ["7 kids", "8 kids", "6 kids"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "第一步：5 加 4 等於 9 位；第二步：9 位走咗 2 位，9 減 2 仲剩 7 位小朋友！",
+        "en": "Step 1: 5 + 4 = 9 kids. Step 2: 2 went home, so 9 - 2 = 7 kids left!"
+      }
+    },
+    {
+      "id": "MATH-K3-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3 期末挑戰（兩步硬幣計算）",
+        "en": "K3 Year-End (2-Step Coins)"
+      },
+      "curriculumStandard": "HK EDB 幼兒生活數學（硬幣合成與差額）/ MO DSEDJ 幼兒大班期末要求",
+      "thinkingSkill": "先計算手頭總金額，再計出仲差幾多錢",
+      "visualEmoji": "🪙$2 ➕ 🪙$2 ➕ 🪙$1 ＝ ❓ | 貼紙簿 $8",
+      "prompt": {
+        "zh-Hant": "小錢箱入面有 2 個 $2 硬幣同 1 個 $1 硬幣，你想買一本 $8 嘅恐龍貼紙簿，仲差幾多錢先夠買？",
+        "en": "Your coin bank has two $2 coins and one $1 coin. A dinosaur sticker book costs $8. How much MORE money do you need?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！錢箱有兩個兩元硬幣同一個一元硬幣，想買一本八元嘅貼紙簿，仲差幾多錢先夠？",
+        "en": "Year-end challenge! You have two 2-dollar coins and one 1-dollar coin. A sticker book costs 8 dollars. How much more do you need?"
+      },
+      "options": {
+        "zh-Hant": ["$2", "$4", "$3"],
+        "en": ["$2", "$4", "$3"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "先計銀包：$2 加 $2 再加 $1 一共有 $5；貼紙簿要 $8，由 5 數到 8 仲差 $3！",
+        "en": "First count your coins: $2 + $2 + $1 = $5. To reach $8, you still need $3 more (8 - 5 = 3)!"
+      }
+    },
+    {
+      "id": "MATH-K3-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3 期末挑戰（整點時間推算）",
+        "en": "K3 Year-End (Clock Forward)"
+      },
+      "curriculumStandard": "HK EDB 幼兒時間推算 / MO DSEDJ 幼兒大班期末要求",
+      "thinkingSkill": "由開始整點推算兩小時後嘅鐘面時間",
+      "visualEmoji": "🕒 3:00 開始 ➡️ ⏳ 玩足 2 個鐘 ➡️ ❓",
+      "prompt": {
+        "zh-Hant": "兒童圖書館嘅故事會下晝 3 點鐘開始，成個活動會進行 2 個鐘頭。故事會完咗嗰陣，時鐘應該指住幾點鐘？",
+        "en": "Library storytime starts at 3 o'clock and lasts for 2 hours. What time will it be when storytime finishes?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！故事會下晝三點鐘開始，會進行兩個鐘頭。完咗嗰陣時鐘係幾點鐘？",
+        "en": "Year-end challenge! Storytime starts at 3 o'clock and lasts 2 hours. What time does it finish?"
+      },
+      "options": {
+        "zh-Hant": ["4 點鐘", "5 點鐘", "6 點鐘"],
+        "en": ["4:00", "5:00", "6:00"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "短針由 3 開始向前行 2 大格（4、5），所以 2 個鐘頭後就係下晝 5 點鐘！",
+        "en": "Move the short hand forward 2 hours from 3 (to 4, then 5) — storytime finishes at 5 o'clock!"
+      }
+    },
+    {
+      "id": "MATH-K3-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3 期末挑戰（平分與餘數直覺）",
+        "en": "K3 Year-End (Fair Sharing)"
+      },
+      "curriculumStandard": "HK EDB 幼兒公平分配與單雙數應用 / MO DSEDJ 幼兒大班期末要求",
+      "thinkingSkill": "兩碗平分單數物件並觀察剩餘",
+      "visualEmoji": "🍢×7 粒魚蛋 ➡️ 分落 🥣🥣 2 隻碗",
+      "prompt": {
+        "zh-Hant": "碟上有 7 粒彈牙魚蛋，哥哥同妹妹一粒一粒咁輪流平分落 2 隻碗，要兩個人分得一樣多，最後點分？",
+        "en": "There are 7 fishballs. Brother and Sister take turns sharing them equally into 2 bowls. How do they share fairly?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！碟上有七粒魚蛋，哥哥同妹妹輪流平分落兩隻碗，要分得一樣多，最後點分？",
+        "en": "Year-end challenge! There are 7 fishballs to share equally into 2 bowls. What happens at the end?"
+      },
+      "options": {
+        "zh-Hant": ["每碗 4 粒，啱啱分晒", "每碗 3 粒，啱啱分晒", "每碗 3 粒，多出 1 粒"],
+        "en": ["4 each, none left", "3 each, none left", "3 each, with 1 left over"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "每人分 3 粒一共用咗 6 粒（3 + 3 = 6），因為 7 係單數，最後會多出 1 粒魚蛋！",
+        "en": "3 + 3 = 6 fishballs shared equally, and since 7 is odd, there is 1 fishball left over!"
+      }
+    }
+  ]
+}

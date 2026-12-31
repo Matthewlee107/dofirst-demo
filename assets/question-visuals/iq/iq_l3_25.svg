@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)">  <rect x="148" y="64" width="180" height="86" rx="14" fill="#475569" stroke="#1E293B" stroke-width="4"/>
+  <text x="238" y="102" font-family="sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">隧道 200 米</text>
+  <rect x="34" y="106" width="114" height="36" rx="10" fill="#EF4444" stroke="#991B1B" stroke-width="3"/>
+  <text x="91" y="129" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">車長 100 米</text>
+  <line x1="26" y1="152" x2="334" y2="152" stroke="#64748B" stroke-width="5"/>
+  <text x="180" y="50" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369A1" text-anchor="middle">車速：每秒 50 米 →</text></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#334155' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>由車頭入隧道到車尾完全離開要幾秒？</text>
+</svg>

@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "english",
+  "subjectName": {
+    "zh-Hant": "英文",
+    "en": "English"
+  },
+  "grade": "P5",
+  "level": 3,
+  "age": 10,
+  "curriculumScope": "香港 EDB《小學英國語文課程指引》（KS2 小五）＆澳門 DSEDJ《小學英文基本學力要求》（P5 複合句連詞、電郵禮儀、日常習語與實用閱讀）",
+  "questions": [
+    {
+      "id": "ENG-P5-01",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（運用轉折連詞講述生活故事）",
+      "thinkingSkill": "理解句子前後轉折關係並選出自然連詞",
+      "visualEmoji": "🌧️🏃‍♀️🏅",
+      "prompt": {
+        "zh-Hant": "運動會當日朝早落住毛毛雨，但係嘉欣依然努力跑完 400 米賽事！邊句最自然？",
+        "en": "It drizzled on Sports Day morning, yet Ka Yan still ran her 400-metre race with all her heart! Which sentence expresses this contrast naturally?"
+      },
+      "speechText": {
+        "zh-Hant": "運動會當日朝早落住毛毛雨，但係嘉欣依然努力跑完四百米賽事！邊句最自然？",
+        "en": "It drizzled on Sports Day morning, yet Ka Yan still ran her 400-metre race with all her heart! Which sentence expresses this contrast naturally?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Because it was drizzling, Ka Yan finished the race happily.",
+          "Unless it was drizzling, Ka Yan finished the race happily.",
+          "So that it was drizzling, Ka Yan finished the race happily.",
+          "Although it was drizzling, Ka Yan finished the race happily."
+        ],
+        "en": [
+          "Because it was drizzling, Ka Yan finished the race happily.",
+          "Unless it was drizzling, Ka Yan finished the race happily.",
+          "So that it was drizzling, Ka Yan finished the race happily.",
+          "Although it was drizzling, Ka Yan finished the race happily."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「雖然」落雨，但依然完成比賽，用 Although... 表達前後相反或意想不到嘅情況最貼切！",
+        "en": "'Although' connects two contrasting ideas: rain would usually make running hard, yet she still finished happily."
+      }
+    },
+    {
+      "id": "ENG-P5-02",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（表達條件與後果關係）",
+      "thinkingSkill": "在日常天氣準備情境中運用「除非」邏輯",
+      "visualEmoji": "🌀🏫📻",
+      "prompt": {
+        "zh-Hant": "打風嘅朝早聽新聞：除非懸掛八號風球，否則大家都要照常返學。邊句啱？",
+        "en": "On a windy morning, you check the radio: school stays open if Signal No. 8 is not hoisted. Which sentence says this?"
+      },
+      "speechText": {
+        "zh-Hant": "打風嘅朝早聽新聞：除非懸掛八號風球，否則大家都要照常返學。邊句講得啱？",
+        "en": "On a windy morning, you check the radio: school stays open if Signal Number 8 is not hoisted. Which sentence says this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "We must go to school unless Typhoon Signal No. 8 is hoisted.",
+          "We must go to school because Typhoon Signal No. 8 is hoisted.",
+          "We must go to school so that Typhoon Signal No. 8 is hoisted.",
+          "We must go to school although Typhoon Signal No. 8 is hoisted."
+        ],
+        "en": [
+          "We must go to school unless Typhoon Signal No. 8 is hoisted.",
+          "We must go to school because Typhoon Signal No. 8 is hoisted.",
+          "We must go to school so that Typhoon Signal No. 8 is hoisted.",
+          "We must go to school although Typhoon Signal No. 8 is hoisted."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "'Unless' 意思係「除非（如果唔係嘅話）」，即係除非掛八號波，否則都要返學！",
+        "en": "'Unless' means 'if not': you must go to school if Signal No. 8 is not hoisted."
+      }
+    },
+    {
+      "id": "ENG-P5-03",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（表達行動目的）",
+      "thinkingSkill": "用自然英文說明早出門的目的",
+      "visualEmoji": "⏰🚇🏫",
+      "prompt": {
+        "zh-Hant": "今日要搭港鐵過海去交流活動，你比平時早二十分鐘出門口，目的係為咗唔好遲到。邊句啱？",
+        "en": "You leave home 20 minutes early today for a cross-harbour school trip. Your goal is not to be late. Which sentence fits?"
+      },
+      "speechText": {
+        "zh-Hant": "今日要搭港鐵過海去交流活動，你比平時早二十分鐘出門口，目的係為咗唔好遲到。邊句啱？",
+        "en": "You leave home 20 minutes early today for a cross-harbour school trip. Your goal is not to be late. Which sentence fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "I left home early although I won't be late.",
+          "I left home early unless I won't be late.",
+          "I left home early so that I wouldn't be late.",
+          "I left home early because I wanted to be late."
+        ],
+        "en": [
+          "I left home early although I won't be late.",
+          "I left home early unless I won't be late.",
+          "I left home early so that I wouldn't be late.",
+          "I left home early because I wanted to be late."
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "'So that' 用嚟講做一件事嘅「目的（為咗……）」，早出門為咗唔會遲到，用 so that 最準確！",
+        "en": "'So that' explains the purpose of an action—you left early with the goal of arriving on time."
+      }
+    },
+    {
+      "id": "ENG-P5-04",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（說明因果原因）",
+      "thinkingSkill": "在生活小意外中說出真正原因",
+      "visualEmoji": "🍦☀️😢",
+      "prompt": {
+        "zh-Hant": "陽光太猛，你手上支雪糕好快溶咗，結果滴到隻手黏立立。邊句正確講出原因？",
+        "en": "The sun was so strong that your ice cream melted quickly and made your hands sticky. Which sentence gives the reason properly?"
+      },
+      "speechText": {
+        "zh-Hant": "陽光太猛，你手上支雪糕好快溶咗。邊句正確講出雪糕溶咗嘅原因？",
+        "en": "The sun was so strong that your ice cream melted quickly. Which sentence gives the reason properly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "My ice cream melted quickly although the sun was hot.",
+          "My ice cream melted quickly because the sun was so hot.",
+          "My ice cream melted quickly unless the sun was hot.",
+          "My ice cream melted quickly so that it stayed cold."
+        ],
+        "en": [
+          "My ice cream melted quickly although the sun was hot.",
+          "My ice cream melted quickly because the sun was so hot.",
+          "My ice cream melted quickly unless the sun was hot.",
+          "My ice cream melted quickly so that it stayed cold."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "太陽猛烈係雪糕溶咗嘅原因，用 because 連接原因最自然！",
+        "en": "'Because' introduces the reason why something happened—the hot sun caused the ice cream to melt."
+      }
+    },
+    {
+      "id": "ENG-P5-05",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（撰寫有禮貌的電郵給老師）",
+      "thinkingSkill": "根據收件人身份選擇合適的電郵語氣與開頭",
+      "visualEmoji": "📧👩🏫✍️",
+      "prompt": {
+        "zh-Hant": "你要發電郵畀 Miss Chan 問下星期科學專題交功課日期，點樣寫開頭同語氣最有禮貌？",
+        "en": "You are emailing Miss Chan to ask about the science project due date. Which opening and tone is most polite?"
+      },
+      "speechText": {
+        "zh-Hant": "你要發電郵畀陳老師問下星期科學專題交功課日期，點樣寫開頭同語氣最有禮貌？",
+        "en": "You are emailing Miss Chan to ask about the science project due date. Which opening and tone is most polite?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Dear Miss Chan, Could you please tell me when the science project is due? Thank you.",
+          "Hey Chan, Tell me the date right now!",
+          "Yo Miss! When do I give you my work?",
+          "Miss Chan, You forgot to tell me the date."
+        ],
+        "en": [
+          "Dear Miss Chan, Could you please tell me when the science project is due? Thank you.",
+          "Hey Chan, Tell me the date right now!",
+          "Yo Miss! When do I give you my work?",
+          "Miss Chan, You forgot to tell me the date."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "寫電郵畀師長要用 'Dear Miss Chan' 同 'Could you please...?'，加上 'Thank you.' 先顯得尊重有禮！",
+        "en": "Using 'Dear Miss Chan', 'Could you please...?', and 'Thank you' shows respect in a school email."
+      }
+    },
+    {
+      "id": "ENG-P5-06",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（在訊息中有禮貌地表達歉意與解釋）",
+      "thinkingSkill": "在遲到或臨時更改約會時展現體貼溝通",
+      "visualEmoji": "📱🚌🙏",
+      "prompt": {
+        "zh-Hant": "你原本約咗朋友兩點喺旺角地鐵站等，但係巴士塞車遲到十分鐘。發訊息點講最好？",
+        "en": "You arranged to meet a friend at Mong Kok MTR at 2:00 p.m., but your bus is stuck in traffic. What is the nicest text message to send?"
+      },
+      "speechText": {
+        "zh-Hant": "你原本約咗朋友兩點喺旺角地鐵站等，但係巴士塞車會遲到十分鐘。發訊息點講最好？",
+        "en": "You arranged to meet a friend at Mong Kok MTR at 2 p.m., but your bus is stuck in traffic. What is the nicest text message to send?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Wait for me. Don't complain.",
+          "Why isn't the bus moving? It's your fault.",
+          "I am late. Whatever.",
+          "I'm really sorry, the bus is stuck in traffic. I'll be there in 10 minutes!"
+        ],
+        "en": [
+          "Wait for me. Don't complain.",
+          "Why isn't the bus moving? It's your fault.",
+          "I am late. Whatever.",
+          "I'm really sorry, the bus is stuck in traffic. I'll be there in 10 minutes!"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "遲到時主動講聲 'I'm really sorry'，清楚解釋原因同預計到達時間，係好有責任感嘅朋友！",
+        "en": "Saying sorry, explaining the traffic delay, and giving your arrival time is polite and thoughtful."
+      }
+    },
+    {
+      "id": "ENG-P5-07",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（電郵結尾與署名禮儀）",
+      "thinkingSkill": "為寫給學校圖書館或長輩的電郵加上恰當結尾",
+      "visualEmoji": "✉️📚👋",
+      "prompt": {
+        "zh-Hant": "你寫完電郵向學校圖書館主任查詢新書到館日期，最後應該點樣得體收尾？",
+        "en": "You finished writing a polite email to the school librarian asking about a new book. How should you sign off?"
+      },
+      "speechText": {
+        "zh-Hant": "你寫完電郵向學校圖書館主任查詢新書到館日期，最後應該點樣得體收尾？",
+        "en": "You finished writing a polite email to the school librarian asking about a new book. How should you sign off?"
+      },
+      "options": {
+        "zh-Hant": [
+          "See ya later, dude!",
+          "Best regards, Wing Yan (Class 5B)",
+          "Reply fast or else!",
+          "From me."
+        ],
+        "en": [
+          "See ya later, dude!",
+          "Best regards, Wing Yan (Class 5B)",
+          "Reply fast or else!",
+          "From me."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "寫畀老師或職員嘅電郵結尾用 'Best regards,' 或 'Yours sincerely,'，並寫清楚全名同班別，對方就一睇即明！",
+        "en": "'Best regards,' followed by your name and class is clear, polite, and suitable for school emails."
+      }
+    },
+    {
+      "id": "ENG-P5-08",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（理解日常英語習語：輕而易舉）",
+      "thinkingSkill": "從生活對話語境推測英語習語真正意思",
+      "visualEmoji": "🍰🚲😄",
+      "prompt": {
+        "zh-Hant": "你考完試好開心咁講：'The spelling quiz was a piece of cake!' 你其實係想表達咩？",
+        "en": "After a quiz, your classmate smiles and says, 'The spelling quiz was a piece of cake!' What does that mean?"
+      },
+      "speechText": {
+        "zh-Hant": "同學考完默書笑住同你講：The spelling quiz was a piece of cake! 佢其實係想表達咩？",
+        "en": "After a quiz, your classmate smiles and says, The spelling quiz was a piece of cake! What does that mean?"
+      },
+      "options": {
+        "zh-Hant": [
+          "The teacher gave everyone real cake.",
+          "The quiz was very long and tiring.",
+          "The quiz was super easy.",
+          "He was hungry during the quiz."
+        ],
+        "en": [
+          "The teacher gave everyone real cake.",
+          "The quiz was very long and tiring.",
+          "The quiz was super easy.",
+          "He was hungry during the quiz."
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "'A piece of cake' 唔係真係講食蛋糕，而係「好似食件蛋糕咁輕鬆」，即係好容易、小菜一碟！",
+        "en": "The idiom 'a piece of cake' means something is very easy to do!"
+      }
+    },
+    {
+      "id": "ENG-P5-09",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（理解日常英語習語：祝演出順利）",
+      "thinkingSkill": "在比賽或表演場景使用地道祝福語",
+      "visualEmoji": "🎭🎤👏",
+      "prompt": {
+        "zh-Hant": "妹妹即將上台參加學校英文朗誦比賽，外籍老師鼓勵佢講：'Break a leg!' 老師其實係想祝佢點？",
+        "en": "Right before your sister walks onto the stage for the speech competition, her teacher says, 'Break a leg!' What does the teacher mean?"
+      },
+      "speechText": {
+        "zh-Hant": "妹妹即將上台參加朗誦比賽，外籍老師笑住講：Break a leg! 老師其實係想祝佢點？",
+        "en": "Right before your sister walks onto the stage for the speech competition, her teacher says, Break a leg! What does the teacher mean?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Be careful not to fall down.",
+          "Good luck with your performance!",
+          "Run off the stage quickly.",
+          "Jump as high as you can."
+        ],
+        "en": [
+          "Be careful not to fall down.",
+          "Good luck with your performance!",
+          "Run off the stage quickly.",
+          "Jump as high as you can."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "喺舞台同表演文化入面，'Break a leg!' 係一種幽默又暖心嘅說法，意思係「祝你演出成功、好運！」",
+        "en": "Before a show or competition, 'Break a leg!' is a friendly idiom that means 'Good luck!'."
+      }
+    },
+    {
+      "id": "ENG-P5-10",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（理解日常英語習語：千載難逢／極少發生）",
+      "thinkingSkill": "透過生活頻率語境理解習語意義",
+      "visualEmoji": "🌕🔵❄️",
+      "prompt": {
+        "zh-Hant": "爸爸講笑話：'It snows in Hong Kong once in a blue moon!' 呢句講緊香港落雪嘅機會係點？",
+        "en": "Dad says, 'My uncle visits us from Australia once in a blue moon!' How often does his uncle visit?"
+      },
+      "speechText": {
+        "zh-Hant": "爸爸講起遠方親戚時話：My uncle visits us from Australia once in a blue moon! 即係叔叔幾耐先嚟一次？",
+        "en": "Dad says, My uncle visits us from Australia once in a blue moon! How often does his uncle visit?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Every single night.",
+          "Once every week.",
+          "Every time the moon is full.",
+          "Very rarely — almost never."
+        ],
+        "en": [
+          "Every single night.",
+          "Once every week.",
+          "Every time the moon is full.",
+          "Very rarely — almost never."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "藍色月亮極之罕見，所以 'once in a blue moon' 意思係「非常罕有、好少機會發生」！",
+        "en": "'Once in a blue moon' is an idiom meaning something happens very rarely."
+      }
+    },
+    {
+      "id": "ENG-P5-11",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（理解日常英語習語：身體有點不適）",
+      "thinkingSkill": "從朋友對話推測情緒與身體狀況習語",
+      "visualEmoji": "🤒🍵🛌",
+      "prompt": {
+        "zh-Hant": "好朋友今日冇返學，傳訊息畀你話：'I'm feeling a bit under the weather today.' 佢意思係咩？",
+        "en": "Your friend stayed home from school and texted: 'I'm feeling a bit under the weather today.' What is wrong?"
+      },
+      "speechText": {
+        "zh-Hant": "好朋友今日冇返學，傳訊息畀你話：I'm feeling a bit under the weather today. 佢意思係咩？",
+        "en": "Your friend stayed home from school and texted: I'm feeling a bit under the weather today. What is wrong?"
+      },
+      "options": {
+        "zh-Hant": [
+          "She is feeling slightly sick or unwell.",
+          "She is standing outside in the rain.",
+          "She is watching the weather report.",
+          "She feels super excited to play."
+        ],
+        "en": [
+          "She is feeling slightly sick or unwell.",
+          "She is standing outside in the rain.",
+          "She is watching the weather report.",
+          "She feels super excited to play."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "'Under the weather' 係常用地道說法，形容身體有少少唔舒服、病咗或者無咩精神。",
+        "en": "'Under the weather' means feeling slightly unwell or tired, so rest helps!"
+      }
+    },
+    {
+      "id": "ENG-P5-12",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（在生活討論中平衡不同想法）",
+      "thinkingSkill": "使用轉折連詞表達食物味道與價格的取捨",
+      "visualEmoji": "🍓🍰💸",
+      "prompt": {
+        "zh-Hant": "呢間新開甜品店嘅士多啤梨蛋糕好好味，只不過價錢貴咗少少。點樣用一句連起兩個想法？",
+        "en": "The strawberry cake at this new bakery tastes amazing, even though it is quite expensive. Which sentence connects both ideas smoothly?"
+      },
+      "speechText": {
+        "zh-Hant": "呢間新開餅店嘅士多啤梨蛋糕好好味，只不過價錢貴咗少少。點樣用一句連起兩個想法？",
+        "en": "The strawberry cake at this new bakery tastes amazing, even though it is quite expensive. Which sentence connects both ideas smoothly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "The cake is delicious because it is very expensive.",
+          "The cake is delicious unless it is very expensive.",
+          "Although the cake is quite expensive, it tastes delicious.",
+          "So that the cake is expensive, it tastes delicious."
+        ],
+        "en": [
+          "The cake is delicious because it is very expensive.",
+          "The cake is delicious unless it is very expensive.",
+          "Although the cake is quite expensive, it tastes delicious.",
+          "So that the cake is expensive, it tastes delicious."
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "雖然價錢有啲貴，但係真係好好食！用 Although... 表達「雖然……但是……」最通順。",
+        "en": "'Although the cake is quite expensive, it tastes delicious' balances the high price with the great taste."
+      }
+    },
+    {
+      "id": "ENG-P5-13",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（在團隊合作中禮貌提出邀請與請求）",
+      "thinkingSkill": "在小組研習訊息中發出友善的合作邀請",
+      "visualEmoji": "💻🤝📊",
+      "prompt": {
+        "zh-Hant": "做常識科分組專題時，你想邀請組員星期六朝早喺學校圖書館一齊整簡報，訊息點寫最好？",
+        "en": "For your group project, you want to invite teammates to meet at the school library on Saturday morning. Which message is friendliest and clearest?"
+      },
+      "speechText": {
+        "zh-Hant": "做常識科分組專題時，你想邀請組員星期六朝早喺學校圖書館一齊整簡報，訊息點寫最好？",
+        "en": "For your group project, you want to invite teammates to meet at the school library on Saturday morning. Which message is friendliest and clearest?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Come to the library on Saturday or I'll tell the teacher.",
+          "You must finish my slides before Saturday.",
+          "Hi team! Shall we meet at the school library at 10 a.m. on Saturday to work on our slides?",
+          "Why aren't you at the library now?"
+        ],
+        "en": [
+          "Come to the library on Saturday or I'll tell the teacher.",
+          "You must finish my slides before Saturday.",
+          "Hi team! Shall we meet at the school library at 10 a.m. on Saturday to work on our slides?",
+          "Why aren't you at the library now?"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "用 'Shall we meet...?' 提出建議，加上具體地點同時間，親切又清晰，組員一定樂意配合！",
+        "en": "Using 'Shall we meet...?' with a clear time and place is friendly and great for teamwork."
+      }
+    },
+    {
+      "id": "ENG-P5-14",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（在園藝或飼養故事運用條件連詞）",
+      "thinkingSkill": "理解照顧植物所需的條件與結果",
+      "visualEmoji": "🌱💧☀️",
+      "prompt": {
+        "zh-Hant": "學校自然角落有盆小番茄，老師提醒大家：如果你唔定期淋水，棵植物就唔會健康長大。邊句啱？",
+        "en": "Your class is growing cherry tomatoes. The teacher reminds you that the plant will not grow well if nobody waters it. Which sentence matches?"
+      },
+      "speechText": {
+        "zh-Hant": "學校自然角有盆小番茄，老師提醒大家：如果你唔定期淋水，棵植物就唔會健康長大。邊句講得啱？",
+        "en": "Your class is growing cherry tomatoes. The teacher reminds you that the plant will not grow well if nobody waters it. Which sentence matches?"
+      },
+      "options": {
+        "zh-Hant": [
+          "The tomato plant won't grow well unless we water it regularly.",
+          "The tomato plant won't grow well because we water it regularly.",
+          "The tomato plant won't grow well although we water it regularly.",
+          "The tomato plant won't grow well so that we water it regularly."
+        ],
+        "en": [
+          "The tomato plant won't grow well unless we water it regularly.",
+          "The tomato plant won't grow well because we water it regularly.",
+          "The tomato plant won't grow well although we water it regularly.",
+          "The tomato plant won't grow well so that we water it regularly."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「除非我哋定期淋水，否則唔會長得好」，正正係 unless（除非）嘅典型生活用法！",
+        "en": "'Unless we water it regularly' means 'if we do not water it regularly', which fits the science rule."
+      }
+    },
+    {
+      "id": "ENG-P5-15",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（理解日常英語習語：加把勁溫習）",
+      "thinkingSkill": "在考試週前與朋友互相打氣並理解習語",
+      "visualEmoji": "📚✏️🤓",
+      "prompt": {
+        "zh-Hant": "下星期就係期終考試，好朋友同你講：'It's time to hit the books!' 佢叫你做咩？",
+        "en": "Final exams are next week, and your friend tells you, 'It's time to hit the books!' What does your friend mean?"
+      },
+      "speechText": {
+        "zh-Hant": "下星期就係期終考試，好朋友同你講：It's time to hit the books! 佢叫你做咩？",
+        "en": "Final exams are next week, and your friend tells you, It's time to hit the books! What does your friend mean?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Throw the books onto the floor.",
+          "Close all books and play games.",
+          "Draw pictures on the book covers.",
+          "Start studying hard for the exams."
+        ],
+        "en": [
+          "Throw the books onto the floor.",
+          "Close all books and play games.",
+          "Draw pictures on the book covers.",
+          "Start studying hard for the exams."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "'Hit the books' 唔係真係去打書本，而係「開始專心溫習、努力讀書」嘅地道講法！",
+        "en": "'Hit the books' is a common idiom meaning to begin studying hard."
+      }
+    },
+    {
+      "id": "ENG-P5-16",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（在生活故事中解釋行動目的）",
+      "thinkingSkill": "辨識帶環保袋或水樽背後的目的原因",
+      "visualEmoji": "♻️🛍️🐢",
+      "prompt": {
+        "zh-Hant": "媽媽每次去街市買餸都會自備環保袋，目的係為咗減少使用膠袋，保護海洋生物。邊句寫得最清楚？",
+        "en": "Mum always brings her own cloth bags to the wet market with the aim of using fewer plastic bags. Which sentence says this clearly?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽每次去街市買餸都會自備環保袋，為咗減少使用膠袋。邊句英文寫得最清楚？",
+        "en": "Mum always brings her own cloth bags to the wet market with the aim of using fewer plastic bags. Which sentence says this clearly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Mum brings cloth bags unless she uses fewer plastic bags.",
+          "Mum brings cloth bags so that we can use fewer plastic bags.",
+          "Mum brings cloth bags although she wants more plastic bags.",
+          "Mum brings cloth bags because she loses her plastic bags."
+        ],
+        "en": [
+          "Mum brings cloth bags unless she uses fewer plastic bags.",
+          "Mum brings cloth bags so that we can use fewer plastic bags.",
+          "Mum brings cloth bags although she wants more plastic bags.",
+          "Mum brings cloth bags because she loses her plastic bags."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "用 'so that we can...' 說明帶環保袋嘅目的（為咗減少用膠袋），意思最清晰流暢！",
+        "en": "'So that we can use fewer plastic bags' clearly states the green purpose behind bringing cloth bags."
+      }
+    },
+    {
+      "id": "ENG-P5-17",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（閱讀港澳渡輪／交通班次時間表）",
+      "thinkingSkill": "讀懂船期表、登船截止時間與附加說明並作推算",
+      "visualEmoji": "⛴️🕒🇭🇰🇲🇴",
+      "prompt": {
+        "zh-Hant": "睇港澳碼頭船期表：'Fast Ferry to Macau | Sailings: 09:30, 10:15, 11:00 | Journey time: 55 mins | Boarding gates close 10 minutes before departure.' 屋企人 10:08 先去到碼頭閘口，最快可以搭邊班船，同埋幾點到澳門？",
+        "en": "Read the ferry schedule: 'Fast Ferry to Macau | Sailings: 09:30, 10:15, 11:00 | Journey time: 55 mins | Boarding gates close 10 minutes before departure.' Your family arrives at the gate at 10:08. Which ferry can you catch, and when will you arrive in Macau?"
+      },
+      "speechText": {
+        "zh-Hant": "睇港澳碼頭船期表：開船時間有九點半、十點十五分同十一點正。航程五十五分鐘。登船閘口會喺開船前十分鐘關閉。如果屋企人十點零八分先到閘口，最快可以搭邊班船，同埋幾點到達澳門？",
+        "en": "Read the ferry schedule: Fast Ferry to Macau, sailings at 09:30, 10:15, and 11:00. Journey time is 55 minutes. Boarding gates close 10 minutes before departure. Your family arrives at the gate at 10:08. Which ferry can you catch, and when will you arrive in Macau?"
+      },
+      "options": {
+        "zh-Hant": [
+          "The 10:15 ferry, arriving at 11:10.",
+          "The 09:30 ferry, arriving at 10:25.",
+          "The 11:00 ferry, arriving at 11:45.",
+          "The 11:00 ferry, arriving at 11:55."
+        ],
+        "en": [
+          "The 10:15 ferry, arriving at 11:10.",
+          "The 09:30 ferry, arriving at 10:25.",
+          "The 11:00 ferry, arriving at 11:45.",
+          "The 11:00 ferry, arriving at 11:55."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "10:15 嘅船喺開船前 10 分鐘（即 10:05）已經關閘！所以 10:08 到只能搭下一班 11:00 嘅船，加 55 分鐘航程，就會喺 11:55 到達澳門！",
+        "en": "The 10:15 gate closed at 10:05 (10 minutes early), so arriving at 10:08 means taking the 11:00 ferry. Adding 55 minutes gives 11:55!"
+      }
+    },
+    {
+      "id": "ENG-P5-18",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（閱讀公共交通指示牌並作路線判斷）",
+      "thinkingSkill": "解讀港鐵轉乘提示與扶手電梯安全訊息",
+      "visualEmoji": "🚇🪧🔀",
+      "prompt": {
+        "zh-Hant": "睇港鐵站內指示牌：'Exit C: Science Museum (5-min walk) | Lift for wheelchairs & strollers: Turn left past Customer Service | Notice: Exit B escalator is under maintenance until 15 May; passengers going to the park should use Exit A.' 推住BB車嘅媽媽想去科學館，點行最啱？",
+        "en": "Read the MTR sign: 'Exit C: Science Museum (5-min walk) | Lift for wheelchairs & strollers: Turn left past Customer Service | Notice: Exit B escalator is under maintenance until 15 May; passengers going to the park should use Exit A.' How should a mum pushing a baby stroller reach the Science Museum?"
+      },
+      "speechText": {
+        "zh-Hant": "睇港鐵指示牌：C 出口去科學館行五分鐘。輪椅同嬰兒車升降機要喺客務中心之後轉左。另外 B 出口扶手電梯維修至五月十五日，去公園嘅乘客請用 A 出口。推住嬰兒車嘅媽媽想去科學館，點行最啱？",
+        "en": "Read the MTR sign: Exit C for Science Museum, 5-minute walk. Lift for wheelchairs and strollers: turn left past Customer Service. Notice: Exit B escalator is under maintenance until 15 May; passengers going to the park should use Exit A. How should a mum pushing a baby stroller reach the Science Museum?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Take the Exit B escalator.",
+          "Turn left past Customer Service to use the lift, then follow Exit C.",
+          "Use Exit A because it goes straight to the Science Museum.",
+          "Walk straight past Exit A without using any lift."
+        ],
+        "en": [
+          "Take the Exit B escalator.",
+          "Turn left past Customer Service to use the lift, then follow Exit C.",
+          "Use Exit A because it goes straight to the Science Museum.",
+          "Walk straight past Exit A without using any lift."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "去科學館要行 Exit C，加上推住嬰兒車（strollers），就要喺客務中心後面轉左搭升降機（lift）！",
+        "en": "Exit C leads to the Science Museum, and the sign shows the stroller lift is to the left past Customer Service."
+      }
+    },
+    {
+      "id": "ENG-P5-19",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（閱讀社區環保／交通短篇文章並歸納主旨）",
+      "thinkingSkill": "從資訊短文中分辨事實細節與文章核心意思",
+      "visualEmoji": "🚋💚🏙️",
+      "prompt": {
+        "zh-Hant": "讀短文：'Hong Kong trams, affectionately called \"Ding Ding\" because of their double-bell sound, have served Hong Kong Island since 1904. Although trams are slower than the MTR, many people still love riding on the upper deck to enjoy city views. Since they run on electricity, they do not produce roadside exhaust fumes, making them an eco-friendly way to travel short distances.' 點解短文話搭電車好環保？",
+        "en": "Read the article: 'Hong Kong trams, affectionately called \"Ding Ding\" because of their double-bell sound, have served Hong Kong Island since 1904. Although trams are slower than the MTR, many people still love riding on the upper deck to enjoy city views. Since they run on electricity, they do not produce roadside exhaust fumes, making them an eco-friendly way to travel short distances.' Why does the article say trams are eco-friendly?"
+      },
+      "speechText": {
+        "zh-Hant": "讀短文：香港電車因為雙鈴聲而被親切稱為叮叮，自一九零四年起服務港島。雖然電車比港鐵慢，但好多人仲鍾意坐上層欣賞街景。由於電車用電行駛，唔會喺路邊排放廢氣，成為短途出行嘅環保選擇。點解短文話搭電車好環保？",
+        "en": "Read the article: Hong Kong trams, affectionately called Ding Ding because of their double-bell sound, have served Hong Kong Island since 1904. Although trams are slower than the MTR, many people still love riding on the upper deck to enjoy city views. Since they run on electricity, they do not produce roadside exhaust fumes, making them an eco-friendly way to travel short distances. Why does the article say trams are eco-friendly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "They use electricity and release no roadside exhaust fumes.",
+          "They have been running faster than the MTR since 1904.",
+          "They make a loud double-bell sound.",
+          "Passengers can sit on the upper deck."
+        ],
+        "en": [
+          "They use electricity and release no roadside exhaust fumes.",
+          "They have been running faster than the MTR since 1904.",
+          "They make a loud double-bell sound.",
+          "Passengers can sit on the upper deck."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "短文最後一句用 'Since' 解釋咗原因：電車靠電力驅動（run on electricity），唔會喺馬路邊排放廢氣（no roadside exhaust fumes）！",
+        "en": "The final sentence explains that running on electricity means trams produce no roadside exhaust fumes."
+      }
+    },
+    {
+      "id": "ENG-P5-20",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P5（閱讀文化保育短文與文意推論）",
+      "thinkingSkill": "根據澳門歷史城區短文推論遊客的最佳參觀安排",
+      "visualEmoji": "🏛️🇲🇴🥐",
+      "prompt": {
+        "zh-Hant": "讀旅遊短文：'Senado Square in Macau is famous for its wave-patterned mosaic tiles and colourful historic buildings. Most museums nearby open at 10:00 a.m. and are closed on Mondays, except public holidays. However, the outdoor square itself is open 24 hours a day. To avoid the midday heat and crowds, local guides suggest visiting early in the morning for photos, then trying warm Portuguese egg tarts at a bakery nearby.' 如果遊客星期一朝早八點半去議事亭前地（非公眾假期），佢可以做咩？",
+        "en": "Read the travel guide: 'Senado Square in Macau is famous for its wave-patterned mosaic tiles and colourful historic buildings. Most museums nearby open at 10:00 a.m. and are closed on Mondays, except public holidays. However, the outdoor square itself is open 24 hours a day. To avoid the midday heat and crowds, local guides suggest visiting early in the morning for photos, then trying warm Portuguese egg tarts at a bakery nearby.' If a visitor goes at 8:30 a.m. on a regular Monday, what can they do?"
+      },
+      "speechText": {
+        "zh-Hant": "讀澳門旅遊短文：議事亭前地以波浪形碎石路同彩色歷史建築聞名。附近大多數博物館朝早十點開門，逢星期一休息，公眾假期除外。不過戶外廣場全日二十四小時開放。為咗避開中午炎熱同人潮，導遊建議清晨去影相，再去附近餅店食新鮮葡撻。如果遊客喺普通星期一朝早八點半去議事亭前地，佢可以做咩？",
+        "en": "Read the travel guide: Senado Square in Macau is famous for its wave-patterned mosaic tiles and colourful historic buildings. Most museums nearby open at 10 a.m. and are closed on Mondays, except public holidays. However, the outdoor square itself is open 24 hours a day. To avoid the midday heat and crowds, local guides suggest visiting early in the morning for photos, then trying warm Portuguese egg tarts at a bakery nearby. If a visitor goes at 8:30 a.m. on a regular Monday, what can they do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "Visit all the nearby museums at 8:30 a.m.",
+          "Wait until midday to escape the heat.",
+          "Take photos in the outdoor square, though the museums will be closed.",
+          "Only walk through the square on public holidays."
+        ],
+        "en": [
+          "Visit all the nearby museums at 8:30 a.m.",
+          "Wait until midday to escape the heat.",
+          "Take photos in the outdoor square, though the museums will be closed.",
+          "Only walk through the square on public holidays."
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "戶外廣場 24 小時開放，所以朝早 8:30 可以舒服影相避開人潮；但普通星期一博物館休息（就算開門日都要 10 點先開），所以入唔到博物館。",
+        "en": "The outdoor square is open 24 hours (great for quiet morning photos!), while nearby museums are closed on regular Mondays."
+      }
+    }
+  ]
+}

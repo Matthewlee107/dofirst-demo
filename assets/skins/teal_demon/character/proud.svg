@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bodyGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#4EE3D4"/>
+      <stop offset="70%" stop-color="#2EC4B6"/>
+      <stop offset="100%" stop-color="#1B9AAA"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="256" cy="456" rx="120" ry="18" fill="#0F172A" opacity="0.12"/>
+  <!-- Wings -->
+  <path d="M115 248 C70 218, 56 254, 80 288 C94 280, 104 290, 122 286 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M397 248 C442 218, 456 254, 432 288 C418 280, 408 290, 390 286 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Horns -->
+  <path d="M172 138 C150 95, 178 78, 202 111 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M340 138 C362 95, 334 78, 310 111 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Golden Crown on Head -->
+  <polygon points="212,116 220,66 244,92 256,56 268,92 292,66 300,116" fill="#F5B700" stroke="#B45309" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="256" cy="100" r="6" fill="#10B981"/>
+  <!-- Feet -->
+  <ellipse cx="198" cy="428" rx="34" ry="22" fill="#1B9AAA"/>
+  <ellipse cx="314" cy="428" rx="34" ry="22" fill="#1B9AAA"/>
+  <!-- Body -->
+  <rect x="118" y="112" width="276" height="314" rx="135" fill="url(#bodyGrad)" stroke="#13727E" stroke-width="7"/>
+  <ellipse cx="256" cy="322" rx="92" ry="82" fill="#CBF3F0" opacity="0.88"/>
+  <!-- Proud Sparkly Eyes -->
+  <path d="M182 212 Q206 186 230 212" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M282 212 Q306 186 330 212" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="168" cy="236" rx="19" ry="10" fill="#FF9F9F" opacity="0.8"/>
+  <ellipse cx="344" cy="236" rx="19" ry="10" fill="#FF9F9F" opacity="0.8"/>
+  <path d="M226 242 Q256 272 286 242" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round"/>
+  <!-- Big Golden Star Held Proudly -->
+  <polygon points="256,282 276,326 324,332 288,364 298,412 256,388 214,412 224,364 188,332 236,326" fill="#FFE066" stroke="#D97706" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Hands Holding Star -->
+  <ellipse cx="182" cy="348" rx="24" ry="20" fill="#2EC4B6" stroke="#13727E" stroke-width="6"/>
+  <ellipse cx="330" cy="348" rx="24" ry="20" fill="#2EC4B6" stroke="#13727E" stroke-width="6"/>
+</svg>

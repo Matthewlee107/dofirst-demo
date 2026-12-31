@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "chinese",
+  "subjectName": {
+    "zh-Hant": "中文",
+    "en": "Chinese"
+  },
+  "grade": "P5",
+  "level": 3,
+  "age": 10,
+  "curriculumScope": "香港 EDB《小學中國語文課程》＆澳門 DSEDJ《小學語文基本學力要求》（小五：近義詞語境辨析、反問句語氣、作者立場與要旨概括、經典格言生活實踐）",
+  "questions": [
+    {
+      "id": "CHI-P5-01",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞色彩辨析：堅持 vs 固執）/ MO DSEDJ 小五（褒貶義詞運用）",
+      "thinkingSkill": "分辨表達「正面毅力」同「不肯聽勸」嘅近義詞情感色彩",
+      "visualEmoji": "⛰️🚶‍♂️💡",
+      "prompt": {
+        "zh-Hant": "組員已經指出小傑的方案有安全漏洞，但他完全不聽意見，依然（　　）己見，結果實驗未能成功。這裡填哪個詞最準確？",
+        "en": "Teammates pointed out safety flaws in Siu Kit's plan, yet he refused to listen and clung (__) to his own view, causing the experiment to fail. Which word fits?"
+      },
+      "speechText": {
+        "zh-Hant": "組員已經指出小傑的方案有安全漏洞，但他完全不聽意見，依然點點點己見，結果實驗失敗。邊個詞語最準確？",
+        "en": "Teammates warned Siu Kit about safety flaws, yet he refused to listen and clung to his own view. Which Chinese word fits the tone?"
+      },
+      "options": {
+        "zh-Hant": [
+          "堅持",
+          "堅定",
+          "固執",
+          "勇敢"
+        ],
+        "en": [
+          "堅持 (persevering — usually positive)",
+          "堅定 (resolute — positive)",
+          "固執 (stubborn — unwilling to listen to reasonable advice)",
+          "勇敢 (brave)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「堅持」多用於好嘅原則同努力（褒義）；明知有錯仲唔肯聽合理建議，就要用帶批評意味嘅「固執」（貶義）！",
+        "en": "'堅持' praises positive perseverance, whereas '固執' criticizes stubbornness when someone refuses sound advice."
+      }
+    },
+    {
+      "id": "CHI-P5-02",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞辨析：欣賞 vs 觀看）/ MO DSEDJ 小五（動詞詞義細微差別）",
+      "thinkingSkill": "分辨單純「睇」同帶有「讚美、感受美感」嘅動詞分別",
+      "visualEmoji": "🎭🎨🌅",
+      "prompt": {
+        "zh-Hant": "週末晚上，我們一家坐在西九文化區海濱草地，靜靜地（　　）著維港兩岸迷人的夜景與音樂表演。",
+        "en": "On Saturday night, our family sat on the West Kowloon waterfront lawn, quietly (__) the enchanting harbour night view and music performance."
+      },
+      "speechText": {
+        "zh-Hant": "週末晚上，我們一家坐在西九文化區海濱草地，靜靜地點點點著維港迷人的夜景與音樂表演。填「欣賞」定「觀看」更傳神？",
+        "en": "Our family sat by West Kowloon waterfront, quietly blank the enchanting harbour view and music performance. Which verb captures aesthetic enjoyment?"
+      },
+      "options": {
+        "zh-Hant": [
+          "窺看",
+          "欣賞",
+          "檢視",
+          "盯著"
+        ],
+        "en": [
+          "窺看 (peek secretly)",
+          "欣賞 (appreciate / enjoy with admiration)",
+          "檢視 (inspect/check for errors)",
+          "盯著 (stare fixedly)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「觀看」只係一般睇比賽或電視；面對「迷人的夜景與音樂表演」，用「欣賞」先能表達享受美感、心中讚歎嘅意思！",
+        "en": "'欣賞' carries a sense of aesthetic pleasure and admiration for beauty or art, much richer than merely looking or inspecting."
+      }
+    },
+    {
+      "id": "CHI-P5-03",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（修辭：反問句語氣與功能）/ MO DSEDJ 小五（句式變換）",
+      "thinkingSkill": "準確理解反問句其實表達強烈肯定或否定嘅意思",
+      "visualEmoji": "♻️🏫💬",
+      "prompt": {
+        "zh-Hant": "「每天浪費那麼多乾淨的白紙，難道不是在破壞森林嗎？」這句反問句想表達的真正意思是：",
+        "en": "'Wasting so much clean white paper every day—isn't that destroying forests?' What is the true meaning of this rhetorical question?"
+      },
+      "speechText": {
+        "zh-Hant": "「每天浪費那麼多乾淨的白紙，難道不是在破壞森林嗎？」這句反問句真正想表達咩意思？",
+        "en": "'Wasting so much clean paper every day—isn't that destroying forests?' What does this rhetorical question actually mean?"
+      },
+      "options": {
+        "zh-Hant": [
+          "作者不知道浪費紙張會不會影響森林，想問大家意見。",
+          "作者肯定浪費白紙就是在破壞森林，語氣非常強烈。",
+          "作者覺得浪費紙張並不會破壞森林。",
+          "作者鼓勵大家多用白紙畫畫。"
+        ],
+        "en": [
+          "The writer isn't sure and is asking for opinions.",
+          "The writer strongly emphasizes that wasting white paper IS destroying forests.",
+          "The writer believes wasting paper does not harm forests.",
+          "The writer encourages using more paper."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "反問句唔需要人回答，而係用「難道不是……嗎？」呢種否定問句，去表達非常強烈嘅「肯定」立場：浪費紙張一定係破壞森林！",
+        "en": "A rhetorical question using '難道不是……嗎？' ('isn't it...?') doesn't ask for an answer—it strongly affirms the statement!"
+      }
+    },
+    {
+      "id": "CHI-P5-04",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（陳述句改寫為反問句）/ MO DSEDJ 小五（語氣增強）",
+      "thinkingSkill": "將普通陳述句轉成不改變原意嘅反問句",
+      "visualEmoji": "🚆🪑👵",
+      "prompt": {
+        "zh-Hant": "如果要把「在港鐵車廂內，我們應該主動讓座給有需要的人。」改寫成語氣更強烈的反問句，哪一句最準確？",
+        "en": "If we rewrite 'On the MTR, we should proactively offer our seat to those in need' into a stronger rhetorical question without changing the meaning, which is right?"
+      },
+      "speechText": {
+        "zh-Hant": "把「在港鐵車廂內，我們應該主動讓座給有需要的人」改寫成語氣更強烈的反問句，邊一句先唔會變錯意思？",
+        "en": "Which rhetorical question correctly strengthens 'We should offer MTR seats to those in need' without flipping its meaning?"
+      },
+      "options": {
+        "zh-Hant": [
+          "在港鐵車廂內，難道我們應該主動讓座給有需要的人嗎？",
+          "在港鐵車廂內，我們為什麼要讓座給有需要的人？",
+          "在港鐵車廂內，誰說我們必須要讓座呢？",
+          "在港鐵車廂內，難道我們不應該主動讓座給有需要的人嗎？"
+        ],
+        "en": [
+          "Should we really offer our seat? (Flips meaning to 'shouldn't')",
+          "Why should we offer our seat? (Sounds reluctant)",
+          "Who said we must offer our seat? (Refuses to yield)",
+          "Shouldn't we proactively offer our seat to those in need?"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "肯定句改反問句要「加否定詞＋問號」！原本係「應該」，加上「難道……不應該……嗎？」，正正強調「好應該讓座」；如果漏咗「不」字意思就會變相反！",
+        "en": "To turn a positive statement into a rhetorical question, add a negative ('不') with '難道……嗎？'—so '應該' becomes '難道不應該……嗎？'."
+      }
+    },
+    {
+      "id": "CHI-P5-05",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞語境辨析：結果 vs 後果）/ MO DSEDJ 小五（中性與貶義詞辨析）",
+      "thinkingSkill": "分辨中性詞「結果」與偏負面詞「後果」嘅使用場合",
+      "visualEmoji": "⏰📱😴",
+      "prompt": {
+        "zh-Hant": "小健昨晚沉迷玩手機遊戲直到深夜，今天上課打瞌睡被老師提醒，這正是他不按時休息所帶來的嚴重（　　）。",
+        "en": "Siu Kin stayed up late playing mobile games and dozed off in class today. This is the serious (__) of not resting on time."
+      },
+      "speechText": {
+        "zh-Hant": "小健昨晚玩手機直到深夜，今天上課打瞌睡，這正是他不按時休息帶來的嚴重點點點。應該填邊個詞語？",
+        "en": "Siu Kin played games until late night and dozed off in class. This is the serious blank of lacking sleep. Which word fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "後果",
+          "成果",
+          "碩果",
+          "花果"
+        ],
+        "en": [
+          "後果 (negative consequence)",
+          "成果 (positive achievement)",
+          "碩果 (abundant fruitful result)",
+          "花果 (flowers and fruit)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「成果」指好嘅收穫；「後果」通常用來講不良行為造成嘅壞結局，配合「嚴重」最貼切！",
+        "en": "'成果' is a positive achievement, whereas '後果' refers to negative consequences caused by careless actions."
+      }
+    },
+    {
+      "id": "CHI-P5-06",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞辨析：謙虛 vs 自卑）/ MO DSEDJ 小五（性格描寫用詞）",
+      "thinkingSkill": "分辨有實力但唔驕傲（「謙虛」）同缺乏自信（「自卑」）",
+      "visualEmoji": "🏆😊🙇‍♂️",
+      "prompt": {
+        "zh-Hant": "子朗在全港朗誦比賽奪得冠軍後，面對同學稱讚時總是（　　）地說：「多謝大家，其實我還有很多地方要向其他同學學習。」",
+        "en": "After winning the territory-wide speech festival, Tsz Long responded (__) to praise: 'Thank you, I still have much to learn from classmates.'"
+      },
+      "speechText": {
+        "zh-Hant": "子朗奪得朗誦冠軍後，面對稱讚總是點點點地說自己還有很多地方要向同學學習。應該填邊個詞語？",
+        "en": "After winning first place, Tsz Long blankly said he still has much to learn from others. Which word fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "自卑",
+          "自滿",
+          "謙虛",
+          "驕傲"
+        ],
+        "en": [
+          "自卑 (feeling inferior)",
+          "自滿 (complacent)",
+          "謙虛 (modest / humble)",
+          "驕傲 (arrogant)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "有好成績依然虛心向別人學習、唔誇耀自己，這份美德叫做「謙虛」；「自卑」係覺得自己樣樣不如人而無信心，兩者唔同呀！",
+        "en": "'謙虛' (humble) means not boasting despite success and staying eager to learn, unlike '自卑' (low self-esteem)."
+      }
+    },
+    {
+      "id": "CHI-P5-07",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（概括短文重點與作者態度）/ MO DSEDJ 小五（閱讀態度分析）",
+      "thinkingSkill": "從生活散文段辨別作者對街坊人情味嘅態度",
+      "visualEmoji": "🏮🥟🏘️",
+      "prompt": {
+        "zh-Hant": "【短文閱讀】「雖然大廈電梯有時慢一點，但每次在老街坊經營的茶餐廳吃早餐，老闆總記得我不加蔥，鄰座的伯伯又會遞來半份報紙。這些看似微小的問候，正是這座城市最溫暖的風景。」作者對老社區抱持怎樣的態度？",
+        "en": "[Passage] 'Though our building lift is slow sometimes, the neighbourhood cafe owner always remembers I skip scallions, and the uncle next table shares half his paper. These tiny greetings are our city's warmest scenery.' What is the writer's attitude toward the old neighbourhood?"
+      },
+      "speechText": {
+        "zh-Hant": "短文講到茶餐廳老闆記得作者唔加蔥，鄰座伯伯又遞來報紙，作者話呢啲問候係城市最溫暖的風景。作者對老社區抱持點樣嘅態度？",
+        "en": "Passage: The writer says small greetings from the cafe owner and neighbours are the city's warmest scenery. What is the writer's attitude?"
+      },
+      "options": {
+        "zh-Hant": [
+          "嫌棄老社區設施陳舊，想快點搬走。",
+          "覺得鄰居遞報紙很打擾別人吃早餐。",
+          "十分厭倦每天在茶餐廳吃同樣的早餐。",
+          "喜愛並珍惜老社區濃厚的人情味與溫暖。"
+        ],
+        "en": [
+          "Dislikes old facilities and wants to move away quickly.",
+          "Finds neighbours sharing newspapers annoying.",
+          "Feels bored of eating at the same cafe.",
+          "Deeply appreciates and cherishes the community's human warmth."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "作者用「雖然……但……」帶出重點，仲讚美街坊問候係「最溫暖的風景」，明顯流露珍惜同喜愛人情味嘅感情！",
+        "en": "Calling daily greetings 'the city's warmest scenery' clearly shows affection and appreciation for community warmth."
+      }
+    },
+    {
+      "id": "CHI-P5-08",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（辨識設問與反問之別）/ MO DSEDJ 小五（疑問修辭比較）",
+      "thinkingSkill": "分辨「自問自答（設問）」同「問而不答、答案明顯（反問）」",
+      "visualEmoji": "🤔💡💬",
+      "prompt": {
+        "zh-Hant": "比較下面兩句，哪一句屬於「反問句」？\n甲：「怎樣才能減輕書包的重量？每天睡前按時間表整理書本便可以了。」\n乙：「每天背著這麼多不需要的雜物上學，難道肩膀不會痠痛嗎？」",
+        "en": "Compare two sentences. Which one is a rhetorical question ('反問句')?\nA: 'How can we lighten a schoolbag? By packing by the timetable every night.'\nB: 'Carrying so many unneeded items daily—wouldn't your shoulders ache?'"
+      },
+      "speechText": {
+        "zh-Hant": "比較甲乙兩句：甲自問自答點樣減輕書包重量；乙問「難道肩膀不會痠痛嗎？」邊一句屬於反問句？",
+        "en": "Sentence A asks and answers how to lighten a schoolbag. Sentence B asks 'Wouldn't your shoulders ache carrying unneeded items?' Which is a rhetorical question?"
+      },
+      "options": {
+        "zh-Hant": [
+          "甲句是反問句，乙句是設問句。",
+          "乙句是反問句，用問句強調肩膀一定會痠痛。",
+          "甲句和乙句都是反問句。",
+          "兩句都只是普通的疑問句。"
+        ],
+        "en": [
+          "A is rhetorical; B is self-answered.",
+          "B is a rhetorical question emphasizing that shoulders definitely ache.",
+          "Both A and B are rhetorical questions.",
+          "Both are ordinary questions."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "甲句自己問完自己答，叫做「設問」；乙句唔使人答，答案已經藏喺問句入面（一定會痠痛），先係「反問」！",
+        "en": "A asks and answers itself ('設問'), while B leaves the obvious answer ('yes, they will ache') implied in the question ('反問')."
+      }
+    },
+    {
+      "id": "CHI-P5-09",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞辨析：嚴肅 vs 嚴厲）/ MO DSEDJ 小五（人物神態與態度詞彙）",
+      "thinkingSkill": "分辨形容神情端莊（「嚴肅」）與責罰態度（「嚴厲」）嘅分別",
+      "visualEmoji": "🎖️🇭🇰🇲🇴",
+      "prompt": {
+        "zh-Hant": "升旗禮開始時，全體同學立刻停止交談，神情（　　）地望著國旗緩緩升起。",
+        "en": "When the flag-raising ceremony began, all students immediately stopped talking and watched the flag rise with a (__) expression."
+      },
+      "speechText": {
+        "zh-Hant": "升旗禮開始時，全體同學立刻停止交談，神情點點點地望著國旗緩緩升起。應該填邊個詞語？",
+        "en": "When the flag-raising ceremony began, students stopped chatting and watched with a blank expression. Which word fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "嚴肅",
+          "嚴厲",
+          "嚴寒",
+          "猛烈"
+        ],
+        "en": [
+          "嚴肅 (solemn / earnest)",
+          "嚴厲 (harsh / stern in scolding)",
+          "嚴寒 (bitterly cold)",
+          "猛烈 (fierce / violent)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「嚴肅」形容神情莊重、認真（升旗禮時莊重專心）；「嚴厲」通常指責備或規定好嚴格（例如「嚴厲批評」）。",
+        "en": "'嚴肅' describes a solemn, respectful expression, whereas '嚴厲' describes strict or harsh scolding/punishment."
+      }
+    },
+    {
+      "id": "CHI-P5-10",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（概括說明段落關鍵資訊）/ MO DSEDJ 小五（說明文要旨）",
+      "thinkingSkill": "從保育主題短段提煉最準確嘅段落小標題",
+      "visualEmoji": "🐬🌊🛡️",
+      "prompt": {
+        "zh-Hant": "【科普短段】「中華白海豚常在香港大嶼山一帶水域棲息。牠們主要以魚類為食，並依靠發出聲波在混濁的珠江口海水中尋找方向與同伴溝通。然而，繁忙的海上交通噪音會干擾牠們的聲波導航，威脅牠們的生存。」這段最適合加上哪一個小標題？",
+        "en": "[Short Passage] 'Chinese White Dolphins live in waters near Lantau Island. They feed mainly on fish and use sound waves to navigate and communicate in murky waters. However, busy marine traffic noise interferes with their sonar, threatening survival.' Which subheading fits best?"
+      },
+      "speechText": {
+        "zh-Hant": "科普短段講中華白海豚靠聲波導航同溝通，但繁忙海上交通噪音會干擾牠們。這段最適合加邊一個小標題？",
+        "en": "Passage: Chinese White Dolphins rely on sonar to navigate, but vessel noise interferes with them. Which subheading fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "大嶼山美味的海鮮餐廳",
+          "船隻如何加快航行速度",
+          "中華白海豚怎樣在海裡睡覺",
+          "中華白海豚的聲波溝通與面臨威脅"
+        ],
+        "en": [
+          "Delicious seafood restaurants on Lantau",
+          "How ships sail faster",
+          "How dolphins sleep in the sea",
+          "Chinese White Dolphins' sonar communication and threats"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "好嘅小標題要包涵整段核心內容：前半講「依靠聲波導航與溝通」，後半講「交通噪音威脅生存」，合起來就係「聲波溝通與面臨威脅」！",
+        "en": "A strong subheading covers the whole paragraph: sonar navigation/communication plus the threat from marine noise."
+      }
+    },
+    {
+      "id": "CHI-P5-11",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞辨析：愛護 vs 愛惜）/ MO DSEDJ 小五（準確動賓搭配）",
+      "thinkingSkill": "分辨對人/動物/公物用「愛護」，對時間/資源/糧食用「愛惜」",
+      "visualEmoji": "🍚⏳🌱",
+      "prompt": {
+        "zh-Hant": "農夫伯伯頂著烈日辛苦種出稻米，我們吃飯時應該（　　）每一粒米飯，不要剩菜浪費。",
+        "en": "Farmers work hard under the blazing sun to grow rice. At meals, we should (__) every grain of rice and not waste food."
+      },
+      "speechText": {
+        "zh-Hant": "農夫伯伯辛苦種出稻米，我們吃飯時應該點點點每一粒米飯，不要浪費。填「愛護」定「愛惜」更準確？",
+        "en": "Farmers work hard to grow rice. We should blank every grain of rice and avoid waste. Which verb pairs best with rice and resources?"
+      },
+      "options": {
+        "zh-Hant": [
+          "愛惜",
+          "愛護",
+          "照顧",
+          "安慰"
+        ],
+        "en": [
+          "愛惜 (cherish / treasure without wasting)",
+          "愛護 (protect and care for people/animals/public goods)",
+          "照顧 (look after)",
+          "安慰 (comfort)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「愛惜」強調珍惜、唔浪費（例如愛惜糧食、愛惜時間、愛惜生命）；「愛護」強調關心保護（例如愛護公物、愛護小動物）。",
+        "en": "'愛惜' emphasizes treasuring resources like food or time without wasting them, while '愛護' means protecting things like animals or public property."
+      }
+    },
+    {
+      "id": "CHI-P5-12",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（理解人物言外之意與態度）/ MO DSEDJ 小五（語氣推論）",
+      "thinkingSkill": "從對話中細味說話者嘅鼓勵態度同真正期待",
+      "visualEmoji": "🎹💬👩‍👧",
+      "prompt": {
+        "zh-Hant": "【生活對話】小晴比賽失利後垂頭喪氣地說：「我一定不是彈琴的材料。」媽媽拍拍她的肩微笑道：「跌倒只是在告訴你哪裡要調整，你還記得剛學時連音階也彈不穩嗎？今天的你比半年前進步太多了！」媽媽說話的態度是怎樣的？",
+        "en": "[Dialogue] After losing a contest, Siu Ching sighed: 'I'm just not meant for piano.' Mum smiled and patted her: 'A stumble just shows what to adjust. Remember when you couldn't even play a scale? Look how far you've come in six months!' What is Mum's attitude?"
+      },
+      "speechText": {
+        "zh-Hant": "小晴比賽失利後灰心，媽媽拍拍她說跌倒只是提醒哪裡要調整，而且她比半年前進步太多了。媽媽說話嘅態度係點樣？",
+        "en": "Mum reminded discouraged Siu Ching that stumbles show what to adjust and praised her progress over six months. What is Mum's attitude?"
+      },
+      "options": {
+        "zh-Hant": [
+          "嚴厲責備小晴練習不夠努力。",
+          "溫柔安慰並用事實肯定小晴的進步，鼓勵她別氣餒。",
+          "贊成小晴以後不要再學鋼琴。",
+          "嘲笑小晴半年前音階也彈不好。"
+        ],
+        "en": [
+          "Harshly scolding her for not practising enough.",
+          "Gently comforting her, affirming real progress, and encouraging her not to lose heart.",
+          "Agreeing she should quit piano.",
+          "Mocking her earlier mistakes."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "媽媽先肯定小晴半年來嘅進步，又將失利比喻成「調整方向嘅提示」，充滿溫暖嘅鼓勵同接納！",
+        "en": "Mum gently validates Siu Ching's real progress and reframes the loss as helpful feedback—warm and encouraging."
+      }
+    },
+    {
+      "id": "CHI-P5-13",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（句子銜接與段落連貫）/ MO DSEDJ 小五（邏輯承接句）",
+      "thinkingSkill": "根據上下文脈絡選出承上啟下最自然嘅過渡句",
+      "visualEmoji": "🚲🌉🔗",
+      "prompt": {
+        "zh-Hant": "「清晨的大澳水鄉十分寧靜，木棚屋在陽光下顯得古樸迷人。__________，攤檔陸續擺出蝦醬和鹹魚，街道頓時熱鬧起來。」橫線上填哪一句最能承上啟下？",
+        "en": "'Tai O at dawn is tranquil, with stilt houses charming in the sunlight. __________, stalls gradually set out shrimp paste and salted fish, making the street lively.' Which transition fits best?"
+      },
+      "speechText": {
+        "zh-Hant": "清晨的大澳水鄉十分寧靜，點點點，攤檔陸續擺出蝦醬和鹹魚，街道頓時熱鬧起來。橫線上填邊一句最能承上啟下？",
+        "en": "Tai O at dawn is tranquil... blank... stalls open and the street turns lively. Which bridging sentence connects 'quiet dawn' to 'lively market'?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因此，大澳晚上經常下雨",
+          "相反，這裡沒有任何海產出售",
+          "不久，太陽升高了，遊人也多了起來",
+          "其實，大澳的巴士站非常遙遠"
+        ],
+        "en": [
+          "Therefore, it often rains in Tai O at night",
+          "On the contrary, no seafood is sold here",
+          "Soon, the sun rose higher and visitors began to arrive",
+          "Actually, the bus stop in Tai O is far away"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "前面講「清晨寧靜」，後面講「街道熱鬧起來」，中間用時間推進「不久，太陽升高了，遊人也多了起來」就承接得天衣無縫！",
+        "en": "Bridging from 'quiet dawn' to 'lively street' needs a natural time transition: 'Soon, the sun rose higher and visitors arrived.'"
+      }
+    },
+    {
+      "id": "CHI-P5-14",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（近義詞辨析：改善 vs 改變）/ MO DSEDJ 小五（動詞方向性辨析）",
+      "thinkingSkill": "分辨「變好」（改善）同純粹「變得唔同」（改變）",
+      "visualEmoji": "🌳💨🏙️",
+      "prompt": {
+        "zh-Hant": "屋苑管理處聽取居民意見後，在天台加建了綠化花園並減少垃圾桶異味，大大（　　）了居民的居住環境。",
+        "en": "After listening to residents, the estate added a rooftop garden and reduced bin odours, greatly (__) the living environment."
+      },
+      "speechText": {
+        "zh-Hant": "屋苑加建綠化花園並減少垃圾桶異味，大大點點點了居民的居住環境。應該填邊個詞語？",
+        "en": "Adding a rooftop garden and reducing odours greatly blank the living environment. Which verb specifically means 'making better'?"
+      },
+      "options": {
+        "zh-Hant": [
+          "修改",
+          "改善",
+          "改編",
+          "改裝"
+        ],
+        "en": [
+          "修改 (revise text/plans)",
+          "改善 (improve / make better)",
+          "改編 (adapt a story/song)",
+          "改裝 (remodel equipment/cars)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「改善」指把原本未夠好嘅狀況變得更好（「改善環境」、「改善生活」）；「修改」多用於文章、錯字或計劃。",
+        "en": "'改善' specifically means improving conditions like environment or health, whereas '修改' is for editing writing or plans."
+      }
+    },
+    {
+      "id": "CHI-P5-15",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（議論文／說明文論點與例子配對）/ MO DSEDJ 小五（論證關係）",
+      "thinkingSkill": "判斷邊一個生活例子最有力支持指定論點",
+      "visualEmoji": "📱📵👨‍👩‍👧",
+      "prompt": {
+        "zh-Hant": "同學想寫一篇短文支持「晚飯時放下手機，能增進家人感情」的觀點，以下哪個例子最有說服力？",
+        "en": "A student wants to support the claim 'Putting away phones at dinner strengthens family bonds.' Which example is most persuasive?"
+      },
+      "speechText": {
+        "zh-Hant": "想寫短文支持「晚飯時放下手機，能增進家人感情」呢個觀點，邊一個例子最有說服力？",
+        "en": "Which real-life example best supports the claim that putting phones away at dinner strengthens family bonds?"
+      },
+      "options": {
+        "zh-Hant": [
+          "上週我用手機查到了晚餐菜式的熱量資料。",
+          "媽媽買了一個新的智能電飯煲，煮飯非常快。",
+          "手機電量用完時，充電大約需要一個小時。",
+          "自從我家實行「餐桌無手機約定」，晚飯時大家會分享學校趣事和工作見聞，笑聲比以前多了許多。"
+        ],
+        "en": [
+          "Last week I checked dinner calories on my phone.",
+          "Mum bought a new smart rice cooker that cooks fast.",
+          "Charging an empty phone battery takes about an hour.",
+          "Since our family started a 'phone-free dinner rule', we share school and work stories and laugh much more together."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "論據一定要緊扣論點！「餐桌無手機約定」令家人多咗分享同笑聲，直接證明放下手機點樣增進感情。",
+        "en": "Good evidence directly proves the claim—sharing stories and laughing more after a phone-free dinner rule proves stronger family bonds."
+      }
+    },
+    {
+      "id": "CHI-P5-16",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（綜合病句與多重複句檢查）/ MO DSEDJ 小五（書面語精煉）",
+      "thinkingSkill": "辨析包含雙重否定或關聯詞錯配嘅句子",
+      "visualEmoji": "🔍✍️📚",
+      "prompt": {
+        "zh-Hant": "以下哪一句寫得最準確通順、沒有語病？",
+        "en": "Which of the following Chinese sentences is completely natural, logical, and free of grammatical flaws?"
+      },
+      "speechText": {
+        "zh-Hant": "請聽清楚下面四句，邊一句寫得最準確通順、沒有語病？",
+        "en": "Which of these four Chinese sentences is completely natural and grammatically sound?"
+      },
+      "options": {
+        "zh-Hant": [
+          "不論天氣好不好，學校陸運會都如期在運動場舉行。",
+          "雖然他每天都很用心溫習，所以成績一直進步。",
+          "媽媽買了很多新鮮的蔬菜，例如白菜、生菜和蘋果。",
+          "為了防止不再遲到，我把鬧鐘調早了十分鐘。"
+        ],
+        "en": [
+          "不論天氣好不好，學校陸運會都如期在運動場舉行。(Whether weather is good or not, Sports Day proceeds as scheduled.)",
+          "雖然他每天都很用心溫習，所以成績一直進步。(Mismatched '雖然……所以')",
+          "媽媽買了很多新鮮的蔬菜，例如白菜、生菜和蘋果。(Apple is a fruit, not vegetable)",
+          "為了防止不再遲到，我把鬧鐘調早了十分鐘。(Double negative '防止不再' flips meaning!)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "第一句「不論……都……」配搭完全正確！B項錯配「雖然……所以」；C項蘋果唔係蔬菜；D項「防止不再遲到」多咗個「不」字，意思變咗防止準時！",
+        "en": "Option A pairs '不論……都……' properly! B mismatches connectors, C misclassifies apples as vegetables, and D's '防止不再' creates an accidental double negative."
+      }
+    },
+    {
+      "id": "CHI-P5-17",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（中華經典格言現代應用：己所不欲，勿施於人）/ MO DSEDJ 小五（儒家品德格言實踐）",
+      "thinkingSkill": "將《論語》「己所不欲，勿施於人」應用到校園人際衝突反思",
+      "visualEmoji": "📜🤝🏫",
+      "prompt": {
+        "zh-Hant": "【經典智慧】小偉覺得取笑同學的髮型很有趣，但當別人拿他的眼鏡開玩笑時，他又生氣得哭起來。輔導老師引用《論語》的「己所不欲，勿施於人」開導他。這句名言想提醒小偉什麼？",
+        "en": "[Classical Wisdom] Siu Wai thought teasing classmates' hairstyles was funny, yet cried angrily when others joked about his glasses. The counsellor quoted Confucius: '己所不欲，勿施於人' (Do not do to others what you do not want done to yourself). What does this remind him?"
+      },
+      "speechText": {
+        "zh-Hant": "小偉喜歡取笑同學，自己被取笑又生氣。老師引用論語「己所不欲，勿施於人」開導他，這句名言想提醒小偉什麼？",
+        "en": "Siu Wai liked teasing others until he was teased himself. The counsellor quoted '己所不欲，勿施於人'. What lesson does it teach?"
+      },
+      "options": {
+        "zh-Hant": [
+          "自己不喜歡承受的對待，也不要加在別人身上，要學會將心比心。",
+          "別人取笑你時，你應該更用力取笑回去。",
+          "只要自己不戴眼鏡，就不會被別人取笑。",
+          "不需要理會別人的感受，自己開心最重要。"
+        ],
+        "en": [
+          "Do not treat others in ways you dislike yourself; practise empathy.",
+          "Tease others back harder when they tease you.",
+          "Stop wearing glasses so no one teases you.",
+          "Ignore others' feelings as long as you're having fun."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「己所不欲，勿施於人」意思係自己唔想受到嘅傷害或無禮對待，就唔好加喺其他人身上，學會換位思考！",
+        "en": "'己所不欲，勿施於人' teaches empathy: never impose on others what you would hate experiencing yourself."
+      }
+    },
+    {
+      "id": "CHI-P5-18",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（中華經典格言現代應用：溫故而知新）/ MO DSEDJ 小五（學習方法格言）",
+      "thinkingSkill": "理解「溫故而知新」點樣幫助現代小學生建立有效複習習慣",
+      "visualEmoji": "📖🔄💡",
+      "prompt": {
+        "zh-Hant": "【經典智慧】很多同學只會在考試前一晚熬夜背書，考完便忘記。相反，小敏每週末會重溫上週學過的知識並聯繫新課題，她常常有新的領悟，真正體現了「溫故而知新」。這句話對現代學習有何啟示？",
+        "en": "[Classical Wisdom] Many students cram the night before exams and forget everything after. Siu Man reviews past lessons every weekend and connects them to new topics, gaining fresh insights—living out '溫故而知新'. What does this mean for modern learning?"
+      },
+      "speechText": {
+        "zh-Hant": "小敏每週末重溫舊知識並聯繫新課題，常常有新領悟，體現了「溫故而知新」。這句話對學習有咩啟示？",
+        "en": "Siu Man reviews past lessons every weekend and connects them to new topics, gaining fresh insights ('溫故而知新'). What is the key takeaway?"
+      },
+      "options": {
+        "zh-Hant": [
+          "舊的知識學過就不用再看，只要不停背新書即可。",
+          "重溫舊知識並不是死背，而是透過複習發掘新理解，幫我們打好基礎學新事物。",
+          "只需要溫習考試前一晚的內容就足夠。",
+          "古代的學習方法完全不適合現代學生。"
+        ],
+        "en": [
+          "Never review old notes; only memorize new pages.",
+          "Reviewing past knowledge isn't rote repetition—it sparks fresh understanding and builds a strong base for new learning.",
+          "Cramming the night before exams is enough.",
+          "Ancient study wisdom cannot work today."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「溫故而知新」講嘅唔係死板重複，而係重溫舊知識時結合新經驗，就會發現更深層嘅道理同規律！",
+        "en": "'溫故而知新' means revisiting prior knowledge helps you uncover deeper connections and insights when learning new concepts."
+      }
+    },
+    {
+      "id": "CHI-P5-19",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（中華經典格言現代應用：三人行，必有我師焉）/ MO DSEDJ 小五（虛心學習態度）",
+      "thinkingSkill": "將「三人行，必有我師焉」應用到小組合作與尊重不同專長同學",
+      "visualEmoji": "👦👧🧒🌟",
+      "prompt": {
+        "zh-Hant": "【經典智慧】五年級的班長小豪數學成績全級第一，但他字跡較潦草，說話也容易緊張。在與同學準備壁報比賽時，他虛心向擅長書法的家朗請教運筆，又向口才好的凱晴學習報告技巧。這正是實踐了哪一句經典名言的智慧？",
+        "en": "[Classical Wisdom] P5 monitor Siu Ho is top in Math, yet has messy handwriting and gets nervous speaking. Preparing a class board display, he humbly learns brushwork from Ka Long and presentation skills from Hoi Ching. Which classical saying does this show?"
+      },
+      "speechText": {
+        "zh-Hant": "數學第一的小豪，虛心向擅長書法的同學請教寫字，又向口才好的同學學習報告技巧。這正是實踐了邊一句經典名言？",
+        "en": "Top math student Siu Ho humbly learns calligraphy and speaking skills from his classmates. Which classical saying does he put into practice?"
+      },
+      "options": {
+        "zh-Hant": [
+          "守株待兔，不勞而獲",
+          "畫蛇添足，多此一舉",
+          "三人行，必有我師焉",
+          "井底之蛙，自以為是"
+        ],
+        "en": [
+          "守株待兔 (waiting idly for luck)",
+          "畫蛇添足 (ruining by adding extras)",
+          "三人行，必有我師焉 (among any three people walking together, there is sure to be my teacher)",
+          "井底之蛙 (a frog in a well)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「三人行，必有我師焉」提醒我們每個人都有值得學習嘅長處，就算自己某一科好出色，依然要虛心欣賞同向身邊同學學習！",
+        "en": "'三人行，必有我師焉' reminds us that everyone around us has strengths we can humbly learn from."
+      }
+    },
+    {
+      "id": "CHI-P5-20",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小五語文（綜合閱讀理解：歸納全文主旨、反問語氣與處世態度）/ MO DSEDJ 小五（高小綜合閱讀）",
+      "thinkingSkill": "綜合讀懂短文中對比事例、反問句同經典哲理嘅核心訊息",
+      "visualEmoji": "🏮📝🌱",
+      "prompt": {
+        "zh-Hant": "【綜合閱讀】「不少同學面對不懂的功課時，因害怕被同學取笑而假裝已經明白，結果錯失了發問的機會，問題像滾雪球般越積越多。其實，承認『不知道』並不是羞恥的事；古人早說過『知之為知之，不知為不知，是知也』。難道為了一時的面子，而讓疑問永遠留在心中，就是真正的聰明嗎？」作者寫這段話最主要的目的是什麼？",
+        "en": "[Passage] 'Many students pretend they understand difficult homework out of fear of being laughed at, missing chances to ask questions until doubts pile up like a snowball. Admitting \"I don't know\" is not shameful; the ancients said, \"To know what you know and know what you don't know is true wisdom.\" Would hiding doubts just to save face really be smart?' What is the author's main purpose?"
+      },
+      "speechText": {
+        "zh-Hant": "短文講唔少同學怕被取笑而假裝明白功課，結果問題越積越多。作者引用「知之為知之，不知為不知，是知也」，並反問為面子隱瞞疑問係咪真聰明。作者寫這段話最主要想表達什麼？",
+        "en": "Passage: Students often pretend to understand homework to save face, quoting 'knowing what you know and what you don't know is true wisdom', followed by a rhetorical question. What is the author's main purpose?"
+      },
+      "options": {
+        "zh-Hant": [
+          "勸勉同學誠實面對自己不懂的地方，勇敢發問，才是真正的智慧。",
+          "批評老師出的功課太難，不應該問問題。",
+          "認為學習時一定要顧及面子，不要讓別人知道自己不懂。",
+          "說明冬天滾雪球是一項有趣的戶外運動。"
+        ],
+        "en": [
+          "To urge students to be honest about what they don't understand and ask questions bravely—that is true wisdom.",
+          "To criticize teachers for assigning hard homework.",
+          "To advise students to protect their pride and never admit confusion.",
+          "To explain that making snowballs is fun in winter."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "作者先用「問題像滾雪球越積越多」指出假裝明白嘅害處，再引用經典「知之為知之，不知為不知，是知也」同反問句，強調「誠實面對不足、勇敢發問」先係真聰明！",
+        "en": "Combining the snowball metaphor, the classical quote, and the closing rhetorical question, the author urges honest curiosity over fake pride."
+      }
+    }
+  ]
+}

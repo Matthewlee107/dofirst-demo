@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "P1",
+  "level": 2,
+  "age": 6,
+  "curriculumScope": "香港 EDB《小學數學課程》（1N 20以內數與加減、1M 長度／香港貨幣／時間與星期、1S 立體圖形、1D 象形圖）＆澳門 DSEDJ《小學教育基本學力要求》（小一）",
+  "questions": [
+    {
+      "id": "MATH-P1-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M2（香港貨幣）/ MO DSEDJ 小一（認識常用貨幣與點算）",
+      "thinkingSkill": "真實硬幣點算與購物預算判斷",
+      "visualEmoji": "🪙$5 + 🪙$2 + 🪙$2 + 🪙$1 ➡️ 📘$10",
+      "visualAsset": "question-visuals/l2_b01_coins.svg",
+      "prompt": {
+        "zh-Hant": "你想買一本 $10 嘅圖畫書。睇下銀包入面嘅硬幣（1 個 $5、2 個 $2、1 個 $1），夠唔夠錢買？",
+        "en": "You want to buy a $10 picture book. Look at your coins (one $5, two $2, one $1). Do you have enough?"
+      },
+      "speechText": {
+        "zh-Hant": "你想買一本十元嘅圖畫書。睇下銀包入面有一個五元、兩個二元同一個一元硬幣，夠唔夠錢買呀？",
+        "en": "You want to buy a 10-dollar picture book. With one 5-dollar, two 2-dollar, and one 1-dollar coin, do you have enough?"
+      },
+      "options": {
+        "zh-Hant": ["剛好夠買（共 $10）", "唔夠，差 $1（共 $9）", "多咗 $1（共 $11）", "唔夠，差 $2（共 $8）"],
+        "en": ["Exact amount ($10)", "Short by $1 ($9)", "$1 extra ($11)", "Short by $2 ($8)"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "由最大面值數起：$5 加 $2 係 $7，再加 $2 係 $9，加埋 $1 剛好等於 $10，唔使找錢！",
+        "en": "Count from the biggest coin: $5 + $2 = $7, + $2 = $9, + $1 = $10 — the exact amount!"
+      }
+    },
+    {
+      "id": "MATH-P1-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1N2（20 以內進位加法）/ MO DSEDJ 小一（湊十進位法）",
+      "thinkingSkill": "用「湊十法」做 8 加幾嘅生活應用",
+      "visualEmoji": "🍎×8（紅蘋果） ➕ 🍏×6（青蘋果）",
+      "prompt": {
+        "zh-Hant": "街市生果籃入面有 8 個紅蘋果同 6 個青蘋果，媽媽買晒返屋企，一共有幾多個蘋果？",
+        "en": "There are 8 red apples and 6 green apples in the market basket. How many apples are there in total?"
+      },
+      "speechText": {
+        "zh-Hant": "街市生果籃入面有八個紅蘋果同六個青蘋果，媽媽買晒返屋企，一共有幾多個蘋果？",
+        "en": "There are 8 red apples and 6 green apples in the basket. How many apples are there altogether?"
+      },
+      "options": {
+        "zh-Hant": ["12 個", "13 個", "14 個", "15 個"],
+        "en": ["12 apples", "13 apples", "14 apples", "15 apples"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "8 個紅蘋果只需要多 2 個就湊成 10 個！由 6 個入面攞 2 個過嚟湊成 10，再加剩低嘅 4 個，就係 14 個！",
+        "en": "Make 10 first: take 2 from 6 to turn 8 into 10, then add the remaining 4 to get 14 apples!"
+      }
+    },
+    {
+      "id": "MATH-P1-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1N2（20 以內進位加法）/ MO DSEDJ 小一（20 以內加法應用）",
+      "thinkingSkill": "用「湊十法」計算 9 加 7",
+      "visualEmoji": "📒 第1頁：⭐×9 | 第2頁：⭐×7",
+      "prompt": {
+        "zh-Hant": "好學生獎勵簿第 1 頁貼咗 9 張星星貼紙，第 2 頁貼咗 7 張星星貼紙。兩頁夾埋一共有幾多張貼紙？",
+        "en": "Your reward book has 9 star stickers on page 1 and 7 star stickers on page 2. How many stickers in total?"
+      },
+      "speechText": {
+        "zh-Hant": "好學生獎勵簿第一頁貼咗九張星星貼紙，第二頁貼咗七張。兩頁夾埋一共有幾多張貼紙？",
+        "en": "Your reward book has 9 star stickers on page 1 and 7 on page 2. How many stickers altogether?"
+      },
+      "options": {
+        "zh-Hant": ["15 張", "16 張", "17 張", "14 張"],
+        "en": ["15 stickers", "16 stickers", "17 stickers", "14 stickers"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "9 差 1 就變 10，由 7 借 1 湊成 10，仲剩 6，10 加 6 等於 16 張貼紙！",
+        "en": "9 needs 1 to make 10. Split 7 into 1 + 6: 9 + 1 = 10, then 10 + 6 = 16 stickers!"
+      }
+    },
+    {
+      "id": "MATH-P1-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1N2（20 以內退位減法）/ MO DSEDJ 小一（破十減法）",
+      "thinkingSkill": "用「破十法」或倒數計算 15 減 7",
+      "visualEmoji": "🍡×15 粒魚蛋 ➖ 食咗 7 粒 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "小食店碗入面原本有 15 粒咖哩魚蛋，爸爸同你夾埋食咗 7 粒，碗入面仲剩幾多粒魚蛋？",
+        "en": "A bowl had 15 curry fishballs. You and Dad ate 7 of them. How many fishballs are left in the bowl?"
+      },
+      "speechText": {
+        "zh-Hant": "小食店碗入面原本有十五粒咖哩魚蛋，爸爸同你夾埋食咗七粒，仲剩幾多粒魚蛋？",
+        "en": "A bowl had 15 fishballs, and you and Dad ate 7. How many fishballs are left?"
+      },
+      "options": {
+        "zh-Hant": ["6 粒", "7 粒", "9 粒", "8 粒"],
+        "en": ["6 fishballs", "7 fishballs", "9 fishballs", "8 fishballs"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "把 15 分成 10 同 5：先用 10 減 7 剩 3，再加返原本嗰 5 粒，3 加 5 等於 8 粒！",
+        "en": "Split 15 into 10 and 5: 10 - 7 = 3, then 3 + 5 = 8 fishballs left!"
+      }
+    },
+    {
+      "id": "MATH-P1-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1N2（20 以內退位減法）/ MO DSEDJ 小一（20 以內減法應用）",
+      "thinkingSkill": "比較或減少退位減法計算 14 減 6",
+      "visualEmoji": "📚 書架有 14 本書 ➖ 借走 6 本 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "課室圖書角書架原本放咗 14 本繪本，小息時同學借走咗 6 本，書架上仲剩低幾多本繪本？",
+        "en": "The classroom bookshelf had 14 picture books. Classmates borrowed 6 at recess. How many books remain?"
+      },
+      "speechText": {
+        "zh-Hant": "課室圖書角書架原本放咗十四本繪本，同學借走咗六本，書架上仲剩低幾多本？",
+        "en": "The bookshelf had 14 picture books, and classmates borrowed 6. How many books remain?"
+      },
+      "options": {
+        "zh-Hant": ["7 本", "8 本", "9 本", "6 本"],
+        "en": ["7 books", "8 books", "9 books", "6 books"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "14 先減 4 變 10，仲要再減多 2（因為 4 + 2 = 6），10 減 2 就等於 8 本！",
+        "en": "Subtract in two hops: 14 - 4 = 10, then subtract the remaining 2 to get 8 books!"
+      }
+    },
+    {
+      "id": "MATH-P1-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M2（香港貨幣找續）/ MO DSEDJ 小一（貨幣加減應用）",
+      "thinkingSkill": "計算付款總額同應得找續",
+      "visualEmoji": "💳 俾 $10 + $5 買 🥪$12 三文治 ➡️ 找幾多錢？",
+      "prompt": {
+        "zh-Hant": "去便利店買一份 $12 嘅雞蛋三文治，你俾咗 1 個 $10 硬幣同 1 個 $5 硬幣（合共 $15），店員應該找返幾多錢俾你？",
+        "en": "At the store, an egg sandwich costs $12. You pay with one $10 coin and one $5 coin ($15 total). How much change should you get?"
+      },
+      "speechText": {
+        "zh-Hant": "買一份十二元嘅三文治，你俾咗一個十元同一個五元硬幣，即係十五元，店員應該找返幾多錢俾你？",
+        "en": "A sandwich costs 12 dollars. You pay with a 10-dollar coin and a 5-dollar coin, which is 15 dollars. How much change do you get?"
+      },
+      "options": {
+        "zh-Hant": ["$1", "$2", "$3", "$4"],
+        "en": ["$1", "$2", "$3", "$4"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "你總共俾咗 $15（10 + 5），減去三文治價錢 $12（15 - 12 = 3），店員要找返 $3！",
+        "en": "You paid $15 in total ($10 + $5). Subtract the $12 price: 15 - 12 = $3 change!"
+      }
+    },
+    {
+      "id": "MATH-P1-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M2（香港硬幣兌換）/ MO DSEDJ 小一（等值貨幣轉換）",
+      "thinkingSkill": "用 2 個一數將 $10 兌換成 $2 硬幣",
+      "visualEmoji": "🪙 $10 ＝ 🪙$2 × ❓",
+      "prompt": {
+        "zh-Hant": "屋企樓下扭蛋機只收 $2 硬幣，爸爸攞 1 個 $10 硬幣同你換成 $2 硬幣。1 個 $10 可以換到幾多個 $2 硬幣？",
+        "en": "A capsule toy machine only takes $2 coins. Dad trades one $10 coin into $2 coins for you. How many $2 coins do you get?"
+      },
+      "speechText": {
+        "zh-Hant": "屋企樓下扭蛋機只收兩元硬幣，一個十元硬幣可以換到幾多個兩元硬幣？",
+        "en": "How many 2-dollar coins make the same value as one 10-dollar coin?"
+      },
+      "options": {
+        "zh-Hant": ["2 個", "4 個", "10 個", "5 個"],
+        "en": ["2 coins", "4 coins", "10 coins", "5 coins"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "兩個兩個數：2、4、6、8、10，數咗 5 次就係 $10，所以 1 個 $10 等於 5 個 $2 硬幣！",
+        "en": "Count by 2s: 2, 4, 6, 8, 10 — that is 5 coins! Five $2 coins equal $10."
+      }
+    },
+    {
+      "id": "MATH-P1-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M3（報時：整時與半時）/ MO DSEDJ 小一（認識半點）",
+      "thinkingSkill": "鐘面半點（時針在兩數之間、分針指 6）判讀",
+      "visualEmoji": "🕞 短針在 3 同 4 中間、長針指 6",
+      "prompt": {
+        "zh-Hant": "學校放學啦！望下課室個時鐘：短針（時針）行到「3 同 4」中間，長針（分針）指正下面嘅「6」。而家係幾點？",
+        "en": "School is over! On the classroom clock, the short hand is halfway between 3 and 4, and the long hand points down to 6. What time is it?"
+      },
+      "speechText": {
+        "zh-Hant": "放學啦！時鐘短針行到三同四中間，長針指住下面嘅六。而家係幾點？",
+        "en": "School is over! The short hand is between 3 and 4, and the long hand points to 6. What time is it?"
+      },
+      "options": {
+        "zh-Hant": ["3 時 30 分（3 點半）", "4 時 30 分（4 點半）", "6 時 15 分", "3 時正（3 點）"],
+        "en": ["3:30 (half past 3)", "4:30 (half past 4)", "6:15", "3:00 (3 o'clock)"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "長針指住 6 代表「半點（30 分）」，短針啱啱過咗 3 未到 4，所以係 3 時 30 分（3 點半）！",
+        "en": "Long hand on 6 means half past (:30). The short hand has passed 3 but not reached 4, so it is 3:30!"
+      }
+    },
+    {
+      "id": "MATH-P1-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M3（整時與半時指針位置）/ MO DSEDJ 小一（時間認知）",
+      "thinkingSkill": "由半點時間反推長針（分針）指向位置",
+      "visualEmoji": "🕤 睡覺時間：9 時 30 分 ➡️ 長針指住 ❓",
+      "prompt": {
+        "zh-Hant": "電子錶顯示夜晚 9:30（9 點半）準備上床睡覺。如果睇返指針式掛鐘，長針（分針）會指住邊一個數字？",
+        "en": "The digital watch shows 9:30 at bedtime. On a round wall clock, which number does the long minute hand point to?"
+      },
+      "speechText": {
+        "zh-Hant": "夜晚九點半準備睡覺啦。喺圓形掛鐘上面，長針分針會指住邊一個數字？",
+        "en": "It is 9:30 bedtime. On a round wall clock, which number does the long minute hand point to?"
+      },
+      "options": {
+        "zh-Hant": ["指住 12", "指住 9", "指住 6", "指住 3"],
+        "en": ["Points to 12", "Points to 9", "Points to 6", "Points to 3"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "長針行完半個圈就係「半點（30 分）」，由最頂 12 行到最底就係指住「6」啦！",
+        "en": "At half past any hour (:30), the long minute hand has gone halfway around the clock and points straight down to 6!"
+      }
+    },
+    {
+      "id": "MATH-P1-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M3（認識一星期七天）/ MO DSEDJ 小一（星期順序）",
+      "thinkingSkill": "掌握一星期七日先後次序",
+      "visualEmoji": "📅 今日：星期三 ➡️ 聽日：❓",
+      "prompt": {
+        "zh-Hant": "睇下屋企月曆：今日係「星期三」要上體育堂，咁「聽日」係星期幾？",
+        "en": "Look at the calendar: today is Wednesday (PE day!). What day of the week is TOMORROW?"
+      },
+      "speechText": {
+        "zh-Hant": "今日係星期三要上體育堂，咁聽日係星期幾？",
+        "en": "Today is Wednesday. What day of the week is tomorrow?"
+      },
+      "options": {
+        "zh-Hant": ["星期二", "星期四", "星期五", "星期日"],
+        "en": ["Tuesday", "Thursday", "Friday", "Sunday"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "一星期順序係：星期一、星期二、星期三、星期四……星期三之後緊接住就係星期四！",
+        "en": "The days go Monday, Tuesday, Wednesday, Thursday — so right after Wednesday is Thursday!"
+      }
+    },
+    {
+      "id": "MATH-P1-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M3（認識一星期七天）/ MO DSEDJ 小一（昨日今日明日）",
+      "thinkingSkill": "由星期六反推「尋日」係星期幾",
+      "visualEmoji": "📅 尋日：❓ ⬅️ 今日：星期六",
+      "prompt": {
+        "zh-Hant": "今日係「星期六」放假去公園玩！咁「尋日」仲要返學嗰日係星期幾？",
+        "en": "Today is Saturday, time to play at the park! What day of the week was YESTERDAY?"
+      },
+      "speechText": {
+        "zh-Hant": "今日係星期六放假啦！咁尋日返學嗰日係星期幾？",
+        "en": "Today is Saturday. What day of the week was yesterday?"
+      },
+      "options": {
+        "zh-Hant": ["星期日", "星期一", "星期四", "星期五"],
+        "en": ["Sunday", "Monday", "Thursday", "Friday"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "放假前嘅最後一個返學日就係「星期五」，星期五過咗就到星期六！",
+        "en": "Friday comes right before Saturday — so yesterday was Friday!"
+      }
+    },
+    {
+      "id": "MATH-P1-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M1（長度與距離：厘米直覺）/ MO DSEDJ 小一（使用直尺量度）",
+      "thinkingSkill": "由 0 刻度起點讀出直尺厘米長度",
+      "visualEmoji": "📏 0 cm ━━━━━━━ ✏️ ━━━━━━━ 13 cm",
+      "prompt": {
+        "zh-Hant": "你用直尺量度自己枝鉛筆：鉛筆尾端對齊直尺嘅「0」刻度，筆尖啱啱指住「13」。呢枝鉛筆有幾長？",
+        "en": "You measure your pencil with a ruler: the end lines up with 0 cm, and the tip reaches 13 cm. How long is the pencil?"
+      },
+      "speechText": {
+        "zh-Hant": "用直尺量度鉛筆，尾端對齊零刻度，筆尖指住十三。呢枝鉛筆有幾長？",
+        "en": "You line up your pencil at 0 centimeters on a ruler, and the tip reaches 13. How long is the pencil?"
+      },
+      "options": {
+        "zh-Hant": ["13 厘米（cm）", "12 厘米（cm）", "14 厘米（cm）", "3 厘米（cm）"],
+        "en": ["13 cm", "12 cm", "14 cm", "3 cm"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "由直尺嘅 0 刻度開始量度，另一端去到邊個數字就係幾多厘米，所以係 13 厘米（13 cm）！",
+        "en": "When you start at 0 on the ruler, the number at the tip tells the length: 13 cm!"
+      }
+    },
+    {
+      "id": "MATH-P1-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1M1（以厘米比較物件長度）/ MO DSEDJ 小一（長度比較與差值）",
+      "thinkingSkill": "計算兩件文具長度相差幾多厘米",
+      "visualEmoji": "🖌️ 毛筆：14 cm vs 🖍️ 蠟筆：9 cm",
+      "prompt": {
+        "zh-Hant": "書包入面有一枝 14 厘米（cm）長嘅毛筆，同一枝 9 厘米（cm）長嘅蠟筆。毛筆比蠟筆長幾多厘米？",
+        "en": "In your schoolbag is a 14 cm paintbrush and a 9 cm crayon. How many cm longer is the paintbrush?"
+      },
+      "speechText": {
+        "zh-Hant": "書包有一枝十四厘米長嘅毛筆，同一枝九厘米長嘅蠟筆。毛筆比蠟筆長幾多厘米？",
+        "en": "A paintbrush is 14 centimeters long and a crayon is 9 centimeters long. How many centimeters longer is the paintbrush?"
+      },
+      "options": {
+        "zh-Hant": ["3 厘米（cm）", "4 厘米（cm）", "5 厘米（cm）", "6 厘米（cm）"],
+        "en": ["3 cm", "4 cm", "5 cm", "6 cm"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "用減法比較長度：14 減 9 等於 5，所以毛筆比蠟筆長 5 厘米！",
+        "en": "Subtract to compare lengths: 14 - 9 = 5, so the paintbrush is 5 cm longer!"
+      }
+    },
+    {
+      "id": "MATH-P1-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1S1（立體圖形直觀認識）/ MO DSEDJ 小一（圓柱體特徵）",
+      "thinkingSkill": "從日常生活物件辨認圓柱體",
+      "visualEmoji": "🎲 骰子 | 🥫 汽水罐 | 🏀 籃球 | 🎉 派對尖帽",
+      "prompt": {
+        "zh-Hant": "超市同屋企常見物品入面，邊一樣係「圓柱體」（上下兩面係圓形，側面彎彎可以打橫滾動）？",
+        "en": "Which everyday object is shaped like a CYLINDER (two flat circular ends and a curved side that rolls)?"
+      },
+      "speechText": {
+        "zh-Hant": "超市同屋企常見物品入面，骰子、汽水罐、籃球同派對尖帽，邊一樣係圓柱體？",
+        "en": "Which everyday object is shaped like a cylinder: a die, a soda can, a basketball, or a party hat?"
+      },
+      "options": {
+        "zh-Hant": ["🎲 骰子", "🥫 汽水罐", "🏀 籃球", "🎉 派對尖帽"],
+        "en": ["🎲 Die", "🥫 Soda can", "🏀 Basketball", "🎉 Party hat"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "汽水罐頂同底都係平平嘅圓形，打橫放就會碌郁，就係「圓柱體」！骰子係正方體，籃球係球體，派對帽係圓錐體。",
+        "en": "A soda can has flat circle ends on top and bottom and rolls sideways — that's a cylinder!"
+      }
+    },
+    {
+      "id": "MATH-P1-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1S1（立體圖形滾動與堆疊特性）/ MO DSEDJ 小一（認識球體）",
+      "thinkingSkill": "分辨球體、正方體與圓錐體特徵",
+      "visualEmoji": "📦 紙皮箱 | 🧱 魔術方塊 | 🍦 雪糕筒 | ⚽ 足球",
+      "prompt": {
+        "zh-Hant": "體育堂踢波啦！邊一樣立體物件完全冇平平嘅面，向任何方向推都會碌郁，叫做「球體」？",
+        "en": "PE class! Which 3D shape has no flat faces at all and rolls smoothly in every direction — a SPHERE?"
+      },
+      "speechText": {
+        "zh-Hant": "邊一樣立體物件完全冇平平嘅面，向任何方向推都會碌郁，叫做球體？",
+        "en": "Which 3D object has no flat faces and rolls in every direction like a sphere?"
+      },
+      "options": {
+        "zh-Hant": ["📦 正方體紙箱", "🧱 魔術方塊", "🍦 圓錐雪糕筒", "⚽ 足球"],
+        "en": ["📦 Cube box", "🧱 Rubik's cube", "🍦 Ice cream cone", "⚽ Soccer ball"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "足球成個面都圓滑彎曲、冇任何平面同尖角，所以係「球體」！",
+        "en": "A soccer ball is completely round with no flat faces or corners — that is a sphere!"
+      }
+    },
+    {
+      "id": "MATH-P1-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1（小一・6歲）",
+        "en": "P1 / Grade 1 (Age 6)"
+      },
+      "curriculumStandard": "HK EDB 1D1（象形圖：1 圖代表 1 單位）/ MO DSEDJ 小一（閱讀簡單統計圖）",
+      "thinkingSkill": "從象形圖讀出數據並比較兩項相差",
+      "visualEmoji": "1A班最愛飲品：豆奶 🧃🧃🧃 | 檸檬茶 🍋🍋🍋🍋🍋 | 蘋果汁 🍎🍎",
+      "prompt": {
+        "zh-Hant": "1A 班投票揀最鍾意嘅飲品（1 個圖案代表 1 位同學）：豆奶 3 位、檸檬茶 5 位、蘋果汁 2 位。鍾意「檸檬茶」比「豆奶」多幾多位同學？",
+        "en": "Class 1A voted for favorite drinks (1 icon = 1 student): Soy milk 3, Lemon tea 5, Apple juice 2. How many MORE students like Lemon tea than Soy milk?"
+      },
+      "speechText": {
+        "zh-Hant": "一A班投票揀最鍾意嘅飲品：豆奶有三位、檸檬茶有五位、蘋果汁有兩位。鍾意檸檬茶比豆奶多幾多位同學？",
+        "en": "Class 1A voted: 3 chose soy milk, 5 chose lemon tea, and 2 chose apple juice. How many more students chose lemon tea than soy milk?"
+      },
+      "options": {
+        "zh-Hant": ["2 位", "3 位", "1 位", "5 位"],
+        "en": ["2 students", "3 students", "1 student", "5 students"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "檸檬茶有 5 位，豆奶有 3 位，一對一對齊比較：5 減 3 等於 2，多出 2 位同學！",
+        "en": "5 students chose lemon tea and 3 chose soy milk. 5 - 3 = 2 more students!"
+      }
+    },
+    {
+      "id": "MATH-P1-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1 期末挑戰（20 以內兩步加減）",
+        "en": "P1 Year-End (2-Step Regrouping)"
+      },
+      "curriculumStandard": "HK EDB 1N2（20 以內兩步應用題）/ MO DSEDJ 小一期末要求",
+      "thinkingSkill": "連續兩步計算（先退位減、再進位加）",
+      "visualEmoji": "🚐 小巴 12 人 ➖ 落車 5 人 ➕ 上車 8 人 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "綠色小巴上面原本有 12 位乘客。去到街市站有 5 位乘客落車，跟住又有 8 位新乘客上車。依家小巴上面有幾多位乘客？",
+        "en": "A green minibus has 12 passengers. At the market stop, 5 get off and 8 new passengers get on. How many passengers are on the minibus now?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！小巴原本有十二位乘客，到站有五位落車，跟住又有八位上車。依家小巴上有幾多位乘客？",
+        "en": "Year-end challenge! A minibus had 12 passengers. 5 got off, then 8 got on. How many passengers are on the minibus now?"
+      },
+      "options": {
+        "zh-Hant": ["13 位", "14 位", "16 位", "15 位"],
+        "en": ["13 passengers", "14 passengers", "16 passengers", "15 passengers"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "第一步：12 減 5 剩 7 位；第二步：7 位再加 8 位上車（7 + 3 = 10，再加 5 = 15），依家小巴上有 15 位乘客！",
+        "en": "Step 1: 12 - 5 = 7 left. Step 2: 7 + 8 = 15 passengers on the minibus now!"
+      }
+    },
+    {
+      "id": "MATH-P1-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1 期末挑戰（購物合併＋找續）",
+        "en": "P1 Year-End (Coins & Change)"
+      },
+      "curriculumStandard": "HK EDB 1M2 & 1N2（貨幣購物兩步應用）/ MO DSEDJ 小一期末要求",
+      "thinkingSkill": "先計銀包總額同兩件文具總價，再求餘額",
+      "visualEmoji": "💰 $10+$5+$2 買 ✏️筆袋$9 + 📏間尺$6 ➡️ 剩幾多？",
+      "prompt": {
+        "zh-Hant": "你銀包有 1 個 $10、1 個 $5 同 1 個 $2 硬幣。你去文具店買咗一個 $9 筆袋同 一把 $6 間尺，俾晒錢後銀包仲剩低幾多錢？",
+        "en": "Your wallet has one $10, one $5, and one $2 coin. You buy a $9 pencil case and a $6 ruler. How much money do you have left?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！你銀包有一個十元、一個五元同一個兩元硬幣。買咗一個九元筆袋同一把六元間尺後，仲剩低幾多錢？",
+        "en": "Year-end challenge! You have a 10-dollar, a 5-dollar, and a 2-dollar coin. You spend 9 dollars on a pencil case and 6 dollars on a ruler. How much is left?"
+      },
+      "options": {
+        "zh-Hant": ["$1", "$2", "$3", "$4"],
+        "en": ["$1", "$2", "$3", "$4"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "銀包總數：$10 + $5 + $2 = $17；文具總價：$9 + $6 = $15。最後 $17 減 $15，銀包仲剩 $2！",
+        "en": "Total money: $10 + $5 + $2 = $17. Total spent: $9 + $6 = $15. Remaining: $17 - $15 = $2!"
+      }
+    },
+    {
+      "id": "MATH-P1-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1 期末挑戰（半點鐘面推算）",
+        "en": "P1 Year-End (Elapsed Time)"
+      },
+      "curriculumStandard": "HK EDB 1M3（整時與半時經過時間）/ MO DSEDJ 小一期末要求",
+      "thinkingSkill": "由半點時間推算 1 小時後嘅鐘面時間",
+      "visualEmoji": "🕝 2 時 30 分 開始睇卡通 ➡️ ⏳ 1 小時 ➡️ ❓",
+      "prompt": {
+        "zh-Hant": "星期日下午 2 時 30 分（2 點半）開始睇兒童電影，成套戲播咗 1 個鐘頭。電影完場嗰陣時鐘係幾點？",
+        "en": "A kids movie starts on Sunday at 2:30 p.m. and lasts for 1 full hour. What time does the movie finish?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！兒童電影下晝兩點半開始，播咗一個鐘頭。完場嗰陣係幾點？",
+        "en": "Year-end challenge! A kids movie starts at 2:30 and lasts 1 hour. What time does it finish?"
+      },
+      "options": {
+        "zh-Hant": ["3 時正（3 點）", "4 時 30 分（4 點半）", "3 時 30 分（3 點半）", "2 時 30 分（2 點半）"],
+        "en": ["3:00", "4:30", "3:30", "2:30"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "過咗 1 個鐘頭，長針兜完一個圈返到「6」（依然係 30 分），而短針向前行 1 大格由 2 去到 3 中間，所以係 3 時 30 分！",
+        "en": "After 1 hour, the minute hand stays at 6 (:30) while the hour hand moves forward 1 hour from 2 to 3 — 3:30!"
+      }
+    },
+    {
+      "id": "MATH-P1-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P1",
+      "gradeLabel": {
+        "zh-Hant": "P1 期末挑戰（象形圖總數計算）",
+        "en": "P1 Year-End (Pictogram Total)"
+      },
+      "curriculumStandard": "HK EDB 1D1 & 1N2（象形圖數據彙總）/ MO DSEDJ 小一期末要求",
+      "thinkingSkill": "讀取四類象形圖數據再用湊十法相加求總數",
+      "visualEmoji": "🐶×6 | 🐱×4 | 🐢×3 | 🐰×2",
+      "prompt": {
+        "zh-Hant": "1B 班製作咗「屋企寵物」象形圖（1 個公仔代表 1 隻）：小狗 6 隻、小貓 4 隻、烏龜 3 隻、兔仔 2 隻。圖入面一共有幾多隻寵物？",
+        "en": "Class 1B made a pet pictogram (1 icon = 1 pet): 6 dogs, 4 cats, 3 turtles, and 2 rabbits. How many pets are there in TOTAL?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！一B班寵物象形圖顯示：小狗六隻、小貓四隻、烏龜三隻、兔仔兩隻。一共有幾多隻寵物？",
+        "en": "Year-end challenge! Class 1B's pet chart shows 6 dogs, 4 cats, 3 turtles, and 2 rabbits. How many pets are there in total?"
+      },
+      "options": {
+        "zh-Hant": ["15 隻", "14 隻", "13 隻", "16 隻"],
+        "en": ["15 pets", "14 pets", "13 pets", "16 pets"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "好聰明咁湊十先！小狗 6 隻加小貓 4 隻剛好係 10 隻；再加烏龜 3 隻同兔仔 2 隻（3 + 2 = 5），10 加 5 一共有 15 隻寵物！",
+        "en": "Group to make 10 first: 6 dogs + 4 cats = 10. Then 3 turtles + 2 rabbits = 5. 10 + 5 = 15 pets in total!"
+      }
+    }
+  ]
+}

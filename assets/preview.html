@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>做完先玩 / DoFirst — Step 1 角色與寶箱視覺預覽板</title>
+  <style>
+    :root {
+      --bg: #F4FBFB;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --primary: #2EC4B6;
+      --gold: #F5B700;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 20px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #2EC4B6, #1B9AAA);
+      color: #fff;
+      border-radius: 24px;
+      padding: 24px 28px;
+      margin-bottom: 28px;
+      box-shadow: 0 10px 25px rgba(27, 154, 170, 0.18);
+    }
+    header h1 { margin: 0 0 8px; font-size: 24px; }
+    header p { margin: 0; opacity: 0.95; font-size: 15px; line-height: 1.6; }
+    h2 {
+      font-size: 19px;
+      margin: 30px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      background: #CBF3F0;
+      color: #0F766E;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .swatch {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    .img-box {
+      background: repeating-conic-gradient(#F8FAFC 0% 25%, #FFFFFF 0% 50%) 50% / 16px 16px;
+      border: 1px dashed #CBD5E1;
+      border-radius: 14px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+    .img-box img {
+      width: 100%;
+      max-width: 170px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .name { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .file { font-family: Consolas, monospace; font-size: 12px; color: #0F766E; background: #F0FDFA; display: inline-block; padding: 2px 8px; border-radius: 6px; margin-bottom: 6px; }
+    .desc { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .note {
+      margin-top: 28px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 16px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #92400E;
+      line-height: 1.65;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>做完先玩 / DoFirst — 角色與寶箱視覺預覽板（Step 1）</h1>
+      <p>以下係「湖水藍小魔王（teal_demon）」預設皮膚嘅統一規格佔位圖（全部 512×512 正方形透明底）。日後搵畫師出透明 PNG 或 Lottie JSON 動畫，只要換成同名檔案即可無縫替換！</p>
+    </header>
+
+    <h2>主色票方向 <span class="badge">Color Palette</span></h2>
+    <div class="palette">
+      <div class="swatch"><div class="dot" style="background:#2EC4B6"></div><div><b>湖水藍主色</b><br>#2EC4B6</div></div>
+      <div class="swatch"><div class="dot" style="background:#1B9AAA"></div><div><b>深湖水藍陰影</b><br>#1B9AAA</div></div>
+      <div class="swatch"><div class="dot" style="background:#CBF3F0"></div><div><b>淺薄荷肚腩</b><br>#CBF3F0</div></div>
+      <div class="swatch"><div class="dot" style="background:#FFB703"></div><div><b>暖黃小角</b><br>#FFB703</div></div>
+      <div class="swatch"><div class="dot" style="background:#F5B700"></div><div><b>金色寶箱</b><br>#F5B700</div></div>
+      <div class="swatch"><div class="dot" style="background:#10B981"></div><div><b>剔號解鎖綠</b><br>#10B981</div></div>
+    </div>
+
+    <h2>主角：湖水藍小魔王（7 款表情與動作） <span class="badge">512×512</span></h2>
+    <div class="grid">
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/idle.svg" alt="idle"></div>
+        <div class="name">1. 待機守門</div>
+        <div class="file">character/idle.svg</div>
+        <div class="desc">捧住上鎖金色剔號寶箱，眼大大等小朋友開工</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/thinking.svg" alt="thinking"></div>
+        <div class="name">2. 思考出題中</div>
+        <div class="file">character/thinking.svg</div>
+        <div class="desc">托下巴加小問號，陪小朋友一齊諗題目</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/happy.svg" alt="happy"></div>
+        <div class="name">3. 答啱歡呼</div>
+        <div class="file">character/happy.svg</div>
+        <div class="desc">開心跳起笑到見牙唔見眼，慶祝 +5 / +10 分鐘</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/encourage.svg" alt="encourage"></div>
+        <div class="name">4. 答錯打氣</div>
+        <div class="file">character/encourage.svg</div>
+        <div class="desc">溫柔眨眼豎起拇指（唔擺黑面，保護自信心）</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/gentle_warn.svg" alt="gentle_warn"></div>
+        <div class="name">5. 剩 5 分鐘預告</div>
+        <div class="file">character/gentle_warn.svg</div>
+        <div class="desc">拎住小沙漏揮手微笑，溫柔提醒準備收機</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/proud.svg" alt="proud"></div>
+        <div class="name">6. 主動收機讚賞</div>
+        <div class="file">character/proud.svg</div>
+        <div class="desc">戴住皇冠捧大星星，獎勵自律交機 +1 粒星</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/character/sleeping.svg" alt="sleeping"></div>
+        <div class="name">7. 冷卻／睡前宵禁</div>
+        <div class="file">character/sleeping.svg</div>
+        <div class="desc">戴睡帽瞓覺中，話畀小朋友聽魔王都要休息</div>
+      </div>
+    </div>
+
+    <h2>神秘寶箱：金色剔號鎖扣（5 款狀態） <span class="badge">512×512</span></h2>
+    <div class="grid">
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/chest/locked.svg" alt="locked"></div>
+        <div class="name">1. 上鎖待機</div>
+        <div class="file">chest/locked.svg</div>
+        <div class="desc">金色寶箱緊閉，正面剔號圓盾鎖扣待解鎖</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/chest/ready.svg" alt="ready"></div>
+        <div class="name">2. 解鎖待開</div>
+        <div class="file">chest/ready.svg</div>
+        <div class="desc">家長確認行動卡後滲出金光，準備撳開抽獎</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/chest/open_common.svg" alt="open_common"></div>
+        <div class="name">3. 普通箱（70%）</div>
+        <div class="file">chest/open_common.svg</div>
+        <div class="desc">清爽藍白星光：+10 分鐘／1 粒星／鼓勵語音</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/chest/open_delight.svg" alt="open_delight"></div>
+        <div class="name">4. 小確幸箱（25%）</div>
+        <div class="file">chest/open_delight.svg</div>
+        <div class="desc">暖粉橙心心彩帶：零成本親子互動獎勵</div>
+      </div>
+      <div class="card">
+        <div class="img-box"><img src="skins/teal_demon/chest/open_legendary.svg" alt="open_legendary"></div>
+        <div class="name">5. 傳說大獎箱（5%）</div>
+        <div class="file">chest/open_legendary.svg</div>
+        <div class="desc">彩虹金光＋皇冠煙花：每週最多 1 次大獎／10 星保底</div>
+      </div>
+    </div>
+
+    <div class="note">
+      💡 <b>V2 皮膚 DLC 預留提示：</b> 所有圖片都擺喺 <code>assets/skins/teal_demon/</code> 入面。將來出「恐龍小隊友（<code>dino_buddy</code>）」或「太空小隊長（<code>space_bot</code>）」付費買斷包時，只需要新增資料夾並跟返呢 12 個檔名，成個 App 就可以一鍵換衫，完全唔使改寫遊戲規則。
+    </div>
+  </div>
+</body>
+</html>

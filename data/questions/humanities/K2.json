@@ -1,0 +1,774 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "humanities",
+  "subjectName": {
+    "zh-Hant": "人文與生活",
+    "en": "Humanities & Life"
+  },
+  "grade": "K2",
+  "level": 1,
+  "age": 4,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（個人與群體・社區、安全與情緒）＆澳門 DSEDJ《幼兒教育基本學力要求》（社會與品德／健康與安全）",
+  "questions": [
+    {
+      "id": "HUM-K2-01",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒交通安全 / MO DSEDJ 道路安全基本常識（過馬路守則）",
+      "thinkingSkill": "交通訊號辨識與自我保護（紅停綠行）",
+      "visualEmoji": "🚦🔴🚶‍♂️🚫",
+      "prompt": {
+        "zh-Hant": "同媽媽行到斑馬線前面，見到行人過路燈着緊「紅公仔」，呢個時候應該點做？",
+        "en": "You walk up to a zebra crossing with Mom and see the \"Red Man\" light on. What should you do?"
+      },
+      "speechText": {
+        "zh-Hant": "同媽媽行到斑馬線前面，見到行人過路燈着緊紅公仔，呢個時候應該點做？",
+        "en": "You reach a zebra crossing with Mom and see the Red Man light on. What should you do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "企喺行人路邊停低，拖實媽媽隻手等轉「綠公仔」",
+          "趁無車快啲跑過去對面",
+          "自己先踏出馬路邊望下"
+        ],
+        "en": [
+          "Stop on the pavement, hold Mom's hand, and wait for the Green Man",
+          "Run across fast if no cars are close",
+          "Step off the curb by yourself to look"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "紅公仔亮起即係要停低！拖實大人隻手企喺行人路安全位置，等到綠公仔閃先至可以左右望清楚過馬路。",
+        "en": "Red Man means stop! Hold a grown-up's hand safely on the pavement until the Green Man lights up."
+      }
+    },
+    {
+      "id": "HUM-K2-02",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒道路安全 / MO DSEDJ 交通規則與觀察習慣",
+      "thinkingSkill": "過馬路觀察步驟（綠燈時仍需留意路面）",
+      "visualEmoji": "🚦🟢👀⬅️➡️🤝",
+      "prompt": {
+        "zh-Hant": "過馬路終於轉咗「綠公仔」啦！行出斑馬線之前同途中仲要記得做咩？",
+        "en": "The pedestrian light finally turns to the Green Man! What must you still remember before and while crossing?"
+      },
+      "speechText": {
+        "zh-Hant": "過馬路終於轉咗綠公仔啦！行出斑馬線之前同途中仲要記得做咩？",
+        "en": "The light finally turns to the Green Man! What must you still remember when crossing?"
+      },
+      "options": {
+        "zh-Hant": [
+          "放開媽媽隻手自己衝過去",
+          "拖實大人，左右望清楚確定冇車駛埋嚟先慢慢行",
+          "一路低頭睇玩具一路行過馬路"
+        ],
+        "en": [
+          "Let go of Mom's hand and sprint across",
+          "Hold an adult's hand and look left and right to make sure cars have stopped",
+          "Look down at your toy while walking across"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "就算轉咗綠公仔，都要拖實大人隻手、左右望清楚冇車先好行，先至最安全㗎！",
+        "en": "Even on a Green Man, always hold a grown-up's hand and look left and right to be sure cars have stopped!"
+      }
+    },
+    {
+      "id": "HUM-K2-03",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒認識社區協助者 / MO DSEDJ 認識社區職業與貢獻",
+      "thinkingSkill": "社區角色配對（認識消防員的職責）",
+      "visualEmoji": "🔥🚒👨‍🚒💦",
+      "prompt": {
+        "zh-Hant": "街角有間屋唔小心起火冒出濃煙，邊一位社區英雄會坐住紅色消防車趕嚟救火同救人？",
+        "en": "A building on the corner accidentally catches fire with thick smoke. Which community helper rushes in a red fire engine to put out the fire and rescue people?"
+      },
+      "speechText": {
+        "zh-Hant": "街角有間屋唔小心起火冒出濃煙，邊一位社區英雄會坐住紅色消防車趕嚟救火同救人？",
+        "en": "A building catches fire with thick smoke. Which community helper rushes in a red fire engine to help?"
+      },
+      "options": {
+        "zh-Hant": [
+          "麵包師傅",
+          "巴士司機",
+          "消防員叔叔"
+        ],
+        "en": [
+          "The baker",
+          "The bus driver",
+          "The firefighter"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "消防員好勇敢，會着起防火服開消防車過嚟用喉射水救火同保護市民！",
+        "en": "Firefighters bravely wear protective gear, ride fire engines, and use hoses to put out fires and keep everyone safe!"
+      }
+    },
+    {
+      "id": "HUM-K2-04",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒社區與生活 / MO DSEDJ 感恩社區工作者",
+      "thinkingSkill": "理解社區服務價值（感謝清潔工人）",
+      "visualEmoji": "🧹🗑️🛣️✨😊",
+      "prompt": {
+        "zh-Hant": "每日清晨清潔姨姨同叔叔都會幫手掃乾淨街道同倒垃圾，令香港同澳門街道咁整潔。我哋應該點做？",
+        "en": "Every early morning, sanitation workers sweep our streets and empty bins so Hong Kong and Macau stay clean. How should we treat them and our neighborhood?"
+      },
+      "speechText": {
+        "zh-Hant": "每日清晨清潔姨姨同叔叔都會幫手掃乾淨街道同倒垃圾，令街道咁整潔。我哋應該點做？",
+        "en": "Every morning, cleaners sweep our streets and empty bins so our city stays clean. What should we do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "見到佢哋講聲「早晨／唔該」，仲唔亂拋垃圾減輕佢哋辛苦",
+          "隨手將紙巾同膠樽掉喺地下等佢哋掃",
+          "覺得掃街好污糟唔想行近"
+        ],
+        "en": [
+          "Greet them kindly with \"Good morning / Thank you\" and never litter",
+          "Drop tissues and bottles on the ground for them to sweep",
+          "Look down on street sweeping"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "清潔工友日曬雨淋幫我哋保持社區乾淨，真係好值得尊重！我哋唔亂拋垃圾同講聲多謝，就係最好嘅支持。",
+        "en": "Cleaners work hard rain or shine to keep our city tidy! Saying thank you and putting rubbish in bins shows real respect."
+      }
+    },
+    {
+      "id": "HUM-K2-05",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒認識社區職業 / MO DSEDJ 社區協助者（醫護人員）",
+      "thinkingSkill": "功能理解與同理消除恐懼（醫生與護士的幫助）",
+      "visualEmoji": "🤒🩺👩‍⚕️👨‍⚕️💊",
+      "prompt": {
+        "zh-Hant": "發燒同喉嚨痛唔舒服，媽媽帶你去診所。邊位人員會用聽筒幫你檢查身體同開藥俾你好返？",
+        "en": "You have a fever and sore throat, so Mom takes you to the clinic. Who uses a stethoscope to check you and helps you get better?"
+      },
+      "speechText": {
+        "zh-Hant": "發燒同喉嚨痛唔舒服，媽媽帶你去診所。邊位人員會用聽筒幫你檢查身體同開藥俾你好返？",
+        "en": "You have a fever and Mom takes you to the clinic. Who checks you with a stethoscope to help you get well?"
+      },
+      "options": {
+        "zh-Hant": [
+          "郵差叔叔",
+          "醫生同護士",
+          "圖書館管理員"
+        ],
+        "en": [
+          "The postman",
+          "The doctor and nurse",
+          "The librarian"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "醫生同護士用專業知識細心照顧生病嘅小朋友，幫我哋快啲康復，唔使怕佢哋㗎！",
+        "en": "Doctors and nurses gently check sick children and give medicine so you recover quickly!"
+      }
+    },
+    {
+      "id": "HUM-K2-06",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒認識交通工具與職業 / MO DSEDJ 社區禮儀",
+      "thinkingSkill": "社區規則與感謝司機",
+      "visualEmoji": "🚌👨‍✈️💳🙏",
+      "prompt": {
+        "zh-Hant": "每日搭雙層巴士返學，係邊一位社區工作者安全揸車送大家去目的地？落車時可以點樣表達禮貌？",
+        "en": "When you ride a double-decker bus to school, who drives safely to take everyone there, and how can you be polite?"
+      },
+      "speechText": {
+        "zh-Hant": "每日搭雙層巴士返學，係邊一位社區工作者安全揸車送大家去目的地？落車時可以點樣表達禮貌？",
+        "en": "When you ride a bus to school, who drives you safely, and how can you show politeness?"
+      },
+      "options": {
+        "zh-Hant": [
+          "消防員；落車大叫",
+          "警察；喺車上跳來跳去",
+          "巴士車長；乖乖坐好扣安全帶，仲同車長講聲「唔該晒」"
+        ],
+        "en": [
+          "Firefighter; shout when getting off",
+          "Police officer; jump around on the bus",
+          "Bus driver; sit safely and say \"Thank you\" when getting off"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "巴士車長好專心揸車接載大家，我哋坐穩唔騷擾車長，仲講聲「唔該」，係超有禮貌嘅小乘客！",
+        "en": "Bus drivers focus hard to keep passengers safe. Sitting quietly and saying \"Thank you\" makes you a great passenger!"
+      }
+    },
+    {
+      "id": "HUM-K2-07",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒情緒認知與調節 / MO DSEDJ 情緒管理",
+      "thinkingSkill": "情緒調節策略（憤怒時用深呼吸冷靜）",
+      "visualEmoji": "🧱💥😠➡️🌬️🧘‍♂️",
+      "prompt": {
+        "zh-Hant": "砌咗好耐嘅積木高塔唔小心塌咗，你覺得好嬲、好想扔積木！下面邊個方法可以幫自己冷靜落嚟？",
+        "en": "Your tall block tower just fell down and you feel so angry that you want to throw the blocks! Which way helps you calm down safely?"
+      },
+      "speechText": {
+        "zh-Hant": "砌咗好耐嘅積木高塔唔小心塌咗，你覺得好嬲、好想扔積木！下面邊個方法可以幫自己冷靜落嚟？",
+        "en": "Your tall block tower fell down and you feel angry! Which way helps you calm down safely?"
+      },
+      "options": {
+        "zh-Hant": [
+          "停低隻手，做幾下深深嘅「聞花香、吹蠟燭」深呼吸，再去砌過",
+          "用力將積木掟向同學仔",
+          "踢爛隔離嘅玩具發洩"
+        ],
+        "en": [
+          "Pause, take slow deep breaths like smelling a flower and blowing a candle, then try again",
+          "Throw the blocks at your classmate",
+          "Kick nearby toys to let out anger"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "感到好嬲係好正常嘅情緒，但唔可以掟嘢傷人！做深呼吸冷靜返，個腦仔就會諗到辦法再砌一個更靚嘅塔！",
+        "en": "Feeling angry is okay, but throwing blocks can hurt someone! Deep breaths calm your body so you can try again."
+      }
+    },
+    {
+      "id": "HUM-K2-08",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒同理心與關愛 / MO DSEDJ 友善關懷同伴",
+      "thinkingSkill": "識別他人悲傷情緒並給予安慰",
+      "visualEmoji": "👦😢🩹➡️👧🤗",
+      "prompt": {
+        "zh-Hant": "好朋友跑跑下跌親擦損膝頭，痛到喊緊，老師行緊過嚟幫忙，你可以喺旁邊做啲咩？",
+        "en": "Your good friend tripped, scraped his knee, and is crying while the teacher walks over. What can you do beside him?"
+      },
+      "speechText": {
+        "zh-Hant": "好朋友跑跑下跌親擦損膝頭，痛到喊緊，老師行緊過嚟幫忙，你可以喺旁邊做啲咩？",
+        "en": "Your good friend tripped and scraped his knee and is crying. What can you do while the teacher comes over?"
+      },
+      "options": {
+        "zh-Hant": [
+          "企喺度笑佢「喊包」",
+          "遞紙巾俾佢，輕聲安慰佢：「唔好驚，好快唔痛㗎啦！」",
+          "推開佢搶佢手上嘅波"
+        ],
+        "en": [
+          "Stand there and call him a crybaby",
+          "Hand him a tissue and say gently, \"Don't worry, you'll feel better soon!\"",
+          "Push him away to grab his ball"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "朋友痛同喊嘅時候，一句溫柔嘅安慰同遞紙巾，會令佢勇敢好多！",
+        "en": "When a friend is hurt and crying, a tissue and kind words give them so much comfort and courage!"
+      }
+    },
+    {
+      "id": "HUM-K2-09",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒情緒表達 / MO DSEDJ 言語溝通代替動手",
+      "thinkingSkill": "非暴力溝通（用言語表達自己感受）",
+      "visualEmoji": "🧸👧🗣️💬❤️",
+      "prompt": {
+        "zh-Hant": "朋友唔小心拎咗你玩緊嘅玩具車，令你好唔開心，應該點樣表達先至啱？",
+        "en": "A friend took the toy car you were playing with, and you feel upset. What is the right way to express your feelings?"
+      },
+      "speechText": {
+        "zh-Hant": "朋友唔小心拎咗你玩緊嘅玩具車，令你好唔開心，應該點樣表達先至啱？",
+        "en": "A friend took the toy car you were playing with and you feel upset. How should you express your feelings?"
+      },
+      "options": {
+        "zh-Hant": [
+          "一巴打落朋友隻手度",
+          "咬朋友一口搶返架車",
+          "用口講清楚：「我仲玩緊架車，我唔開心，玩完先借俾你！」"
+        ],
+        "en": [
+          "Hit your friend's hand",
+          "Bite your friend to take it back",
+          "Use your words: \"I'm still playing with it and feel upset. You can have a turn next!\""
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "手仔係用嚟幫人同抱抱，唔係用嚟打人！用清楚又有禮貌嘅說話講出自己感受，朋友先會明白。",
+        "en": "Hands are for helping and hugging, not hitting! Using clear words helps friends understand your feelings."
+      }
+    },
+    {
+      "id": "HUM-K2-10",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒中華文化與節日 / MO DSEDJ 認識傳統節日習俗（中秋節）",
+      "thinkingSkill": "文化節慶配對（中秋節團圓與燈籠）",
+      "visualEmoji": "🌕🏮🥮👨‍👩‍👧‍👦",
+      "prompt": {
+        "zh-Hant": "秋風吹起，夜晚個月亮又大又圓，一家人會食月餅、去公園提住發光燈籠賞月。呢個係邊個傳統節日？",
+        "en": "In autumn, the full moon shines bright and round. Families eat mooncakes and carry glowing lanterns in the park. Which traditional festival is this?"
+      },
+      "speechText": {
+        "zh-Hant": "秋風吹起，夜晚個月亮又大又圓，一家人會食月餅、去公園提住燈籠賞月。呢個係邊個傳統節日？",
+        "en": "Families eat mooncakes and carry glowing lanterns under the big round full moon. Which festival is this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "中秋節",
+          "農曆新年",
+          "端午節"
+        ],
+        "en": [
+          "Mid-Autumn Festival",
+          "Lunar New Year",
+          "Dragon Boat Festival"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "農曆八月十五係中秋節！月亮又圓又光，代表一家人團團圓圓，玩燈籠之餘仲要記得唔好玩火燭呀。",
+        "en": "Mid-Autumn Festival celebrates family reunion under the bright full moon with mooncakes and lanterns!"
+      }
+    },
+    {
+      "id": "HUM-K2-11",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒中華文化與節慶禮儀 / MO DSEDJ 農曆新年禮儀",
+      "thinkingSkill": "文化情境禮儀應用（農曆新年拜年祝賀）",
+      "visualEmoji": "🧧🍊🏮👵👧🙏",
+      "prompt": {
+        "zh-Hant": "農曆新年去公公婆婆屋企拜年，見到公公婆婆時要講邊句好意頭說話，先再雙手接過利是？",
+        "en": "During Lunar New Year, you visit Grandpa and Grandma. What lucky greeting should you say before receiving red packets with both hands?"
+      },
+      "speechText": {
+        "zh-Hant": "農曆新年去公公婆婆屋企拜年，見到公公婆婆時要講邊句好意頭說話，先再雙手接過利是？",
+        "en": "During Lunar New Year, you visit Grandma and Grandpa. What warm greeting should you say before taking red packets with both hands?"
+      },
+      "options": {
+        "zh-Hant": [
+          "「快啲俾錢我！」",
+          "「恭喜發財，祝公公婆婆身體健康！」然後雙手接利是講多謝",
+          "唔講嘢伸單手搶走封利是"
+        ],
+        "en": [
+          "\"Give me money quickly!\"",
+          "\"Gong Hei Fat Choy! Wishing you good health!\" then take it with two hands and say thank you",
+          "Grab the red packet with one hand without speaking"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "新年拜年最緊要係真心祝福長輩「身體健康、龍馬精神」，再用雙手接過利是講多謝，長輩見到一定好歡喜！",
+        "en": "Wishing elders good health and receiving red packets with both hands and a \"Thank you\" is a lovely Lunar New Year tradition!"
+      }
+    },
+    {
+      "id": "HUM-K2-12",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒安全與環境警覺 / MO DSEDJ 道路意外預防",
+      "thinkingSkill": "緊急情境安全判斷（球滾出馬路時的處理）",
+      "visualEmoji": "⚽➡️🛣️🚗🚫🏃‍♂️",
+      "prompt": {
+        "zh-Hant": "喺公園門口玩皮球時，個波唔小心碌出馬路上面，你千萬唔可以點做？點做先安全？",
+        "en": "Your ball rolls out onto the road near the park gate. What should you NEVER do, and what is the safe choice?"
+      },
+      "speechText": {
+        "zh-Hant": "喺公園門口玩皮球時，個波唔小心碌出馬路上面，點做先安全？",
+        "en": "Your ball rolls out onto the road while playing. What is the safe thing to do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "趁有少少空位即刻衝出馬路執返",
+          "叫另一個小朋友幫你衝出去執",
+          "立即停喺行人路唔好衝出去，即刻叫爸爸媽媽幫手處理"
+        ],
+        "en": [
+          "Dash straight into the road to grab it fast",
+          "Ask another child to run out and grab it",
+          "Stop on the pavement, never chase it, and ask Mom or Dad for help"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "馬路如虎口，司機好難睇到突然衝出嚟嘅小朋友！皮球跌咗唔緊要，企喺安全地方叫大人幫忙先至最重要。",
+        "en": "Cars cannot stop instantly if a child dashes out! Always stop on the pavement and let a grown-up help."
+      }
+    },
+    {
+      "id": "HUM-K2-13",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒情緒認知 / MO DSEDJ 自我覺察與求助",
+      "thinkingSkill": "識別害怕情緒並向可信賴的大人求助",
+      "visualEmoji": "🌩️😨➡️👩‍👦🤗",
+      "prompt": {
+        "zh-Hant": "落大雨突然行雷閃電好大聲，你覺得個心卜卜跳好驚，點樣做會令自己安心啲？",
+        "en": "During a heavy storm, loud thunder makes your heart beat fast and you feel scared. What helps you feel safe?"
+      },
+      "speechText": {
+        "zh-Hant": "落大雨突然行雷閃電好大聲，你覺得個心卜卜跳好驚，點樣做會令自己安心啲？",
+        "en": "Loud thunder makes you feel scared during a storm. What helps you feel safe?"
+      },
+      "options": {
+        "zh-Hant": [
+          "話俾爸爸媽媽聽「我好驚」，攬一攬佢哋同聽溫柔故事",
+          "一個人匿喺黑媽媽嘅衣櫃入面唔出聲",
+          "跑出屋企出面大叫"
+        ],
+        "en": [
+          "Tell Mom or Dad \"I feel scared,\" get a warm hug, and listen to a calm story",
+          "Hide alone inside a dark closet silently",
+          "Run outside the house shouting"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "覺得害怕時講出嚟搵爸爸媽媽抱抱，一啲都唔醜怪，仲好快可以感到安全同溫暖！",
+        "en": "Telling Mom or Dad when you feel scared and getting a hug is a brave, healthy way to feel safe again!"
+      }
+    },
+    {
+      "id": "HUM-K2-14",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒認識社區協助者 / MO DSEDJ 認識社區服務",
+      "thinkingSkill": "社區機構功能辨識（郵差與郵局）",
+      "visualEmoji": "✉️📦📬👨‍🔧",
+      "prompt": {
+        "zh-Hant": "外婆喺澳門寄咗一張漂亮嘅明信片同包裹嚟香港俾你，係邊位叔叔會風雨不改送到你屋企信箱？",
+        "en": "Grandma sent a lovely postcard and parcel from Macau to your home in Hong Kong. Who delivers it to your mailbox rain or shine?"
+      },
+      "speechText": {
+        "zh-Hant": "外婆喺澳門寄咗一張明信片同包裹嚟香港俾你，係邊位叔叔會送到你屋企信箱？",
+        "en": "Grandma sent you a postcard from Macau. Who delivers it safely to your mailbox?"
+      },
+      "options": {
+        "zh-Hant": [
+          "救生員",
+          "郵差叔叔",
+          "牙醫叔叔"
+        ],
+        "en": [
+          "The lifeguard",
+          "The postman",
+          "The dentist"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "郵差叔叔每日孭住沉甸甸嘅郵袋將信件同心意送到千家萬戶，真係好辛苦又幫到大家！",
+        "en": "Postmen carry heavy mailbags every day to deliver letters and love from faraway family!"
+      }
+    },
+    {
+      "id": "HUM-K2-15",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒自理與群體合作 / MO DSEDJ 培養耐性與合作",
+      "thinkingSkill": "處理挫敗感與自我鼓勵（學習自己着鞋）",
+      "visualEmoji": "👟💦😤➡️💪😊",
+      "prompt": {
+        "zh-Hant": "練習自己綁魔術貼波鞋嗰陣，試咗兩次都貼歪咗，覺得好灰心想放棄。邊個諗法會幫到你？",
+        "en": "While practicing putting on your Velcro sneakers by yourself, you stick the strap crooked twice and feel frustrated. Which thought helps you?"
+      },
+      "speechText": {
+        "zh-Hant": "練習自己着魔術貼波鞋嗰陣，試咗兩次都貼歪咗，覺得好灰心想放棄。邊個諗法會幫到你？",
+        "en": "You try putting on your sneakers twice and get frustrated. Which thought helps you?"
+      },
+      "options": {
+        "zh-Hant": [
+          "「我好蠢，以後都唔學着鞋啦！」",
+          "發脾氣將隻鞋踢飛",
+          "「慢慢嚟再試一次，做唔到都可以禮貌請教老師！」"
+        ],
+        "en": [
+          "\"I'm silly, I will never learn!\"",
+          "Kick the shoe across the room in anger",
+          "\"Let me take a breath and try again—or politely ask Teacher for a tip!\""
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "學新本領好多時都要試多幾次！保持耐性再試，或者禮貌問下大人點樣做得更好，就會越做越叻！",
+        "en": "Learning new skills takes practice! Trying calmly again or asking for a helpful hint makes you stronger every day."
+      }
+    },
+    {
+      "id": "HUM-K2-16",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒中華文化與生活 / MO DSEDJ 傳統節日（端午節）",
+      "thinkingSkill": "傳統節日特色配對（端午節扒龍舟與糉子）",
+      "visualEmoji": "🐉🛶🥁🍙",
+      "prompt": {
+        "zh-Hant": "每年夏天海邊都會有好多隊伍一齊打鼓扒龍舟，屋企仲會包用竹葉包住嘅香噴噴糉子，呢個係咩節日？",
+        "en": "Every summer, colorful teams drum and race dragon boats on the water, and families eat sticky rice dumplings wrapped in bamboo leaves. Which festival is this?"
+      },
+      "speechText": {
+        "zh-Hant": "每年夏天海邊都會打鼓扒龍舟，屋企仲會食竹葉包住嘅糉子，呢個係咩節日？",
+        "en": "In summer, people race dragon boats with drums and eat bamboo-wrapped rice dumplings. Which festival is this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "端午節",
+          "聖誕節",
+          "重陽節"
+        ],
+        "en": [
+          "Dragon Boat Festival",
+          "Christmas",
+          "Chung Yeung Festival"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "端午節大家會食糉子同睇熱鬧嘅龍舟競渡！香港沙田同澳門南灣湖都有好精彩嘅龍舟比賽㗎。",
+        "en": "During Dragon Boat Festival, we enjoy yummy zongzi and exciting dragon boat races across Hong Kong and Macau!"
+      }
+    },
+    {
+      "id": "HUM-K2-17",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒安全與環境觀察（綜合應用）/ MO DSEDJ 道路與乘車安全",
+      "thinkingSkill": "K2 學年綜合應用：沒有行人燈的屋苑路口安全判斷",
+      "visualEmoji": "🅿️🚗👀👂🤝",
+      "prompt": {
+        "zh-Hant": "【挑戰題】屋企樓下停車場出口冇紅綠燈，但你同婆婆準備行過條小路去公園，要點做先最安全？",
+        "en": "[Challenge] The car park exit downstairs has no traffic light, and you and Grandma need to cross the driveway to reach the park. What is the safest way?"
+      },
+      "speechText": {
+        "zh-Hant": "挑戰題！屋企樓下停車場出口冇紅綠燈，你同婆婆準備行過條小路去公園，要點做先最安全？",
+        "en": "Challenge! The car park exit has no traffic light. You and Grandma need to cross it to reach the park. What is safest?"
+      },
+      "options": {
+        "zh-Hant": [
+          "見到冇燈就可以一邊跑一邊過",
+          "拖實婆婆停低「眼望左右、耳仔聽引擎聲」，確定完全冇車駛出先一齊行過去",
+          "行喺最前面自己帶頭衝過去"
+        ],
+        "en": [
+          "Run across fast because there is no traffic light",
+          "Hold Grandma's hand, stop to look left/right and listen for car engines, then cross when totally clear",
+          "Walk way ahead of Grandma by yourself"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "就算冇紅綠燈，停車場出口都有機會有車駛出！用眼望清楚、用耳仔聽清楚車聲、拖實婆婆一齊行，係最高級嘅安全小達人！",
+        "en": "Even without lights, cars may exit a driveway! Stopping, holding Grandma's hand, looking, and listening keeps you super safe."
+      }
+    },
+    {
+      "id": "HUM-K2-18",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒社交情緒與群性發展 / MO DSEDJ 同伴情緒關顧與輪流",
+      "thinkingSkill": "K2 學年綜合應用：結合情緒調節與同理解決衝突",
+      "visualEmoji": "🚲👧👦😢➡️🤝",
+      "prompt": {
+        "zh-Hant": "【挑戰題】幼稚園得一架紅三輪車，你同小嵐同時想踩，兩個都唔開心想喊。下面邊個辦法令大家都開心返？",
+        "en": "[Challenge] There is only one red tricycle at kindergarten. Both you and Lam want to ride it, and both of you feel sad. Which plan makes everyone happy?"
+      },
+      "speechText": {
+        "zh-Hant": "挑戰題！幼稚園得一架紅三輪車，你同小嵐同時想踩，兩個都唔開心想喊。邊個辦法令大家都開心返？",
+        "en": "Challenge! There is one red tricycle and both you and Lam want a turn. Which solution makes both of you happy?"
+      },
+      "options": {
+        "zh-Hant": [
+          "用力推開小嵐霸住架車",
+          "將架車推去角落誰都唔准玩",
+          "大家深呼吸冷靜，一齊數 20 下或者用沙漏計時輪流踩，一個踩時另一個做小加油員"
+        ],
+        "en": [
+          "Push Lam away to take the tricycle",
+          "Hide the tricycle so nobody gets to ride",
+          "Take a calm breath and take turns using a timer—while one rides, the other cheers!"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "輪流玩加埋互相打氣，唔使搶亦唔使喊，兩位好朋友都有得踩三輪車，又學會分享同禮讓！",
+        "en": "Taking turns with a timer and cheering for each other solves the problem fairly without tears!"
+      }
+    },
+    {
+      "id": "HUM-K2-19",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒社區認知與感恩 / MO DSEDJ 社區安全與節日體驗",
+      "thinkingSkill": "K2 學年綜合應用：結合節日安全與感恩社區工作者",
+      "visualEmoji": "🏮🌕🌃🚓🚒🙏",
+      "prompt": {
+        "zh-Hant": "【挑戰題】中秋節夜晚大家都放假喺維多利亞公園或黑沙海灘玩燈籠，點解警察叔叔、救護員同清潔姨姨仲要返工？我哋可以點做？",
+        "en": "[Challenge] On Mid-Autumn night, families enjoy lanterns in the park or on the beach, yet police officers, paramedics, and cleaners are still working. What should we do?"
+      },
+      "speechText": {
+        "zh-Hant": "挑戰題！中秋節夜晚大家都放假賞月玩燈籠，點解警察、救護員同清潔姨姨仲要返工？我哋可以點做？",
+        "en": "Challenge! On Mid-Autumn night, police, paramedics, and cleaners still work while others celebrate. How can we help?"
+      },
+      "options": {
+        "zh-Hant": [
+          "佢哋為咗守護大家節日安全同環境整潔；我哋遵守安全唔玩蠟燭火種、垃圾帶走，仲講聲「辛苦晒／中秋節快樂」",
+          "既然有清潔工友，月餅盒同螢光棒留喺草地就得",
+          "喺公園跑撞人等救護員嚟幫忙"
+        ],
+        "en": [
+          "They keep our holiday safe and clean; we play safely without fire, take our litter home, and wish them a Happy Mid-Autumn!",
+          "Leave mooncake boxes on the grass since cleaners are there",
+          "Run carelessly in the dark"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "節日背後有好多社區英雄守護我哋！自己帶走垃圾、注意燈籠安全，再送上溫暖祝福，係最體貼嘅公民行為。",
+        "en": "Community helpers keep holidays safe and clean for us! Carrying our litter out and staying safe is the best thank-you."
+      }
+    },
+    {
+      "id": "HUM-K2-20",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒安全與緊急求助 / MO DSEDJ 社區協助者認識應用",
+      "thinkingSkill": "K2 學年綜合應用：緊急情況撥打求救電話與清楚說明",
+      "visualEmoji": "🔥🏠📞👨‍👩‍👧9️⃣9️⃣9️⃣",
+      "prompt": {
+        "zh-Hant": "【挑戰題】如果屋企廚房唔小心着火冒煙，爸爸媽媽帶你即刻逃離屋企去安全地方後，應該打邊個緊急求助電話搵消防員同警察（香港及澳門通用）？",
+        "en": "[Challenge] If a kitchen fire starts at home and Mom and Dad lead you safely outside, what emergency number should adults call for firefighters and police in both Hong Kong and Macau?"
+      },
+      "speechText": {
+        "zh-Hant": "挑戰題！如果屋企廚房唔小心着火冒煙，爸爸媽媽帶你即刻逃去安全地方後，應該打邊個緊急求助電話搵消防員同警察？",
+        "en": "Challenge! If there is a fire at home and you escape outside safely with Mom and Dad, what emergency number calls fire and police in Hong Kong and Macau?"
+      },
+      "options": {
+        "zh-Hant": [
+          "10086",
+          "999",
+          "12345"
+        ],
+        "en": [
+          "10086",
+          "999",
+          "12345"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "記住「999」！無論喺香港定澳門，遇到火警或緊急危險，安全離開現場後都可以打 999 求救，平時千祈唔好亂打嚟玩呀！",
+        "en": "Remember 999! In both Hong Kong and Macau, 999 reaches emergency fire, police, and ambulance services—only for real emergencies!"
+      }
+    }
+  ]
+}

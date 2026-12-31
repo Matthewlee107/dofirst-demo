@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)"><circle cx='112' cy='104' r='54' fill='#F0F9FF' stroke='#38BDF8' stroke-width='6'/><line x1='112' y1='56' x2='112' y2='63' stroke='#64748B' stroke-width='3.5' stroke-linecap='round'/><line x1='136' y1='62.4' x2='132.5' y2='68.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='153.6' y1='80' x2='147.5' y2='83.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='160' y1='104' x2='153' y2='104' stroke='#64748B' stroke-width='3.5' stroke-linecap='round'/><line x1='153.6' y1='128' x2='147.5' y2='124.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='136' y1='145.6' x2='132.5' y2='139.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='112' y1='152' x2='112' y2='145' stroke='#64748B' stroke-width='3.5' stroke-linecap='round'/><line x1='88' y1='145.6' x2='91.5' y2='139.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='70.4' y1='128' x2='76.5' y2='124.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='64' y1='104' x2='71' y2='104' stroke='#64748B' stroke-width='3.5' stroke-linecap='round'/><line x1='70.4' y1='80' x2='76.5' y2='83.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='88' y1='62.4' x2='91.5' y2='68.5' stroke='#64748B' stroke-width='1.8' stroke-linecap='round'/><line x1='112' y1='104' x2='146.6' y2='124' stroke='#2563EB' stroke-width='4.5' stroke-linecap='round'/><line x1='112' y1='104' x2='91.3' y2='86.6' stroke='#EF4444' stroke-width='6.5' stroke-linecap='round'/><circle cx='112' cy='104' r='5' fill='#1E293B'/><text x='112' y='180' font-family='sans-serif' font-size='13' font-weight='bold' fill='#334155' text-anchor='middle'>鏡中 10:20</text><line x1='180' y1='26' x2='180' y2='184' stroke='#38BDF8' stroke-width='5' stroke-dasharray='8,6'/><circle cx='252' cy='104' r='54' fill='#FFFFFF' stroke='#0F766E' stroke-width='5' stroke-dasharray='8,5'/><text x='252' y='118' font-family='sans-serif' font-size='40' font-weight='bold' fill='#0F766E' text-anchor='middle'>?</text><text x='252' y='180' font-family='sans-serif' font-size='13' font-weight='bold' fill='#334155' text-anchor='middle'>真實時間</text></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#2563EB' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>鏡入面 10:20 → 真實係幾點？</text>
+</svg>

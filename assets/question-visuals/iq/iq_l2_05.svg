@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEFCE8"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)">  <path d="M90 112 Q180 34 270 112" fill="none" stroke="#B45309" stroke-width="8" stroke-linecap="round"/>
+  <path d="M84 112 L276 112 L254 176 L106 176 Z" fill="#F59E0B" stroke="#92400E" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="136" cy="100" r="20" fill="#EF4444" stroke="#991B1B" stroke-width="3"/>
+  <circle cx="180" cy="96" r="20" fill="#EF4444" stroke="#991B1B" stroke-width="3"/>
+  <circle cx="224" cy="100" r="20" fill="#EF4444" stroke="#991B1B" stroke-width="3"/>
+  <circle cx="180" cy="134" r="20" fill="#EF4444" stroke="#991B1B" stroke-width="3"/>
+  <ellipse cx="180" cy="112" rx="10" ry="5" fill="#22C55E"/></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#16A34A' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>4 個蘋果分 4 人，籃入面仲剩 1 個！</text>
+</svg>

@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "locale": "zh-Hant",
+    "speechLang": "zh-HK",
+    "displayName": "繁體中文（廣東話）"
+  },
+  "app": {
+    "name": "做完先玩",
+    "subtitle": "DoFirst 親子任務守門員",
+    "switchLang": "EN"
+  },
+  "levels": {
+    "1": "Level 1（3–5 歲・學前）",
+    "2": "Level 2（6–8 歲・初小）",
+    "3": "Level 3（9–10 歲・高小）"
+  },
+  "subjects": {
+    "math": "數學",
+    "chinese": "中文",
+    "english": "英文",
+    "science": "科學與自然",
+    "humanities": "人文與生活",
+    "geography": "世界地理（L2–3）",
+    "flags": "國家國旗（L2–3）",
+    "capitals": "世界首都（L2–3）",
+    "logic": "推理邏輯（L2–3）",
+    "iq": "IQ 思維挑戰（L2–3）",
+    "daily_life": "日常生活百科（L2–3）"
+  },
+  "home": {
+    "greetingIdle": "Hello！想開寶箱玩遊戲？先同我玩 4 題輕鬆小任務喇！",
+    "greetingCooldown": "啱啱先玩完要畀眼睛休息下㗎～小魔王同你一齊叉電中！",
+    "greetingBedtime": "夜深喇，小魔王已經戴好睡帽去瞓覺Lu，聽朝 07:00 再見！",
+    "greetingNoQuota": "今日 3 次任務已經全部完成晒啦，聽日再一齊闖關！",
+    "quotaLabel": "今日剩餘次數",
+    "starsLabel": "星星保底進度",
+    "starsPityReady": "儲滿 10 粒星！可即換傳說大獎",
+    "redeemStarBtn": "用 10 粒星換傳說大獎",
+    "startTaskBtn": "開始基礎任務（4 題）",
+    "parentZoneBtn": "家長設定",
+    "cooldownRemaining": "待機冷卻剩餘",
+    "bedtimeNotice": "睡前宵禁中（21:00–07:00 不派任務）"
+  },
+  "quiz": {
+    "basicHeader": "基礎任務・第 {current} / {total} 題",
+    "bonusHeader": "追加挑戰・第 {current} / 3 關（期末應用）",
+    "readAloud": "朗讀題目",
+    "replayAudioBtn": "🔊 重聽",
+    "showPromptBtn": "📄 顯示題目",
+    "promptModalTitle": "📄 題目內容",
+    "iqAudioHint": "🎧 專心聽題目＋望住大圖思考（可隨時按重聽）",
+    "earnedMinutes": "已獲得時間：{minutes} 分鐘",
+    "floorHint": "保底保證：答錯都最少有 10 分鐘",
+    "abandonBtn": "放棄今輪",
+    "abandonConfirm": "確定要放棄今輪任務？會即時扣減今日 1 次次數並重置進度。",
+    "correctFeedback": "答啱喇！小朋友你好叻呀，時間 +{add} 分鐘！",
+    "correctSpeechFirst": "答啱喇！小朋友你好叻呀，時間加 {add} 分鐘！",
+    "correctSpeechStreak": "你又答啱喇！你真係好叻呀，時間加 {add} 分鐘！",
+    "wrongFeedback": "唔緊要，你已經好叻㗎喇！不如睇下小提示再接再厲～",
+    "hintBtn": "💡 小提示",
+    "hintModalTitle": "💡 小提示",
+    "hintReadBtn": "🔊 朗讀小提示",
+    "hintCloseBtn": "明白啦！",
+    "nextBtn": "下一題",
+    "finishBasicBtn": "睇下我贏咗幾多時間！"
+  },
+  "basicSummary": {
+    "title": "基礎任務完成！",
+    "scoreText": "你答中咗 {correct} / 4 題",
+    "floorApplied": "觸發「10 分鐘保底」，照樣有得玩！",
+    "totalMinutes": "已解鎖 {minutes} 分鐘遊戲時間",
+    "startPlayBtn": "即刻開玩（{minutes} 分鐘）",
+    "tryBonusBtn": "挑戰追加任務（賺多最多 +20 分鐘 ＋ 神秘寶箱！）",
+    "bonusDesc": "追加挑戰包含 2 題進階題（每題 +10 分鐘）＋ 1 張現實行動卡開寶箱！"
+  },
+  "actionCard": {
+    "badge": "追加第 3 關・現實行動卡",
+    "weekendBadge": "週末限定",
+    "parentPrompt": "完成行動後，請交畀爸爸／媽媽撳下面確認掣：",
+    "parentConfirmBtn": "家長確認完成 → 開神秘寶箱！",
+    "skipToPlayBtn": "唔做行動卡，直接去玩"
+  },
+  "chest": {
+    "readyTitle": "金色寶箱已經解鎖！",
+    "readyHint": "用力撳一撳個寶箱，睇下開到邊款驚喜！",
+    "tapToOpen": "撳我開寶箱！",
+    "pityBanner": "✨ 10 粒星保底發動：必出傳說大獎！",
+    "capShiftedNotice": "（本週傳說大獎已出過 1 次，今次機率已自動升級併入小確幸箱！）",
+    "ratesHint": "出箱率：普通 70% ｜ 小確幸 25% ｜ 傳說 5%（每週上限 1 次）",
+    "collectBtn": "收好獎勵，開始玩！（{minutes} 分鐘）",
+    "collectOnlyBtn": "收好獎勵返主頁"
+  },
+  "playTimer": {
+    "title": "開心遊戲時間",
+    "remainingLabel": "剩餘玩樂時間",
+    "gentleWarnBanner": "溫柔預告：仲剩唔夠 5 分鐘啦，準備好收機未呀？",
+    "readyToStopBtn": "我準備好收機啦！（額外獎 ⭐ +1 粒星）",
+    "handBackSuccess": "你好自律呀！主動交還手機，小魔王即刻獎你 1 粒閃閃星星！",
+    "timeUpTitle": "夠鐘收機啦！",
+    "timeUpDesc": "今次玩得好開心，而家進入 30 分鐘眼睛休息冷卻期。",
+    "backHomeBtn": "交還手機（進入 30 分鐘冷卻）"
+  },
+  "parentGate": {
+    "title": "家長專區驗證（Parental Gate）",
+    "desc": "為防止小朋友誤改設定，請家長計出下面條數：",
+    "placeholder": "輸入答案",
+    "confirmBtn": "解鎖家長專區",
+    "wrongAnswer": "答案唔啱呀，請家長再計一次～",
+    "cancelBtn": "返回"
+  },
+  "parentSettings": {
+    "title": "家長控制面板",
+    "ageSetting": "小朋友目前歲數（3–10 歲）",
+    "ageAutoHint": "系統會按實際使用年數自動隨年齡升級題目 Level；若重新修改歲數，自動升級進度會即刻重置。",
+    "ageStatusLabel": "基準 {baseAge} 歲 ＋ 使用 {years} 年 ＝ 目前按 {effectiveAge} 歲（{grade}・Level {level}）出題",
+    "ageResetToast": "已更新為 {age} 歲，自動升級計時已重置，現對應 {grade}（Level {level}）！",
+    "simulateYearBtn": "模擬使用滿 +1 年（測試自動升級）",
+    "subjectSetting": "出題學科選擇（可多選，至少揀 1 科）",
+    "subjectSelectAll": "全選",
+    "subjectClearAll": "全取消",
+    "subjectMinWarn": "請至少揀選 1 個學科先可以完成儲存呀！",
+    "voiceSetting": "語音朗讀配音員",
+    "voiceAuto": "✨ 自動優選最自然廣東話靚聲",
+    "voiceTestBtn": "🔊 試聽呢把聲",
+    "voiceSample": "哈囉！我係湖水藍小魔王，答完 4 題輕鬆小任務就可以開金色寶箱玩遊戲啦！",
+    "voiceTip": "貼士：用 Microsoft Edge 開啟可免費解鎖最自然嘅廣東話神經語音（曉曼 HiuMaan／曉佳 HiuGaai）；iPhone 可於系統下載「善怡（增強版）」。",
+    "voiceNone": "（此瀏覽器暫未提供自選配音清單，將使用系統預設語音）",
+    "levelSetting": "目前對應出題分層",
+    "weekendSetting": "週末模式（只喺週末出現週末限定行動卡）",
+    "bedtimeSetting": "睡前宵禁（預設 21:00–07:00）",
+    "weeklyLegendaryStatus": "本週傳說大獎已抽出次數",
+    "dailyDelightStatus": "今日小確幸箱已抽出次數",
+    "rewardLogTitle": "最近寶箱獎勵紀錄",
+    "rewardLogEmpty": "暫時未開過寶箱，完成追加行動卡就可以開箱啦！",
+    "resetTodayBtn": "重置今日次數與冷卻（測試用）",
+    "resetAllBtn": "清空所有本地紀錄",
+    "closeBtn": "完成並返回"
+  },
+  "demoTools": {
+    "barTitle": "🧪 Demo 測試快捷工具列",
+    "fastForwardCooldown": "跳過 30 分鐘冷卻",
+    "jumpTo5Min": "快轉到剩 5 分鐘",
+    "jumpTo10Sec": "快轉到剩 10 秒",
+    "toggleBedtime": "切換睡前宵禁",
+    "add3Stars": "測試 +3 粒星",
+    "add1Year": "模擬用滿 +1 年"
+  }
+}

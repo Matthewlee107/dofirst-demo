@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "humanities",
+  "subjectName": {
+    "zh-Hant": "人文與生活",
+    "en": "Humanities & Life"
+  },
+  "grade": "P5",
+  "level": 3,
+  "age": 10,
+  "curriculumScope": "香港 EDB 2025/26《小學人文》課程（小五）＆ 澳門 DSEDJ《基本學力要求》品德與公民／社會（小五）",
+  "questions": [
+    {
+      "id": "HUM-P5-01",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（數碼公民與分辨假資訊）／ MO DSEDJ 品德與公民小五（資訊素養與媒體判斷）",
+      "thinkingSkill": "辨識誇張標題黨與未經查證的轉發謠言",
+      "visualEmoji": "📱❗😱 🔁10人 🆚 🔍🏛️",
+      "prompt": {
+        "zh-Hant": "屋企通訊群組收到一條轉發訊息：「震驚！今晚食青菜會即時中毒！快轉發畀 10 個親友救命！」無寫任何真實來源。點做最符合精明數碼公民做法？",
+        "en": "A forwarded message in your family chat says: 'SHOCKING! Eating green veggies tonight causes instant poisoning! Forward to 10 people NOW!' with no source. What should a smart digital citizen do?"
+      },
+      "speechText": {
+        "zh-Hant": "屋企群組收到轉發訊息話震驚，今晚食青菜會即時中毒，仲叫快啲轉發畀十個人，但完全無來源。點做最啱？",
+        "en": "A family chat message shouts shocking news that eating vegetables tonight poisons you, urging you to forward it to 10 people with no source. What should you do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "即刻照轉發畀所有同學同親戚，寧可信其有",
+          "驚到即刻掉晒雪櫃全部蔬菜",
+          "先唔好轉發！留意誇張恐嚇字眼係假新聞常見特徵，同家人去衛生署／食安中心或可靠新聞網站查證事實",
+          "加多句「真㗎好得人驚」再傳出去"
+        ],
+        "en": [
+          "Forward it immediately to all classmates and relatives just in case",
+          "Throw out all vegetables in the fridge right away",
+          "Stop and do NOT forward! Spot clickbait panic language and fact-check with official health authorities or trusted news first",
+          "Add 'So scary!' and share it in more chats"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "假資訊好鍾意用「震驚」、「快轉發」、「無寫來源日期」嚟製造恐慌！查證官方衛生部門（例如香港食安中心／澳門市政署）前唔隨便轉發，先可以阻止謠言擴散。",
+        "en": "Fake news loves panic words like 'SHOCKING' and 'Forward NOW' with zero sources. Always pause and verify with official health agencies before sharing!"
+      }
+    },
+    {
+      "id": "HUM-P5-02",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（網上資訊查證）／ MO DSEDJ 社會／品德與公民小五（核實資訊來源）",
+      "thinkingSkill": "學會查核圖片日期與官方渠道，避免被舊圖誤導",
+      "visualEmoji": "📸🌊📅 ❓ ➡️ 🛰️✅",
+      "prompt": {
+        "zh-Hant": "落大雨時網上有人貼一張嚴重水浸照片寫住「啱啱影到市中心變澤國！」，但你發現相入面商場招牌已經拆咗五年。呢個發現提醒我哋上網要點樣？",
+        "en": "During a rainstorm, someone posts a flood photo claiming 'Taken downtown just now!', but you notice a shop sign in the photo was torn down five years ago. What does this teach us?"
+      },
+      "speechText": {
+        "zh-Hant": "落大雨時網上有人貼張嚴重水浸相話啱啱影到，但相入面個招牌五年前已經拆咗。呢件事提醒我哋上網睇資訊要點做？",
+        "en": "Someone posts a dramatic flood photo saying it happened just now, yet you spot an old sign removed five years ago. What does this teach us?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔可以單憑一張相或一句標題就信以為真，要學識查核拍攝日期、細節線索及對照天文台／氣象局官方消息",
+          "只要張相夠震撼就一定係今日影",
+          "以後網上所有相都係假，完全唔需要看新聞",
+          "留言讚好張相好精彩"
+        ],
+        "en": [
+          "Never trust a single photo or caption blindly—check dates, visual clues, and official observatory or news updates",
+          "If a photo looks dramatic, it must have been taken today",
+          "Assume every photo online is fake and ignore all news",
+          "Leave a thumbs-up because the photo looks exciting"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "網上好多人會將「舊相新炒」嚟博取點擊率！細心觀察照片細節、核對時間同可靠新聞／天文台消息，就係高階數碼素養嘅表現。",
+        "en": "Old photos are often recycled online for clicks! Checking visual clues, dates, and official reports keeps you from falling for misinformation."
+      }
+    },
+    {
+      "id": "HUM-P5-03",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（預防網絡欺凌）／ MO DSEDJ 品德與公民小五（友善網絡互動）",
+      "thinkingSkill": "面對網絡欺凌時拒絕附和並保留證據求助",
+      "visualEmoji": "💬🎨 👎😈 🆚 🛡️📸👩‍🏫",
+      "prompt": {
+        "zh-Hant": "有同學喺班級藝術分享群組貼出自己畫嘅漫畫，幾個帳號突然留滿難聽嘅人身攻擊留言。你見到之後點做最能阻止網絡欺凌？",
+        "en": "A classmate shares their original comic in the class art group, and several accounts leave cruel personal insults underneath. What is the best way to stop cyberbullying?"
+      },
+      "speechText": {
+        "zh-Hant": "同學喺群組分享自己畫嘅漫畫，有人留滿難聽嘅人身攻擊留言。點做最能阻止網絡欺凌？",
+        "en": "A classmate shares their comic online and people leave cruel personal insults. How can you help stop cyberbullying?"
+      },
+      "options": {
+        "zh-Hant": [
+          "用假帳號留多兩句搞笑諷刺，反正唔會有人知係自己",
+          "唔好轉發或附和嘲笑，公開或私訊鼓勵創作同學，並截圖保留證據向老師／家長報告及檢舉惡意留言",
+          "叫畫畫同學以後唔好再畫畫免得被笑",
+          "當睇唔到默默退出群組算"
+        ],
+        "en": [
+          "Join in with a fake account so nobody knows it was you",
+          "Refuse to laugh or forward, encourage your classmate kindly, take screenshots as evidence, and report it to a teacher or parent",
+          "Tell your classmate to quit drawing so they won't get mocked",
+          "Ignore it completely because online words don't hurt"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "網絡世界嘅文字一樣會深深傷害人！唔參與攻擊、向受害同學送上支持、截圖留證再搵大人或平台舉報，先至係有力量嘅數碼守護者。",
+        "en": "Online words hurt just as much as in-person bullying. Refusing to pile on, supporting your classmate, saving screenshots, and reporting to adults stops cyberbullying!"
+      }
+    },
+    {
+      "id": "HUM-P5-04",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（尊重知識產權與版權）／ MO DSEDJ 品德與公民小五（尊重他人創作成果）",
+      "thinkingSkill": "理解版權概念並在專題製作時合法標註出處",
+      "visualEmoji": "🎨🎵💻 ©️ 🙏📝",
+      "prompt": {
+        "zh-Hant": "你做小五電子簡報比賽，好想用一位香港插畫家嘅精美插畫同流行曲做背景音樂。尊重版權同創作者嘅正確做法係點？",
+        "en": "For a P5 presentation contest, you want to use a Hong Kong illustrator's artwork and a pop song as background music. How should you respect copyright and creators?"
+      },
+      "speechText": {
+        "zh-Hant": "做電子簡報比賽時想用插畫家嘅作品同歌曲做背景，尊重版權同創作者嘅正確做法係點？",
+        "en": "When making a presentation contest slide, how do you respect copyright if you want to use artwork and music?"
+      },
+      "options": {
+        "zh-Hant": [
+          "上網隨便下載落嚟，擦走作者簽名就當自己畫",
+          "只要唔係攞嚟賣錢，用任何人嘅作品都唔使問唔使寫名",
+          "自己改少少顏色就變咗原創作品",
+          "徵求創作者授權，或選用「創用 CC／免費授權」素材庫作品，並清楚標註作者名稱同出處"
+        ],
+        "en": [
+          "Download them anywhere and erase the artist's watermark",
+          "Use anyone's work without credit as long as you aren't selling it",
+          "Change the background colour slightly and call it your own",
+          "Ask the creator's permission or use Creative Commons / royalty-free resources, and clearly credit the creator and source"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "每一幅畫、每一首歌都係創作者花好多心血完成嘅知識產權！使用前獲得授權或用開放授權素材並註明出處，既合法又表達對創作者嘅尊重。",
+        "en": "Every drawing and song represents hard creative work! Asking permission or using properly licensed materials with clear attribution respects creators."
+      }
+    },
+    {
+      "id": "HUM-P5-05",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（數碼足印與自我保護）／ MO DSEDJ 品德與公民小五（謹慎網絡言行）",
+      "thinkingSkill": "認識「數碼足印」的長遠影響，發言前先三思",
+      "visualEmoji": "👣💻 ⏳🌍 🤔💬",
+      "prompt": {
+        "zh-Hant": "點解老師常講上網留低嘅留言同相片會變成「數碼足印（Digital Footprint）」，即使事後按刪除掣都未必完全消失？",
+        "en": "Why do teachers warn that online comments and photos create a 'Digital Footprint' that may never completely vanish even after you click delete?"
+      },
+      "speechText": {
+        "zh-Hant": "點解上網留低嘅留言同相片會變成數碼足印，即使之後按刪除掣都未必完全消失？",
+        "en": "Why do online comments and photos leave a digital footprint that might not fully disappear even after you hit delete?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為其他人可能已經截圖、儲存或者轉發，伺服器亦可能有備份，所以上網發布前一定要三思",
+          "因為電腦刪除掣其實係假嘅",
+          "因為所有留言只會留喺自己手機睇到",
+          "因為只係英文留言先會留底，中文唔會"
+        ],
+        "en": [
+          "Because others may have already screenshotted, saved, or shared it, so we must think carefully before posting",
+          "Because the delete button on screens doesn't do anything",
+          "Because posts only stay inside your own phone",
+          "Because only English posts stay online"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "記住「THINK」原則：發文前諗下係咪真實（True）、有幫助（Helpful）、無傷害（Kind）！一旦上網就可能被人截圖保存，保護自己同他人由謹言慎行開始。",
+        "en": "Anything posted online can be screenshotted or copied in seconds. Always pause and ask if a post is true, kind, and safe before hitting send!"
+      }
+    },
+    {
+      "id": "HUM-P5-06",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（個人預算與記帳）／ MO DSEDJ 品德與公民小五（合理理財規劃）",
+      "thinkingSkill": "編制個人每月零用錢預算表（支出、儲蓄、分享）",
+      "visualEmoji": "💵2️⃣0️⃣0️⃣ ➡️ 📒📊 🐷🎁",
+      "prompt": {
+        "zh-Hant": "小澄今個月開始每月有 $200 零用錢（要自己買少許文具、零食，亦想儲錢同做慈善）。點樣編排預算最科學又有意義？",
+        "en": "Ching starts receiving a $200 monthly allowance to cover small stationery, treats, savings, and giving. What is the smartest budgeting habit?"
+      },
+      "speechText": {
+        "zh-Hant": "小澄每月有二百元零用錢，要買文具、小食，亦想儲錢同做善事。點樣做預算最聰明？",
+        "en": "Ching gets two hundred dollars a month for stationery, treats, savings, and giving. What is the smartest budgeting habit?"
+      },
+      "options": {
+        "zh-Hant": [
+          "頭兩日使晒 $200，之後廿幾日唔用錢",
+          "完全唔記帳，銀包有幾多就使幾多",
+          "先分好「儲蓄（如 $80）」、「日常開支預算（如 $90）」同「愛心分享／捐助（如 $30）」，並養成記帳習慣",
+          "將全部 $200 買抽獎卡希望賺多一倍"
+        ],
+        "en": [
+          "Spend all $200 in the first two days and have zero left for the rest of the month",
+          "Never write anything down and spend whatever is in your wallet",
+          "Divide it into clear buckets first—Savings ($80), Spending ($90), and Sharing ($30)—and record expenses in a notebook",
+          "Spend all $200 on lucky-draw cards hoping to double it"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「先儲蓄、再消費、兼顧分享」加上記帳習慣，可以令你清楚錢去咗邊，唔會月尾先發現「唔知點解無晒錢」，係終身受用嘅理財能力！",
+        "en": "Setting aside savings and sharing first, budgeting spending, and tracking expenses keeps you in control of your money all month long!"
+      }
+    },
+    {
+      "id": "HUM-P5-07",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（公益捐助與關愛社區）／ MO DSEDJ 品德與公民小五（樂善好施）",
+      "thinkingSkill": "了解有意義捐贈與尊重受助者的原則",
+      "visualEmoji": "📦📚🧥 ✨➡️ 🤝💛",
+      "prompt": {
+        "zh-Hant": "屋企大掃除整理出好多舊書同冬衣，想捐贈給香港或澳門嘅合法慈善機構幫助有需要家庭。點做先算真正尊重同幫到受助人？",
+        "en": "During spring cleaning, you sort out old books and winter coats to donate to a registered charity in Hong Kong or Macau. What shows real care and respect?"
+      },
+      "speechText": {
+        "zh-Hant": "大掃除執出舊書同冬衣想捐去合法慈善機構幫有需要家庭，點做先係真正尊重受助人？",
+        "en": "When donating used books and winter coats to a verified charity for families in need, what shows real care and respect?"
+      },
+      "options": {
+        "zh-Hant": [
+          "將爛晒發霉、寫滿塗鴉嘅物件一齊塞入捐贈袋清屋",
+          "篩選乾淨完整、無破損適合使用嘅書本衣物，清洗摺好先送去機構所需回收點",
+          "捐贈時影低受助人張大頭相上網炫耀自己好善心",
+          "唔問機構收唔收就堆喺門口走廊"
+        ],
+        "en": [
+          "Stuff torn, mouldy, scribbled items into the bag just to clear your room",
+          "Sort out clean, intact, usable items, wash and fold them neatly, and check what the charity actually needs",
+          "Post photos of the recipients online to show off how kind you are",
+          "Dump the bags outside the charity's locked door without checking"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "捐贈唔係「倒垃圾」！送出乾淨整潔、自己都願意用嘅物品，並尊重受助人尊嚴唔隨便公開影相，先至係真正有溫度嘅慈善行為。",
+        "en": "Charity is not a rubbish dump! Donating clean, usable items that you would gladly use yourself—and protecting recipients' dignity—shows true generosity."
+      }
+    },
+    {
+      "id": "HUM-P5-08",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（防範網絡與電話詐騙）／ MO DSEDJ 品德與公民小五（財務及資訊安全）",
+      "thinkingSkill": "識破釣魚短訊連結與假冒中獎陷阱",
+      "visualEmoji": "📩🎣🏆❓ 🚫🔗💳",
+      "prompt": {
+        "zh-Hant": "手機收到陌生短訊：「恭喜！你嘅八達通／澳門通抽中 $5,000 現金獎！請立即點擊以下奇怪網址輸入父母身份證同銀行卡資料領獎！」點應對？",
+        "en": "Your phone gets an SMS from an unknown number: 'Congrats! Your Octopus/Macau Pass won $5,000! Click this strange link and enter your parent's ID and bank card!' What should you do?"
+      },
+      "speechText": {
+        "zh-Hant": "手機收到陌生短訊話你嘅八達通或者澳門通抽中五千元現金獎，叫你按奇怪網址輸入父母身份證同銀行卡資料。點應對？",
+        "en": "You get a text from an unknown number saying your Octopus or Macau Pass won five thousand dollars and asking you to click a link and enter bank details. What do you do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "即刻按入網址幫爸爸媽媽領獎畀驚喜佢哋",
+          "先打自己電話號碼上去問下真唔真",
+          "轉發條連結畀全班同學一齊抽獎",
+          "呢個係典型「釣魚詐騙」！千祈唔好點擊連結或輸入任何個人／銀行資料，即刻話畀家長知並刪除或向反詐騙熱線查證"
+        ],
+        "en": [
+          "Click the link right away to surprise your parents with $5,000",
+          "Reply with your name and phone number to check",
+          "Forward the link to all your classmates",
+          "Recognise it as a phishing scam—never click the link or enter personal or bank details, tell your parents immediately, and delete it"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "無參加過抽獎點會突然中 $5,000？騙徒最鍾意用假網站呃銀行卡同身份證資料！記住「唔輕信、唔按不明連結、有疑慮先問大人或警方防騙易」。",
+        "en": "You can't win a prize you never entered! Phishing links steal bank and ID data. Never tap suspicious links—delete them and alert your parents right away."
+      }
+    },
+    {
+      "id": "HUM-P5-09",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（可持續城市發展）／ MO DSEDJ 常識／社會小五（綠色交通與城市規劃）",
+      "thinkingSkill": "了解公共交通與城市綠化如何紓緩熱島效應與空氣污染",
+      "visualEmoji": "🏙️🌳🚇 🆚 🚗💨🌡️",
+      "prompt": {
+        "zh-Hant": "香港同澳門高樓大廈密集，夏天街上往往比郊區熱幾度（城市熱島效應）。邊種城市建設同市民習慣最有助建設「可持續綠色城市」？",
+        "en": "In dense cities like Hong Kong and Macau, streets feel hotter than countryside areas (the urban heat island effect). Which habits and city designs help build a sustainable green city?"
+      },
+      "speechText": {
+        "zh-Hant": "香港同澳門高樓密集，夏天市區比郊區熱幾度，叫做城市熱島效應。邊種城市設計同市民習慣最有助建設可持續綠色城市？",
+        "en": "Dense cities like Hong Kong and Macau get hotter than the countryside in summer. Which design and habits help build a sustainable city?"
+      },
+      "options": {
+        "zh-Hant": [
+          "多乘搭港鐵、輕軌、巴士或步行等低碳交通，並增加天台綠化與種植市區大樹遮蔭降溫",
+          "砍伐市區所有樹木以騰出更多私家車泊位",
+          "人人都短途搭私家車唔搭公共交通",
+          "將冷氣機溫度調到最低再打開門口吹街"
+        ],
+        "en": [
+          "Use low-carbon public transit (MTR, LRT, buses) or walk, and expand rooftop gardens and shade trees to cool streets",
+          "Cut down city trees to add more private car parks",
+          "Drive private cars everywhere even for short trips",
+          "Blast air-conditioners with shop doors propped open"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "植物蒸騰同樹蔭可以幫城市自然降溫，而少開私家車、多用集體運輸則大大減少廢氣同熱量排放！綠色交通加城市綠化係永續城市雙贏之道。",
+        "en": "Shade trees and green roofs naturally cool buildings, while walking and public transit cut traffic emissions and excess heat—a win-win for sustainable cities!"
+      }
+    },
+    {
+      "id": "HUM-P5-10",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（應對氣候變化與減碳）／ MO DSEDJ 常識／品德與公民小五（節能減碳生活）",
+      "thinkingSkill": "在衣食住行中採取實際減碳行動應對氣候變化",
+      "visualEmoji": "🌡️2️⃣5️⃣.5️⃣❄️ 🌀🍍 👣🌿",
+      "prompt": {
+        "zh-Hant": "全球氣候變化令香港同澳門極端酷熱天氣同暴雨增多。喺屋企日常點做，可以有效減少「碳足跡」又唔影響舒適？",
+        "en": "Climate change brings more extreme heat and heavy rainstorms to Hong Kong and Macau. Which daily home habit cuts your carbon footprint while keeping comfortable?"
+      },
+      "speechText": {
+        "zh-Hant": "氣候變化令極端酷熱同暴雨增多。喺屋企日常點做可以有效減少碳足跡，又唔影響舒適？",
+        "en": "Climate change causes hotter summers and stronger storms. Which daily home habit cuts your carbon footprint while staying comfortable?"
+      },
+      "options": {
+        "zh-Hant": [
+          "每日開冷氣到 16 度再蓋厚被瞓覺",
+          "特登專買每日坐飛機從半個地球外空運嚟嘅水果",
+          "將冷氣維持喺約 25.5 度配合風扇流通空氣、減少待機電器耗電，並多揀本地或鄰近地區當造蔬果",
+          "用完電器唔熄電源話反正電力公司日日發電"
+        ],
+        "en": [
+          "Set the air-con to 16°C and sleep under a thick winter duvet",
+          "Buy only fruits flown across the globe by plane every day",
+          "Set air-con around 25.5°C with a fan for airflow, switch off standby power, and choose local or seasonal produce",
+          "Leave appliances on all day because power plants run anyway"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "冷氣每調高 1 度大約慳 7–10% 電！配搭風扇吹出涼風、唔長開待機電源、少食長途空運食物，每一小步都真正減少溫室氣體排放。",
+        "en": "Raising the air-con by even 1°C saves roughly 7–10% electricity! Using a fan at 25.5°C and picking seasonal regional food noticeably cuts greenhouse emissions."
+      }
+    },
+    {
+      "id": "HUM-P5-11",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（廚餘轉化與循環經濟）／ MO DSEDJ 常識小五（資源循環利用）",
+      "thinkingSkill": "理解廚餘分類回收與循環經濟如何減輕堆填區壓力",
+      "visualEmoji": "🍌🥬 ➡️ ♻️🌱⚡",
+      "prompt": {
+        "zh-Hant": "香港同澳門屋苑近年陸續增設「廚餘回收機」。如果將果皮菜葉等廚餘分開回收而唔係掉入普通垃圾袋送去堆填區，會有咩好處？",
+        "en": "Housing estates in Hong Kong and Macau are installing smart food waste bins. What happens when we separate fruit peels and vegetable scraps instead of sending them to landfills?"
+      },
+      "speechText": {
+        "zh-Hant": "近年唔少屋苑增設廚餘回收機。將果皮菜葉分開回收而唔掉去堆填區，有咩好處？",
+        "en": "Estates are adding smart food-waste bins. Why is separating peels and veggie scraps better than dumping them in general landfills?"
+      },
+      "options": {
+        "zh-Hant": [
+          "會令堆填區變到更加香",
+          "廚餘可以經設施轉化為肥料或生物能源發電，同時減少堆填區產生加劇暖化嘅溫室氣體「甲烷」",
+          "廚餘機可以將菜葉變返做新鮮蘋果",
+          "只係為咗令垃圾桶輕啲，對環境無分別"
+        ],
+        "en": [
+          "It makes landfills smell sweeter",
+          "Food waste can be turned into compost or clean biogas energy, while cutting landfill methane that worsens climate warming",
+          "The machine turns peels back into fresh apples",
+          "It only makes rubbish bags lighter with no effect on nature"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "廚餘喺堆填區腐爛會釋放強烈溫室氣體甲烷同臭味！透過香港 O·PARK 等設施將廚餘轉廢為能（發電同堆肥），正正體現「循環經濟」智慧。",
+        "en": "Food rotting in landfills releases potent methane gas! Turning scraps into compost and clean biogas energy is smart circular-economy science in action."
+      }
+    },
+    {
+      "id": "HUM-P5-12",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（多元文化共融）／ MO DSEDJ 品德與公民小五（尊重不同族裔與文化習俗）",
+      "thinkingSkill": "在港澳多元社區中理解並尊重不同族裔的飲食與節日傳統",
+      "visualEmoji": "🏮🕌🪔 🍛🍲 🤝🇭🇰🇲🇴",
+      "prompt": {
+        "zh-Hant": "香港同澳門居住咗好多來自唔同族裔與文化背景嘅鄰居（例如南亞、東南亞及葡裔等）。班級舉辦美食派對時，點準備先體現到多元文化尊重？",
+        "en": "Hong Kong and Macau are home to neighbours from diverse backgrounds (South Asian, Southeast Asian, Macanese/Portuguese, and more). When planning a class potluck party, how do we show genuine multicultural respect?"
+      },
+      "speechText": {
+        "zh-Hant": "香港同澳門住咗來自唔同族裔同文化嘅鄰居。班級搞美食派對時，點準備先體現多元文化尊重？",
+        "en": "Hong Kong and Macau have neighbours from many cultures. When planning a class food party, how do we show genuine multicultural respect?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔理同學宗教或飲食禁忌，全部菜式只買叉燒同豬肉丸",
+          "笑其他同學帶嚟嘅傳統香料食物味道好怪",
+          "叫少數族裔同學唔好參加派對自己食",
+          "事前了解同學嘅飲食需要（例如清真 Halal、素食或過敏），貼心準備合適食物並鼓勵大家互相介紹家鄉美食與節日故事"
+        ],
+        "en": [
+          "Ignore dietary needs and order only pork dishes for everyone",
+          "Make fun of classmates' traditional spiced dishes",
+          "Tell minority classmates to eat separately away from the party",
+          "Check everyone's dietary needs ahead (like Halal, vegetarian, or allergies), include suitable dishes, and invite everyone to share their cultural food stories"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "尊重唔同文化係由細微處展現關懷！事先照顧清真、素食等飲食禁忌，用好奇同欣賞嘅心認識各國美食與節慶，社區就會更和諧精彩。",
+        "en": "Respect shows in thoughtful details! Checking dietary needs like Halal or vegetarian options and welcoming everyone's food traditions makes our community stronger."
+      }
+    },
+    {
+      "id": "HUM-P5-13",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（世界公民與全球視野）／ MO DSEDJ 社會小五（全球相互依存）",
+      "thinkingSkill": "連結日常消費選擇與全球勞工及兒童福祉",
+      "visualEmoji": "🍫☕ 🌍🤝 ⚖️👧🏽",
+      "prompt": {
+        "zh-Hant": "你喺超市見到某牌子朱古力包裝印有「公平貿易（Fair Trade）」標誌。呢個標誌同「世界公民意識」有咩關係？",
+        "en": "At a supermarket, you notice a 'Fair Trade' logo on a chocolate bar. How does this connect to being a caring global citizen?"
+      },
+      "speechText": {
+        "zh-Hant": "喺超市見到朱古力包裝印有「公平貿易」標誌，呢個標誌同世界公民意識有咩關係？",
+        "en": "You see a Fair Trade label on a chocolate bar at the store. How does this connect to being a global citizen?"
+      },
+      "options": {
+        "zh-Hant": [
+          "代表發展中國家種可可豆嘅農夫得到合理收入同安全工作條件，唔剝削童工，支持公平消費正係關愛世界鄰居",
+          "代表呢排朱古力完全唔使錢免費送",
+          "代表朱古力只可以喺飛機上食",
+          "代表裡面一定無糖無可可"
+        ],
+        "en": [
+          "It means cocoa farmers in developing countries receive fair pay and safe working conditions without child labour—your shopping choice cares for global neighbours",
+          "It means the chocolate is free for everyone",
+          "It means you can only eat it on airplanes",
+          "It means the bar has zero cocoa inside"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "我哋喺港澳買嘅每一件物品，背後都連繫住世界各地嘅農夫同工人！了解公平貿易同合理消費，令我哋明白小小選擇都可以改變世界另一端小朋友嘅生活。",
+        "en": "What we buy connects us to farmers and workers worldwide! Fair Trade helps farmers earn enough so their children can go to school safely."
+      }
+    },
+    {
+      "id": "HUM-P5-14",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（媒體素養與商業贊助識別）／ MO DSEDJ 品德與公民小五（理性判斷廣告）",
+      "thinkingSkill": "分辨網紅受薪贊助內容與客觀評測的差別",
+      "visualEmoji": "🎥🌟🧴 💬💰 🆚 🧪📋",
+      "prompt": {
+        "zh-Hant": "你最鍾意嘅網上創作者（KOL）拍片極力推薦一款昂貴護膚品／波鞋，但影片角落細字寫住「本影片包含商業贊助」。睇片時應該保持咩態度？",
+        "en": "Your favourite online creator praises an expensive pair of sneakers or snack, and small text in the corner says 'Paid Sponsorship'. How should you view this review?"
+      },
+      "speechText": {
+        "zh-Hant": "你鍾意嘅網上創作者拍片極力推薦產品，但角落寫住本影片包含商業贊助。睇片時應該有咩思考？",
+        "en": "Your favourite online creator praises a product, with small text saying Paid Sponsorship. How should you think about that video?"
+      },
+      "options": {
+        "zh-Hant": [
+          "偶像講嘅嘢一定百分之百客觀，閉起眼買就啱",
+          "商業贊助只係代表創作者好有錢",
+          "明白佢可能因為收咗品牌費用而偏重講優點，應參考其他獨立消費者評測（如消委會資料）同自己實際需要再決定",
+          "即刻相信產品可以令人考試滿分"
+        ],
+        "en": [
+          "Trust your idol 100% and buy it immediately",
+          "Assume sponsorship just means the creator is rich",
+          "Recognise they are paid to highlight positives, so check independent consumer tests and your real needs before deciding",
+          "Believe the product will magically boost your exam marks"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "識別「商業贊助（Sponsored）」係好重要嘅媒體素養！贊助影片唔一定講大話，但通常只會放大好處。買嘢前多睇獨立客觀資料（例如香港消委會報告），先唔會做盲目跟風者。",
+        "en": "Spotting sponsored content is a key media-literacy skill! Creators paid by brands focus on positives, so check independent reviews and real needs first."
+      }
+    },
+    {
+      "id": "HUM-P5-15",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（公民參與與建設社區）／ MO DSEDJ 品德與公民小五（理性表達社區意見）",
+      "thinkingSkill": "學習以有理有據、禮貌建設性的方式參與改善學校或社區環境",
+      "visualEmoji": "🏫🌳🪑 ✍️📊 ➡️ 📬✅",
+      "prompt": {
+        "zh-Hant": "你同同學覺得學校操場休息區好曬又唔夠長凳坐，好想向校長反映改善。以下邊種「公民參與」方式最有效又負責任？",
+        "en": "You and your classmates notice the school playground rest area gets very sunny and lacks enough benches. Which way of speaking up to the principal is most effective and responsible?"
+      },
+      "speechText": {
+        "zh-Hant": "你同同學覺得學校操場好曬又唔夠長凳坐，想向校長反映。邊種公民參與方式最有效又負責任？",
+        "en": "You and classmates notice the school playground lacks shade and benches. Which way of sharing your idea with the principal works best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "喺操場牆壁用箱頭筆寫滿抗議字句",
+          "做個小問卷統計同學意見、畫出可行遮蔭或長凳位置草圖，聯同同學有禮貌咁向校長同老師遞交建議書",
+          "日日喺課室門口大叫要求即刻加凳",
+          "成個月唔落操場發脾氣"
+        ],
+        "en": [
+          "Write protest graffiti on the playground wall",
+          "Survey classmates politely, sketch practical shade or bench locations, and submit a respectful proposal to the principal and teachers",
+          "Shout outside the staffroom every day demanding benches",
+          "Refuse to go out for recess in anger"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "小朋友一樣可以參與建設更好嘅校園同社區！用數據調查、具體可行方案加上禮貌溝通表達訴求，正正係成熟民主社會嘅理性公民素質。",
+        "en": "Students can help improve their school and community! Gathering facts, sketching practical solutions, and proposing them respectfully is smart civic participation."
+      }
+    },
+    {
+      "id": "HUM-P5-16",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（負責任使用科技與學習誠信）／ MO DSEDJ 品德與公民小五（科技倫理）",
+      "thinkingSkill": "理解負責任使用人工智能（AI）輔助學習而非代寫作弊",
+      "visualEmoji": "🤖💡📚 ✅ 🆚 🤖✍️❌",
+      "prompt": {
+        "zh-Hant": "做人文專題時，如果運用人工智能（AI）工具幫手，邊種用法既合乎學習誠信又真正提升自己思考？",
+        "en": "When working on a Humanities project, which way of using an AI tool stays honest and actually grows your own thinking?"
+      },
+      "speechText": {
+        "zh-Hant": "做專題時如果用到人工智能工具幫手，邊種用法既合乎誠信又真正提升自己思考？",
+        "en": "When using an AI tool for a school project, which way stays honest and genuinely grows your thinking?"
+      },
+      "options": {
+        "zh-Hant": [
+          "叫 AI 直接幫你寫成篇一千字文章，改都唔睇一字不漏當自己功課交",
+          "叫 AI 作埋啲假訪問數據交差",
+          "完全唔使查證 AI 講嘅內容有無錯，照抄晒去",
+          "先自己構思大綱，用 AI 解釋難明概念或提供提問方向，再去可靠資料查證事實，用自己思考同文字完成報告"
+        ],
+        "en": [
+          "Ask AI to write the entire 1,000-word essay and hand it in as your own",
+          "Ask AI to invent fake interview quotes for your report",
+          "Copy everything AI says without checking if the facts are wrong",
+          "Brainstorm your own outline first, ask AI to explain tough concepts, fact-check with trusted sources, and write the report in your own words"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "AI 好似聰明小助教，有時亦會講錯資料（「幻覺」）。用佢啟發思路、再自己查證同親筆表達，你先至係真正學到嘢嘅主角！",
+        "en": "AI is like a study coach, not a ghostwriter—and it can make mistakes! Using it to clarify ideas while checking facts and writing yourself builds real mastery."
+      }
+    },
+    {
+      "id": "HUM-P5-17",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（期末綜合應用：謠言與搶購潮公民判斷）／ MO DSEDJ 品德與公民小五（理性判斷與關懷鄰里）",
+      "thinkingSkill": "面對社區搶購謠言時以事實查證協助穩定鄰里情緒",
+      "visualEmoji": "🍚🛒💨 👵😟 🆚 📱✅🏛️",
+      "prompt": {
+        "zh-Hant": "網上突然流傳謠言話「下星期全港／全澳超市白米斷貨！」，樓下超市大排長龍，鄰居陳婆婆非常焦急推住買餸車想搶購六大包米拎唔郁。你查過政府同超市官方公告都話供應非常充足。點處理最好？",
+        "en": "An online rumour claims 'All supermarkets will run out of rice next week!' Long queues form downstairs, and elderly Mrs. Chan looks anxious trying to carry six heavy bags. Official updates confirm rice supply is plentiful. What is the best civic response?"
+      },
+      "speechText": {
+        "zh-Hant": "網上流傳謠言話下星期超市白米會斷貨，鄰居陳婆婆好焦急想搶購六大包米又拎唔郁。但官方公告話供應非常充足。點做最好？",
+        "en": "An online rumour says supermarkets will run out of rice, and elderly Mrs. Chan is worriedly trying to carry six giant bags, even though officials confirm plentiful supply. What is best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "跟埋隊搶買十包米返屋企屯積",
+          "先請大人幫忙安撫陳婆婆，畀佢睇官方供應充足嘅可靠公告，幫佢安全買返正常一包需要量並送上樓，免除不必要恐慌同受傷",
+          "笑陳婆婆咁易信網上謠言",
+          "拍片影低條長龍放上網寫「真的斷貨了」搏讚"
+        ],
+        "en": [
+          "Join the queue and hoard ten bags of rice yourself",
+          "With an adult, gently reassure Mrs. Chan using the official supply notice, help carry one normal bag safely home for her, and prevent panic or injury",
+          "Tease Mrs. Chan for believing online rumours",
+          "Film the queue and post 'Rice is gone!' online for likes"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "盲目搶購正正係令貨架短暫清空、令真正需要嘅長者買唔到日用品嘅原因！用可靠事實加上溫暖關懷安撫鄰居，係危機中最可貴嘅公民力量。",
+        "en": "Panic buying itself causes temporary empty shelves! Combining verified facts with warm neighbourhood kindness protects elderly residents from stress and heavy lifting."
+      }
+    },
+    {
+      "id": "HUM-P5-18",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（期末綜合應用：慈善透明度與集體決策）／ MO DSEDJ 品德與公民小五（審慎行善與民主商議）",
+      "thinkingSkill": "評估捐款對象透明度與公信力，在班會中理性決策",
+      "visualEmoji": "💰6️⃣0️⃣0️⃣ 🏦✅ 🆚 🎰❓",
+      "prompt": {
+        "zh-Hant": "全班義賣籌到 $600 善款，準備決定捐去邊度：A 係註冊公開年報、專門向基層家庭派送新鮮飯盒嘅本地食物銀行；B 係網上陌生帖文，話「轉帳畀我抽獎，善款即變雙倍！」。點引導全班做明智決定？",
+        "en": "Your class raised $600 at a charity bazaar and must pick where to donate: Option A is a registered local food bank with public reports helping families in need; Option B is an unknown social post promising 'Transfer to us to double your charity in a lucky draw!'. How should your class decide?"
+      },
+      "speechText": {
+        "zh-Hant": "全班義賣籌到六百元善款。Ａ係有公開透明報告嘅註冊食物銀行；Ｂ係陌生網帖話轉帳抽獎可以令善款變雙倍。應該點做明智決定？",
+        "en": "Your class raised six hundred dollars. Option A is a registered transparent food bank; Option B is a stranger's post promising to double the money via lucky draw. How should you decide?"
+      },
+      "options": {
+        "zh-Hant": [
+          "梗係揀 B 啦，萬一中咗雙倍就變成 $1,200",
+          "將 $600 分畀全班每人買一杯珍珠奶茶慶祝",
+          "無所謂，求其轉入 B 試下運氣",
+          "向同學解釋點解要核查註冊慈善資格同財務透明度（防範假籌款詐騙），投票支持可信嘅 A 食物銀行，並跟進收據向全班交代"
+        ],
+        "en": [
+          "Pick Option B to gamble for $1,200",
+          "Split the $600 to buy bubble tea for the class instead",
+          "Try Option B randomly to test your luck",
+          "Explain why registered status and transparent reports protect against charity scams, vote fairly for Option A, and share the official receipt with the class"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "行善都要有智慧同問責！承諾「抽獎翻倍」嘅不明網帖極可能係詐騙。核實合法註冊地位、透明公開交代收據，先對得住每位出力義賣同捐款嘅同學家長！",
+        "en": "Smart giving requires accountability! Unverified 'double-your-money' posts are red flags for scams. Checking registration and sharing official receipts honours everyone's hard work."
+      }
+    },
+    {
+      "id": "HUM-P5-19",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（期末綜合應用：可持續城市規劃與利益權衡）／ MO DSEDJ 社會小五（環境與社區發展平衡）",
+      "thinkingSkill": "權衡少數便利與全體社區生態、健康及可持續發展",
+      "visualEmoji": "🌳👵👧 🆚 🚗🚗🚗🚗🚗 🤔⚖️",
+      "prompt": {
+        "zh-Hant": "屋苑業主會議討論一個建議：鏟平樓下大家常去乘涼、長者做早操、小朋友觀察蝴蝶嘅小綠化花園，改建成 5 個私家車泊位。作為小五社區小公民，邊個分析最全面？",
+        "en": "Your housing estate considers paving over the small green garden—used for shade, elderly morning exercise, and butterfly watching—to add 5 private car parking spaces. As a thoughtful P5 resident, which view is most balanced?"
+      },
+      "speechText": {
+        "zh-Hant": "屋苑討論鏟平樓下長者做操同小朋友乘涼嘅小綠化花園，改建做五個私家車泊位。邊個分析最全面？",
+        "en": "Your estate proposes paving over the community green garden used by seniors and kids to add five private car spaces. Which analysis is most balanced?"
+      },
+      "options": {
+        "zh-Hant": [
+          "保留綠化花園，指出佢為整個屋苑長者同兒童提供遮蔭降溫、健康活動同生態空間（大多數人長遠福祉），並建議車主善用鄰近公眾停車場或公共交通",
+          "拆晒花園起車位，因為有私家車嘅家庭最重要",
+          "無論點決定都無所謂，反正小朋友無發言權",
+          "即刻破壞花園圍欄表示不滿"
+        ],
+        "en": [
+          "Keep the green garden because it serves the long-term health, cooling shade, and biodiversity of many residents, while suggesting nearby public car parks or public transit for the 5 cars",
+          "Pave the garden because five car owners' convenience outweighs everyone else",
+          "Stay silent because kids' opinions don't matter in communities",
+          "Damage the garden fence in protest"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "公民思辨正正要懂得權衡「少數人短期便利」與「大多數人長期身心及環境福祉」！花園一旦鋪成石屎就難以復原，保留綠化同時提供公共交通／鄰近泊車建議，最體現永續城市精神。",
+        "en": "Civic thinking weighs short-term convenience for a few against long-term well-being and sustainability for all! Once paved, green space is hard to recover."
+      }
+    },
+    {
+      "id": "HUM-P5-20",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10歲）",
+        "en": "P5 / Grade 5 (Age 10)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P5（期末綜合應用：多元文化尊重與反網絡欺凌）／ MO DSEDJ 品德與公民小五（綜合同理心與數碼正義）",
+      "thinkingSkill": "在跨文化衝突與網絡偷拍情境中同步實踐數碼道德與文化共融",
+      "visualEmoji": "🍱🌏 📸😈💬 ➡️ 🛡️🤝💛",
+      "prompt": {
+        "zh-Hant": "班上剛從海外轉校嚟嘅同學帶咗傳統家鄉香料午餐返學。午飯時有人未經同意偷影佢同個飯盒，放上網群組寫「成間課室好臭呀好怪」取笑。結合數碼公民同多元共融原則，你點處理最完善？",
+        "en": "A newly arrived student from overseas brings a traditional spiced homemade lunch. Someone secretly snaps a photo of them and posts it in a chat saying 'Gross and weird smell in class!' Applying digital citizenship and multicultural empathy, what is the best full response?"
+      },
+      "speechText": {
+        "zh-Hant": "新嚟自海外嘅同學帶咗家鄉香料午餐，有人偷影佢放上網取笑。結合數碼公民同多元共融原則，點處理最完善？",
+        "en": "A new overseas student brings a traditional spiced lunch, and someone secretly posts a photo mocking it online. Combining digital citizenship and empathy, what is the best response?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔關我事，但私下同朋友講其實真係有少少味",
+          "偷影嗰個只係開玩笑，叫新同學以後食白麵包算",
+          "喺群組清楚指出偷影同嘲笑他人文化係唔尊重及欺凌行為、要求刪除照片；截圖向老師報告處理，並主動熱情同新同學一齊食飯傾偈，欣賞唔同飲食文化",
+          "喺群組公開鬧返偷影同學「你好無知」掀起網上罵戰"
+        ],
+        "en": [
+          "Stay out of it, though gossip privately with friends about the smell",
+          "Tell the new student to bring plain white bread next time to avoid jokes",
+          "Speak up calmly in the chat that non-consensual photos and mocking cultures are bullying and ask to delete it, screenshot for a teacher, and warmly eat beside the new student",
+          "Start a loud insult war against the photographer in the chat"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "呢個回應同時做到三件大事：① 守護肖像私隱同制止網絡欺凌（唔以暴易暴）；② 截圖通知老師跟進；③ 主動以友善行動打破文化隔膜，令新同學感受到港澳社會嘅溫暖包容！",
+        "en": "This handles every angle wisely: protecting privacy and stopping cyberbullying calmly, informing a teacher with evidence, and welcoming the new student with genuine warmth!"
+      }
+    }
+  ]
+}

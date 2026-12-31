@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "type": "action_card",
+  "description": "追加挑戰第 3 關：現實行動卡（涵蓋體育健康、藝術創意、生活家務與親子互動，由家長確認完成後開啟神秘寶箱）",
+  "categories": {
+    "chores": { "zh-Hant": "生活自理／家務", "en": "Helper Chores", "emoji": "🧹" },
+    "exercise": { "zh-Hant": "體育與健康", "en": "Sports & Health", "emoji": "🏃" },
+    "art": { "zh-Hant": "藝術與創意", "en": "Art & Creativity", "emoji": "🎨" },
+    "family": { "zh-Hant": "暖心親子互動", "en": "Warm Family Time", "emoji": "💛" }
+  },
+  "cards": [
+    {
+      "id": "ACT-01",
+      "category": "chores",
+      "levels": [1, 2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 2,
+      "title": { "zh-Hant": "玩具文具歸位小隊長", "en": "Tidy-Up Captain" },
+      "instruction": {
+        "zh-Hant": "將客廳或書枱面嘅玩具／文具整齊放返原位，完成後叫爸爸媽媽檢查！",
+        "en": "Put toys or stationery neatly back in place, then ask Mom or Dad to check!"
+      },
+      "speechText": {
+        "zh-Hant": "現實行動卡！將枱面嘅玩具或者文具整齊放返原位，做好叫爸爸媽媽確認就可以開神秘寶箱啦！",
+        "en": "Real-life action card! Tidy up your toys or desk, then ask a parent to confirm and unlock the chest!"
+      }
+    },
+    {
+      "id": "ACT-02",
+      "category": "exercise",
+      "levels": [1, 2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 2,
+      "title": { "zh-Hant": "護眼＋開心開合跳 10 下", "en": "Eye Rest + 10 Jumping Jacks" },
+      "instruction": {
+        "zh-Hant": "先望遠方綠色物件 20 秒護眼，再企起身做 10 下開合跳（或原地輕跳 10 下）！",
+        "en": "Look at something far away for 20 seconds to rest your eyes, then do 10 jumping jacks!"
+      },
+      "speechText": {
+        "zh-Hant": "體育與健康行動卡！先望遠處二十秒保護眼睛，再做十下開合跳！",
+        "en": "Sports and health card! Look far away for 20 seconds, then do 10 jumping jacks!"
+      }
+    },
+    {
+      "id": "ACT-03",
+      "category": "art",
+      "levels": [1, 2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 3,
+      "title": { "zh-Hant": "3 分鐘小魔王表情速畫", "en": "3-Minute Funny Face Doodle" },
+      "instruction": {
+        "zh-Hant": "攞一張紙同筆，用 3 分鐘畫一隻你心目中嘅可愛小魔王（或者一隻得意動物）畀家長睇！",
+        "en": "Grab paper and a pencil, and spend 3 minutes doodling a cute monster or animal for your parent!"
+      },
+      "speechText": {
+        "zh-Hant": "藝術與創意行動卡！用三分鐘喺紙上面畫一隻可愛小魔王或者得意動物畀爸爸媽媽睇！",
+        "en": "Art and creativity card! Spend 3 minutes drawing a cute character or animal for Mom or Dad!"
+      }
+    },
+    {
+      "id": "ACT-04",
+      "category": "family",
+      "levels": [1, 2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 1,
+      "title": { "zh-Hant": "十秒大擁抱＋講一句多謝", "en": "10-Second Bear Hug & Thank You" },
+      "instruction": {
+        "zh-Hant": "行去攬實爸爸或媽媽 10 秒，講一句今日最想多謝佢嘅事！",
+        "en": "Give Mom or Dad a warm 10-second hug and say one thing you are thankful for today!"
+      },
+      "speechText": {
+        "zh-Hant": "暖心親子行動卡！行去攬實爸爸或者媽媽十秒，同佢講一句多謝！",
+        "en": "Warm family card! Give Mom or Dad a 10-second hug and say thank you!"
+      }
+    },
+    {
+      "id": "ACT-05",
+      "category": "art",
+      "levels": [1, 2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 2,
+      "title": { "zh-Hant": "小小音樂節拍手", "en": "Mini Rhythm Clapper" },
+      "instruction": {
+        "zh-Hant": "唱一首你鍾意嘅兒歌（或者哼一段旋律），並用手拍出穩定節奏畀家長聽！",
+        "en": "Sing a favorite song or hum a tune while clapping a steady beat for your parent!"
+      },
+      "speechText": {
+        "zh-Hant": "音樂藝術行動卡！唱一首你鍾意嘅歌，仲要跟住節拍拍手畀爸爸媽媽聽！",
+        "en": "Music and art card! Sing a favorite song and clap along to the beat for Mom or Dad!"
+      }
+    },
+    {
+      "id": "ACT-06",
+      "category": "chores",
+      "levels": [2, 3],
+      "weekendOnly": false,
+      "estimatedMinutes": 3,
+      "title": { "zh-Hant": "餐桌小幫手", "en": "Dining Table Helper" },
+      "instruction": {
+        "zh-Hant": "幫手攞水杯去洗碗盤、摺好一張紙巾，或者用抹布抹乾淨飯枱！",
+        "en": "Carry cups to the sink or wipe the dining table clean with a cloth!"
+      },
+      "speechText": {
+        "zh-Hant": "生活自理行動卡！幫手攞水杯去洗碗盤或者抹乾淨飯枱！",
+        "en": "Helper card! Carry cups to the sink or wipe the table clean!"
+      }
+    },
+    {
+      "id": "ACT-07",
+      "category": "family",
+      "levels": [1, 2, 3],
+      "weekendOnly": true,
+      "estimatedMinutes": 10,
+      "title": { "zh-Hant": "【週末限定】親子小廚師", "en": "[Weekend] Mini Family Chef" },
+      "instruction": {
+        "zh-Hant": "週末同家長一齊準備一份簡單小茶點（例如洗生果、整多士或沖飲品）！",
+        "en": "Team up with a parent to prepare a simple weekend snack together!"
+      },
+      "speechText": {
+        "zh-Hant": "週末限定行動卡！同爸爸媽媽一齊做小廚師準備一份簡單小茶點！",
+        "en": "Weekend action card! Be a mini chef and make a simple snack with Mom or Dad!"
+      }
+    },
+    {
+      "id": "ACT-08",
+      "category": "exercise",
+      "levels": [1, 2, 3],
+      "weekendOnly": true,
+      "estimatedMinutes": 10,
+      "title": { "zh-Hant": "【週末限定】客廳動物拉筋挑戰", "en": "[Weekend] Animal Stretch Challenge" },
+      "instruction": {
+        "zh-Hant": "同爸爸媽媽一齊做 5 個可愛動物動作（青蛙跳、小熊行、金雞獨立、小貓伸懶腰等）！",
+        "en": "Do 5 fun animal moves together with Mom or Dad (frog hop, bear walk, flamingo balance, cat stretch)!"
+      },
+      "speechText": {
+        "zh-Hant": "週末限定體育卡！同爸爸媽媽一齊做五個可愛動物拉筋動作！",
+        "en": "Weekend sports card! Do 5 funny animal stretches together with your parent!"
+      }
+    },
+    {
+      "id": "ACT-09",
+      "category": "art",
+      "levels": [1, 2, 3],
+      "weekendOnly": true,
+      "estimatedMinutes": 10,
+      "title": { "zh-Hant": "【週末限定】摺紙／積木創意作品", "en": "[Weekend] Origami or Brick Creation" },
+      "instruction": {
+        "zh-Hant": "用一張紙摺一架紙飛機／紙船，或者用積木砌一件小作品，並講下你嘅設計靈感！",
+        "en": "Fold a paper airplane/boat or build a mini brick creation and tell Mom or Dad about your design!"
+      },
+      "speechText": {
+        "zh-Hant": "週末限定藝術卡！摺一架紙飛機或者用積木砌一件小作品，介紹畀爸爸媽媽聽！",
+        "en": "Weekend art card! Make an origami craft or brick model and explain your design!"
+      }
+    }
+  ]
+}

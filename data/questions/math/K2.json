@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "K2",
+  "level": 1,
+  "age": 4,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K2 幼中班：1–10 點數、5 以內加減直覺、高矮輕重容量、AB 規律、日常圖形與第 1–3 序數）",
+  "questions": [
+    {
+      "id": "MATH-K2-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學探索 / MO DSEDJ 幼兒基本學力（5 以內數量合成）",
+      "thinkingSkill": "實物點算合成（建立加法直覺）",
+      "visualEmoji": "🍓🍓 + 🍓🍓🍓",
+      "visualAsset": "question-visuals/l1_b02_berries.svg",
+      "prompt": {
+        "zh-Hant": "小魔王左手捧住 2 粒士多啤梨，右手捧住 3 粒。兩隻手夾埋一共有幾多粒士多啤梨？",
+        "en": "Little Demon holds 2 strawberries in one hand and 3 in the other. How many strawberries altogether?"
+      },
+      "speechText": {
+        "zh-Hant": "小魔王左手捧住兩粒士多啤梨，右手捧住三粒。兩隻手夾埋一共有幾多粒士多啤梨？",
+        "en": "Little Demon holds 2 strawberries in one hand and 3 in the other. How many strawberries altogether?"
+      },
+      "options": {
+        "zh-Hant": ["4 粒", "5 粒", "6 粒"],
+        "en": ["4 strawberries", "5 strawberries", "6 strawberries"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "由 2 粒再數多 3 粒：3、4、5，總共有 5 粒香甜士多啤梨！",
+        "en": "Count on from 2: three, four, five — 5 yummy strawberries!"
+      }
+    },
+    {
+      "id": "MATH-K2-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（1–10 實物點數）",
+      "thinkingSkill": "10 以內有次序點數",
+      "visualEmoji": "🖍️🖍️🖍️🖍️🖍️  🖍️🖍️🖍️",
+      "prompt": {
+        "zh-Hant": "畫畫堂時間！枱面放咗一排顏色筆（🖍️🖍️🖍️🖍️🖍️ 🖍️🖍️🖍️），數下總共有幾多枝？",
+        "en": "Art class time! Count the row of crayons on the desk. How many crayons are there in total?"
+      },
+      "speechText": {
+        "zh-Hant": "畫畫堂時間！枱面放咗一排顏色筆，數下總共有幾多枝？",
+        "en": "Art class time! Count the row of crayons on the desk. How many crayons are there?"
+      },
+      "options": {
+        "zh-Hant": ["8 枝", "7 枝", "9 枝"],
+        "en": ["8 crayons", "7 crayons", "9 crayons"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "左邊有 5 枝，再加埋右邊 3 枝：6、7、8，一共有 8 枝顏色筆！",
+        "en": "5 on the left plus 3 on the right: 6, 7, 8 — there are 8 crayons!"
+      }
+    },
+    {
+      "id": "MATH-K2-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（認識數量 10）",
+      "thinkingSkill": "十個一組嘅點算感",
+      "visualEmoji": "🥧🥧🥧🥧🥧  🥧🥧🥧🥧🥧",
+      "prompt": {
+        "zh-Hant": "澳門葡撻出爐啦！上排有 5 個，下排又有 5 個（🥧🥧🥧🥧🥧 🥧🥧🥧🥧🥧）。數一數成盤一共有幾多個葡撻？",
+        "en": "Fresh Portuguese egg tarts! There are 5 in the top row and 5 in the bottom row. How many tarts are on the tray?"
+      },
+      "speechText": {
+        "zh-Hant": "葡撻出爐啦！上排有五個，下排又有五個。數一數成盤一共有幾多個葡撻？",
+        "en": "Fresh egg tarts! Five in the top row and five in the bottom row. How many tarts on the tray?"
+      },
+      "options": {
+        "zh-Hant": ["8 個", "9 個", "10 個"],
+        "en": ["8 tarts", "9 tarts", "10 tarts"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "上排 5 個再數落去：6、7、8、9、10，剛好一盤有 10 個香噴噴葡撻！",
+        "en": "Start at 5 and count the bottom row: 6, 7, 8, 9, 10 — 10 egg tarts in total!"
+      }
+    },
+    {
+      "id": "MATH-K2-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（5 以內合成）",
+      "thinkingSkill": "情境合併計算",
+      "visualEmoji": "🐠 + 🐡🐡🐡",
+      "prompt": {
+        "zh-Hant": "魚缸原本有 1 條紅色小魚，爸爸再買多 3 條橙色小魚放落去。依家魚缸入面一共有幾多條魚？",
+        "en": "A fish tank had 1 red fish. Dad added 3 orange fish. How many fish are in the tank now?"
+      },
+      "speechText": {
+        "zh-Hant": "魚缸原本有一條紅色小魚，爸爸再買多三條橙色小魚放落去。依家魚缸入面一共有幾多條魚？",
+        "en": "A fish tank had 1 red fish. Dad added 3 orange fish. How many fish are in the tank now?"
+      },
+      "options": {
+        "zh-Hant": ["4 條", "3 條", "5 條"],
+        "en": ["4 fish", "3 fish", "5 fish"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "原本 1 條再加多 3 條：2、3、4，依家魚缸總共有 4 條魚！",
+        "en": "1 fish plus 3 more fish: 2, 3, 4 — there are 4 fish now!"
+      }
+    },
+    {
+      "id": "MATH-K2-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（5 以內減法直覺）",
+      "thinkingSkill": "實物拿走剩餘概念",
+      "visualEmoji": "🥐🥐🥐🥐🥐 ➖ 🥐🥐",
+      "prompt": {
+        "zh-Hant": "麵包盒入面原本有 5 個菠蘿包，哥哥早餐食咗 2 個，盒入面仲剩低幾多個菠蘿包？",
+        "en": "There were 5 pineapple buns in the box. Big brother ate 2 for breakfast. How many buns are left?"
+      },
+      "speechText": {
+        "zh-Hant": "麵包盒入面原本有五個菠蘿包，哥哥早餐食咗兩個，盒入面仲剩低幾多個菠蘿包？",
+        "en": "There were 5 pineapple buns in the box. Big brother ate 2. How many buns are left?"
+      },
+      "options": {
+        "zh-Hant": ["1 個", "2 個", "3 個"],
+        "en": ["1 bun", "2 buns", "3 buns"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "5 個菠蘿包食咗 2 個，遮住嗰 2 個再數剩低嘅：1、2、3，仲剩 3 個！",
+        "en": "Take away 2 from 5 and count what's left: 1, 2, 3 buns remain!"
+      }
+    },
+    {
+      "id": "MATH-K2-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（5 以內減法直覺）",
+      "thinkingSkill": "減少後數量點算",
+      "visualEmoji": "🎈🎈🎈🎈 💨🎈",
+      "prompt": {
+        "zh-Hant": "小明手上原本拎住 4 個氣球，一陣大風吹走咗 1 個，小明手上仲剩幾多個氣球？",
+        "en": "Siu Ming held 4 balloons, and 1 blew away in the wind. How many balloons does he have left?"
+      },
+      "speechText": {
+        "zh-Hant": "小明手上原本拎住四個氣球，一陣大風吹走咗一個，小明手上仲剩幾多個氣球？",
+        "en": "Siu Ming held 4 balloons, and 1 blew away in the wind. How many balloons does he have left?"
+      },
+      "options": {
+        "zh-Hant": ["2 個", "3 個", "4 個"],
+        "en": ["2 balloons", "3 balloons", "4 balloons"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "4 個氣球飛走 1 個，倒數 1 格就係 3 個啦！",
+        "en": "4 balloons minus 1 flown away leaves 3 balloons!"
+      }
+    },
+    {
+      "id": "MATH-K2-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量 / MO DSEDJ 幼兒基本學力（比較高矮）",
+      "thinkingSkill": "同一地面起點比較高度",
+      "visualEmoji": "🦒（長頸鹿） vs 🐇（白兔） vs 🐢（烏龜）",
+      "prompt": {
+        "zh-Hant": "去動物園睇動物！長頸鹿（🦒）、小白兔（🐇）同小烏龜（🐢）一齊企喺草地上面，邊一隻動物「最高」？",
+        "en": "At the zoo, a giraffe, a rabbit, and a turtle stand together on the grass. Which animal is the TALLEST?"
+      },
+      "speechText": {
+        "zh-Hant": "去動物園睇動物！長頸鹿、小白兔同小烏龜一齊企喺草地上面，邊一隻動物最高？",
+        "en": "At the zoo, a giraffe, a rabbit, and a turtle stand on the grass. Which animal is the tallest?"
+      },
+      "options": {
+        "zh-Hant": ["🦒 長頸鹿", "🐇 小白兔", "🐢 小烏龜"],
+        "en": ["🦒 Giraffe", "🐇 Rabbit", "🐢 Turtle"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "長頸鹿有長長嘅頸同長腳，頭頂去到好高好高，係三隻入面最高嘅！",
+        "en": "A giraffe has a super long neck and legs, making it much taller than a rabbit or turtle!"
+      }
+    },
+    {
+      "id": "MATH-K2-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量 / MO DSEDJ 幼兒基本學力（比較輕重）",
+      "thinkingSkill": "實物重量感比較",
+      "visualEmoji": "🍉（西瓜） vs 🪶（羽毛） vs 🧻（紙巾）",
+      "prompt": {
+        "zh-Hant": "幫媽媽拎餸！袋入面有一個大西瓜（🍉）、一條羽毛（🪶）同 一包細紙巾（🧻），邊一樣最「重」？",
+        "en": "Helping Mom carry things! You have a big watermelon, a feather, and a pocket tissue pack. Which one is the HEAVIEST?"
+      },
+      "speechText": {
+        "zh-Hant": "幫媽媽拎嘢！有大西瓜、一條羽毛同一包細紙巾，邊一樣最重？",
+        "en": "Which one is the heaviest: a big watermelon, a feather, or a small tissue pack?"
+      },
+      "options": {
+        "zh-Hant": ["🪶 羽毛", "🧻 細包紙巾", "🍉 大西瓜"],
+        "en": ["🪶 Feather", "🧻 Tissue pack", "🍉 Big watermelon"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "大西瓜充滿水分重甸甸，要用兩隻手抱先拎得起，比羽毛同紙巾重好多！",
+        "en": "A big watermelon is full of juice and heavy — you need both hands to carry it!"
+      }
+    },
+    {
+      "id": "MATH-K2-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量 / MO DSEDJ 幼兒基本學力（天平輕重推理）",
+      "thinkingSkill": "觀察搖搖板／天平傾斜方向判斷輕重",
+      "visualEmoji": "⚖️ 🐘（跌落下面） ━━ 🐭（升起上面）",
+      "prompt": {
+        "zh-Hant": "大象（🐘）同小老鼠（🐭）玩搖搖板，大象嗰邊跌落地面，小老鼠嗰邊升咗上去半空。邊一隻比較「輕」？",
+        "en": "An elephant and a little mouse play on a seesaw. The elephant goes down to the ground, and the mouse goes up high. Who is LIGHTER?"
+      },
+      "speechText": {
+        "zh-Hant": "大象同小老鼠玩搖搖板，大象嗰邊跌落地面，小老鼠嗰邊升咗上去。邊一隻比較輕？",
+        "en": "An elephant and a mouse are on a seesaw. The elephant goes down and the mouse goes up. Who is lighter?"
+      },
+      "options": {
+        "zh-Hant": ["🐘 大象", "🐭 小老鼠", "兩隻一樣重"],
+        "en": ["🐘 Elephant", "🐭 Little mouse", "Same weight"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "玩搖搖板時，重嗰邊會跌落去，輕嗰邊會升起，所以升上去嘅小老鼠比較輕！",
+        "en": "On a seesaw, the heavier side goes down and the lighter side goes up — so the mouse is lighter!"
+      }
+    },
+    {
+      "id": "MATH-K2-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量 / MO DSEDJ 幼兒基本學力（比較容量）",
+      "thinkingSkill": "容器裝水容量比較",
+      "visualEmoji": "🪣（水桶） vs 🥣（湯碗） vs 🥄（小湯匙）",
+      "prompt": {
+        "zh-Hant": "媽媽想裝多啲水淋花，呢三樣嘢：大水桶（🪣）、湯碗（🥣）同小湯匙（🥄），邊一樣可以裝得「最多」水？",
+        "en": "Mom wants to carry lots of water for the plants. Between a bucket, a soup bowl, and a spoon, which holds the MOST water?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽想裝多啲水淋花，大水桶、湯碗同小湯匙，邊一樣可以裝得最多水？",
+        "en": "Mom wants to carry water for plants. Which holds the most water: a bucket, a soup bowl, or a spoon?"
+      },
+      "options": {
+        "zh-Hant": ["🪣 大水桶", "🥣 湯碗", "🥄 小湯匙"],
+        "en": ["🪣 Bucket", "🥣 Soup bowl", "🥄 Spoon"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "大水桶又深又闊，容量最大，可以裝到最多水！",
+        "en": "A bucket is much deeper and wider than a bowl or spoon, so it holds the most water!"
+      }
+    },
+    {
+      "id": "MATH-K2-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（簡單規律）/ MO DSEDJ 幼兒基本學力（AB 重複模式）",
+      "thinkingSkill": "發現 AB 交替規律",
+      "visualEmoji": "🌺 🌼 🌺 🌼 🌺 ❓",
+      "prompt": {
+        "zh-Hant": "公園花圃種咗一排花：紅花、黃花、紅花、黃花、紅花、＿。下一朵應該係咩顏色？",
+        "en": "Flowers in the park grow in a pattern: Red, Yellow, Red, Yellow, Red, __. Which flower comes next?"
+      },
+      "speechText": {
+        "zh-Hant": "公園花圃種咗一排花：紅花、黃花、紅花、黃花、紅花。下一朵應該係咩顏色？",
+        "en": "The park flowers go: Red, Yellow, Red, Yellow, Red. Which flower comes next?"
+      },
+      "options": {
+        "zh-Hant": ["🌺 紅花", "🌼 黃花", "🌿 綠葉"],
+        "en": ["🌺 Red flower", "🌼 Yellow flower", "🌿 Green leaf"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "花朵係「紅花→黃花」輪流交替排隊，紅花後面就輪到黃花啦！",
+        "en": "The flowers take turns: Red, Yellow, Red, Yellow — so after Red comes Yellow!"
+      }
+    },
+    {
+      "id": "MATH-K2-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（生活節奏規律）/ MO DSEDJ 幼兒基本學力（AB 模式）",
+      "thinkingSkill": "動作節奏規律推理",
+      "visualEmoji": "👏 🦶 👏 🦶 👏 ❓",
+      "prompt": {
+        "zh-Hant": "音樂堂跟老師做節拍遊戲：拍手（👏）、踏腳（🦶）、拍手（👏）、踏腳（🦶）、拍手（👏）、＿。下一個動作係咩？",
+        "en": "Music class rhythm game: Clap, Stomp, Clap, Stomp, Clap, __. What action comes next?"
+      },
+      "speechText": {
+        "zh-Hant": "音樂堂跟老師做節拍遊戲：拍手、踏腳、拍手、踏腳、拍手。下一個動作係咩？",
+        "en": "Music class rhythm game: Clap, Stomp, Clap, Stomp, Clap. What action comes next?"
+      },
+      "options": {
+        "zh-Hant": ["👏 拍手", "🙌 舉高雙手", "🦶 踏腳"],
+        "en": ["👏 Clap", "🙌 Hands up", "🦶 Stomp"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "節拍係「拍手、踏腳」兩個動作不斷重複，拍手之後就要踏腳！",
+        "en": "The beat repeats Clap then Stomp, so after Clap comes Stomp!"
+      }
+    },
+    {
+      "id": "MATH-K2-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（認識長方形）",
+      "thinkingSkill": "分辨長方形（兩對長邊短邊）日常物件",
+      "visualEmoji": "🚪 門 / 🍕 薄餅角 / 🪙 硬幣",
+      "prompt": {
+        "zh-Hant": "望下課室同茶點：高高嘅大門（🚪）、圓形一蚊硬幣（🪙）、切開嘅薄餅角（🍕）。邊一樣嘅外形係「長方形」？",
+        "en": "Look at a tall classroom door, a round $1 coin, and a pizza slice. Which one is shaped like a RECTANGLE?"
+      },
+      "speechText": {
+        "zh-Hant": "望下課室嘅大門、圓形嘅一蚊硬幣同切開嘅薄餅角。邊一樣嘅外形係長方形？",
+        "en": "Look at a classroom door, a round coin, and a pizza slice. Which one is shaped like a rectangle?"
+      },
+      "options": {
+        "zh-Hant": ["🚪 課室大門", "🪙 一蚊硬幣", "🍕 薄餅角"],
+        "en": ["🚪 Classroom door", "🪙 $1 coin", "🍕 Pizza slice"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "課室大門有 2 條長邊同 2 條短邊，四隻角都直直正正，就係長方形！",
+        "en": "A door has 2 long sides, 2 short sides, and 4 square corners — that's a rectangle!"
+      }
+    },
+    {
+      "id": "MATH-K2-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（生活圖形配對）",
+      "thinkingSkill": "將日常物件歸類為基本幾何形狀",
+      "visualEmoji": "🛞 巴士車轆 / 📕 圖書 / 🥪 三文治",
+      "prompt": {
+        "zh-Hant": "返學搭巴士啦！睇下巴士車轆（🛞）、方形故事書（📕）同三角三文治（🥪），邊一樣係「圓形」？",
+        "en": "Riding the bus! Look at a bus wheel, a storybook, and a triangle sandwich. Which one is a CIRCLE?"
+      },
+      "speechText": {
+        "zh-Hant": "返學搭巴士啦！睇下巴士車轆、故事書同三角三文治，邊一樣係圓形？",
+        "en": "Riding the bus! Which one is a circle: a bus wheel, a storybook, or a triangle sandwich?"
+      },
+      "options": {
+        "zh-Hant": ["📕 故事書", "🥪 三角三文治", "🛞 巴士車轆"],
+        "en": ["📕 Storybook", "🥪 Triangle sandwich", "🛞 Bus wheel"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "車轆要圓形先可以喺馬路上面順暢咁碌郁，所以巴士車轆係圓形！",
+        "en": "Wheels have to be round circles so the bus can roll smoothly on the road!"
+      }
+    },
+    {
+      "id": "MATH-K2-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（序數概念）/ MO DSEDJ 幼兒基本學力（第 1–3 名）",
+      "thinkingSkill": "根據方向起點辨認序數（第 2）",
+      "visualEmoji": "🏁 ⬅️ 🐇（1） 🐢（2） 🦆（3）",
+      "prompt": {
+        "zh-Hant": "森林跑步比賽衝向左邊終點線（🏁）！排最前係小白兔，跟住係烏龜，最後係小鴨。邊隻動物排喺「第 2」個？",
+        "en": "Forest race toward the finish flag on the left! Rabbit is first, Turtle is behind Rabbit, and Duck is last. Who is in 2nd place?"
+      },
+      "speechText": {
+        "zh-Hant": "森林跑步比賽衝向終點！排最前係小白兔，跟住係烏龜，最後係小鴨。邊隻動物排喺第二名？",
+        "en": "Forest race to the finish! Rabbit is first, Turtle is next, and Duck is last. Who is in 2nd place?"
+      },
+      "options": {
+        "zh-Hant": ["🐇 小白兔", "🐢 烏龜", "🦆 小鴨"],
+        "en": ["🐇 Rabbit", "🐢 Turtle", "🦆 Duck"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "由終點開始數：小白兔係第 1，跟住佢後面嘅烏龜就係第 2 名！",
+        "en": "Count from the front: Rabbit is 1st, and Turtle right behind is 2nd!"
+      }
+    },
+    {
+      "id": "MATH-K2-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（序數概念）/ MO DSEDJ 幼兒基本學力（第 1–3 位）",
+      "thinkingSkill": "排隊順序位置理解（第 3 位）",
+      "visualEmoji": "🚌 ⬅️ 👧(1) 👦(2) 🧒(3)",
+      "prompt": {
+        "zh-Hant": "上校巴排隊啦！由校巴門口數起：第 1 個係家姐，第 2 個係哥哥，最後第 3 個係細佬。邊個排「第 3」位？",
+        "en": "Lining up for the school bus! From the bus door: 1st is Sister, 2nd is Brother, and 3rd is Baby. Who is 3rd in line?"
+      },
+      "speechText": {
+        "zh-Hant": "上校巴排隊啦！由門口數起，第一位係家姐，第二位係哥哥，最後係細佬。邊個排第三位？",
+        "en": "Lining up for the school bus! Sister is 1st, Brother is 2nd, and Baby is last. Who is 3rd in line?"
+      },
+      "options": {
+        "zh-Hant": ["👧 家姐", "👦 哥哥", "🧒 細佬"],
+        "en": ["👧 Sister", "👦 Brother", "🧒 Baby"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "數一數：第 1 家姐、第 2 哥哥、第 3 細佬，排第 3 位嘅係細佬！",
+        "en": "Count from the bus door: 1st Sister, 2nd Brother, 3rd Baby — Baby is 3rd!"
+      }
+    },
+    {
+      "id": "MATH-K2-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2 期末挑戰（兩步加減小故事）",
+        "en": "K2 Year-End (2-Step Story)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學綜合 / MO DSEDJ 幼兒中班期末要求（5 以內加減變化）",
+      "thinkingSkill": "跟隨故事順序做「先減後加」5 以內推算",
+      "visualEmoji": "🫐🫐🫐🫐 ➖ 1 ➕ 2 ＝ ❓",
+      "prompt": {
+        "zh-Hant": "碟上面原本有 4 粒藍莓，你先食咗 1 粒，之後媽媽再幫你擺多 2 粒上碟。依家碟上面一共有幾多粒藍莓？",
+        "en": "There were 4 blueberries on a plate. You ate 1, and then Mom put 2 more on the plate. How many blueberries are there now?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！碟上面原本有四粒藍莓，你先食咗一粒，之後媽媽再擺多兩粒。依家一共有幾多粒藍莓？",
+        "en": "Year-end challenge! There were 4 blueberries. You ate 1, then Mom added 2 more. How many blueberries now?"
+      },
+      "options": {
+        "zh-Hant": ["4 粒", "5 粒", "3 粒"],
+        "en": ["4 blueberries", "5 blueberries", "3 blueberries"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "4 粒食咗 1 粒仲剩 3 粒；跟住再加多 2 粒（4、5），依家總共有 5 粒！",
+        "en": "4 minus 1 leaves 3; then add 2 more (4, 5) — there are 5 blueberries now!"
+      }
+    },
+    {
+      "id": "MATH-K2-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2 期末挑戰（間接比較容量）",
+        "en": "K2 Year-End (Measuring Capacity)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量（以統一小杯比較容量）/ MO DSEDJ 幼兒中班期末要求",
+      "thinkingSkill": "用小杯數目比較兩個容器容量",
+      "visualEmoji": "🫗 藍水壺 ➡️ 🥤🥤🥤🥤 | 🫖 紅水壺 ➡️ 🥤🥤",
+      "prompt": {
+        "zh-Hant": "裝滿水倒落一樣大嘅小水杯：藍色水壺倒滿到 4 杯水，紅色水壺倒滿到 2 杯水。邊一個水壺裝到比較多水？",
+        "en": "Pouring into the same small cups: the blue jug fills 4 cups, and the red kettle fills 2 cups. Which holds MORE water?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！倒落一樣大嘅小水杯，藍色水壺倒滿到四杯水，紅色水壺倒滿到兩杯水。邊一個裝到比較多水？",
+        "en": "Year-end challenge! Into the same small cups, the blue jug fills 4 cups and the red kettle fills 2 cups. Which holds more water?"
+      },
+      "options": {
+        "zh-Hant": ["🔵 藍色水壺", "🔴 紅色水壺", "兩個一樣多"],
+        "en": ["🔵 Blue jug", "🔴 Red kettle", "Both hold the same"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "用同樣大小嘅杯去量度，藍色水壺倒到 4 杯，比 2 杯多，所以藍色水壺容量大啲！",
+        "en": "Measured with the same cups, 4 cups is more than 2 cups, so the blue jug holds more water!"
+      }
+    },
+    {
+      "id": "MATH-K2-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2 期末挑戰（規律補缺）",
+        "en": "K2 Year-End (Missing Pattern)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（AB 規律推理）/ MO DSEDJ 幼兒中班期末要求",
+      "thinkingSkill": "在序列中間補上漏咗嘅規律圖案",
+      "visualEmoji": "⭐ ❤️ ⭐ ❓ ⭐ ❤️",
+      "prompt": {
+        "zh-Hant": "貼紙簿上面嘅貼紙順序係：星星、愛心、星星、＿、星星、愛心。中間漏空嗰格應該貼咩貼紙？",
+        "en": "The sticker pattern in your book is: Star, Heart, Star, __, Star, Heart. Which sticker goes in the missing spot?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！貼紙順序係星星、愛心、星星、空咗一格、星星、愛心。中間應該貼咩貼紙？",
+        "en": "Year-end challenge! The sticker pattern is Star, Heart, Star, blank, Star, Heart. Which sticker goes in the blank?"
+      },
+      "options": {
+        "zh-Hant": ["⭐ 星星", "❤️ 愛心", "🌙 月亮"],
+        "en": ["⭐ Star", "❤️ Heart", "🌙 Moon"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "規律係「星星、愛心」一對一對重複，每一粒星星後面都要貼一個愛心！",
+        "en": "The pattern repeats Star then Heart, so after Star there must be a Heart!"
+      }
+    },
+    {
+      "id": "MATH-K2-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2 期末挑戰（排隊位置推理）",
+        "en": "K2 Year-End (Order Reasoning)"
+      },
+      "curriculumStandard": "HK EDB 幼兒序數應用 / MO DSEDJ 幼兒中班期末要求",
+      "thinkingSkill": "由序數位置反推前面人數",
+      "visualEmoji": "🚰 ⬅️ 🧒(1) 👧(2) 👦(你排第3)",
+      "prompt": {
+        "zh-Hant": "排隊洗手！小朋友一字排開向住水龍頭，你排喺「第 3」個。咁你前面一共有幾多位同學排緊隊？",
+        "en": "Lining up to wash hands! You are 3rd in line facing the sink. How many classmates are standing IN FRONT of you?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！排隊洗手，你排喺第三個。咁你前面一共有幾多位同學？",
+        "en": "Year-end challenge! You are 3rd in line to wash hands. How many classmates are in front of you?"
+      },
+      "options": {
+        "zh-Hant": ["3 位", "1 位", "2 位"],
+        "en": ["3 classmates", "1 classmate", "2 classmates"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "你排第 3 位，代表前面有「第 1 位」同「第 2 位」，一共有 2 位同學排喺你前面！",
+        "en": "Being 3rd means the 1st and 2nd classmates are ahead of you — that's 2 classmates in front!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "science",
+  "subjectName": {
+    "zh-Hant": "科學與自然",
+    "en": "Science & Nature"
+  },
+  "grade": "P5",
+  "level": 3,
+  "age": 10,
+  "curriculumScope": "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小五地球、機械、環保與物質分離）",
+  "questions": [
+    {
+      "id": "SCI-P5-01",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－地球自轉與晝夜）／ MO DSEDJ 小五（宇宙與地球運動）",
+      "thinkingSkill": "解釋不同地區時差與晝夜交替成因",
+      "visualEmoji": "☀️ ➡️ 🌍(香港中午12:00 ☀️ ／ 倫敦凌晨 🌙)",
+      "prompt": {
+        "zh-Hant": "當香港同澳門係正午十二點太陽高掛時，地球另一邊嘅紐約卻係深夜！造成地球各地「晝夜交替」嘅主要原因係咩？",
+        "en": "When it is bright noon in Hong Kong and Macau, it is midnight in New York on the opposite side of the globe. What causes day and night?"
+      },
+      "speechText": {
+        "zh-Hant": "當香港和澳門是正午十二點太陽高掛時，地球另一邊的紐約卻是深夜！造成地球各地晝夜交替的主要原因是什麼？",
+        "en": "When it is bright noon in Hong Kong and Macau, it is midnight in New York on the opposite side of the globe. What causes day and night?"
+      },
+      "options": {
+        "zh-Hant": [
+          "太陽每日圍住地球跑一圈",
+          "地球繞住自己嘅地軸自轉（約 24 小時一圈），向陽面係白天、背陽面係黑夜",
+          "月亮每日飛過嚟遮住一半太陽",
+          "太陽會定時關燈同開燈"
+        ],
+        "en": [
+          "The Sun races around Earth once every day",
+          "Earth spins (rotates) on its axis every 24 hours—the sunlit side has day and the dark side has night",
+          "The Moon blocks half the Sun every morning",
+          "The Sun switches its light off and on"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "地球好似陀螺咁由西向東「自轉」一圈約 24 小時，同一時間只有面向太陽嗰半球係日間，背向太陽就係黑夜！",
+        "en": "Earth spins on its axis once every 24 hours! Whichever side faces the Sun experiences daytime while the opposite side is in night."
+      }
+    },
+    {
+      "id": "SCI-P5-02",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－地球公轉與四季）／ MO DSEDJ 小五（四季成因）",
+      "thinkingSkill": "理解地軸傾斜與公轉如何帶來四季冷暖",
+      "visualEmoji": "☀️ ⬅️ 🌍(23.5°傾斜地軸公轉) 🏖️❄️",
+      "prompt": {
+        "zh-Hant": "點解香港七月暑假好炎熱、一月寒假卻清涼？形成春夏秋冬「四季變化」最根本嘅原因係咩？",
+        "en": "Why is Hong Kong hot in July and cool in January? What causes Earth's four seasons?"
+      },
+      "speechText": {
+        "zh-Hant": "為什麼香港七月暑假很炎熱、一月寒假卻清涼？形成春夏秋冬四季變化最根本的原因是什麼？",
+        "en": "Why is Hong Kong hot in July and cool in January? What causes Earth's four seasons?"
+      },
+      "options": {
+        "zh-Hant": [
+          "七月太陽溫度突然升高兩倍",
+          "夏天地球飛近太陽、冬天飛到冥王星旁邊",
+          "地球自轉速度喺冬天突然變慢",
+          "地軸保持傾斜並繞太陽公轉，令南北半球全年受陽光直射斜射角度不同"
+        ],
+        "en": [
+          "The Sun burns twice as hot in July",
+          "Earth flies very close to the Sun in July and far away in January",
+          "Earth spins much slower in winter",
+          "Earth's axis is tilted as it revolves around the Sun, changing how directly sunlight hits each hemisphere"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "如果無地軸傾斜（23.5度），全年溫度就唔會有明顯四季！正因地軸斜住圍繞太陽公轉，七月北半球被太陽直射更集中、日照更長，所以係夏天！",
+        "en": "Earth's 23.5-degree tilt stays pointed the same way as it orbits the Sun! In July, the Northern Hemisphere tilts toward the Sun for stronger, longer sunlight—summer!"
+      }
+    },
+    {
+      "id": "SCI-P5-03",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－月相盈虧變化）／ MO DSEDJ 小五（月球運動與月相）",
+      "thinkingSkill": "解釋月亮陰晴圓缺的幾何觀察視角",
+      "visualEmoji": "🌑 ➡️ 🌒 ➡️ 🌓 ➡️ 🌕(中秋滿月) ➡️ 🌗",
+      "prompt": {
+        "zh-Hant": "中秋節維園賞月時見到又大又圓嘅滿月，過兩星期就睇唔見或得返彎彎新月。月球本身其實一直無變形，點解我哋睇到「月相變化」？",
+        "en": "At Mid-Autumn Festival you see a bright full Moon, yet two weeks later it disappears or looks like a thin crescent. Why does the Moon appear to change shape?"
+      },
+      "speechText": {
+        "zh-Hant": "中秋節賞月時看到又大又圓的滿月，過兩星期就看不見或只剩彎彎新月。月球本身其實一直沒變形，為什麼我們看到月相變化？",
+        "en": "At Mid-Autumn Festival you see a bright full Moon, yet two weeks later it disappears or looks like a thin crescent. Why does the Moon appear to change shape?"
+      },
+      "options": {
+        "zh-Hant": [
+          "月球繞地球公轉時，我哋喺地球睇到月球被太陽照亮嗰一面嘅比例不斷改變",
+          "地球夜晚嘅雲遮住半個月亮",
+          "月球自己發光，有時開一半燈、有時開全燈",
+          "月球每半個月縮小一次再吹脹"
+        ],
+        "en": [
+          "As the Moon orbits Earth, we see different fractions of its sunlit half from Earth",
+          "Night clouds permanently cover half the Moon",
+          "The Moon makes its own light and dims every two weeks",
+          "The Moon shrinks and inflates every month"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "月球唔會自己發光，只係反射太陽光！隨住佢大約一個月繞地球行一圈，日、地、月三者角度改變，我哋見到亮起嗰部分就會由娥眉月變滿月再變殘月。",
+        "en": "The Moon reflects sunlight! Half of it is always lit by the Sun, and as it orbits Earth roughly once a month, our viewing angle of that lit half changes."
+      }
+    },
+    {
+      "id": "SCI-P5-04",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－地心吸力／萬有引力）／ MO DSEDJ 小五（重力概念）",
+      "thinkingSkill": "辨識重力對地面物件與月球運行的作用",
+      "visualEmoji": "🏀⬇️ 🌍(地心吸力)",
+      "prompt": {
+        "zh-Hant": "拋起個籃球點解一定會跌返落地，連香港周圍嘅海水都唔會飛出太空？呢股拉住萬物向地球中心嘅力叫咩？",
+        "en": "When you toss a basketball up, it always falls back down—and even Earth's oceans stay on the ground instead of floating into space. What force pulls everything toward Earth's centre?"
+      },
+      "speechText": {
+        "zh-Hant": "拋起一個籃球為什麼一定會掉回落地，連香港周圍的海水都不會飛出太空？這股拉住萬物向地球中心的力叫什麼？",
+        "en": "When you toss a basketball up, it always falls back down, and even Earth's oceans stay on the ground instead of floating into space. What force pulls everything toward Earth's centre?"
+      },
+      "options": {
+        "zh-Hant": [
+          "摩擦力",
+          "彈力",
+          "重力（地心吸力）",
+          "空氣浮力"
+        ],
+        "en": [
+          "Friction",
+          "Elastic force",
+          "Gravity",
+          "Air buoyancy"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "地球好大質量產生強大「重力（地心吸力）」，把人、海水、大氣層拉實喺地球表面，亦係令月球繞地球轉嘅引力！",
+        "en": "Earth's huge mass creates gravity—pulling balls, people, oceans, and even our atmosphere toward Earth's centre (and keeping the Moon in orbit)!"
+      }
+    },
+    {
+      "id": "SCI-P5-05",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－槓桿平衡）／ MO DSEDJ 小五（簡單機械：槓桿）",
+      "thinkingSkill": "應用支點與力臂長短調整翹翹板平衡",
+      "visualEmoji": "🧒🏻(25kg) ⚖️ 👦🏽(35kg) 🔺支點",
+      "prompt": {
+        "zh-Hant": "去公園玩搖搖板（槓桿），25 公斤嘅弟弟同 35 公斤嘅哥哥坐兩邊。點樣調整坐姿位置先至可以令搖搖板保持水平平衡？",
+        "en": "At the park seesaw (a lever), a lighter 25 kg brother sits opposite a heavier 35 kg brother. How can they make the seesaw balance level?"
+      },
+      "speechText": {
+        "zh-Hant": "去公園玩翹翹板，二十五公斤的弟弟和三十五公斤的哥哥坐兩邊。怎樣調整座位位置才可以讓翹翹板保持水平平衡？",
+        "en": "At the park seesaw, a lighter 25-kilogram brother sits opposite a heavier 35-kilogram brother. How can they make the seesaw balance level?"
+      },
+      "options": {
+        "zh-Hant": [
+          "哥哥坐近中間支點一啲（或弟弟坐遠離支點最尾端）",
+          "哥哥坐去最尾端、弟弟坐去最靠近支點",
+          "兩個一齊坐喺正中間支點上",
+          "弟弟落車推住先會平衡"
+        ],
+        "en": [
+          "The heavier brother sits closer to the central pivot (or lighter brother sits farther from the pivot)",
+          "The heavier brother sits at the far tip while the lighter brother moves close to the pivot",
+          "Both sit directly on top of the middle pivot",
+          "The lighter brother gets off and pushes"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "槓桿平衡關鍵係「力 × 距離支點長度」！體重輕嘅弟弟坐離支點遠啲，就等於用長力臂幫手，輕鬆同重啲嘅哥哥打平！",
+        "en": "A lever balances when Force × Distance from the pivot matches on both sides! Sitting farther from the pivot gives the lighter child extra leverage."
+      }
+    },
+    {
+      "id": "SCI-P5-06",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－省力槓桿應用）／ MO DSEDJ 小五（日常槓桿工具）",
+      "thinkingSkill": "分析開瓶器如何利用槓桿省力",
+      "visualEmoji": "🍾🍺 🦾(開瓶器) ➡️ ✨",
+      "prompt": {
+        "zh-Hant": "大排檔食飯開玻璃樽裝汽水，用金屬「開瓶器」輕輕一撬就開到，用手指直接扳卻完全扳唔開。點解開瓶器咁省力？",
+        "en": "At dinner, a metal bottle opener pops a glass soda bottle cap off easily, while bare fingers cannot budge it. Why does the bottle opener make it so easy?"
+      },
+      "speechText": {
+        "zh-Hant": "吃飯時開玻璃瓶裝汽水，用金屬開瓶器輕輕一撬就打開了，用手指直接掰卻完全掰不開。為什麼開瓶器這麼省力？",
+        "en": "At dinner, a metal bottle opener pops a glass soda bottle cap off easily, while bare fingers cannot budge it. Why does the bottle opener make it so easy?"
+      },
+      "options": {
+        "zh-Hant": [
+          "開瓶器把玻璃瓶變軟咗",
+          "開瓶器放出熱氣融化樽蓋",
+          "開瓶器利用磁力吸走鐵蓋",
+          "佢係「省力槓桿」：握柄長（動力臂大於阻力臂），細力就可以產生大撬力"
+        ],
+        "en": [
+          "It softens the glass bottle neck",
+          "It melts the metal bottle cap with heat",
+          "It uses magnetism to pull off the cap",
+          "It acts as a force-multiplying lever with a long handle, turning a small push into a big lifting force"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "開瓶器係典型省力槓桿！手握嗰邊離支點遠好多，所以輕輕向下一撳或向上一拉，就可以喺瓶蓋邊產生好大力量撬開！",
+        "en": "A bottle opener is a classic lever! Because your hand pushes much farther from the pivot than the cap sits, your small effort turns into a strong prying force."
+      }
+    },
+    {
+      "id": "SCI-P5-07",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－斜面省力原理）／ MO DSEDJ 小五（簡單機械：斜面）",
+      "thinkingSkill": "理解香港無障礙斜道與盤山公路的斜面原理",
+      "visualEmoji": "♿ 📐長斜道 ↗️ vs 🪜陡峭樓梯",
+      "prompt": {
+        "zh-Hant": "香港港鐵站同人行天橋旁邊都設有長長嘅「無障礙斜道」，行上同一層樓高度，行斜道比直上樓梯省力好多。佢運用咗邊種簡單機械？",
+        "en": "MTR stations and footbridges have long gentle ramps alongside steep stairs to reach the same upper level with much less effort. Which simple machine is this?"
+      },
+      "speechText": {
+        "zh-Hant": "香港港鐵站和行人天橋旁邊都設有長長的無障礙斜道，走上同一層樓高度，走斜道比直上樓梯省力很多。它運用了哪種簡單機械？",
+        "en": "MTR stations and footbridges have long gentle ramps alongside steep stairs to reach the same upper level with much less effort. Which simple machine is this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "滑輪",
+          "斜面（斜坡越長緩越省力，但要行較長距離）",
+          "輪軸",
+          "電磁鐵"
+        ],
+        "en": [
+          "Pulley",
+          "Inclined plane (a gentler, longer ramp reduces the force needed, over a longer path)",
+          "Wheel and axle",
+          "Electromagnet"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「斜面」雖然令行進距離變長，但把爬升坡度拉平，大幅減少每一步需要向上推起輪椅或行李箱嘅力！（大嶼山盤山公路亦係同一個道理！）",
+        "en": "An inclined plane trades extra distance for much less force needed at each moment—making it easy for wheelchairs, strollers, and luggage to climb!"
+      }
+    },
+    {
+      "id": "SCI-P5-08",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－定滑輪作用）／ MO DSEDJ 小五（簡單機械：滑輪）",
+      "thinkingSkill": "分析定滑輪改變施力方向的便利性",
+      "visualEmoji": "🏫🇭🇰旗杆頂⚙️ 繩⬇️ 🚩⬆️",
+      "prompt": {
+        "zh-Hant": "學校早會升旗時，升旗手企喺地面向「下」拉繩，國旗就穩穩向「上」升到旗杆頂！旗杆頂裝住一個固定唔郁位置嘅「定滑輪」，主要幫到我哋咩？",
+        "en": "At morning assembly, a student stands on the ground and pulls DOWN on a rope to raise the flag UP to the top of the flagpole! How does the single fixed pulley at the top help?"
+      },
+      "speechText": {
+        "zh-Hant": "學校早會升旗時，升旗手站在地面向下拉繩，國旗就穩穩向上升到旗杆頂！旗杆頂裝著一個固定位置的定滑輪，主要幫到我們什麼？",
+        "en": "At morning assembly, a student stands on the ground and pulls down on a rope to raise the flag up to the top of the flagpole. How does the single fixed pulley at the top help?"
+      },
+      "options": {
+        "zh-Hant": [
+          "把國旗變重十倍",
+          "用電發動自動升上去",
+          "改變施力方向，令我哋企喺地面向下拉（仲可借埋體重）就可以把物件吊上去",
+          "唔使任何力量自己飛上天"
+        ],
+        "en": [
+          "Makes the flag ten times heavier",
+          "Uses electricity inside the rope",
+          "Changes the direction of force, so pulling down from the ground lifts the flag up",
+          "Makes objects float without any pulling"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「定滑輪」本身唔會減少所需力量大細，但勝在改變施力方向，唔使爬上旗杆頂去拉，企喺地借自己體重向下拉舒服又安全！",
+        "en": "A single fixed pulley doesn't reduce the force needed, but it changes the direction of force—letting you stand safely on the ground and pull down!"
+      }
+    },
+    {
+      "id": "SCI-P5-09",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－香港可再生能源）／ MO DSEDJ 小五（能源與可持續發展）",
+      "thinkingSkill": "分辨可再生與不可再生能源",
+      "visualEmoji": "☀️(太陽能板) + 🌬️(南丫風采發電站)",
+      "prompt": {
+        "zh-Hant": "香港學校天台裝太陽能板，南丫島又有「南丫風采發電站」大風車。點解太陽能同風能叫「可再生能源」？",
+        "en": "Many Hong Kong school rooftops have solar panels, and Lamma Island has the Lamma Winds turbine. Why are solar and wind called RENEWABLE energy?"
+      },
+      "speechText": {
+        "zh-Hant": "香港學校天台裝太陽能板，南丫島又有南丫風采發電站大風車。為什麼太陽能和風能叫可再生能源？",
+        "en": "Many Hong Kong school rooftops have solar panels, and Lamma Island has the Lamma Winds turbine. Why are solar and wind called renewable energy?"
+      },
+      "options": {
+        "zh-Hant": [
+          "用完一塊太陽能板可以種返一棵風車",
+          "煤炭燒完可以自動變返新煤炭",
+          "佢哋只有夏天先至可以用",
+          "源自陽光同風，大自然會不斷補充、用極唔會枯竭，而且發電時唔會直接排放廢氣"
+        ],
+        "en": [
+          "Old solar panels grow into wind turbines",
+          "Burned coal automatically turns back into fresh coal",
+          "They only work in summer",
+          "They come from natural sources like sunlight and wind that keep replenishing and won't run out"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "煤、石油、天然氣要幾百萬年先形成，燒完就無；陽光同風力源源不絕而且乾淨低碳，係香港邁向碳中和嘅好幫手！",
+        "en": "Fossil fuels take millions of years to form and run out once burned, whereas sunlight and wind keep replenishing cleanly without direct greenhouse emissions!"
+      }
+    },
+    {
+      "id": "SCI-P5-10",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－低碳生活與碳足跡）／ MO DSEDJ 小五（減少碳排放）",
+      "thinkingSkill": "比較不同交通方式的個人碳足跡",
+      "visualEmoji": "🚇港鐵/輕軌 vs 🚗私家車 vs ✈️短途飛機",
+      "prompt": {
+        "zh-Hant": "星期六由九龍過港島去中央圖書館（或者喺澳門跨區出行），邊一種交通方式「每人平均碳足跡」最細、最環保？",
+        "en": "Travelling across Hong Kong or Macau on a Saturday, which way of commuting leaves the SMALLEST carbon footprint per person?"
+      },
+      "speechText": {
+        "zh-Hant": "星期六由九龍過港島去中央圖書館，或者在澳門跨區出行，哪一種交通方式每人平均碳足跡最小、最環保？",
+        "en": "Travelling across Hong Kong or Macau on a Saturday, which way of commuting leaves the smallest carbon footprint per person?"
+      },
+      "options": {
+        "zh-Hant": [
+          "一個人坐一架大型汽油私家車過海",
+          "步行加上乘搭港鐵／澳門輕軌或公共交通工具",
+          "叫爸爸揸私家車兜遠路開大冷氣等",
+          "每次過海都坐直升機"
+        ],
+        "en": [
+          "Riding alone in a large petrol private car",
+          "Walking combined with MTR, Macau LRT, or public buses",
+          "Idling in a private car with full AC",
+          "Taking a helicopter across the harbour"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "集體運輸工具一次載幾百人甚至過千人，把能源消耗同碳排放分攤落每個乘客身上，比一人一私家車環保得多！",
+        "en": "Mass transit carries hundreds or thousands of passengers at once, shrinking energy use and carbon emissions per person compared with driving alone!"
+      }
+    },
+    {
+      "id": "SCI-P5-11",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（地球與太空－節約用電與溫室氣體）／ MO DSEDJ 小五（環保節能因果）",
+      "thinkingSkill": "連結居家節電與減少發電廠碳排放",
+      "visualEmoji": "❄️25.5°C 💡🔌OFF ➡️ 🌍📉(碳足跡)",
+      "prompt": {
+        "zh-Hant": "香港機電工程署建議夏天開冷氣保持攝氏 25.5 度，並熄掉備用電器電源。點解「慳電」可以直接減少香港碳足跡？",
+        "en": "In Hong Kong, keeping summer AC at 25.5°C and switching off standby appliances saves electricity. Why does saving electricity shrink our carbon footprint?"
+      },
+      "speechText": {
+        "zh-Hant": "香港建議夏天開冷氣保持攝氏二十五點五度，並關掉備用電器電源。為什麼省電可以直接減少香港碳足跡？",
+        "en": "In Hong Kong, keeping summer air-conditioning at 25.5 degrees Celsius and switching off standby appliances saves electricity. Why does saving electricity shrink our carbon footprint?"
+      },
+      "options": {
+        "zh-Hant": [
+          "本地電力主要靠燃燒天然氣或煤等化石燃料發電，慳電即係減少燃燒同減少排出二氧化碳",
+          "冷氣機本身會噴出黑色煤炭",
+          "慳電會令所有冷氣機變太陽能板",
+          "電線自己會製造溫室氣體"
+        ],
+        "en": [
+          "Most local electricity comes from burning fossil fuels like natural gas or coal, so using less power cuts carbon dioxide emissions",
+          "Air-conditioners spray black coal dust",
+          "Saving power turns air-conditioners into solar panels",
+          "Power cables produce greenhouse gases by themselves"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "平時睇唔見發電廠，其實香港大部分電力仲係燒天然氣同煤發電！少用一度電，發電廠就少燒啲燃料、少排二氧化碳減緩氣候變化。",
+        "en": "Power stations burn fossil fuels to generate most of our electricity! Every unit of electricity saved at home means fewer greenhouse gases released."
+      }
+    },
+    {
+      "id": "SCI-P5-12",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－影響溶解速率因素）／ MO DSEDJ 小五（溶解快慢）",
+      "thinkingSkill": "識別加快固體溶解的三個常見因素",
+      "visualEmoji": "☕🍯 熱水♨️ + 🥄攪拌 ➡️ ✨快溶",
+      "prompt": {
+        "zh-Hant": "沖蜜糖水或蔗糖水時，同一粒大冰糖，邊一種方法會令佢溶解得「最快」？",
+        "en": "Making rock sugar water with the same piece of rock sugar: which method dissolves it the FASTEST?"
+      },
+      "speechText": {
+        "zh-Hant": "沖蜜糖水或蔗糖水時，同一顆大冰糖，哪一種方法會讓它溶解得最快？",
+        "en": "Making rock sugar water with the same piece of rock sugar: which method dissolves it the fastest?"
+      },
+      "options": {
+        "zh-Hant": [
+          "成粒放入冰水唔攪拌",
+          "放喺室溫水唔郁佢",
+          "敲碎成細粒、用熱水並用匙羹攪拌",
+          "放喺雪櫃凍格慢慢等"
+        ],
+        "en": [
+          "Drop the whole lump into iced water without stirring",
+          "Leave it untouched in room-temperature water",
+          "Crush it into small bits, use hot water, and stir with a spoon",
+          "Put it inside the freezer and wait"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「提高水溫」、「攪拌」同「整碎增加接觸面積」係加快溶解三大法寶，三個一齊用快到不得了！",
+        "en": "Hotter water, stirring, and smaller pieces (more surface area) are the three speed-boosters for dissolving!"
+      }
+    },
+    {
+      "id": "SCI-P5-13",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－可溶物與不可溶物）／ MO DSEDJ 小五（溶液概念）",
+      "thinkingSkill": "分辨可溶於水與不溶於水的物質",
+      "visualEmoji": "🥛1.砂糖 ｜ 🥛2.幼沙 ｜ 🥛3.粉筆灰 ｜ 🥛4.食鹽",
+      "prompt": {
+        "zh-Hant": "把一茶匙「砂糖、幼沙、粉筆灰、食鹽」分別放入四杯清水充分攪拌，靜置一陣後，邊兩杯會變回透明清澈（形成溶液）？",
+        "en": "You stir one teaspoon each of sugar, fine sand, chalk dust, and table salt into four cups of water. After settling, which two cups are clear solutions?"
+      },
+      "speechText": {
+        "zh-Hant": "把一茶匙砂糖、細沙、粉筆灰、食鹽分別放進四杯清水充分攪拌，靜置一會後，哪兩杯會變回透明清澈呢？",
+        "en": "You stir one teaspoon each of sugar, fine sand, chalk dust, and table salt into four cups of water. After settling, which two cups are clear solutions?"
+      },
+      "options": {
+        "zh-Hant": [
+          "幼沙同粉筆灰",
+          "砂糖同幼沙",
+          "食鹽同粉筆灰",
+          "砂糖同食鹽"
+        ],
+        "en": [
+          "Fine sand and chalk dust",
+          "Sugar and fine sand",
+          "Table salt and chalk dust",
+          "Sugar and table salt"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "砂糖同食鹽係可溶物，微粒均勻散入水入面形成透明「溶液」，唔會沉底；幼沙同粉筆灰唔溶於水，會沉喺杯底或令水變混濁。",
+        "en": "Sugar and salt are soluble—their tiny particles spread evenly through water to make clear solutions, while sand and chalk do not dissolve!"
+      }
+    },
+    {
+      "id": "SCI-P5-14",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－過濾分離混合物）／ MO DSEDJ 小五（混合物分離：過濾）",
+      "thinkingSkill": "選擇合適方法分離不溶性固體與液體",
+      "visualEmoji": "🏖️💧(混濁沙水) ➡️ 🔻📄(漏斗與濾紙) ➡️ 💧",
+      "prompt": {
+        "zh-Hant": "去沙灘玩完返到學校實驗室，有一杯混住沙粒嘅鹹海水。邊種方法最有效地把「沙粒」同「鹽水」分開？",
+        "en": "Back from the beach, you have a cup of seawater mixed with sand. Which method best separates the sand from the salty water?"
+      },
+      "speechText": {
+        "zh-Hant": "去沙灘玩完回到學校實驗室，有一杯混著沙粒的鹹海水。哪種方法最有效地把沙粒和鹽水分開？",
+        "en": "Back from the beach, you have a cup of seawater mixed with sand. Which method best separates the sand from the salty water?"
+      },
+      "options": {
+        "zh-Hant": [
+          "用磁石吸走沙粒",
+          "用漏斗加濾紙進行「過濾」，把沙粒留在濾紙上",
+          "對住杯水用力吹氣",
+          "放入雪櫃雪成冰塊"
+        ],
+        "en": [
+          "Use a magnet to pick out sand",
+          "Pour through filter paper in a funnel (filtration) to trap the sand",
+          "Blow hard on the cup",
+          "Freeze the whole cup into ice"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "沙粒唔溶於水而且比濾紙細孔大，所以「過濾」可以把沙留在濾紙變成濾渣，鹽水（濾液）就會穿過濾紙流落去！",
+        "en": "Sand is insoluble and larger than the tiny pores in filter paper, so filtration traps the sand on the paper while letting salty water pass through!"
+      }
+    },
+    {
+      "id": "SCI-P5-15",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－蒸發取鹽）／ MO DSEDJ 小五（混合物分離：蒸發）",
+      "thinkingSkill": "運用蒸發分離溶解於水的固體",
+      "visualEmoji": "🥛🧂(清澈鹽水) + 🔥♨️ ➡️ 🧂(白色鹽晶)",
+      "prompt": {
+        "zh-Hant": "過濾走沙粒之後，杯清澈鹽水入面仲溶住食鹽，濾紙係隔唔到食鹽出嚟㗎。點樣先攞返白色「固體鹽晶」？",
+        "en": "After filtering out sand, the clear water still has salt dissolved in it—filter paper cannot catch dissolved salt. How can you get solid salt crystals back?"
+      },
+      "speechText": {
+        "zh-Hant": "過濾走沙粒之後，那杯清澈鹽水裡面還溶著食鹽，濾紙是隔不到食鹽出來的。怎樣才拿得回白色固體鹽晶？",
+        "en": "After filtering out sand, the clear water still has salt dissolved in it, because filter paper cannot catch dissolved salt. How can you get solid salt crystals back?"
+      },
+      "options": {
+        "zh-Hant": [
+          "加熱把水分「蒸發」走，留低食鹽晶體",
+          "用十層濾紙再過濾多一次",
+          "加多幾匙砂糖落去推走食鹽",
+          "用顯微鏡把鹽粒逐粒夾出嚟"
+        ],
+        "en": [
+          "Heat and evaporate the water away, leaving solid salt crystals behind",
+          "Filter it again through ten sheets of filter paper",
+          "Stir in sugar to push the salt out",
+          "Pick out salt particles with tweezers under a microscope"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "食鹽微粒細到穿過晒濾紙！但水分加熱會「蒸發」變水蒸氣飛走，食鹽留喺蒸發皿度，曬鹽場（好似以前大澳鹽田）都係用陽光蒸發海水製鹽！",
+        "en": "Dissolved salt passes straight through filter paper, so heating evaporates the water as vapour and leaves pure salt crystals behind—just like traditional salt pans!"
+      }
+    },
+    {
+      "id": "SCI-P5-16",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質與健康－淨水與食水安全）／ MO DSEDJ 小五（濾水限制）",
+      "thinkingSkill": "辨識濾紙過濾的限制，了解煮沸殺菌必要",
+      "visualEmoji": "🏞️山水 ➡️ 🔻濾紙 ➡️ 💧(透明) ⚠️🦠❓",
+      "prompt": {
+        "zh-Hant": "郊遊經過大帽山溪流，就算用實驗室濾紙把溪水過濾到好清澈透明，點解仍然「唔可以直接飲用」，仲要煮沸？",
+        "en": "On a hike at Tai Mo Shan, even if you pass stream water through filter paper until it looks crystal clear, why is it STILL unsafe to drink without boiling?"
+      },
+      "speechText": {
+        "zh-Hant": "郊遊經過大帽山溪流，就算用實驗室濾紙把溪水過濾到很清澈透明，為什麼仍然不可以直接飲用，還要煮沸？",
+        "en": "On a hike at Tai Mo Shan, even if you pass stream water through filter paper until it looks crystal clear, why is it still unsafe to drink without boiling?"
+      },
+      "options": {
+        "zh-Hant": [
+          "濾紙會令水變成有毒油漆",
+          "過濾後水入面會無晒氧氣",
+          "極微細嘅細菌、病毒同溶解雜質穿得過濾紙，必須高溫煮沸殺菌",
+          "因為山水唔甜要加糖煮"
+        ],
+        "en": [
+          "Filter paper turns water into toxic paint",
+          "Filtration removes oxygen atoms from water",
+          "Tiny germs and dissolved substances pass right through filter paper, so boiling is needed to kill microbes",
+          "Stream water just needs sugar added while boiling"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "清澈唔代表乾淨安全！濾紙只隔到睇得見嘅泥沙微粒，肉眼睇唔見嘅微生物細菌依然留喺水中，一定要徹底煮沸消毒！",
+        "en": "Clear water is NOT always safe water! Filter paper catches visible mud and grit, but invisible bacteria and viruses slip right through unless killed by boiling."
+      }
+    },
+    {
+      "id": "SCI-P5-17",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（實驗數據分析－溶解對照表）／ MO DSEDJ 小五（公平數據解讀）",
+      "thinkingSkill": "從四組實驗數據中選出單一變項對照組",
+      "visualEmoji": "📊 A(20°C無攪:120s) B(20°C有攪:65s) C(60°C無攪:40s) D(60°C有攪:18s)",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】同學記錄 100 mL 水溶晒一粒冰糖時間：A杯(20°C不攪:120秒)、B杯(20°C攪拌:65秒)、C杯(60°C不攪:40秒)、D杯(60°C攪拌:18秒)。想證明「單靠攪拌會加快溶解」，最嚴謹係比較邊兩杯？",
+        "en": "Year-end challenge! Time to dissolve 1 rock sugar cube in 100 mL water: Cup A (20°C, no stir: 120s), Cup B (20°C, stirred: 65s), Cup C (60°C, no stir: 40s), Cup D (60°C, stirred: 18s). Which pair proves STIRRING alone speeds up dissolving?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！同學記錄一百毫升水溶完一顆冰糖的時間：A杯二十度不攪一百二十秒，B杯二十度攪拌六十五秒，C杯六十度不攪四十秒，D杯六十度攪拌十八秒。想證明單靠攪拌會加快溶解，最嚴謹是比較哪兩杯？",
+        "en": "Year-end challenge! Time to dissolve one rock sugar cube in 100 millilitres of water: Cup A, 20 degrees, no stir, 120 seconds; Cup B, 20 degrees, stirred, 65 seconds; Cup C, 60 degrees, no stir, 40 seconds; Cup D, 60 degrees, stirred, 18 seconds. Which pair proves stirring alone speeds up dissolving?"
+      },
+      "options": {
+        "zh-Hant": [
+          "比較 A 杯同 D 杯",
+          "比較 B 杯同 C 杯",
+          "只睇 D 杯自己一個數字",
+          "比較 A 杯同 B 杯（水溫同為 20°C，只有「攪拌」呢個條件唔同）"
+        ],
+        "en": [
+          "Compare Cup A and Cup D",
+          "Compare Cup B and Cup C",
+          "Look at Cup D alone",
+          "Compare Cup A and Cup B (both stay at 20°C so only stirring differs)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "高班科學數據推理要控制變項！A 同 B 水溫都係 20°C，唯一分別係有冇攪拌，時間由 120 秒減到 65 秒（或者比較 C 同 D 亦得），先可以確定係攪拌嘅功勞！",
+        "en": "To prove one factor's effect from a table, pick two trials where EVERYTHING else matches! Comparing A and B keeps temperature fixed at 20°C while changing only stirring (120s down to 65s)."
+      }
+    },
+    {
+      "id": "SCI-P5-18",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（斜面力學實驗數據推理）／ MO DSEDJ 小五（簡單機械數據分析）",
+      "thinkingSkill": "從測力計數據歸納斜面長度與拉力關係",
+      "visualEmoji": "📊 直提:10N ｜ 30cm斜板:6N ｜ 60cm斜板:3.5N",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】把一塊重 10 N 嘅木塊升到高 15 cm 嘅書架：直接垂直提起要用 10 N 力；沿 30 cm 斜板拉上去用 6 N；沿 60 cm 長斜板拉上去只需 3.5 N！數據顯示咩規律？",
+        "en": "Year-end challenge! Lifting a 10 N wooden block onto a 15 cm shelf takes 10 N straight up, 6 N up a 30 cm ramp, and only 3.5 N up a 60 cm ramp! What pattern does the data show?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！把一塊重十牛頓的木塊升到高十五厘米的書架：直接垂直提起要用十牛頓力；沿三十厘米斜板拉上去用六牛頓；沿六十厘米長斜板拉上去只需三點五牛頓！數據顯示什麼規律？",
+        "en": "Year-end challenge! Lifting a 10-newton wooden block onto a 15-centimetre shelf takes 10 newtons straight up, 6 newtons up a 30-centimetre ramp, and only 3.5 newtons up a 60-centimetre ramp. What pattern does the data show?"
+      },
+      "options": {
+        "zh-Hant": [
+          "斜板越長，所需拉力反而越大",
+          "斜板越長越平坦，拉起同一高度所需嘅力越小（越省力），但拉行距離更長",
+          "用斜板可以將木塊變輕一半重量",
+          "斜板長度對拉力完全無任何影響"
+        ],
+        "en": [
+          "The longer the ramp, the larger the pulling force needed",
+          "A longer, gentler ramp needs less pulling force to reach the same height, though over a longer path",
+          "Ramps shrink the actual weight of wood in half",
+          "Ramp length makes zero difference to pulling force"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "睇數據好清楚：高度一樣 15 cm，斜板由 30 cm 加長到 60 cm（更平緩），拉力就由 6 N 跌到 3.5 N，印證「斜面越緩越省力，代價係行遠啲」！",
+        "en": "The numbers tell the story: reaching the same 15 cm height, doubling the ramp from 30 cm to 60 cm makes it gentler and drops the force from 6 N down to 3.5 N!"
+      }
+    },
+    {
+      "id": "SCI-P5-19",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（可再生能源實地數據評估）／ MO DSEDJ 小五（STEM 數據決策）",
+      "thinkingSkill": "依據香港日照實測電壓數據決定太陽能板最佳安裝方案",
+      "visualEmoji": "🏫☀️ 📊 0°平放:4.2V ｜ 22°向南:5.8V ｜ 60°向南:4.9V ｜ 22°向北:3.1V",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】香港小學喺天台正午測試迷你太陽能板輸出電壓：0°平放(4.2 V)、斜 22°向南(5.8 V)、斜 60°向南(4.9 V)、斜 22°向北(3.1 V)。根據實測數據，學校應該點安裝天台太陽能板？",
+        "en": "Year-end challenge! A Hong Kong school tests a mini solar panel at noon: 0° flat (4.2 V), 22° facing South (5.8 V), 60° facing South (4.9 V), 22° facing North (3.1 V). Based on the data, how should they mount rooftop panels?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！香港小學在天台正午測試迷你太陽能板輸出電壓：平放零度得四點二伏特，斜二十二度向南得五點八伏特，斜六十度向南得四點九伏特，斜二十二度向北得三點一伏特。根據實測數據，學校應該怎樣安裝天台太陽能板？",
+        "en": "Year-end challenge! A Hong Kong school tests a mini solar panel at noon: zero degrees flat gives 4.2 volts, 22 degrees facing South gives 5.8 volts, 60 degrees facing South gives 4.9 volts, and 22 degrees facing North gives 3.1 volts. Based on the data, how should they mount rooftop panels?"
+      },
+      "options": {
+        "zh-Hant": [
+          "傾斜大約 22 度面向南方，接收陽光最直接、輸出電壓最高",
+          "傾斜 22 度面向北方，電壓最強",
+          "完全平放 0 度就可以發最多電",
+          "裝喺有瓦遮頭嘅陰涼樓梯底"
+        ],
+        "en": [
+          "Tilted around 22 degrees facing South for the most direct sunlight and highest output",
+          "Tilted 22 degrees facing North for the highest output",
+          "Laid completely flat at 0 degrees to get maximum output",
+          "Installed indoors under shaded stairs"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "數據話我哋知 22° 向南（5.8 V）發電效能最高！因為香港位於北半球約北緯 22 度，全年太陽主要喺南方天空，斜向南約 22 度最易正對陽光！",
+        "en": "The table shows 22° facing South wins at 5.8 V! Because Hong Kong sits around 22° North latitude, the Sun stays mainly in the southern sky—tilting ~22° South catches sunlight most directly!"
+      }
+    },
+    {
+      "id": "SCI-P5-20",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P5",
+      "gradeLabel": {
+        "zh-Hant": "P5（小五・10–11歲）",
+        "en": "P5 / Grade 5 (Age 10–11)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（多步驟混合物分離設計）／ MO DSEDJ 小五（物質性質綜合應用）",
+      "thinkingSkill": "設計多步驟流程完整分離三種混合固體",
+      "visualEmoji": "🥣 🧲鐵粉 + 🏖️幼沙 + 🧂食鹽 ➡️ 分離三寶！",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】唔小心將「鐵粉、幼沙、食鹽」三樣固體撈亂晒喺同一個碗入面！想逐樣乾淨分返出嚟，邊個實驗步驟次序最正確？",
+        "en": "Year-end challenge! Iron filings, fine sand, and table salt accidentally got mixed together in one bowl! Which step-by-step order separates ALL THREE cleanly?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！不小心把鐵粉、細沙、食鹽三樣固體混在同一個碗裡面！想逐樣乾淨分出來，哪個實驗步驟次序最正確？",
+        "en": "Year-end challenge! Iron filings, fine sand, and table salt accidentally got mixed together in one bowl. Which step-by-step order separates all three cleanly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "先加水過濾出鐵粉同食鹽，再用磁石吸走幼沙",
+          "直接用嘴把比較輕嘅食鹽全部吹走",
+          "先用磁石吸走鐵粉 → 加水溶解食鹽再過濾隔出幼沙 → 最後加熱蒸發鹽水取回食鹽",
+          "先用高溫炒熟整碗混合物，再用筷子逐粒夾返出嚟"
+        ],
+        "en": [
+          "Add water and filter out iron and salt, then use a magnet on sand",
+          "Blow the lighter salt grains away with your mouth",
+          "First pull out iron filings with a magnet; second add water to dissolve salt and filter out sand; third evaporate the water to recover salt",
+          "Roast the whole mixture in a pan and pick pieces out with chopsticks"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "完美科學偵探方案！第一步趁乾燥用「磁力」吸走鐵粉；第二步加水溶鹽並用「過濾」隔走唔溶嘅幼沙；第三步用「蒸發」從鹽水攞返白白淨嘅食鹽，三樣全部完美歸位！",
+        "en": "Master detective plan! Step 1: Use a magnet while dry to lift out magnetic iron filings. Step 2: Add water to dissolve salt and filter out insoluble sand. Step 3: Evaporate the water to get back solid salt!"
+      }
+    }
+  ]
+}

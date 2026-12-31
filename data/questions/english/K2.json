@@ -1,0 +1,614 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "english",
+  "subjectName": {
+    "zh-Hant": "英文",
+    "en": "English"
+  },
+  "grade": "K2",
+  "level": 1,
+  "age": 4,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K2 日常生活英語與語音意識）",
+  "questions": [
+    {
+      "id": "ENG-K2-01",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常物品詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "生活物品辨識與詞彙配對",
+      "visualEmoji": "📖🌙",
+      "prompt": {
+        "zh-Hant": "臨瞓前媽媽會拎一本彩色故事書同你一齊睇，「書本」英文點講？",
+        "en": "Before bedtime, Mom reads a colorful story to you from this. What is it?"
+      },
+      "speechText": {
+        "zh-Hant": "臨瞓前媽媽會拎一本彩色故事書同你一齊睇，書本英文點講？",
+        "en": "Before bedtime, Mom reads a colorful story to you from this. What is it?"
+      },
+      "options": {
+        "zh-Hant": ["Cup", "Chair", "Book"],
+        "en": ["Cup", "Chair", "Book"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "一頁一頁有圖畫同故事嘅書本，英文係「Book」！",
+        "en": "Something with pages full of pictures and stories is a Book!"
+      }
+    },
+    {
+      "id": "ENG-K2-02",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常物品詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "校園用品分類",
+      "visualEmoji": "🎒🏫",
+      "prompt": {
+        "zh-Hant": "朝早返學要孭起裝住水壺同手帕嘅書包，「書包／袋」英文係邊個字？",
+        "en": "You carry your water bottle and snacks inside this to school. What is it?"
+      },
+      "speechText": {
+        "zh-Hant": "朝早返學要孭起裝住水壺同手帕嘅書包，書包英文係邊個字？",
+        "en": "You carry your water bottle and snacks inside this to school. What is it?"
+      },
+      "options": {
+        "zh-Hant": ["Bag", "Book", "Cup"],
+        "en": ["Bag", "Book", "Cup"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "用嚟裝起返學用品嘅書包或者袋，英文都叫「Bag」！",
+        "en": "We pack our school things inside a Bag!"
+      }
+    },
+    {
+      "id": "ENG-K2-03",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常物品詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "生活用途與名詞配對",
+      "visualEmoji": "🥤💧",
+      "prompt": {
+        "zh-Hant": "跑完步好口渴，我哋會用小水杯飲水，「杯」用英文點講？",
+        "en": "You feel thirsty after running and pour water into this to drink. What is it?"
+      },
+      "speechText": {
+        "zh-Hant": "跑完步好口渴，我哋會用小水杯飲水，杯用英文點講？",
+        "en": "You feel thirsty after running and pour water into this to drink. What is it?"
+      },
+      "options": {
+        "zh-Hant": ["Chair", "Cup", "Bag"],
+        "en": ["Chair", "Cup", "Bag"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "用嚟裝水同牛奶飲嘅杯仔，英文係「Cup」！",
+        "en": "We hold water or milk to drink in a Cup!"
+      }
+    },
+    {
+      "id": "ENG-K2-04",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（課室物品詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "課室物件功能配對",
+      "visualEmoji": "🪑🎨",
+      "prompt": {
+        "zh-Hant": "喺課室畫畫同食茶點之前，要乖乖坐喺小椅子上面，「椅子」英文點講？",
+        "en": "Before drawing or eating snacks in class, you sit nicely on this. What is it?"
+      },
+      "speechText": {
+        "zh-Hant": "喺課室畫畫同食茶點之前，要乖乖坐喺小椅子上面，椅子英文點講？",
+        "en": "Before drawing or eating snacks in class, you sit nicely on this. What is it?"
+      },
+      "options": {
+        "zh-Hant": ["Book", "Cup", "Chair"],
+        "en": ["Book", "Cup", "Chair"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "俾我哋坐低畫畫同食嘢嘅椅子，英文係「Chair」！",
+        "en": "We sit down nicely on a Chair!"
+      }
+    },
+    {
+      "id": "ENG-K2-05",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（天氣詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "自然天氣觀察與描述",
+      "visualEmoji": "☀️🏞️",
+      "prompt": {
+        "zh-Hant": "今日太陽公公出來啦，天氣暖洋洋啱晒去郊野公園野餐，「晴朗嘅」英文點講？",
+        "en": "The bright sun is shining in the sky! What kind of weather is today?"
+      },
+      "speechText": {
+        "zh-Hant": "今日太陽公公出來啦，天氣暖洋洋啱晒去郊野公園野餐，晴朗嘅英文點講？",
+        "en": "The bright sun is shining in the sky! What kind of weather is today?"
+      },
+      "options": {
+        "zh-Hant": ["Sunny", "Rainy", "Sad"],
+        "en": ["Sunny", "Rainy", "Sad"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "太陽英文係 sun，有大太陽嘅晴天就叫「Sunny」！",
+        "en": "When the bright sun shines in the sky, we call it Sunny!"
+      }
+    },
+    {
+      "id": "ENG-K2-06",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（天氣詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "天氣變化與詞彙配對",
+      "visualEmoji": "🌧️☔",
+      "prompt": {
+        "zh-Hant": "窗外面「滴答滴答」落雨啦，要著雨靴同擔遮出街，「落雨嘅」英文係咩？",
+        "en": "Pitter-patter! Raindrops are falling outside the window. What is the weather like?"
+      },
+      "speechText": {
+        "zh-Hant": "窗外面滴答滴答落雨啦，要著雨靴同擔遮出街，落雨嘅英文係咩？",
+        "en": "Pitter-patter! Raindrops are falling outside the window. What is the weather like?"
+      },
+      "options": {
+        "zh-Hant": ["Sunny", "Rainy", "Happy"],
+        "en": ["Sunny", "Rainy", "Happy"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "雨水係 rain，落緊雨嘅天氣就係「Rainy」！",
+        "en": "When raindrops fall from the clouds, the weather is Rainy!"
+      }
+    },
+    {
+      "id": "ENG-K2-07",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（情緒表達）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "表情觀察與情緒命名",
+      "visualEmoji": "😄⭐",
+      "prompt": {
+        "zh-Hant": "老師讚你乖，仲貼咗一粒閃令令星星貼紙，你笑到見牙唔見眼，「開心」英文點講？",
+        "en": "You got a shiny star sticker and have a big smile! How do you feel?"
+      },
+      "speechText": {
+        "zh-Hant": "老師讚你乖，仲貼咗一粒閃令令星星貼紙，你笑到見牙唔見眼，開心英文點講？",
+        "en": "You got a shiny star sticker and have a big smile! How do you feel?"
+      },
+      "options": {
+        "zh-Hant": ["Sad", "Hungry", "Happy"],
+        "en": ["Sad", "Hungry", "Happy"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "笑眯眯、好開心嘅感覺，英文係「Happy」！",
+        "en": "When we smile brightly and feel joyful, we are Happy!"
+      }
+    },
+    {
+      "id": "ENG-K2-08",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（情緒表達）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "同理心與情緒辨識",
+      "visualEmoji": "😢🍦",
+      "prompt": {
+        "zh-Hant": "唔小心跌咗粒雪糕落地下，覺得有啲唔開心想喊，「傷心」英文係咩？",
+        "en": "Oh no, your ice cream fell on the ground! How might you feel?"
+      },
+      "speechText": {
+        "zh-Hant": "唔小心跌咗粒雪糕落地下，覺得有啲唔開心想喊，傷心英文係咩？",
+        "en": "Oh no, your ice cream fell on the ground! How might you feel?"
+      },
+      "options": {
+        "zh-Hant": ["Sad", "Happy", "Sunny"],
+        "en": ["Sad", "Happy", "Sunny"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "唔開心、想流眼淚嘅感覺英文叫「Sad」，抱抱安慰下就好返啦！",
+        "en": "Feeling down or wanting to cry means feeling Sad."
+      }
+    },
+    {
+      "id": "ENG-K2-09",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（身體感受詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "身體訊號與需要表達",
+      "visualEmoji": "😋🥟",
+      "prompt": {
+        "zh-Hant": "去酒樓等飲茶嘅時候，個肚仔「咕嚕咕嚕」叫好想食蝦餃燒賣，「肚餓」英文點講？",
+        "en": "Your tummy goes grumble-grumble before lunch! How do you feel?"
+      },
+      "speechText": {
+        "zh-Hant": "去酒樓等飲茶嘅時候，個肚仔咕嚕咕嚕叫好想食蝦餃燒賣，肚餓英文點講？",
+        "en": "Your tummy goes grumble-grumble before lunch! How do you feel?"
+      },
+      "options": {
+        "zh-Hant": ["Rainy", "Hungry", "Sorry"],
+        "en": ["Rainy", "Hungry", "Sorry"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "肚仔餓想食嘢嘅感覺，英文係「Hungry」！",
+        "en": "When your tummy rumbles and wants food, you feel Hungry!"
+      }
+    },
+    {
+      "id": "ENG-K2-10",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（禮貌問候）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "時間情境與禮貌問候",
+      "visualEmoji": "🌅👩‍🏫🏫",
+      "prompt": {
+        "zh-Hant": "朝早八點半返到幼稚園見到陳老師，非常有禮貌咁講「早晨」，英文點講？",
+        "en": "It is 8:30 in the morning and you meet Miss Chan at school. What polite greeting do you say?"
+      },
+      "speechText": {
+        "zh-Hant": "朝早八點半返到幼稚園見到陳老師，非常有禮貌咁講早晨，英文點講？",
+        "en": "It is 8:30 in the morning and you meet Miss Chan at school. What polite greeting do you say?"
+      },
+      "options": {
+        "zh-Hant": ["Good morning!", "Sorry!", "Good night!"],
+        "en": ["Good morning!", "Sorry!", "Good night!"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "朝早見到老師同同學講早晨，英文就係「Good morning!」",
+        "en": "We greet teachers and friends with Good morning in the morning!"
+      }
+    },
+    {
+      "id": "ENG-K2-11",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（禮貌用語）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "禮貌請求的社交應用",
+      "visualEmoji": "🍪🙏",
+      "prompt": {
+        "zh-Hant": "想請媽媽拎一塊餅乾俾你，加個魔法禮貌詞「唔該／請」，英文係邊個字？",
+        "en": "You want to ask Mom nicely for a biscuit. Which magic polite word should you add?"
+      },
+      "speechText": {
+        "zh-Hant": "想請媽媽拎一塊餅乾俾你，加個魔法禮貌詞唔該，英文係邊個字？",
+        "en": "You want to ask Mom nicely for a biscuit. Which magic polite word should you add?"
+      },
+      "options": {
+        "zh-Hant": ["Sorry", "Sunny", "Please"],
+        "en": ["Sorry", "Sunny", "Please"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "請人幫手或者想要一樣嘢時講「Please」，人人都會好樂意幫你！",
+        "en": "Adding the magic word Please makes every request polite and kind!"
+      }
+    },
+    {
+      "id": "ENG-K2-12",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（禮貌道歉）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "衝突修復與道歉禮儀",
+      "visualEmoji": "🙇‍♂️🤝",
+      "prompt": {
+        "zh-Hant": "排隊嘅時候唔小心輕輕撞到前面同學仔，應該即刻講邊句英文道歉？",
+        "en": "You accidentally bump into a classmate while lining up. What polite word should you say right away?"
+      },
+      "speechText": {
+        "zh-Hant": "排隊嘅時候唔小心輕輕撞到前面同學仔，應該即刻講邊句英文道歉？",
+        "en": "You accidentally bump into a classmate while lining up. What polite word should you say right away?"
+      },
+      "options": {
+        "zh-Hant": ["Please", "Sorry", "Happy"],
+        "en": ["Please", "Sorry", "Happy"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "唔小心撞到人講聲「Sorry」表示對唔住，係好有風度嘅小朋友！",
+        "en": "Saying Sorry right away shows you care when an accident happens!"
+      }
+    },
+    {
+      "id": "ENG-K2-13",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（字母與語音意識 Phonics）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "字首語音直覺（Letter A）",
+      "visualEmoji": "🔤🍎",
+      "prompt": {
+        "zh-Hant": "字母「A」嘅好朋友邊個係用「a」開頭㗎？（A is for ...）",
+        "en": "Which picture word starts with the letter A sound? A is for..."
+      },
+      "speechText": {
+        "zh-Hant": "字母 A 嘅好朋友邊個係用 a 開頭㗎？",
+        "en": "Which picture word starts with the letter A sound? A is for..."
+      },
+      "options": {
+        "zh-Hant": ["Apple", "Ball", "Cat"],
+        "en": ["Apple", "Ball", "Cat"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "A is for Apple！Apple 第一個字母就係 A 呀！",
+        "en": "A is for Apple! Listen to the first sound in Apple!"
+      }
+    },
+    {
+      "id": "ENG-K2-14",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（字母與語音意識 Phonics）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "字首語音直覺（Letter B）",
+      "visualEmoji": "🔤⚽",
+      "prompt": {
+        "zh-Hant": "喺公園踢緊彈彈下嘅皮球！邊個字係字母「B」開頭㗎？（B is for ...）",
+        "en": "Bounce, bounce! Which word starts with the letter B sound? B is for..."
+      },
+      "speechText": {
+        "zh-Hant": "喺公園踢緊彈彈下嘅皮球！邊個字係字母 B 開頭㗎？",
+        "en": "Bounce, bounce! Which word starts with the letter B sound? B is for..."
+      },
+      "options": {
+        "zh-Hant": ["Apple", "Duck", "Ball"],
+        "en": ["Apple", "Duck", "Ball"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "B is for Ball！皮球「Ball」係由字母 B 開始㗎！",
+        "en": "B is for Ball! Ball starts with the b sound of letter B!"
+      }
+    },
+    {
+      "id": "ENG-K2-15",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（字母與語音意識 Phonics）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "字首語音直覺（Letter C）",
+      "visualEmoji": "🔤🐱",
+      "prompt": {
+        "zh-Hant": "邊隻可愛動物嘅英文名係用字母「C」開頭㗎？（C is for ...）",
+        "en": "Which cute animal word starts with the letter C sound? C is for..."
+      },
+      "speechText": {
+        "zh-Hant": "邊隻可愛動物嘅英文名係用字母 C 開頭㗎？",
+        "en": "Which cute animal word starts with the letter C sound? C is for..."
+      },
+      "options": {
+        "zh-Hant": ["Dog", "Cat", "Fish"],
+        "en": ["Dog", "Cat", "Fish"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "C is for Cat！小貓「Cat」係用 C 開頭㗎！",
+        "en": "C is for Cat! Listen to the first c sound in Cat!"
+      }
+    },
+    {
+      "id": "ENG-K2-16",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（字母與語音意識 Phonics）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "字首語音直覺（Letter D）",
+      "visualEmoji": "🔤🦆",
+      "prompt": {
+        "zh-Hant": "「呱呱呱」喺水池游水嘅鴨仔，邊個英文字係「D」開頭㗎？（D is for ...）",
+        "en": "Quack, quack! Which animal word starts with the letter D sound? D is for..."
+      },
+      "speechText": {
+        "zh-Hant": "呱呱呱喺水池游水嘅鴨仔，邊個英文字係 D 開頭㗎？",
+        "en": "Quack, quack! Which animal word starts with the letter D sound? D is for..."
+      },
+      "options": {
+        "zh-Hant": ["Duck", "Egg", "Bag"],
+        "en": ["Duck", "Egg", "Bag"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "D is for Duck！小鴨仔「Duck」正正係 D 字頭呀！",
+        "en": "D is for Duck! Duck starts with the d sound of letter D!"
+      }
+    },
+    {
+      "id": "ENG-K2-17",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（天氣與生活應對推理）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "天氣情境與物品機能推理",
+      "visualEmoji": "🚇🌧️❓",
+      "prompt": {
+        "zh-Hant": "行出地鐵站先發現外面變成「Rainy day」，唔想淋濕頭，你需要邊樣物件？",
+        "en": "You walk out of the station and see it is a rainy day! What do you need to stay dry?"
+      },
+      "speechText": {
+        "zh-Hant": "行出地鐵站先發現外面變成落雨天，唔想淋濕頭，你需要邊樣物件？",
+        "en": "You walk out of the station and see it is a rainy day! What do you need to stay dry?"
+      },
+      "options": {
+        "zh-Hant": ["Book", "Chair", "Umbrella"],
+        "en": ["Book", "Chair", "Umbrella"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "落雨（Rainy）出街就要擔雨遮，雨遮英文係「Umbrella」！",
+        "en": "On a rainy day, we open an Umbrella to keep dry!"
+      }
+    },
+    {
+      "id": "ENG-K2-18",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（感受與禮貌請求結合）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "情緒需求＋禮貌用語整合",
+      "visualEmoji": "🍞😋🙏",
+      "prompt": {
+        "zh-Hant": "下晝茶點時間你覺得「Hungry」，好想食菠蘿包／麵包，應該有禮貌咁同媽媽講邊句？",
+        "en": "At snack time you feel hungry and want some bread. How do you ask Mom politely?"
+      },
+      "speechText": {
+        "zh-Hant": "下晝茶點時間你覺得好肚餓，好想食麵包，應該有禮貌咁同媽媽講邊句？",
+        "en": "At snack time you feel hungry and want some bread. How do you ask Mom politely?"
+      },
+      "options": {
+        "zh-Hant": ["Good morning, Chair!", "Bread, please!", "Rainy, sorry!"],
+        "en": ["Good morning, Chair!", "Bread, please!", "Rainy, sorry!"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "想食麵包又加上禮貌詞「please」，講「Bread, please!」就最得體啦！",
+        "en": "Saying Bread, please tells Mom what you want in a super polite way!"
+      }
+    },
+    {
+      "id": "ENG-K2-19",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（語音與物品雙重配對）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "字首語音（Phonics）＋物件功能推理",
+      "visualEmoji": "🔤🎒🥪",
+      "prompt": {
+        "zh-Hant": "小偵探挑戰：搵一樣用字母「B」開頭、而且返學用嚟裝水壺同茶點嘅物品！",
+        "en": "Word detective: Find the school item that starts with B and holds your snacks and water bottle!"
+      },
+      "speechText": {
+        "zh-Hant": "小偵探挑戰：搵一樣用字母 B 開頭、而且返學用嚟裝水壺同茶點嘅物品！",
+        "en": "Word detective: Find the school item that starts with B and holds your snacks and water bottle!"
+      },
+      "options": {
+        "zh-Hant": ["Bag", "Cup", "Chair"],
+        "en": ["Bag", "Cup", "Chair"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "裝茶點同水壺嘅係書包，而且「Bag」正正係用 B 字頭呀！",
+        "en": "A Bag starts with the letter B and carries all your school things!"
+      }
+    },
+    {
+      "id": "ENG-K2-20",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 語文（社交情境解決能力）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "兩步社交解難與禮儀判斷",
+      "visualEmoji": "🧱💥🤝",
+      "prompt": {
+        "zh-Hant": "喺圖書角唔小心踢冧咗同學砌緊嘅積木，你第一句要講咩，再幫佢一齊執返好？",
+        "en": "You accidentally knock over a friend's toy blocks. Before helping rebuild them, what should you say first?"
+      },
+      "speechText": {
+        "zh-Hant": "喺圖書角唔小心踢冧咗同學砌緊嘅積木，你第一句要講咩，再幫佢一齊執返好？",
+        "en": "You accidentally knock over a friend's toy blocks. Before helping rebuild them, what should you say first?"
+      },
+      "options": {
+        "zh-Hant": ["Happy!", "Sunny!", "Sorry!"],
+        "en": ["Happy!", "Sunny!", "Sorry!"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "整冧朋友積木要先講「Sorry!」道歉，跟住一齊執返好，先係好朋友！",
+        "en": "First we say Sorry, and then we help pick up the blocks together!"
+      }
+    }
+  ]
+}

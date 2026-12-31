@@ -1,0 +1,2114 @@
+{
+    "schemaVersion":  "2.0",
+    "subject":  "iq",
+    "subjectName":  {
+                        "zh-Hant":  "IQ 思維挑戰",
+                        "en":  "IQ \u0026 Brain Teasers"
+                    },
+    "grade":  "L2-L3",
+    "minLevel":  2,
+    "maxLevel":  3,
+    "curriculumScope":  "拓展思維科（Level 2–3／6–10 歲）：結合香港教育局（EDB）共通能力（創造力、明辨性思考與解難）及澳門教青局（DSEDJ）思維培養目標，透過趣味腦筋急轉彎、空間推理與生活邏輯謎題訓練橫向思維",
+    "questions":  [
+                      {
+                          "id":  "IQ-L2-01",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（明辨性思考與破除直覺誤區）/ MO DSEDJ 邏輯與觀察力",
+                          "thinkingSkill":  "區分「重量」與「體積」概念，不受物件大細誤導",
+                          "visualEmoji":  "⚖️ 1公斤 🪶羽毛 vs 1公斤 🔩鐵塊",
+                          "prompt":  {
+                                         "zh-Hant":  "喺街市嘅大天平上面，左邊放咗一大袋重 1 公斤嘅羽毛，右邊放咗一嚿重 1 公斤嘅鐵塊。邊一邊會重啲、壓落去？",
+                                         "en":  "On a big balance scale, the left side holds 1 kg of fluffy feathers, and the right side holds 1 kg of solid iron. Which side is heavier and goes down?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "想一想！天平左邊有一公斤羽毛，右邊有一公斤鐵塊，邊一邊會重啲呢？",
+                                             "en":  "Think carefully! One side of a scale has 1 kilogram of feathers, and the other side has 1 kilogram of iron. Which side is heavier?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "鐵塊嗰邊重啲",
+                                                          "羽毛嗰邊重啲",
+                                                          "兩邊一樣重，天平保持平衡",
+                                                          "羽毛好輕，完全冇重量"
+                                                      ],
+                                          "en":  [
+                                                     "The iron side is heavier",
+                                                     "The feathers side is heavier",
+                                                     "Both weigh the same, so the scale stays balanced",
+                                                     "Feathers are too light to have any weight"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "哈哈，中計未呢？兩邊都講明係「1 公斤」，所以重量完全一樣！羽毛只係睇落一大袋佔地方啲，並唔代表輕啲㗎！",
+                                              "en":  "Aha! Both are 1 kilogram, so they weigh the exact same! Feathers just take up a bigger bag, not less weight!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_01.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-02",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（排序推理與專注審題）/ MO DSEDJ 思維訓練",
+                          "thinkingSkill":  "位置與順序推理，冷靜睇清楚「超越邊個」",
+                          "visualEmoji":  "🏃💨 🥇第1名 ⬅️ 🥈第2名 ⬅️ 你！",
+                          "prompt":  {
+                                         "zh-Hant":  "學校陸運會跑步比賽，你一路加速衝刺，臨近終點時成功超越咗「第 2 名」嘅同學！請問你而家係第幾名？",
+                                         "en":  "You are running in the School Sports Day race. Right before the finish line, you overtake the runner in 2nd place! What place are you in now?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校陸運會跑步比賽，你成功超越咗原本排第二名嘅同學，請問你而家排第幾名？",
+                                             "en":  "In a school race, you just overtook the runner in second place! What place are you in now?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "第 1 名",
+                                                          "第 2 名",
+                                                          "第 3 名",
+                                                          "最後一名"
+                                                      ],
+                                          "en":  [
+                                                     "1st place",
+                                                     "2nd place",
+                                                     "3rd place",
+                                                     "Last place"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "你取代咗原本第 2 名嘅位置，成為新嘅第 2 名！原本第 1 名嘅同學仲喺你前面未過到呀！",
+                                              "en":  "You take the 2nd place spot from the runner you passed—the 1st place runner is still ahead of you!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_02.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-03",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（逆向思考與生活觀察）/ MO DSEDJ 解難能力",
+                          "thinkingSkill":  "逆向追蹤事件發展（熄咗嘅蠟燭先至唔會燒晒）",
+                          "visualEmoji":  "🕯️🕯️🕯️🕯️🕯️🕯️🕯️ ｜ 💨 吹熄 3 支",
+                          "prompt":  {
+                                         "zh-Hant":  "枱面點著咗 7 支蠟燭。一陣風吹過，吹熄咗其中 3 支，大家都冇再去理佢哋。到最後，仍然點著嗰幾支全部燒晒熔化消失，請問枱面最後剩低幾多支蠟燭？",
+                                         "en":  "7 candles are lit on a table. A breeze blows out 3 of them, and nobody touches them afterward. Later, the candles that stayed lit burn all the way down until nothing is left. How many candles remain on the table?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "枱面點著咗七支蠟燭，一陣風吹熄咗三支。到最後，繼續點著嗰幾支全部燒晒熔化晒，請問枱面最後剩低幾多支蠟燭？",
+                                             "en":  "Seven candles are lit on a table, and a breeze blows out three of them. Later, the ones still lit burn all the way away. How many candles are left on the table?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "3 支",
+                                                          "4 支",
+                                                          "7 支",
+                                                          "0 支"
+                                                      ],
+                                          "en":  [
+                                                     "3 candles",
+                                                     "4 candles",
+                                                     "7 candles",
+                                                     "0 candles"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "吹熄咗嗰 3 支蠟燭因為冇繼續燒，所以一直完整留喺枱面！反而仲著緊嗰 4 支慢慢燒完就唔見咗喇！",
+                                              "en":  "The 3 candles that blew out stopped burning, so they stayed intact on the table! The other 4 kept burning until they melted away!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_03.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-04",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（專注力與資訊篩選）/ MO DSEDJ 語言理解與思維",
+                          "thinkingSkill":  "專注捕捉開頭關鍵線索，唔會被無關數字分心",
+                          "visualEmoji":  "🚌 司機：你！ ｜ +5️⃣ −2️⃣ +4️⃣ −1️⃣",
+                          "prompt":  {
+                                         "zh-Hant":  "想像「你」正喺度揸一架雙層巴士！巴士原本有 3 個乘客；第 1 個站上咗 5 個人；第 2 個站落咗 2 個、再上咗 4 個人；第 3 個站落咗 1 個人。請問巴士司機今年幾多歲？",
+                                         "en":  "Imagine YOU are driving a double-decker bus! The bus starts with 3 passengers. At Stop 1, 5 people get on. At Stop 2, 2 get off and 4 get on. At Stop 3, 1 gets off. How old is the bus driver?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "巴士腦筋急轉彎！想像你正喺度揸一架雙層巴士。原本有三個乘客，第一站上五個，第二站落兩個再上四個，第三站落一個。請問巴士司機今年幾多歲？",
+                                             "en":  "Bus brain teaser! Imagine you are driving a double-decker bus. Three passengers are on board, then five get on, two get off, four get on, and one gets off. How old is the bus driver?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "9 歲",
+                                                          "10 歲",
+                                                          "35 歲",
+                                                          "就係你而家嘅歲數（司機就係你！）"
+                                                      ],
+                                          "en":  [
+                                                     "9 years old",
+                                                     "10 years old",
+                                                     "35 years old",
+                                                     "Your very own age (YOU are the driver!)"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "哈哈！一開頭已經話「你正喺度揸巴士」，所以司機就係你呀！乘客上上落落啲數字全部都係用嚟考吓你有冇留心聽題目㗎！",
+                                              "en":  "Haha! The puzzle started with \u0027Imagine YOU are driving the bus\u0027—so you are the driver! All those passenger numbers were just a fun distraction!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_04.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-05",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（創意思維與多角度解難）/ MO DSEDJ 創意思考",
+                          "thinkingSkill":  "跳出固有框架，結合「物件＋容器」諗辦法",
+                          "visualEmoji":  "🧺 🍎🍎🍎🍎 ➔ 👧👦👧👦（每人1個，籃仲有1個！）",
+                          "prompt":  {
+                                         "zh-Hant":  "野餐籃入面有 4 個蘋果，你分俾 4 位好朋友每人 1 個蘋果，但係最後個野餐籃入面竟然仲剩低 1 個蘋果！點解會咁㗎？",
+                                         "en":  "There are 4 apples in a picnic basket. You give 1 apple to each of your 4 friends, yet there is still 1 apple left inside the basket! How is that possible?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "野餐籃入面有四個蘋果，你分俾四個好朋友每人一個，但係最後籃入面竟然仲有一個蘋果！點解會咁神奇呢？",
+                                             "en":  "A basket holds four apples. You give one apple to each of your four friends, yet one apple is still inside the basket! How can that be?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "籃入面其實本來有 5 個蘋果",
+                                                          "有兩個朋友一齊分半個蘋果",
+                                                          "最後一個朋友連籃帶蘋果一齊攞走",
+                                                          "其中一個蘋果變咗做魔法蘋果"
+                                                      ],
+                                          "en":  [
+                                                     "There were actually 5 apples in the basket",
+                                                     "Two friends shared half an apple",
+                                                     "The last friend took the basket with the 4th apple still inside",
+                                                     "One apple was invisible"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "好聰明呀！前 3 位朋友每人用手攞 1 個蘋果，第 4 位朋友直接連埋個野餐籃一齊接走，咁佢就有自己嗰個蘋果，而籃入面亦真係仲有個蘋果！",
+                                              "en":  "Clever! The first 3 friends each take 1 apple, and the 4th friend takes the whole basket with the 4th apple still sitting inside it!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_05.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-06",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學科（光與影生活觀察）/ MO DSEDJ 自然現象推理",
+                          "thinkingSkill":  "空間方向感：光線方向與影子位置關係",
+                          "visualEmoji":  "☀️ ➔ 👀你 ➔ ❓影子喺邊度？",
+                          "prompt":  {
+                                         "zh-Hant":  "晴朗嘅下午去維多利亞公園玩，如果你面向太陽站立（太陽喺你正前方），你嘅影子會跌喺邊度？",
+                                         "en":  "On a sunny afternoon at the park, if you stand directly facing the sun, where will your shadow fall?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "晴朗嘅下午去公園玩，如果你面對住太陽企喺度，你嘅影子會出現喺邊一個方向呢？",
+                                             "en":  "On a sunny afternoon, if you stand facing the sun, where does your shadow fall?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "喺你身後面",
+                                                          "喺你正前方",
+                                                          "喺太陽上面",
+                                                          "陽光好猛，所以唔會有影子"
+                                                      ],
+                                          "en":  [
+                                                     "Behind you",
+                                                     "Directly in front of you",
+                                                     "Up in the sky next to the sun",
+                                                     "There is no shadow in bright sunlight"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "光線直線向前照，你嘅身體喺前面擋住咗太陽光，所以影子一定會跌喺你身後面！",
+                                              "en":  "Sunlight travels in straight lines from the front, and your body blocks it—so your shadow always stretches out behind you!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_06.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-07",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科與科學科（對稱與鏡面反射）/ MO DSEDJ 空間知覺",
+                          "thinkingSkill":  "理解鏡面左右對調嘅空間翻轉",
+                          "visualEmoji":  "🪞 鏡入面嘅時鐘：🕒 3點正 ｜ 真實時鐘：❓",
+                          "prompt":  {
+                                         "zh-Hant":  "房後面牆上掛住一個冇數字嘅指針時鐘。當你照鏡時，睇到鏡入面嘅時鐘顯示「3 點正」（分針指上、時針指右）。咁牆上真實嘅時鐘係幾多點？",
+                                         "en":  "Behind you on the wall is a clock with no numbers. Looking in a mirror, the reflected clock shows 3 o\u0027clock (minute hand pointing up, hour hand pointing right). What is the REAL time on the wall clock?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "照鏡小謎題！你喺鏡入面睇到牆上嘅時鐘指住三點正，分針向上、時針向右。請問真實嘅時鐘而家係幾點鐘呢？",
+                                             "en":  "Mirror puzzle! In the mirror, the clock behind you shows three o\u0027clock, with the hour hand pointing right. What is the real time?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "3 點正",
+                                                          "9 點正",
+                                                          "6 點正",
+                                                          "12 點正"
+                                                      ],
+                                          "en":  [
+                                                     "3 o\u0027clock",
+                                                     "9 o\u0027clock",
+                                                     "6 o\u0027clock",
+                                                     "12 o\u0027clock"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "鏡子會將「左右」對調，但「上下」唔會變！分針指上仍然係 12；鏡入面指「右」嘅時針，真實其實係指「左」，即係 9 點正！",
+                                              "en":  "Mirrors flip left and right, not up and down! Up stays at 12, and pointing right in the mirror means it really points left—so it is 9 o\u0027clock!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_07.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-08",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（等量代換思維）/ MO DSEDJ 數量關係推理",
+                          "thinkingSkill":  "等量代換推理（用圖形橋樑換算數量）",
+                          "visualEmoji":  "⚖️ 1🍍 = 🍎🍎 ｜ 1🍎 = 🍓🍓🍓 ｜ 1🍍 = ❓🍓",
+                          "prompt":  {
+                                         "zh-Hant":  "水果檔有兩個平衡咗嘅天平：① 1 個菠蘿等於 2 個蘋果咁重；② 1 個蘋果等於 3 粒士多啤梨咁重。請問 1 個菠蘿等於幾多粒士多啤梨咁重？",
+                                         "en":  "At a fruit stall, two balance scales are level: (1) 1 pineapple weighs the same as 2 apples; (2) 1 apple weighs the same as 3 strawberries. How many strawberries weigh the same as 1 pineapple?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "水果天平推理！一個菠蘿等於兩個蘋果咁重，而一個蘋果又等於三粒士多啤梨咁重。請問一個菠蘿等於幾多粒士多啤梨呢？",
+                                             "en":  "Fruit scale puzzle! One pineapple equals two apples, and one apple equals three strawberries. How many strawberries equal one pineapple?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "3 粒士多啤梨",
+                                                          "4 粒士多啤梨",
+                                                          "5 粒士多啤梨",
+                                                          "6 粒士多啤梨"
+                                                      ],
+                                          "en":  [
+                                                     "3 strawberries",
+                                                     "4 strawberries",
+                                                     "5 strawberries",
+                                                     "6 strawberries"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "逐級換上去：1 個蘋果換 3 粒士多啤梨，咁 2 個蘋果就換到 3 + 3 = 6 粒士多啤梨！所以 1 個菠蘿等於 6 粒士多啤梨！",
+                                              "en":  "Swap step by step: 1 apple equals 3 strawberries, so 2 apples equal 3 plus 3, which is 6 strawberries! One pineapple equals 6 strawberries!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_08.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-09",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（不變量思維與年齡差推理）/ MO DSEDJ 邏輯推理",
+                          "thinkingSkill":  "把握「年齡差永遠不變」嘅關鍵規律，不被「一半」誤導",
+                          "visualEmoji":  "🧒4歲＋👶細佬(半歲數=2歲) ➔ 🧒10歲＋👶❓歲",
+                          "prompt":  {
+                                         "zh-Hant":  "你 4 歲嗰陣，細佬啱啱好係你歲數嘅一半（即係 2 歲）。轉眼間你今年已經 10 歲啦，請問細佬而家幾多歲？",
+                                         "en":  "When you were 4 years old, your little brother was half your age (2 years old). Now you are 10 years old! How old is your little brother now?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年齡小謎題！你四歲嗰陣，細佬係你歲數嘅一半，即係兩歲。而家你十歲啦，咁細佬今年幾多歲呢？",
+                                             "en":  "Age puzzle! When you were 4, your little brother was half your age, so he was 2. Now you are 10. How old is your brother?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "8 歲",
+                                                          "5 歲",
+                                                          "6 歲",
+                                                          "12 歲"
+                                                      ],
+                                          "en":  [
+                                                     "8 years old",
+                                                     "5 years old",
+                                                     "6 years old",
+                                                     "12 years old"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "記住呀，兩個人相差嘅歲數永遠唔會變！你 4 歲、細佬 2 歲，即係細佬永遠細你 2 歲；你 10 歲時，細佬就係 10 − 2 = 8 歲，唔係永遠得你一半㗎！",
+                                              "en":  "Remember, the age difference between siblings NEVER changes! He is always 2 years younger than you, so when you are 10, he is 10 − 2 = 8 years old!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_09.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-10",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（明辨性思考與全面觀察）/ MO DSEDJ 邏輯與日常常識",
+                          "thinkingSkill":  "打破「只有 2 月」嘅思維定勢，理解「最少 28 日」",
+                          "visualEmoji":  "📅 1月・2月・3月…12月 ｜ 邊個月有「第 28 日」？",
+                          "prompt":  {
+                                         "zh-Hant":  "月曆上面有大月（31 日）同小月（30 日），仲有 2 月通常係 28 日。請問一年 12 個月入面，一共有幾多個月份係「最少有 28 日（有第 28 號）」？",
+                                         "en":  "On a calendar, some months have 31 days, some have 30 days, and February usually has 28 days. Out of all 12 months in a year, how many months have AT LEAST 28 days?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "月曆腦筋急轉彎！有啲月有三十一日，有啲三十日，二月得二十八日。請問一年十二個月入面，一共有幾多個月係最少有二十八日呢？",
+                                             "en":  "Calendar brain teaser! Some months have 31 days, some have 30, and February has 28. How many months in a year have at least 28 days?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "只有 1 個月（2 月）",
+                                                          "有 4 個月",
+                                                          "有 6 個月",
+                                                          "全部 12 個月都有！"
+                                                      ],
+                                          "en":  [
+                                                     "Only 1 month (February)",
+                                                     "4 months",
+                                                     "6 months",
+                                                     "All 12 months!"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "仲唔俾我陰到你!2 月有 28 日，而有 30 日或 31 日嘅月份當然亦都有第 1 至第 28 日！所以一年 12 個月，每個月都最少有 28 日㗎！",
+                                              "en":  "Gotcha! February has 28 days, and every 30-day or 31-day month ALSO has days 1 through 28! So all 12 months have at least 28 days!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_10.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-11",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（並行處理與生活直覺）/ MO DSEDJ 日常解難",
+                          "thinkingSkill":  "分辨「逐個做」同「一齊同時進行」嘅時間差異",
+                          "visualEmoji":  "🍲 滾水烚 1 隻🥚 = 5分鐘 ｜ 一齊烚 4 隻🥚 = ❓分鐘",
+                          "prompt":  {
+                                         "zh-Hant":  "茶餐廳廚房入面，用滾水烚熟 1 隻雞蛋需要 5 分鐘。如果大廚將 4 隻雞蛋一齊放落同一個大鍋入面同時烚，需要幾多分鐘先會全部烚熟？",
+                                         "en":  "In a cafe kitchen, boiling 1 egg in a pot of boiling water takes 5 minutes. If the chef puts 4 eggs into the SAME big pot to boil together at once, how many minutes will it take for all 4 eggs to be cooked?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "茶餐廳小謎題！用滾水烚熟一隻雞蛋要五分鐘，如果四隻雞蛋一齊放落同一個大鍋入面同時烚，要幾多分鐘先熟晒？",
+                                             "en":  "Cafe kitchen puzzle! Boiling 1 egg takes 5 minutes. If 4 eggs go into the same big pot to boil together, how long does it take to cook all 4?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "20 分鐘",
+                                                          "5 分鐘",
+                                                          "10 分鐘",
+                                                          "4 分鐘"
+                                                      ],
+                                          "en":  [
+                                                     "20 minutes",
+                                                     "5 minutes",
+                                                     "10 minutes",
+                                                     "4 minutes"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "4 隻蛋喺同一個鍋入面「一齊同時」受熱，唔使排隊逐隻烚！所以同烚 1 隻一樣，只需 5 分鐘就熟晒啦！",
+                                              "en":  "All 4 eggs cook side by side AT THE SAME TIME in the big pot—they don\u0027t wait in line! So it still takes just 5 minutes!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_11.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-12",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（間隔與樓層思維）/ MO DSEDJ 數學生活應用",
+                          "thinkingSkill":  "數出樓層之間真正要行嘅「段數」（由 1 樓到 4 樓得 3 段樓梯）",
+                          "visualEmoji":  "🪜 1樓 ➔ 2樓 ➔ 3樓 ➔ 4樓 ｜ 每上 1 層要 10 秒",
+                          "prompt":  {
+                                         "zh-Hant":  "大廈升降機維修緊，你要行樓梯由「1 樓」行去「4 樓」。每向上行 1 層樓梯（例如 1 樓去 2 樓）需要 10 秒。用同一樣速度，由 1 樓行到去 4 樓一共需要幾多秒？",
+                                         "en":  "The building lift is being repaired, so you walk up the stairs from the 1st floor (1/F) to the 4th floor (4/F). Walking up 1 flight of stairs (for example, 1/F to 2/F) takes 10 seconds. At the same speed, how many seconds does it take to walk from 1/F to 4/F?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "行樓梯謎題！由一樓行去二樓要十秒鐘，照同一樣速度，由一樓行到去四樓一共要幾多秒呢？",
+                                             "en":  "Stairs puzzle! Walking from the 1st floor to the 2nd floor takes 10 seconds. At the same speed, how many seconds does it take to walk from the 1st floor to the 4th floor?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "40 秒",
+                                                          "20 秒",
+                                                          "30 秒",
+                                                          "50 秒"
+                                                      ],
+                                          "en":  [
+                                                     "40 seconds",
+                                                     "20 seconds",
+                                                     "30 seconds",
+                                                     "50 seconds"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "一齊數一數：1 樓去 2 樓（10 秒）、2 樓去 3 樓（10 秒）、3 樓去 4 樓（10 秒），一共只係行咗 3 段樓梯，所以係 30 秒，唔好乘以 4 呀！",
+                                              "en":  "Count the flights: 1/F to 2/F (10s), 2/F to 3/F (10s), 3/F to 4/F (10s). That is only 3 flights of stairs, so 30 seconds—not 40!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_12.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-13",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（細心審題與空間常識）/ MO DSEDJ 語言邏輯",
+                          "thinkingSkill":  "捉住題目開頭關鍵詞「單層平房」，唔會被顏色誘導",
+                          "visualEmoji":  "🏡 粉紅單層平房（粉紅牆・粉紅門・粉紅梳化）➔ ❓樓梯咩色",
+                          "prompt":  {
+                                         "zh-Hant":  "郊外有一間好可愛嘅「單層平房」（只有地面一層），入面有粉紅色牆壁、粉紅色大門、粉紅色窗簾，連梳化都係粉紅色！請問呢間屋入面嘅樓梯係咩顏色？",
+                                         "en":  "A cute little 1-story cottage has a pink roof, pink walls, a pink door, pink curtains, and even a pink sofa inside! What color are the stairs inside this 1-story cottage?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "色彩小謎題！有一間只有地面一層嘅單層平房，牆壁、大門、窗簾同梳化全部都係粉紅色！請問呢間屋入面嘅樓梯係咩顏色？",
+                                             "en":  "Color puzzle! Inside a cute 1-story house, the walls, doors, curtains, and sofa are all pink! What color are the stairs inside this house?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "根本冇樓梯（因為得一層！）",
+                                                          "粉紅色",
+                                                          "白色",
+                                                          "木頭啡色"
+                                                      ],
+                                          "en":  [
+                                                     "There are NO stairs (it\u0027s a 1-story house!)",
+                                                     "Pink",
+                                                     "White",
+                                                     "Wooden brown"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "哈哈！題目一早講咗係「單層平房」，得一層又邊會有樓梯行上去二樓呢？",
+                                              "en":  "Haha! It is a 1-story house—there is no second floor, so there are NO stairs at all!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_13.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-14",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學常識／科學科（交通工具能源認知與思維）/ MO DSEDJ 觀察與推理",
+                          "thinkingSkill":  "結合生活科學常識「電力列車唔噴煙」，識破假線索",
+                          "visualEmoji":  "🚇 電力港鐵列車（向北行）＋ 💨 強風（向南吹）➔ 煙吹向❓",
+                          "prompt":  {
+                                         "zh-Hant":  "一列全電力驅動嘅港鐵列車（唔燒煤、唔燒油），正以高速向「北面」行駛，同時有陣強風向「南面」吹過。請問列車噴出嚟嘅煙會吹向邊個方向？",
+                                         "en":  "An electric MTR train (powered by electricity, burning no coal or fuel) is speeding toward the North while a strong wind blows toward the South. Which direction does the train\u0027s smoke blow?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "港鐵腦筋急轉彎！一列電力驅動嘅港鐵列車向北面行駛，強風向南面吹。請問列車噴出嚟嘅煙會吹向邊一邊呢？",
+                                             "en":  "Train brain teaser! An electric train travels North while a strong wind blows South. Which way does the train\u0027s smoke blow?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "向南面吹",
+                                                          "向北面吹",
+                                                          "向上直吹",
+                                                          "電力列車根本唔會有煙！"
+                                                      ],
+                                          "en":  [
+                                                     "South",
+                                                     "North",
+                                                     "Straight up",
+                                                     "Electric trains don\u0027t make any smoke!"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "差啲畀風向考起呢！港鐵係「電力列車」，並唔似古時候嘅蒸汽火車咁燒煤，所以根本唔會噴煙㗎！",
+                                              "en":  "Don\u0027t let the wind fool you! An electric train runs on electricity, not burning coal—so it produces NO smoke at all!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_14.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-15",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（天平比較與排除法推理）/ MO DSEDJ 邏輯解難",
+                          "thinkingSkill":  "利用「天平平衡＝兩邊都正常」推斷出剩低嗰粒先係特別嘅",
+                          "visualEmoji":  "🏓 A・B・C（有 1 粒入咗水重啲）｜ ⚖️ A＝B 平衡 ➔ 重啲係❓",
+                          "prompt":  {
+                                         "zh-Hant":  "有 3 粒睇落一模一樣嘅乒乓波（A、B、C），其中 2 粒正常，有 1 粒入面入咗水所以重啲。你將 A 放天平左邊、B 放右邊（C 留喺枱面），結果天平「完全平衡」唔郁！邊一粒先係重啲嘅乒乓波？",
+                                         "en":  "You have 3 identical-looking ping-pong balls (A, B, and C): 2 are normal, and 1 is heavier because it has water inside. You put Ball A on the left pan and Ball B on the right pan (leaving Ball C on the table), and the scale stays PERFECTLY LEVEL! Which ball is the heavy one?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "乒乓波偵探！三個一樣嘅乒乓波 A、B、C 入面有一個重啲。將 A 同 B 放上天平比較，發現兩邊完全平衡！請問邊一個波重啲？",
+                                             "en":  "Ping-pong detective! Out of balls A, B, and C, one is heavier. You weigh A against B, and the scale balances evenly! Which ball is the heavy one?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A 號波",
+                                                          "留喺枱面嘅 C 號波",
+                                                          "B 號波",
+                                                          "一定要再秤多一次先知"
+                                                      ],
+                                          "en":  [
+                                                     "Ball A",
+                                                     "Ball C left on the table",
+                                                     "Ball B",
+                                                     "You must weigh again to find out"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "A 同 B 一樣重，證明兩個都係正常波！咁唯一仲未上秤、留喺枱面嘅 C 號波，就百分之百係重啲嗰粒啦！",
+                                              "en":  "Since A and B balance equally, both must be normal! That means Ball C sitting on the table MUST be the heavy one!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_15.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-16",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（奇偶數規律生活應用）/ MO DSEDJ 規律推理",
+                          "thinkingSkill":  "單雙數切換規律（由熄燈開始，拉單數次＝著燈）",
+                          "visualEmoji":  "💡 一開始熄燈（OFF）➔ 拉動開關掣 5 次 ➔ 最後❓",
+                          "prompt":  {
+                                         "zh-Hant":  "睡房嘅拉繩電燈一開始係「熄咗（OFF）」。頑皮細佬走去連續拉咗 5 下電燈繩（第 1 下著燈、第 2 下熄燈、第 3 下再著……）。拉完第 5 下之後，盞燈而家係著住定熄咗？",
+                                         "en":  "A bedroom lamp with a pull-cord starts OFF. Your playful little brother pulls the cord 5 times in a row (Pull 1 turns it ON, Pull 2 turns it OFF, and so on). After the 5th pull, is the lamp ON or OFF?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "電燈開關小考驗！睡房盞燈本來熄咗，細佬連續拉咗五下開關繩。請問最後盞燈係著住定熄咗呢？",
+                                             "en":  "Lamp switch puzzle! The lamp starts OFF, and your brother pulls the cord 5 times in a row. Is the lamp ON or OFF at the end?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "熄咗（OFF）",
+                                                          "拉太多下壞咗",
+                                                          "著住（ON）",
+                                                          "閃下閃下唔定"
+                                                      ],
+                                          "en":  [
+                                                     "OFF",
+                                                     "Broken",
+                                                     "ON",
+                                                     "Halfway on"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "一齊數規律：第 1 下（單數）著、第 2 下（雙數）熄、第 3 下著、第 4 下熄、第 5 下（單數）就係著住（ON）啦！",
+                                              "en":  "Follow the odd-even pattern: Pull 1 = ON, Pull 2 = OFF, Pull 3 = ON, Pull 4 = OFF, Pull 5 (odd!) = ON!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_16.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-17",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（平面圖形拼砌與共用邊）/ MO DSEDJ 幾何創意思維",
+                          "thinkingSkill":  "幾何共用邊概念（兩塊圖形拍埋一齊可以慳返 1 支火柴）",
+                          "visualEmoji":  "🔺＋🔺（唔分開，共用一條邊！）最少要 ❓ 支棉棒",
+                          "prompt":  {
+                                         "zh-Hant":  "平時用棉棒砌 1 個三角形要 3 支，分開砌 2 個就要 6 支。如果准許兩個三角形拍埋一齊「共用一條邊」，最少只用幾多支一樣長嘅棉棒，就可以砌出 2 個等邊三角形？",
+                                         "en":  "Normally 1 triangle takes 3 cotton swabs, so 2 separate triangles take 6. If the two triangles are allowed to sit side-by-side and SHARE one edge, what is the FEWEST cotton swabs needed to build 2 equal triangles?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "拼砌小高手！分開砌兩個三角形要六支棉棒，但如果准許兩個三角形共用一條邊，最少只需要幾多支棉棒就砌到兩個等邊三角形？",
+                                             "en":  "Shape builder! Two separate triangles take 6 sticks. If they can share one side in the middle, what is the fewest sticks needed for 2 equal triangles?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "5 支",
+                                                          "4 支",
+                                                          "6 支",
+                                                          "3 支"
+                                                      ],
+                                          "en":  [
+                                                     "5 sticks",
+                                                     "4 sticks",
+                                                     "6 sticks",
+                                                     "3 sticks"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "先用 3 支砌第 1 個三角形，再將第 2 個三角形黐住佢其中一條邊（慳咗 1 支！），只須加多 2 支就變成菱形入面有 2 個三角形！3 + 2 = 5 支搞掂！",
+                                              "en":  "Build the 1st triangle with 3 sticks, then attach the 2nd triangle to one of its sides using only 2 more sticks! Sharing the middle edge makes 2 triangles from just 5 sticks!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_17.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-18",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（多重身份與關係推理）/ MO DSEDJ 邏輯思維",
+                          "thinkingSkill":  "理解同一個人可以同時係「爸爸」又係「個仔」（重疊身份）",
+                          "visualEmoji":  "🎣 2位爸爸 ＋ 2位仔仔 ➔ 每人釣 1 條，一共得 3 條 🐟🐟🐟！",
+                          "prompt":  {
+                                         "zh-Hant":  "星期日去西貢碼頭釣魚，「兩位爸爸」同「兩位仔仔」一齊去，每人都釣到 1 條完整嘅魚（冇放生、冇分開），但係返屋企數一數，桶入面一共只有 3 條魚！點解會咁㗎？",
+                                         "en":  "Two fathers and two sons go fishing at the pier. Each person catches 1 whole fish (none lost, none shared), yet when they count at home, they have only 3 fish in total! How is that possible?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "家族釣魚謎題！兩位爸爸同兩位仔仔一齊去釣魚，每人釣到一條魚，但加埋總數只有三條魚！點解會咁神奇呢？",
+                                             "en":  "Family fishing puzzle! Two fathers and two sons go fishing. Each catches 1 fish, yet there are only 3 fish in total! How can that be?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "有 1 個人偷偷放生咗條魚",
+                                                          "其實有 1 個人完全釣唔到魚",
+                                                          "其中一條魚太大，當咗兩條計",
+                                                          "一共只有 3 個人：爺爺、爸爸同埋仔仔！"
+                                                      ],
+                                          "en":  [
+                                                     "Someone secretly threw a fish back",
+                                                     "One person actually caught zero fish",
+                                                     "One big fish counted as two",
+                                                     "There are only 3 people: Grandfather, Father, and Son!"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "原來「爸爸」同時有兩個身份：佢既係仔仔嘅「爸爸」（同爺爺夾埋＝兩位爸爸），亦都係爺爺嘅「仔仔」（同小孫仔夾埋＝兩位仔仔）！所以三代同堂只係 3 個人，一人一條啱啱好 3 條魚！",
+                                              "en":  "The Father has two roles at once: he is a father to the Son (making 2 fathers with Grandfather) AND a son to the Grandfather (making 2 sons with the boy)! So there are only 3 people total!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_18.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-19",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（仔細聆聽與理解問題目標）/ MO DSEDJ 語言邏輯",
+                          "thinkingSkill":  "唔好答慣咗「剩低幾多」，要睇清題目係問「你有幾多」",
+                          "visualEmoji":  "🥣 碗入面：🍓🍓🍓🍓🍓🍓 ｜ 你攞走 2 粒 ➔ 「你」有幾多粒？",
+                          "prompt":  {
+                                         "zh-Hant":  "餐桌個碗入面放咗 6 粒士多啤梨。你伸手入碗度「攞走咗 2 粒」落自己隻手度。請問而家「你」一共有幾多粒士多啤梨？",
+                                         "en":  "There are 6 strawberries in a bowl on the table. You reach in and take away 2 strawberries for yourself. How many strawberries do YOU have now?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "留心聽問題呀！碗入面原本有六粒士多啤梨，你伸手攞走咗兩粒。請問而家「你」有幾多粒士多啤梨？",
+                                             "en":  "Listen carefully! There are 6 strawberries in a bowl, and you take away 2 strawberries. How many strawberries do YOU have?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "4 粒",
+                                                          "2 粒",
+                                                          "6 粒",
+                                                          "8 粒"
+                                                      ],
+                                          "en":  [
+                                                     "4 strawberries",
+                                                     "2 strawberries",
+                                                     "6 strawberries",
+                                                     "8 strawberries"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "題目問「你有幾多粒」，唔係問「碗入面剩低幾多粒」呀！你親手攞走咗 2 粒，所以你手上就有 2 粒啦！",
+                                              "en":  "Read the question closely—it asks how many YOU have, not how many are left in the bowl! You took 2 strawberries, so you have 2!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_19.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-20",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（立體積木分層點算）/ MO DSEDJ 三維空間感",
+                          "thinkingSkill":  "計算 2×2×2 大正方體積木數量並作減法推理",
+                          "visualEmoji":  "🧊 2×2×2 實心大方塊（每層 2×2，共 2 層）➔ 拎走頂角 1 粒",
+                          "prompt":  {
+                                         "zh-Hant":  "你用細正方體積木砌成一個整齊嘅「2 × 2 × 2」實心大方塊（即係闊 2 粒、深 2 粒、高 2 層）。之後你喺頂角拎走咗 1 粒積木。請問呢座積木而家仲剩低幾多粒？",
+                                         "en":  "You stack small cubes into a neat solid 2 × 2 × 2 big cube (2 wide, 2 deep, 2 layers tall). Then you remove 1 cube from the top corner. How many small cubes are left?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "積木空間感！用細積木砌成一個兩粒闊、兩粒深、兩層高嘅實心大方塊，再喺頂角拎走一粒。請問仲剩低幾多粒積木？",
+                                             "en":  "Block counting! You build a solid 2 by 2 by 2 big cube from small blocks, then take away 1 block from the top corner. How many blocks remain?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "6 粒",
+                                                          "5 粒",
+                                                          "7 粒",
+                                                          "4 粒"
+                                                      ],
+                                          "en":  [
+                                                     "6 cubes",
+                                                     "5 cubes",
+                                                     "7 cubes",
+                                                     "4 cubes"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "底層有 2 × 2 = 4 粒，頂層原本亦有 4 粒，合共 8 粒！拎走頂角 1 粒之後，仲剩低 8 − 1 = 7 粒積木！",
+                                              "en":  "The bottom layer has 2 × 2 = 4 cubes, and the top layer had 4 too, making 8 cubes in total! Removing 1 leaves 8 − 1 = 7 cubes!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_20.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-21",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（對稱與圖形摺疊）/ MO DSEDJ 空間想像力",
+                          "thinkingSkill":  "在腦海中摺紙同打開紙張（空間對稱乘法直覺）",
+                          "visualEmoji":  "📄 左右對摺 ➔ 再上下對摺 ➔ 🕳️ 中間打 1 個窿 ➔ 打開有幾多個？",
+                          "prompt":  {
+                                         "zh-Hant":  "美勞堂玩摺紙：你將一張正方形紙先「左右對摺一次」，再「上下對摺一次」，然後用打孔機喺摺好嘅正方形正中間（唔掂到邊緣）打 1 個圓窿。完全打開張紙之後，會睇到幾多個圓窿？",
+                                         "en":  "In art class, you fold a square paper in half left-to-right, then fold it in half top-to-bottom. Next, you punch ONE round hole right in the center of the folded paper (not touching any edges). When you unfold the paper completely, how many holes will you see?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "美勞摺紙大挑戰！將正方形紙左右對摺一次，再上下對摺一次，喺正中間打一個圓窿。完全打開之後，張紙上面會有幾多個圓窿呢？",
+                                             "en":  "Origami challenge! Fold a square paper in half twice, then punch one round hole right in the middle away from the edges. When you open it all the way, how many holes are there?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "2 個圓窿",
+                                                          "4 個圓窿",
+                                                          "6 個圓窿",
+                                                          "8 個圓窿"
+                                                      ],
+                                          "en":  [
+                                                     "2 holes",
+                                                     "4 holes",
+                                                     "6 holes",
+                                                     "8 holes"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "對摺第一次變成 2 層，對摺第二次就疊成 4 層！喺中間一嘢打穿晒 4 層紙，打開就會見到整整齊齊 4 個圓窿！",
+                                              "en":  "The first fold makes 2 layers, and the second fold doubles it to 4 layers! Punching once through all 4 layers leaves 4 neat holes when unfolded!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_21.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-22",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（立體圖形認識）/ MO DSEDJ 三維空間推理",
+                          "thinkingSkill":  "立體相對面觀察，唔受多餘提示干擾",
+                          "visualEmoji":  "🎲 相對兩面相加 = 7 ｜ 頂面係 2️⃣・前面係 1️⃣ ｜ 貼住枱面係 ❓",
+                          "prompt":  {
+                                         "zh-Hant":  "一粒標準骰仔有個規律：相對嘅兩面加埋一定等於 7（例如 1 對面係 6、3 對面係 4）。而家你將骰仔放喺枱面，「2」向天（頂面），「1」面向你。請問貼住枱面（最底）係幾多點？",
+                                         "en":  "On a standard dice, opposite faces ALWAYS add up to 7 (for example, 1 is opposite 6, and 3 is opposite 4). You place the dice on a table with 2 facing UP and 1 facing YOU. Which number is touching the table at the BOTTOM?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "立體骰仔挑戰！標準骰仔相對嘅兩面加埋一定等於七。而家二向天喺最上面，一面向住你。請問貼住枱面最底嗰一面係幾多點呢？",
+                                             "en":  "Cube puzzle! Opposite faces on a standard dice always add up to seven. With two on top and one facing you, what number is on the bottom touching the table?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "1",
+                                                          "4",
+                                                          "5",
+                                                          "6"
+                                                      ],
+                                          "en":  [
+                                                     "1",
+                                                     "4",
+                                                     "5",
+                                                     "6"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "最頂嘅「上面」同貼住枱面嘅「下面」正正係相對嘅兩面！既然上面係 2，7 減 2 就等於 5！前面係「1」只係考吓你有冇捉錯重點呀！",
+                                              "en":  "Top and bottom are opposite faces! Since 2 is on top, 7 minus 2 equals 5 at the bottom. The \u00271 facing you\u0027 was just extra info!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_22.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-23",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（策略操作與容量差思維）/ MO DSEDJ 解難能力",
+                          "thinkingSkill":  "用 5 升同 3 升水桶互相倒水，利用「容量差」量出 2 升",
+                          "visualEmoji":  "🪣 5升水桶 ＋ 🪣 3升水桶 ➔ 點樣準確量出「2 升」水？",
+                          "prompt":  {
+                                         "zh-Hant":  "花園水龍頭旁邊得一個冇刻度嘅「5 升空水桶」同一個冇刻度嘅「3 升空水桶」。你想準確量出「2 升」水嚟淋花，應該點樣做先最準確？",
+                                         "en":  "Next to a garden tap, you only have an unmarked 5-liter bucket and an unmarked 3-liter bucket. How can you measure EXACTLY 2 liters of water to water the plants?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "倒水大挑戰！你只有一個五升水桶同一個三升水桶，兩個都冇刻度，點樣先可以準確量出兩升水呢？",
+                                             "en":  "Water jug challenge! Using only a 5-liter bucket and a 3-liter bucket with no markings, how can you measure out exactly 2 liters?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "裝滿 5 升水桶，再倒滿去 3 升水桶；5 升桶剩低就係 2 升！",
+                                                          "裝滿 3 升水桶，再倒晒入 5 升水桶，入面就會變 2 升",
+                                                          "靠眼望住兩個水桶各裝大約一半",
+                                                          "將 3 升水桶裝滿水倒兩次落大桶"
+                                                      ],
+                                          "en":  [
+                                                     "Fill the 5L bucket, then pour from it to fill the 3L bucket; 2L stays in the 5L bucket!",
+                                                     "Fill the 3L bucket and pour it into the 5L bucket to get 2L",
+                                                     "Guess when each bucket looks about half full",
+                                                     "Pour two full 3L buckets together"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "好聰明嘅減法魔法！5 升水倒滿 3 升水桶之後，5 − 3 = 2，留喺 5 升水桶入面嘅水就啱啱好係 2 升啦！",
+                                              "en":  "Smart subtraction magic! Pouring from a full 5L bucket to fill a 3L bucket leaves 5 − 3 = 2 liters right inside the 5L bucket!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_23.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-24",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（有條理地配對計數）/ MO DSEDJ 組合思維",
+                          "thinkingSkill":  "不重複配對計數（每位朋友逐個配對，避免重複數兩次）",
+                          "visualEmoji":  "🙌 4 位好朋友：A・B・C・D ｜ 每兩位互相擊掌 1 次 ➔ 共 ❓ 次",
+                          "prompt":  {
+                                         "zh-Hant":  "小息時 4 位好朋友（A、B、C、D）喺操場相遇，大家約定每兩個人之間都要互相擊掌（High-Five）一次（唔會同同一個人擊兩次）。請問一共會聽到幾多下擊掌聲？",
+                                         "en":  "At recess, 4 best friends (A, B, C, D) meet up and agree that EVERY pair of friends will give each other ONE high-five (no repeating the same pair). How many high-fives happen in total?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "擊掌計數挑戰！四位好朋友見面，每兩個人之間互相擊掌一次。請問四個人一共會擊掌幾多次呢？",
+                                             "en":  "High-five counting! Four friends meet up, and every pair gives each other one high-five. How many high-fives happen in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "4 次",
+                                                          "8 次",
+                                                          "12 次",
+                                                          "6 次"
+                                                      ],
+                                          "en":  [
+                                                     "4 high-fives",
+                                                     "8 high-fives",
+                                                     "12 high-fives",
+                                                     "6 high-fives"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "有條理咁數就唔會亂：A 同 B、C、D 擊掌（3 次）；B 已經同 A 擊過，只須再同 C、D 擊（2 次）；C 再同 D 擊（1 次）。合共 3 + 2 + 1 = 6 次！",
+                                              "en":  "Count neatly without repeats: A high-fives B, C, D (3); B still needs C, D (2); C still needs D (1). Total = 3 + 2 + 1 = 6 high-fives!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_24.svg"
+                      },
+                      {
+                          "id":  "IQ-L2-25",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・IQ 思維挑戰",
+                                             "en":  "Level 2 (Ages 6–8) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（限重規劃與多步驟過河）/ MO DSEDJ 策略解難",
+                          "thinkingSkill":  "過河接駁規劃（利用小朋友輕啲可以一齊過再搵一個撐返嚟）",
+                          "visualEmoji":  "🛶 限重 80kg ｜ 👨爸爸 80kg ・ 👧40kg ・ 👦40kg ｜ 最少過河 ❓ 轉",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸（80 公斤）帶住兩個小朋友（每人 40 公斤）要撐小船過河，小船每次「最多只可以載 80 公斤」（即係爸爸要自己一架，或者兩個小朋友一齊坐），三個人都識撐船。由呢邊去對面計 1 轉、撐返轉頭又計 1 轉，最少要幾多轉先可以全部人安全去到對岸？",
+                                         "en":  "Dad (80 kg) and his two kids (40 kg each) need to cross a river in a boat that holds AT MOST 80 kg (so Dad rides alone, or both kids can ride together!). Everyone can row, and each crossing from one bank to the other counts as 1 trip. What is the FEWEST trips needed to get all three across?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小船過河大挑戰！爸爸八十公斤，兩個小朋友各四十公斤，小船每次限重八十公斤。去一程計一轉、返嚟又計一轉，最少要幾多轉先可以三個人全部過到對岸？",
+                                             "en":  "Boat crossing challenge! Dad weighs 80 kg, and two kids weigh 40 kg each. The boat holds at most 80 kg. Counting each one-way crossing as 1 trip, what is the fewest trips to get everyone across?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "3 轉",
+                                                          "4 轉",
+                                                          "6 轉",
+                                                          "5 轉"
+                                                      ],
+                                          "en":  [
+                                                     "3 trips",
+                                                     "4 trips",
+                                                     "6 trips",
+                                                     "5 trips"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "逐步過河：① 兩個小朋友一齊過去（第 1 轉）；② 其中 1 個小朋友撐返嚟（第 2 轉）；③ 爸爸自己過去（第 3 轉）；④ 留喺對岸嘅第 2 個小朋友撐返嚟接同伴（第 4 轉）；⑤ 兩個小朋友再一齊過去（第 5 轉）！一共只需 5 轉！",
+                                              "en":  "Step by step: (1) Both kids cross; (2) Kid 1 rows back; (3) Dad crosses alone; (4) Kid 2 rows back from the far bank; (5) Both kids cross together! Only 5 trips!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l2_25.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-01",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（植樹／間隔問題思維）/ MO DSEDJ 數學應用推理",
+                          "thinkingSkill":  "植樹與剪裁間隔思維（段數同刀數差 1）",
+                          "visualEmoji":  "🪵 長木條 ➔ 🪚 切成 4 段 ｜ 每切 1 刀要 3 分鐘",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸想用鋸將一條長木頭鋸成 4 段一樣長嘅木條。每鋸斷 1 刀需要 3 分鐘，請問將整條木頭鋸成 4 段一共需要幾多分鐘？",
+                                         "en":  "Dad needs to saw a long wooden log into 4 equal pieces. Each cut takes 3 minutes. How many minutes does it take in total to cut the log into 4 pieces?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "木工小謎題！爸爸要將一條長木頭鋸成四段，每鋸一刀要三分鐘。請問鋸成四段一共需要幾多分鐘？",
+                                             "en":  "Woodshop puzzle! Dad wants to saw a log into four pieces, and each cut takes three minutes. How many minutes will it take in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "9 分鐘",
+                                                          "12 分鐘",
+                                                          "6 分鐘",
+                                                          "15 分鐘"
+                                                      ],
+                                          "en":  [
+                                                     "9 minutes",
+                                                     "12 minutes",
+                                                     "6 minutes",
+                                                     "15 minutes"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "切 1 刀變 2 段、切 2 刀變 3 段、切 3 刀就已經有 4 段喇！所以只需要鋸 3 刀：3 × 3 = 9 分鐘，唔係乘以 4 呀！",
+                                              "en":  "One cut makes 2 pieces, two cuts make 3 pieces, and just 3 cuts give 4 pieces! So it only takes 3 cuts × 3 minutes = 9 minutes!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_01.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-02",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（階段追蹤與邊界思維）/ MO DSEDJ 解難策略",
+                          "thinkingSkill":  "階段模擬推理（注意最後一日爬到頂就唔會再跌返落去！）",
+                          "visualEmoji":  "🐌 10米深井 ｜ ☀️日間 +3米 ｜ 🌙夜晚 −2米",
+                          "prompt":  {
+                                         "zh-Hant":  "一隻勤力嘅小蝸牛跌咗落一個 10 米深嘅乾井底。佢每日朝早到黃昏會向上爬 3 米，但係夜晚瞓覺時會滑落去 2 米。從第 1 日朝早開始爬，小蝸牛喺第幾日先會爬出井口？",
+                                         "en":  "A determined snail is at the bottom of a 10-meter dry well. Every day it climbs UP 3 meters, and every night it slips DOWN 2 meters. Starting on Day 1 morning, on WHICH day does the snail reach the top?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "蝸牛爬井挑戰！十米深嘅井底有隻小蝸牛，每日日間向上爬三米，夜晚瞓覺會滑返落兩米。請問由第一日朝早開始，小蝸牛第幾日會爬到出井口？",
+                                             "en":  "Snail puzzle! A snail is at the bottom of a ten-meter well. Each day it climbs up three meters, and each night it slips down two meters. On which day does it reach the top?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "第 10 日",
+                                                          "第 9 日",
+                                                          "第 7 日",
+                                                          "第 8 日"
+                                                      ],
+                                          "en":  [
+                                                     "Day 10",
+                                                     "Day 9",
+                                                     "Day 7",
+                                                     "Day 8"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "前 7 日每晝夜淨升 1 米，第 7 晚結束時到達 7 米高；到第 8 日日間再一口氣爬 3 米，7 + 3 = 10 米，已經成功爬出井口，夜晚就唔會再滑返落去啦！",
+                                              "en":  "After 7 full days and nights, the snail is at 7 meters. On Day 8 daytime, it climbs 3 more meters (7 + 3 = 10 m) and climbs right out before nightfall!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_02.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-03",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（倍增規律與逆推思維）/ MO DSEDJ 邏輯推理",
+                          "thinkingSkill":  "從終點逆向思考（倍增嘅前一日就係一半）",
+                          "visualEmoji":  "🪷 每日面積變 2 倍 ｜ 第 20 日：全滿 ｜ 一半滿係第 ❓ 日",
+                          "prompt":  {
+                                         "zh-Hant":  "濕地公園水池入面嘅神奇睡蓮，每日覆蓋嘅面積都會變成前一日嘅「2 倍」。去到第 20 日嗰陣，睡蓮啱啱好舖滿成個水池。請問水池「舖滿一半」係第幾日？",
+                                         "en":  "Magical lily pads on a wetland pond DOUBLE in size every single day. On Day 20, the lily pads completely cover the whole pond. On which day was the pond HALF covered?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "濕地公園謎題！池塘嘅神奇睡蓮每日大細會變做兩倍，到第二十日就啱啱好舖滿晒成個水池。請問水池舖滿一半嘅時候係第幾日？",
+                                             "en":  "Pond puzzle! Magical lily pads double in area every day, covering the whole pond on Day 20. On which day did they cover half the pond?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "第 10 日",
+                                                          "第 19 日",
+                                                          "第 18 日",
+                                                          "第 15 日"
+                                                      ],
+                                          "en":  [
+                                                     "Day 10",
+                                                     "Day 19",
+                                                     "Day 18",
+                                                     "Day 15"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "千萬唔好將 20 除以 2 呀！既然每日面積變兩倍，咁第 20 日係全滿，佢嘅前一日——第 19 日——就一定係啱啱好一半滿（一半 × 2 = 全滿）！",
+                                              "en":  "Don\u0027t divide 20 by 2! Since the lily pads double every day, if the pond is full on Day 20, the very day before—Day 19—must have been half full!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_03.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-04",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（最壞情況分析／鴿巢原理入門）/ MO DSEDJ 邏輯解難",
+                          "thinkingSkill":  "鴿巢原理直覺（「最唔好彩」要攞幾多隻先保證成對）",
+                          "visualEmoji":  "🧦 漆黑抽屜：5 隻🔴紅襪 ＋ 5 隻🔵藍襪 ｜ 攞 ❓ 隻保證同色成對",
+                          "prompt":  {
+                                         "zh-Hant":  "朝早屋企停電，漆黑一片睇唔到嘢。抽屜入面撈埋咗 5 隻紅襪同 5 隻藍襪。你最少要盲摸攞出幾多隻襪，先可以「百分之百保證」一定有一對同色嘅襪（兩隻紅或者兩隻藍都得）？",
+                                         "en":  "In a pitch-dark room, your drawer has 5 red socks and 5 blue socks mixed together. Without looking, what is the SMALLEST number of socks you must grab to be 100% SURE you have a matching pair (either two red OR two blue)?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "停電搵襪大挑戰！黑漆漆嘅抽屜入面有五隻紅襪同五隻藍襪。你最少要盲摸攞出幾多隻襪，先可以百分之百肯定有一對同色嘅襪呢？",
+                                             "en":  "Dark drawer puzzle! There are 5 red socks and 5 blue socks mixed in the dark. How many socks must you grab to be 100 percent sure you have one matching pair?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "2 隻",
+                                                          "6 隻",
+                                                          "3 隻",
+                                                          "5 隻"
+                                                      ],
+                                          "en":  [
+                                                     "2 socks",
+                                                     "6 socks",
+                                                     "3 socks",
+                                                     "5 socks"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "諗吓最唔好彩嘅情況：第 1 隻摸到紅色，第 2 隻偏偏摸到藍色（1紅1藍未成對）。咁第 3 隻無論摸到紅定藍，都一定會同前面其中一隻配成一對！所以 3 隻就搞掂！",
+                                              "en":  "Think of the unluckiest grab: 1st sock is red, 2nd sock is blue. Then the 3rd sock MUST be either red or blue—making a matching pair for sure!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_04.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-05",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（立體圖形與空間想像）/ MO DSEDJ 三維空間能力",
+                          "thinkingSkill":  "數出睇唔到嘅底托積木（分層透視空間感）",
+                          "visualEmoji":  "🧱 實心 3 層角塔 ｜ 第3層: 1 ｜ 第2層露出: 2 ｜ 第1層露出: 3",
+                          "prompt":  {
+                                         "zh-Hant":  "用正方體積木靠牆角疊一個實心 3 層階梯塔（中間冇空心、冇懸空）：最頂第 3 層有 1 粒；第 2 層露出 2 粒（加上面第 3 層壓住、睇唔到嗰粒底托）；最底第 1 層露出 3 粒（加上第 2 層壓住嘅底托）。成座塔一共用咗幾多粒積木？",
+                                         "en":  "You build a solid 3-floor corner staircase from cubes (no empty gaps inside): Floor 3 (top) has 1 cube; Floor 2 has 2 cubes sticking out in front (plus the hidden one under Floor 3); Floor 1 (bottom) has 3 cubes sticking out in front (plus the hidden ones under Floor 2). How many cubes are used in TOTAL?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "積木透視眼！用積木疊一個實心三層階梯塔，最頂第三層有一粒，第二層睇到露出兩粒，最底第一層睇到露出三粒。連埋被壓住睇唔到嘅積木，成座塔一共有幾多粒？",
+                                             "en":  "X-ray cube count! A solid 3-floor corner staircase shows 1 cube on Floor 3, 2 sticking out on Floor 2, and 3 sticking out on Floor 1. Including hidden supporting cubes underneath, how many cubes are there in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "10 粒",
+                                                          "6 粒",
+                                                          "8 粒",
+                                                          "9 粒"
+                                                      ],
+                                          "en":  [
+                                                     "10 cubes",
+                                                     "6 cubes",
+                                                     "8 cubes",
+                                                     "9 cubes"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "一齊用「X 光透視眼」逐層數：第 3 層有 1 粒；第 2 層有露面嘅 2 粒＋隱藏 1 粒 = 3 粒；第 1 層有露面嘅 3 粒＋隱藏 3 粒 = 6 粒。全部加埋 1 + 3 + 6 = 10 粒！",
+                                              "en":  "Use X-ray vision layer by layer: Floor 3 has 1 cube; Floor 2 has 2 visible + 1 hidden = 3 cubes; Floor 1 has 3 visible + 3 hidden = 6 cubes. Total = 1 + 3 + 6 = 10 cubes!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_05.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-06",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（時間與日曆推理）/ MO DSEDJ 時序邏輯",
+                          "thinkingSkill":  "時間軸前後推算，由已知「後日」倒推「琴日」",
+                          "visualEmoji":  "📅 琴日(❓) ⬅️ 今日 ➔ 聽日 ➔ 後日(星期日)",
+                          "prompt":  {
+                                         "zh-Hant":  "小麗望住日曆開心地講：「後日（兩日後）就係星期日，可以去郊遊啦！」請問「琴日」係星期幾？",
+                                         "en":  "Lily looks at her calendar happily and says, \u0027The day after tomorrow (2 days from now) will be Sunday!\u0027 What day of the week was YESTERDAY?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "日曆偵探！小麗睇住日曆講，後日就係星期日啦！咁請問琴日係星期幾呢？",
+                                             "en":  "Calendar detective! Lily says the day after tomorrow will be Sunday. What day of the week was yesterday?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "星期五",
+                                                          "星期六",
+                                                          "星期三",
+                                                          "星期四"
+                                                      ],
+                                          "en":  [
+                                                     "Friday",
+                                                     "Saturday",
+                                                     "Wednesday",
+                                                     "Thursday"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "一步步倒數返去：後日係星期日，咁聽日就係星期六，今日係星期五，所以琴日就係星期四！",
+                                              "en":  "Step backward one day at a time: Day after tomorrow is Sunday, so tomorrow is Saturday, today is Friday, and yesterday was Thursday!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_06.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-07",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（策略規劃與解難）/ MO DSEDJ 創意計時思維",
+                          "thinkingSkill":  "同時運作兩件工具，利用「時間差」計出新時間",
+                          "visualEmoji":  "⏳ 3分鐘沙漏 ＋ ⏳ 5分鐘沙漏 ➔ 點樣量度「2分鐘」？",
+                          "prompt":  {
+                                         "zh-Hant":  "廚房只有一個「3 分鐘沙漏」同一個「5 分鐘沙漏」，你想準確量度「2 分鐘」嚟泡一杯靚茶，應該點樣做先至最準確？",
+                                         "en":  "In the kitchen, you only have a 3-minute hourglass and a 5-minute hourglass. You need to time EXACTLY 2 minutes to steep a cup of tea. How can you measure 2 minutes accurately?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "沙漏計時大挑戰！廚房只有一個三分鐘沙漏同一個五分鐘沙漏，點樣先可以準確量度出兩分鐘呢？",
+                                             "en":  "Hourglass challenge! You only have a three-minute timer and a five-minute timer. How can you measure exactly two minutes?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "同時反轉兩個沙漏，等 5 分鐘沙漏漏完就係 2 分鐘",
+                                                          "同時反轉兩個沙漏；等 3 分鐘漏完嗰刻開始泡茶，直到 5 分鐘漏完就啱啱好 2 分鐘",
+                                                          "先用 3 分鐘沙漏漏一次，再用 3 分鐘漏第二次",
+                                                          "只用 5 分鐘沙漏，靠眼估計漏到一半停低"
+                                                      ],
+                                          "en":  [
+                                                     "Flip both timers and wait until the 5-minute one finishes",
+                                                     "Flip both together; start steeping when the 3-minute one empties, and stop when the 5-minute one empties",
+                                                     "Run the 3-minute timer twice in a row",
+                                                     "Just guess when the 5-minute timer looks almost half empty"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "同時開始漏，當 3 分鐘沙漏漏完嗰一秒，5 分鐘沙漏入面剛好淨低 5 − 3 = 2 分鐘嘅沙！即刻開始泡茶，等埋剩低嗰啲沙漏完就啱啱好 2 分鐘！",
+                                              "en":  "Flip both at the same time! The instant the 3-minute timer runs out, the 5-minute timer has exactly 5 − 3 = 2 minutes of sand left!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_07.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-08",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（明辨性思考與演繹推理）/ MO DSEDJ 邏輯推論",
+                          "thinkingSkill":  "利用「全部標籤都錯」嘅條件，搵出最關鍵突破口",
+                          "visualEmoji":  "📦 標籤全錯！[曲奇] [糖果] [混合] ｜ 只可以伸手攞 1 粒",
+                          "prompt":  {
+                                         "zh-Hant":  "三個密封零食盒分別貼住「曲奇」、「糖果」同「混合（有曲奇又有糖）」。頑皮小精靈調亂晒全部標籤，令「每一個盒上面嘅標籤都一定係錯嘅」！而家你只可以揀「其中一個盒」伸手攞出 1 件零食睇下，揀邊個盒就一定可以推斷出全部三個盒裝咩？",
+                                         "en":  "Three closed snack boxes are labeled \u0027Cookies\u0027, \u0027Candies\u0027, and \u0027Mixed\u0027. A cheeky elf swapped the labels so that EVERY SINGLE BOX has the WRONG label! You may reach into ONLY ONE box and pull out ONE snack. Which box guarantees you can figure out all three boxes?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小偵探推理！三個盒分別貼住曲奇、糖果同混合，但係全部標籤都貼錯晒！你只可以從其中一個盒摸一件零食出嚟睇，揀邊個盒先可以即刻估中晒三個盒裝咩？",
+                                             "en":  "Detective logic! Three boxes say Cookies, Candies, and Mixed, but every label is wrong. You can only pull one snack from one box. Which box should you pick from to solve all three?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "貼住「曲奇」標籤嘅盒",
+                                                          "貼住「糖果」標籤嘅盒",
+                                                          "貼住「混合」標籤嘅盒",
+                                                          "冇可能只攞 1 次就知，一定要開晒三個盒"
+                                                      ],
+                                          "en":  [
+                                                     "The box labeled \u0027Cookies\u0027",
+                                                     "The box labeled \u0027Candies\u0027",
+                                                     "The box labeled \u0027Mixed\u0027",
+                                                     "Impossible—you must open all three boxes"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "關鍵喺「混合」盒！因為全部標籤都錯，貼住「混合」嗰盒一定唔係混合（即係全曲奇或者全糖果）。如果摸到曲奇，佢就係「全曲奇」；而貼住「糖果」嗰盒又唔可以係糖果，咁就一定係「混合」，最後一盒就係「糖果」喇！",
+                                              "en":  "Pick from \u0027Mixed\u0027! Since every label is wrong, \u0027Mixed\u0027 cannot be mixed—so whatever 1 snack you pull out tells you its true label (e.g., all Cookies). Then \u0027Candies\u0027 can\u0027t be Candies or Cookies, so it must be Mixed, leaving the last box as Candies!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_08.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-09",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（時間間隔與植樹思維）/ MO DSEDJ 數學推理",
+                          "thinkingSkill":  "數出鐘聲之間真正嘅「時間間隔」（4 下＝3 段間隔）",
+                          "visualEmoji":  "🕰️ 敲 4 下 ＝ 6 秒（3 段間隔）➔ 敲 7 下 ＝ ❓ 秒",
+                          "prompt":  {
+                                         "zh-Hant":  "尖沙咀舊鐘樓四點正敲響 4 下鐘聲，由第 1 下開始到第 4 下結束一共用咗 6 秒（每兩下之間間隔時間相同）。到咗七點正，鐘樓以同一速度敲響 7 下，請問由第 1 下到第 7 下總共需要幾多秒？",
+                                         "en":  "An old clock tower chimes 4 times at 4 o\u0027clock, taking 6 seconds from the 1st chime to the 4th chime (with equal gaps between chimes). At 7 o\u0027clock, it chimes 7 times at the exact same speed. How many seconds does it take from the 1st chime to the 7th chime?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "鐘樓報時謎題！鐘樓敲四下用咗六秒鐘，照同一樣速度，敲七下由第一下到第七下總共要幾多秒？",
+                                             "en":  "Clock tower puzzle! The clock chimes 4 times in 6 seconds. At the same speed, how many seconds does it take to chime 7 times?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "10.5 秒",
+                                                          "12 秒",
+                                                          "14 秒",
+                                                          "9 秒"
+                                                      ],
+                                          "en":  [
+                                                     "10.5 seconds",
+                                                     "12 seconds",
+                                                     "14 seconds",
+                                                     "9 seconds"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "時間其實係花喺「兩下之間嘅間隔」！敲 4 下有 3 個間隔，所以每個間隔係 6 ÷ 3 = 2 秒。敲 7 下就有 6 個間隔，6 × 2 = 12 秒！",
+                                              "en":  "Time is spent in the GAPS between chimes! 4 chimes have 3 gaps (6 ÷ 3 = 2 seconds per gap). 7 chimes have 6 gaps, so 6 × 2 = 12 seconds!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_09.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-10",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（軸對稱與鏡面時間推理）/ MO DSEDJ 空間知覺",
+                          "thinkingSkill":  "理解鐘面沿「12–6」豎線對稱翻轉（真實＋鏡像＝12:00）",
+                          "visualEmoji":  "🪞 鏡中無字鐘：10:20 ➔ 真實牆上時鐘：❓",
+                          "prompt":  {
+                                         "zh-Hant":  "身後牆上掛住一個冇數字嘅指針時鐘。當你望向鏡子時，睇到鏡入面嘅時鐘顯示「10 點 20 分」（時針過咗 10 少少，分針指住 4）。請問牆上真實嘅時鐘而家係幾多點？",
+                                         "en":  "Behind you hangs an analog clock with no numbers. In the mirror, the clock appears to show 10:20 (hour hand just past 10, minute hand on 4). What is the REAL time on the wall clock?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "進階鏡面時鐘！喺鏡入面睇到牆上嘅無字時鐘顯示十點二十分，請問真實嘅時間係幾多點幾多分呢？",
+                                             "en":  "Mirror clock challenge! Looking in a mirror, a clock with no numbers appears to show 10:20. What is the real time?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "2 點 40 分",
+                                                          "10 點 40 分",
+                                                          "1 點 40 分",
+                                                          "2 點 20 分"
+                                                      ],
+                                          "en":  [
+                                                     "2:40",
+                                                     "10:40",
+                                                     "1:40",
+                                                     "2:20"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "鏡面會將鐘面沿 12 同 6 呢條垂直線左右對稱翻轉，所以「鏡中時間＋真實時間」永遠等於 12 點正！12:00 減去 10:20 ＝ 1 點 40 分（分針喺 8、時針喺 1 同 2 之間）！",
+                                              "en":  "A mirror flips the clock across the 12–6 line, so Mirror Time + Real Time always equals 12:00! Subtracting 10:20 from 12:00 gives 1:40!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_10.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-11",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（角度與時針移動連動）/ MO DSEDJ 空間幾何推理",
+                          "thinkingSkill":  "記住分針行半個鐘時，「時針都會同時郁半格」",
+                          "visualEmoji":  "🕞 3 點半（時針喺 3 同 4 正中間・分針指 6）➔ 夾角係 ❓ 度",
+                          "prompt":  {
+                                         "zh-Hant":  "時鐘顯示「3 點正」時，時針同分針夾成 90 度直角。到咗「3 點半（3:30）」嗰陣，分針指住 6，而時針已經行咗去 3 同 4 嘅正中間！請問呢個時候時針同分針之間嘅細夾角係幾多度？（提提你：鐘面每大格係 30 度）",
+                                         "en":  "At 3:00, the hour and minute hands form a 90-degree right angle. At 3:30, the minute hand points at 6, and the hour hand has moved halfway between 3 and 4! What is the smaller angle between the two hands at 3:30? (Hint: each number space on a clock is 30 degrees.)"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "鐘面角度大考驗！三點正時針同分針成九十度直角。到咗三點半，分針指住六，時針去咗三同四正中間，請問呢個時候兩支針之間係幾多度呢？",
+                                             "en":  "Clock angle puzzle! At 3:30, the minute hand is on 6 and the hour hand is halfway between 3 and 4. Knowing each hour space is 30 degrees, what is the angle between the hands?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "75 度（比直角細 15 度）",
+                                                          "90 度（啱啱好直角）",
+                                                          "105 度（比直角大 15 度）",
+                                                          "60 度"
+                                                      ],
+                                          "en":  [
+                                                     "75 degrees (15 degrees less than a right angle)",
+                                                     "90 degrees (exact right angle)",
+                                                     "105 degrees (15 degrees more than a right angle)",
+                                                     "60 degrees"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "3 到 6 本來係 3 大格（90 度），但到 3 點半時，時針已經由 3 行近咗 6 半格（30 ÷ 2 = 15 度）！所以夾角得返 30 + 30 + 15 = 75 度，比直角細少少呀！",
+                                              "en":  "From 4 to 6 is 2 spaces (60°), plus half a space from 3.5 to 4 (15°) = 75 degrees! Because the hour hand moves closer to 6, it is smaller than a 90° angle!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_11.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-12",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（差倍問題與年齡差不變）/ MO DSEDJ 邏輯推理",
+                          "thinkingSkill":  "用「年齡差永遠唔變」結合倍數，計出幾時成 3 倍",
+                          "visualEmoji":  "👩媽媽 32歲 ・ 🧒你 8歲（相差 24 歲）➔ ❓年後媽媽係你 3 倍",
+                          "prompt":  {
+                                         "zh-Hant":  "今年媽媽 32 歲，而你 8 歲（兩個人相差 24 歲）。請問過咗幾多年之後，媽媽嘅歲數會啱啱好等於你歲數嘅「3 倍」？",
+                                         "en":  "Today, Mom is 32 years old and you are 8 years old (an age difference of 24 years). In how many years will Mom be EXACTLY 3 times as old as you?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年齡倍數謎題！今年媽媽三十二歲，你八歲。請問幾多年之後，媽媽嘅歲數會啱啱好係你嘅三倍呢？",
+                                             "en":  "Age multiplier puzzle! Mom is 32 and you are 8 right now. In how many years will Mom be exactly 3 times your age?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "6 年後",
+                                                          "8 年後",
+                                                          "2 年後",
+                                                          "4 年後"
+                                                      ],
+                                          "en":  [
+                                                     "In 6 years",
+                                                     "In 8 years",
+                                                     "In 2 years",
+                                                     "In 4 years"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "年齡差永遠係 32 − 8 = 24 歲！當媽媽係你 3 倍時，媽媽比你多出嘅「2 份歲數」就等於 24 歲，即係當時你係 24 ÷ 2 = 12 歲（媽媽 36 歲，真係 3 倍！）。由 8 歲到 12 歲，就係 4 年後啦！",
+                                              "en":  "The 24-year difference never changes! When Mom is 3× your age, the gap equals 2× your age, so you must be 24 ÷ 2 = 12 (and Mom is 36 = 3 × 12). From age 8 to 12 is 4 years!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_12.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-13",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（逆向淘汰對應思維）/ MO DSEDJ 組合邏輯",
+                          "thinkingSkill":  "換個角度睇淘汰賽：每場淘汰 1 個人，有 15 個人要出局",
+                          "visualEmoji":  "🏸 16 名選手單淘汰賽（輸一場即出局）➔ 決出 1 名冠軍要打 ❓ 場",
+                          "prompt":  {
+                                         "zh-Hant":  "體育館舉行全港兒童羽毛球「單淘汰賽」，共有 16 位小選手參加：每場比賽勝方晉級、敗方即時出局，直到誕生 1 位總冠軍為止。請問成個比賽一共要打幾多場？",
+                                         "en":  "16 young badminton players enter a single-elimination (knockout) tournament: in every match, the winner advances and the loser is out, until 1 champion remains. How many matches are played in TOTAL to crown the champion?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "羽毛球淘汰賽謎題！十六位小選手參加單淘汰賽，每場輸咗就出局，直到選出一位總冠軍。成個比賽一共要打幾多場？",
+                                             "en":  "Tournament puzzle! Sixteen players enter a knockout tournament where one loss knocks you out until 1 champion wins. How many total matches are played?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "16 場",
+                                                          "15 場",
+                                                          "14 場",
+                                                          "8 場"
+                                                      ],
+                                          "en":  [
+                                                     "16 matches",
+                                                     "15 matches",
+                                                     "14 matches",
+                                                     "8 matches"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "超快思考法：每場比賽都會淘汰走 1 位選手！16 個人當中要選出 1 位冠軍，就即係有 15 個人一定要被淘汰——所以剛剛好打 15 場（8 + 4 + 2 + 1 = 15）！",
+                                              "en":  "Genius shortcut: every match knocks out exactly 1 player! Out of 16 players, 15 must be knocked out to leave 1 champion—so it takes exactly 15 matches (8 + 4 + 2 + 1 = 15)!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_13.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-14",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（奇偶性邏輯證明入門）/ MO DSEDJ 邏輯推理",
+                          "thinkingSkill":  "奇偶性檢查（奇＋奇＋奇＝奇），一眼睇穿唔可能任務",
+                          "visualEmoji":  "🧧🧧🧧 3 個利是封共放 10 張廿蚊紙 ｜ 每封一定要「單數」張 ➔ ❓",
+                          "prompt":  {
+                                         "zh-Hant":  "姨媽想將 10 張廿蚊紙幣放落 3 個利是封入面，並且要求「每一個利是封入面都必須係單數張」（即係 1、3、5、7 或 9 張）。請問做唔做得到？",
+                                         "en":  "Auntie wants to put 10 twenty-dollar bills into 3 red packets so that EVERY single red packet contains an ODD number of bills (1, 3, 5, 7, or 9). Is this possible?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "利是封奇偶謎題！可唔可以將十張廿蚊紙分落三個利是封，令到每個利是封入面都係單數張呢？",
+                                             "en":  "Red packet odd-even puzzle! Can you put 10 bills into 3 red packets so that every packet has an odd number of bills?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "可以，分別放 1、3、6 張",
+                                                          "可以，分別放 3、3、4 張",
+                                                          "唔可能！因為 3 個單數加埋一定係單數，唔會等於雙數 10",
+                                                          "可以，分別放 1、5、5 張"
+                                                      ],
+                                          "en":  [
+                                                     "Yes: put 1, 3, and 6 bills",
+                                                     "Yes: put 3, 3, and 4 bills",
+                                                     "Impossible! Three odd numbers always add up to an odd number, never even 10",
+                                                     "Yes: put 1, 5, and 5 bills"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "奇偶數小魔法：單數＋單數＝雙數，雙數再＋單數＝單數！所以無論點樣揀 3 個單數，加埋永遠都係「單數」，絕對冇可能砌出雙數 10 㗎！",
+                                              "en":  "Odd-even magic: Odd + Odd = Even, and Even + Odd = Odd! No matter which 3 odd numbers you pick, their sum is ALWAYS odd—it can never equal 10!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_14.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-15",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（兩側植樹與首尾計數）/ MO DSEDJ 數學應用",
+                          "thinkingSkill":  "植樹問題進階：頭尾都要種（+1），再乘以道路兩邊（×2）",
+                          "visualEmoji":  "🌳 一條 40米直路「兩旁」種樹 ｜ 頭尾都種・每隔 10米 1 棵",
+                          "prompt":  {
+                                         "zh-Hant":  "一條筆直嘅 40 米長海濱行人路，想喺行人路「左右兩邊」都種上小樹。每邊由頭（0 米）到尾（40 米）每隔 10 米種 1 棵，請問呢條路一共種咗幾多棵樹？",
+                                         "en":  "A straight 40-meter promenade path has trees planted along BOTH sides (left and right), starting at the very beginning (0 m) and ending at the very end (40 m), spaced 10 meters apart on each side. How many trees are planted in TOTAL?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "海濱種樹謎題！一條四十米長嘅直路左右兩邊都種樹，由零米種到去四十米，每隔十米種一棵。請問一共種咗幾多棵樹？",
+                                             "en":  "Tree planting puzzle! Along both sides of a 40-meter straight path, trees are planted from start to end every 10 meters. How many trees are planted in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "10 棵",
+                                                          "8 棵",
+                                                          "9 棵",
+                                                          "5 棵"
+                                                      ],
+                                          "en":  [
+                                                     "10 trees",
+                                                     "8 trees",
+                                                     "9 trees",
+                                                     "5 trees"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "先計一邊：40 ÷ 10 = 4 段間隔，因為頭尾都種，所以每邊有 4 + 1 = 5 棵樹（喺 0、10、20、30、40 米）。左右兩邊加埋：5 × 2 = 10 棵！",
+                                              "en":  "Count one side first: 40 ÷ 10 = 4 gaps, and with trees at both ends that is 4 + 1 = 5 trees per side (at 0, 10, 20, 30, 40 m). Both sides together = 5 × 2 = 10 trees!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_15.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-16",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（正方體摺紙展開圖）/ MO DSEDJ 空間想像力",
+                          "thinkingSkill":  "喺腦海將平面十字紙摺成立體紙盒，搵出相對面",
+                          "visualEmoji":  "📦 十字展開圖：中間直排 1・2・3・4 ｜ 2 嘅左右分別係 5 同 6",
+                          "prompt":  {
+                                         "zh-Hant":  "美勞堂將一張「十字形」紙皮摺成正方體紙盒：中間直排由上至下寫住 1、2、3、4 號正方形，而 5 號同 6 號分別連喺 2 號嘅左邊同右邊。當你以「2 號做底」向上摺埋成個正方體時，邊一號會喺「1 號」嘅正對面？",
+                                         "en":  "You fold a cross-shaped cardboard net into a closed cube: down the middle column from top to bottom are squares 1, 2, 3, and 4, while squares 5 and 6 stick out to the left and right of square 2. If you fold all the sides up with square 2 as the bottom, which square ends up OPPOSITE square 1?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "紙盒展開圖挑戰！十字形紙皮中間直排由上到下係一、二、三、四號，五號同六號喺二號嘅左右兩邊。摺成正方體之後，邊一號會喺一號嘅正對面？",
+                                             "en":  "Cube net challenge! A cross net has 1, 2, 3, 4 down the middle, and 5 and 6 on the left and right of 2. When folded into a cube, which square is opposite square 1?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "4 號",
+                                                          "5 號",
+                                                          "6 號",
+                                                          "3 號"
+                                                      ],
+                                          "en":  [
+                                                     "Square 4",
+                                                     "Square 5",
+                                                     "Square 6",
+                                                     "Square 3"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "以 2 號做底摺上去：1 號企起喺後面、3 號企起喺前面、5 同 6 企喺左右兩邊，4 號就蓋喺最頂（2 號對面）！所以企喺前面嘅「3 號」正正對住後面嘅「1 號」！",
+                                              "en":  "With 2 on the bottom, 1 folds up at the back and 3 folds up at the front (while 5 and 6 are left/right, and 4 folds over to the top)! So 3 is directly opposite 1!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_16.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-17",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（立體圖形三視圖推理）/ MO DSEDJ 三維空間分析",
+                          "thinkingSkill":  "綜合「正面視圖」同「側面視圖」反推出每一格嘅唯一高度",
+                          "visualEmoji":  "🧱 2×2 四格積木陣（每格≥1粒）｜ 正面：左2右1 ｜ 右側面：後2前1",
+                          "prompt":  {
+                                         "zh-Hant":  "喺一張 2×2 四格地墊（前左、前右、後左、後右）上面疊積木，每格最少疊 1 粒。由「正前方」望過去，左邊高 2 層、右邊高 1 層；由「右邊側面」望過去，後排高 2 層、前排高 1 層。請問一共用咗幾多粒積木？",
+                                         "en":  "You stack cubes on a 2×2 mat (Front-Left, Front-Right, Back-Left, Back-Right), with at least 1 cube in each of the 4 spots. Looking from the FRONT, the left column is 2 cubes tall and the right column is 1 cube tall. Looking from the RIGHT side, the back row is 2 cubes tall and the front row is 1 cube tall. How many cubes are there in TOTAL?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "積木三視圖推理！喺二乘二四格地墊上面每格最少放一粒積木。由正面睇左高二右高一；由右側面睇後高二前高一。請問一共有幾多粒積木？",
+                                             "en":  "Block view puzzle! On a 2 by 2 mat with at least 1 cube per spot, the front view shows left 2 tall and right 1 tall; the right-side view shows back 2 tall and front 1 tall. How many cubes in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "6 粒",
+                                                          "5 粒",
+                                                          "4 粒",
+                                                          "7 粒"
+                                                      ],
+                                          "en":  [
+                                                     "6 cubes",
+                                                     "5 cubes",
+                                                     "4 cubes",
+                                                     "7 cubes"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "兩組視圖鎖定晒 4 個位置：正面右邊只高 1 層，所以前右、後右都只係 1 粒；側面睇前排亦只高 1 層，所以前左都係 1 粒；得返「後左」要撐起左邊同後排嘅 2 層！2 + 1 + 1 + 1 = 5 粒！",
+                                              "en":  "Both views lock every spot! Right column max is 1 (Front-Right = 1, Back-Right = 1), and Front row max is 1 (Front-Left = 1), leaving Back-Left to be 2 tall! Total = 2 + 1 + 1 + 1 = 5 cubes!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_17.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-18",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（整體時間思維與速度直覺）/ MO DSEDJ 解難策略",
+                          "thinkingSkill":  "避開來回逐轉計數，先計「兩個人幾時相遇」，再乘無人機速度！",
+                          "visualEmoji":  "🚲➡️（10km/h） 20公里 ⬅️🚲（10km/h） ｜ 🛸 30km/h 來回飛",
+                          "prompt":  {
+                                         "zh-Hant":  "朗朗同思思喺沙田單車徑相距 20 公里，朝早 9 點同時踩單車面對面出發，每人時速都係 10 公里。一出發，一架玩具無人機以時速 30 公里由朗朗出發飛向思思，一掂到就即刻掉頭飛返去朗朗度，不斷來回飛直到佢哋兩個相遇為止！請問隻無人機總共飛咗幾多公里？",
+                                         "en":  "Leo and Mia are 20 km apart on a straight cycling path. At 9:00 AM, they ride toward each other at 10 km/h each. At that moment, a toy drone launches from Leo toward Mia at 30 km/h, bounces back to Leo when it reaches her, and keeps zipping back and forth until Leo and Mia meet! How many kilometers does the drone fly in total?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "單車同無人機謎題！兩位小朋友相距二十公里，同時以時速十公里面對面踩單車。有架時速三十公里嘅無人機喺佢哋中間不斷來回飛，直到佢哋相遇。請問無人機一共飛咗幾多公里？",
+                                             "en":  "Bike and drone puzzle! Two friends 20 km apart ride toward each other at 10 km/h each, while a 30 km/h drone flies back and forth until they meet. How far does the drone fly in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "20 公里",
+                                                          "40 公里",
+                                                          "30 公里",
+                                                          "15 公里"
+                                                      ],
+                                          "en":  [
+                                                     "20 km",
+                                                     "40 km",
+                                                     "30 km",
+                                                     "15 km"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "千祈唔好逐轉加呀！佢哋兩人每小時合計拉近 10 + 10 = 20 公里，所以剛好 1 個鐘頭後就會相遇。喺呢 1 個鐘頭入面，無人機一直以時速 30 公里不停飛，所以總距離就係 30 × 1 = 30 公里！",
+                                              "en":  "Don\u0027t calculate every zigzag! Together they close 10 + 10 = 20 km per hour, so they meet in 1 hour. During that 1 hour, the drone flies nonstop at 30 km/h—so it travels 30 km!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_18.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-19",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（天平兩盤加減法思維）/ MO DSEDJ 創意數學解難",
+                          "thinkingSkill":  "將砝碼放喺「物件同一邊」，利用天平兩邊差額量出新重量",
+                          "visualEmoji":  "⚖️ 只有 2克 ＋ 5克 砝碼 ｜ 點樣 1 次就秤出「3 克」茶葉？",
+                          "prompt":  {
+                                         "zh-Hant":  "中藥／茶葉舖老闆手頭上得兩個砝碼：一個 2 克、一個 5 克，仲有一個傳統兩盤天平。老闆可唔可以「只秤 1 次」就準確量出 3 克茶葉？如果可以，應該點擺？",
+                                         "en":  "A traditional tea shopkeeper only has TWO brass weights—a 2-gram weight and a 5-gram weight—plus a two-pan balance scale. Can the shopkeeper measure out EXACTLY 3 grams of tea leaves in ONE single weighing, and if so, how?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "天平砝碼謎題！老闆只有一個兩克砝碼同一個五克砝碼，點樣可以只秤一次就準確量出三克茶葉呢？",
+                                             "en":  "Scale weights puzzle! With only a 2-gram weight and a 5-gram weight, how can a shopkeeper measure exactly 3 grams of tea in just one weighing?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "可以！左盤放 2 克砝碼＋茶葉，右盤放 5 克砝碼，平衡時茶葉就係 3 克",
+                                                          "唔可能！冇 3 克砝碼就只可以秤到 2 克、5 克或者 7 克",
+                                                          "可以！左盤放 5 克砝碼，右盤靠眼倒大約一半茶葉",
+                                                          "一定要分兩次秤先可以計到 3 克"
+                                                      ],
+                                          "en":  [
+                                                     "Yes! Put the 2g weight + tea on the left pan and the 5g weight on the right pan; when balanced, the tea is 3g",
+                                                     "Impossible—without a 3g weight you can only weigh 2g, 5g, or 7g",
+                                                     "Yes! Put the 5g weight on one side and guess half of it",
+                                                     "You need at least two weighings to get 3g"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "砝碼唔一定要放晒同一邊！將 2 克砝碼同茶葉放埋喺左盤，右盤放 5 克砝碼，加茶葉直到天平平衡嗰刻，茶葉＋2 克＝5 克，咁茶葉就剛好等於 5 − 2 = 3 克啦！",
+                                              "en":  "Weights don\u0027t all have to sit on the same pan! Putting the 2g weight WITH the tea against the 5g weight means Tea + 2g = 5g when balanced—so the tea is exactly 3 grams!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_19.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-20",
+                          "tier":  "basic",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（跳出平面限制嘅立體空間思維）/ MO DSEDJ 創意幾何",
+                          "thinkingSkill":  "破除「只准喺平面擺」嘅假設，升維去 3D 空間解題",
+                          "visualEmoji":  "🔺 用「6 支」一樣長嘅牙籤 ➔ 砌出「4 個」一樣大嘅等邊三角形",
+                          "prompt":  {
+                                         "zh-Hant":  "老師俾你「6 支」一樣長嘅無尖頭竹籤，要求你唔可以折斷、唔可以重疊，將全部 6 支砌成「4 個」一樣大細嘅等邊三角形。點樣先可以做到？",
+                                         "en":  "Your teacher hands you ONLY 6 equal craft sticks and challenges you to form 4 equal-sized equilateral triangles using them (no breaking, no overlapping). How is this possible?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "空間突破大挑戰！只用六支一樣長嘅竹籤，唔准折斷，點樣先可以砌出四個一樣大細嘅等邊三角形呢？",
+                                             "en":  "3D thinking challenge! Using only 6 equal sticks without breaking any, how can you build 4 equal equilateral triangles?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "喺枱面平鋪砌成一個六邊形",
+                                                          "向上立體搭成一個「三角錐體」（底面 1 個三角形＋側面 3 個三角形）",
+                                                          "將竹籤交疊擺成星星形狀",
+                                                          "無論點擺都一定做唔到 4 個三角形"
+                                                      ],
+                                          "en":  [
+                                                     "Lay them flat on the table as a hexagon",
+                                                     "Build upward in 3D into a triangular pyramid (1 base triangle + 3 side triangles)",
+                                                     "Overlap them flat like a star",
+                                                     "It is completely impossible even in 3D"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "跳出平面，向天空發展！先用 3 支喺枱面砌成底面三角形，再將另外 3 支由三個角向上斜靠埋一齊掂住頂點，就變成立體「正四面體（三角錐體）」：1 個底面＋3 個側面＝整整 4 個等邊三角形！",
+                                              "en":  "Think in 3D! Use 3 sticks for a flat triangle base on the table, then stand the other 3 sticks up from the three corners to meet at a peak! That pyramid has 1 base + 3 sides = 4 equal triangles!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_20.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-21",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（多步驟狀態規劃）/ MO DSEDJ 策略解難",
+                          "thinkingSkill":  "過河問題策略規劃（檢查每一步留低嘅組合安唔安全）",
+                          "visualEmoji":  "🚣 農夫帶 🐶小狗・🦆鴨仔・🌽粟米 過河（每次只可帶 1 樣）",
+                          "prompt":  {
+                                         "zh-Hant":  "農夫要撐一隻細船載「小狗、鴨仔、一袋粟米」過河，但每次只可以載農夫同「其中一樣」。如果農夫唔喺度：小狗會咬鴨仔，鴨仔又會偷食粟米（但小狗唔食粟米）。農夫第一轉一定要先帶邊樣過河？",
+                                         "en":  "A farmer must row a dog, a duck, and a bag of corn across a river in a tiny boat that holds only the farmer plus ONE item at a time. Without the farmer watching, the dog will chase the duck, and the duck will eat the corn (dogs don\u0027t eat corn). What MUST the farmer take across FIRST?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "過河大考驗！農夫每次只可以帶小狗、鴨仔或者粟米其中一樣過河。農夫唔喺度時，小狗會咬鴨仔，鴨仔會食粟米。請問農夫第一轉一定要先帶邊一樣過河？",
+                                             "en":  "River crossing puzzle! A farmer can only carry one thing at a time: a dog, a duck, or corn. Alone, the dog chases the duck, and the duck eats the corn. What must go across first?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "鴨仔",
+                                                          "小狗",
+                                                          "一袋粟米",
+                                                          "同時帶小狗同粟米"
+                                                      ],
+                                          "en":  [
+                                                     "The duck",
+                                                     "The dog",
+                                                     "The bag of corn",
+                                                     "Both the dog and the corn together"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "先帶鴨仔過河！因為剩低小狗同粟米喺岸邊，小狗唔會食粟米，兩樣都好安全！如果先帶狗，鴨會食粟米；先帶粟米，狗又會咬鴨呀！",
+                                              "en":  "Take the duck first! Leaving the dog and corn together is completely safe because dogs don\u0027t eat corn. Any other first trip leaves trouble behind!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_21.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-22",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（三分法資訊篩選與最優策略）/ MO DSEDJ 高階邏輯思維",
+                          "thinkingSkill":  "用天平「三分組法」快速縮小範圍（每次排除 2/3 可能）",
+                          "visualEmoji":  "🪙×9（8個真金幣＋1個輕啲嘅假金幣）｜ ⚖️ 最少秤 ❓ 次",
+                          "prompt":  {
+                                         "zh-Hant":  "尋寶箱入面有 9 個外觀一模一樣嘅金幣，其中有 1 個係假金幣，重量比真金幣輕少少。你手頭上只有一個冇刻度嘅傳統天平（只可以比較左右邊重啲）。請問最少要秤幾多次，先可以「百分之百保證」搵出個假金幣？",
+                                         "en":  "You find 9 identical gold coins, but 1 is a fake coin that weighs slightly LESS than the real ones. Using a classic two-pan balance scale (no numbers), what is the MINIMUM number of weighings needed to GUARANTEE finding the lighter fake coin?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "終極尋寶挑戰！九個外觀一樣嘅金幣入面，有一個輕少少嘅假金幣。用一個冇刻度嘅天平，最少要秤幾多次，先至保證一定搵得出個假金幣呢？",
+                                             "en":  "Master treasure puzzle! Out of nine identical gold coins, one fake is slightly lighter. Using a simple balance scale, what is the fewest weighings needed to guarantee finding the fake coin?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "最少 4 次",
+                                                          "最少 3 次",
+                                                          "最少 5 次",
+                                                          "最少 2 次"
+                                                      ],
+                                          "en":  [
+                                                     "At least 4 weighings",
+                                                     "At least 3 weighings",
+                                                     "At least 5 weighings",
+                                                     "At least 2 weighings"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "神級三分法！第 1 次將 9 個金幣分成 3 組（每組 3 個），放其中兩組上天平：邊邊輕就喺邊組；如果平衡，假金幣就喺未上秤嗰組！第 2 次將鎖定嗰 3 個金幣攞 2 個上天平，一樣邊邊輕就係假，平衡就係未上秤嗰個！只需 2 次就一定搵到！",
+                                              "en":  "Genius split-by-3 trick! Weighing 1: split 9 coins into three groups of 3 and weigh two groups—the lighter side (or the 3rd group if balanced) holds the fake! Weighing 2: weigh 2 of those 3 coins—the lighter one (or the leftover one if balanced) is the fake! Only 2 weighings!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_22.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-23",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（多步驟倒水規劃）/ MO DSEDJ 策略解難",
+                          "thinkingSkill":  "追蹤容器剩餘空間（3 升壺已經有 2 升＝仲可以倒多 1 升入去！）",
+                          "visualEmoji":  "🫙 5升壺(空) ＋ 🫙 3升壺(現有2升) ➔ 下一步點樣變「4 升」？",
+                          "prompt":  {
+                                         "zh-Hant":  "你只有一個 5 升水壺、一個 3 升水壺同無限水喉水，目標係喺 5 升壺入面留低「剛好 4 升」水。你做咗頭三步：① 裝滿 5 升壺；② 倒滿 3 升壺（5 升壺剩 2 升）；③ 倒走 3 升壺啲水，再將嗰 2 升水倒入 3 升壺（即係而家 5 升壺係空嘅、3 升壺入面有 2 升水）。請問「下一步」點做就可以令 5 升壺入面剩低剛好 4 升水？",
+                                         "en":  "Using only a 5-liter jug, a 3-liter jug, and a tap, you want EXACTLY 4 liters inside the 5L jug. You did the first 3 steps: (1) Fill 5L; (2) Pour into 3L until full (2L left in 5L); (3) Empty 3L and pour that 2L into 3L (so now 5L is empty, and 3L holds 2L). What should you do NEXT so the 5L jug holds 4 liters?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "經典倒水進階版！而家五升壺係空嘅，三升壺入面有兩升水。請問下一步點樣做，先可以令五升壺入面剛好剩低四升水？",
+                                             "en":  "Master water jug puzzle! Right now the 5L jug is empty and the 3L jug holds 2 liters. What is the next move to end up with 4 liters in the 5L jug?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "裝滿 5 升壺，再倒滿去 3 升壺（啱啱好只倒走 1 升），5 升壺就剩低 4 升！",
+                                                          "裝滿 3 升壺兩次，全部倒入去 5 升壺",
+                                                          "裝滿 5 升壺，再將 3 升壺入面嘅 2 升倒返入去",
+                                                          "將 3 升壺入面嘅 2 升倒走一半剩 1 升"
+                                                      ],
+                                          "en":  [
+                                                     "Fill the 5L jug, then pour from it to top up the 3L jug (which pours out 1L), leaving 4L in the 5L jug!",
+                                                     "Fill the 3L jug twice and pour both into the 5L jug",
+                                                     "Fill the 5L jug and pour the 2L from the 3L jug back into it",
+                                                     "Pour out half of the 2L from the 3L jug"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "太妙啦！3 升壺已經裝住 2 升水，即係仲差 1 升就滿！所以將 5 升壺裝滿水之後倒去補滿 3 升壺，只會倒出 1 升，5 − 1 = 4 升就整整齊齊留喺 5 升壺入面！",
+                                              "en":  "Brilliant! Since the 3L jug already has 2L, it only has 1L of empty room left! Fill the 5L jug and top off the 3L jug (1L pours out), leaving 5 − 1 = 4 liters in the 5L jug!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_23.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-24",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學數學科（三維正方體表層與核心結構）/ MO DSEDJ 空間想像力",
+                          "thinkingSkill":  "想像「剝開外殼」嘅三維空間（3×3×3 正方體最裡面藏住 1×1×1 核心）",
+                          "visualEmoji":  "🟥 3×3×3 實心大方塊（共 27 粒）油紅漆 ➔ ❓ 粒「完全冇油到紅色」",
+                          "prompt":  {
+                                         "zh-Hant":  "你用 27 粒細木塊砌成一個「3 × 3 × 3」嘅實心大木方塊，然後將大方塊嘅外圍 6 個面全部油上鮮紅色油漆！等油漆乾咗之後拆開晒 27 粒細木塊，請問有幾多粒細木塊係「六面都完全冇油到紅色」？",
+                                         "en":  "You build a solid 3 × 3 × 3 big cube out of 27 small wooden cubes, then paint ALL 6 outer faces of the big cube bright red! After the paint dries, you take it apart into the 27 small cubes. How many small cubes have ZERO red faces (completely unpainted)?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "油漆大方塊挑戰！二十七粒小積木砌成一個三乘三乘三實心大方塊，外圍六個面全部油滿紅色。拆開之後，有幾多粒小積木係完全冇沾到紅色油漆嘅呢？",
+                                             "en":  "Painted cube challenge! A 3 by 3 by 3 solid cube of 27 small blocks is painted red all over the outside, then taken apart. How many small blocks have zero red paint?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "0 粒（全部都油到紅色）",
+                                                          "6 粒",
+                                                          "1 粒（只有藏喺正中心嗰 1 粒！）",
+                                                          "9 粒"
+                                                      ],
+                                          "en":  [
+                                                     "0 cubes (every cube gets painted)",
+                                                     "6 cubes",
+                                                     "1 cube (only the hidden center core!)",
+                                                     "9 cubes"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "試吓喺腦海剝走最外層嘅紅色外殼（前後左右上下各剝走 1 層），3 × 3 × 3 嘅最正中心其實只藏住 1 × 1 × 1 ＝ 1 粒完全掂唔到空氣同油漆嘅核心木塊！",
+                                              "en":  "Peel off the outer painted shell (front, back, left, right, top, bottom): deep inside a 3×3×3 cube, there is a 1×1×1 core—just 1 hidden cube completely untouched by paint!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_24.svg"
+                      },
+                      {
+                          "id":  "IQ-L3-25",
+                          "tier":  "bonus",
+                          "subject":  "iq",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（9–10 歲）・IQ 思維挑戰",
+                                             "en":  "Level 3 (Ages 9–10) · IQ \u0026 Brain Teasers"
+                                         },
+                          "curriculumStandard":  "HK EDB 共通能力（物理距離與車身長度推理）/ MO DSEDJ 行程解難",
+                          "thinkingSkill":  "過隧道要計埋「列車本身嘅長度」（車頭入到車尾出＝隧道＋車長）",
+                          "visualEmoji":  "🚇 車長 100米 ｜ 隧道長 200米 ｜ 車速 50米/秒 ➔ 完全穿過要 ❓ 秒",
+                          "prompt":  {
+                                         "zh-Hant":  "一列全長「100 米」嘅港鐵列車，以每秒 50 米嘅穩定速度駛過一條長「200 米」嘅跨海隧道。請問由「車頭啱啱進入隧道口」嗰一刻開始計，直到「最後嗰卡車尾完全離開隧道」為止，一共需要幾多秒？",
+                                         "en":  "An MTR train that is 100 meters long travels at a steady speed of 50 meters per second through a 200-meter-long tunnel. How many seconds does it take from the moment the FRONT of the train enters the tunnel until the VERY TAIL of the train completely leaves the tunnel?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "終極列車隧道挑戰！一列長一百米嘅港鐵，以每秒五十米嘅速度駛過一條二百米長嘅隧道。由車頭入隧道口開始，直到車尾完全離開隧道，一共需要幾多秒？",
+                                             "en":  "Final train tunnel challenge! A 100-meter-long train moves at 50 meters per second through a 200-meter tunnel. How many seconds from when the front enters until the very tail exits?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "4 秒",
+                                                          "2 秒",
+                                                          "5 秒",
+                                                          "6 秒"
+                                                      ],
+                                          "en":  [
+                                                     "4 seconds",
+                                                     "2 seconds",
+                                                     "5 seconds",
+                                                     "6 seconds"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "唔好只用 200 米除以 50 呀！當車頭去到隧道出口（行咗 200 米）時，成架 100 米長嘅列車仲未出晒，車頭要再向前行多「一個車身」即 100 米，車尾先至完全離開！總距離係 200 + 100 = 300 米，300 ÷ 50 = 6 秒！",
+                                              "en":  "Don\u0027t just divide 200 by 50! When the nose reaches the exit (200 m), the 100 m train is still inside—the nose must travel another 100 m for the tail to clear! Total distance = 200 + 100 = 300 m, so 300 ÷ 50 = 6 seconds!"
+                                          },
+                          "visualAsset":  "question-visuals/iq/iq_l3_25.svg"
+                      }
+                  ]
+}

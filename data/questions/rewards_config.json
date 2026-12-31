@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "rules": {
+    "pityStarsRequired": 10,
+    "delightDailyCap": 1,
+    "legendaryWeeklyCap": 1,
+    "onLegendaryCapShiftTo": "delight",
+    "onDelightCapShiftTo": "common"
+  },
+  "tiers": {
+    "common": {
+      "baseWeight": 70,
+      "label": { "zh-Hant": "普通寶箱", "en": "Common Chest" },
+      "chestAsset": "open_common",
+      "rewards": [
+        {
+          "id": "COM-01",
+          "effect": "add_minutes",
+          "value": 10,
+          "title": { "zh-Hant": "額外遊戲時間 +10 分鐘", "en": "+10 Bonus Play Minutes" },
+          "desc": { "zh-Hant": "今次玩樂時間即刻加長 10 分鐘！", "en": "10 extra minutes added to your play session!" }
+        },
+        {
+          "id": "COM-02",
+          "effect": "add_stars",
+          "value": 1,
+          "title": { "zh-Hant": "閃閃星星 +1 粒", "en": "+1 Shiny Star" },
+          "desc": { "zh-Hant": "儲滿 10 粒星星就必換 1 次傳說大獎！", "en": "Collect 10 stars to guarantee a Legendary Prize!" }
+        },
+        {
+          "id": "COM-03",
+          "effect": "cheer_and_star",
+          "value": 1,
+          "title": { "zh-Hant": "小魔王超級歡呼＋星星 1 粒", "en": "Demon Super Cheer + 1 Star" },
+          "desc": { "zh-Hant": "小魔王大力拍手讚你超有毅力，仲送多 1 粒星！", "en": "Little Demon cheers for your awesome effort and gifts 1 star!" }
+        }
+      ]
+    },
+    "delight": {
+      "baseWeight": 25,
+      "label": { "zh-Hant": "小確幸寶箱", "en": "Little Delight Chest" },
+      "chestAsset": "open_delight",
+      "rewards": [
+        {
+          "id": "DEL-01",
+          "effect": "offline_delight",
+          "title": { "zh-Hant": "今晚多講 1 個睡前故事", "en": "1 Extra Bedtime Story Tonight" },
+          "desc": { "zh-Hant": "零成本暖心獎勵：由小朋友揀多一本故事書！", "en": "Pick one extra storybook for tonight!" }
+        },
+        {
+          "id": "DEL-02",
+          "effect": "offline_delight",
+          "title": { "zh-Hant": "由你話事揀聽日早餐", "en": "You Pick Tomorrow's Breakfast" },
+          "desc": { "zh-Hant": "聽朝早餐菜單由今次任務冠軍決定！", "en": "Today's champion chooses tomorrow's breakfast!" }
+        },
+        {
+          "id": "DEL-03",
+          "effect": "offline_delight",
+          "title": { "zh-Hant": "親子桌遊／畫畫 15 分鐘券", "en": "15-Min Board Game or Drawing Ticket" },
+          "desc": { "zh-Hant": "爸爸媽媽專心陪你玩 15 分鐘唔睇電話！", "en": "15 minutes of screen-free parent-child play!" }
+        }
+      ]
+    },
+    "legendary": {
+      "baseWeight": 5,
+      "label": { "zh-Hant": "傳說大獎寶箱", "en": "Legendary Prize Chest" },
+      "chestAsset": "open_legendary",
+      "rewards": [
+        {
+          "id": "LEG-01",
+          "effect": "offline_legendary",
+          "title": { "zh-Hant": "週末開心麥當勞／雪糕大餐", "en": "Weekend Ice Cream / Happy Meal Treat" },
+          "desc": { "zh-Hant": "家長預設大獎（每週最多 1 次，超稀有！）", "en": "Parent-configured grand prize (max once per week)!" }
+        },
+        {
+          "id": "LEG-02",
+          "effect": "offline_legendary",
+          "title": { "zh-Hant": "去文具店揀 1 份小貼紙／扭蛋", "en": "Pick 1 Sticker Pack or Capsule Toy" },
+          "desc": { "zh-Hant": "恭喜抽中傳說大獎！搵家長登記兌換啦！", "en": "You won a Legendary Prize! Redeem it with Mom or Dad!" }
+        }
+      ]
+    }
+  }
+}

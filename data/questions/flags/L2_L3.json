@@ -1,0 +1,2114 @@
+{
+    "schemaVersion":  "2.0",
+    "subject":  "flags",
+    "subjectName":  {
+                        "zh-Hant":  "國家國旗",
+                        "en":  "Countries \u0026 Flags"
+                    },
+    "grade":  "L2-L3",
+    "minLevel":  2,
+    "maxLevel":  3,
+    "curriculumScope":  "拓展探索科（Level 2–3／6–10 歲）：透過真實國旗圖案與生活文化、美食、地標及體育認識世界各國",
+    "questions":  [
+                      {
+                          "id":  "FLG-L2-01",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（認識祖國與國旗）／MO DSEDJ 國家認知",
+                          "thinkingSkill":  "將國旗圖案與國寶動物及世界著名古蹟連結",
+                          "visualAsset":  "question-visuals/flags/cn.svg",
+                          "visualEmoji":  "🐼 🧱 🥟",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東亞地區，我哋嘅祖國。",
+                                         "en":  "Hint: East Asia — our motherland."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東亞地區，我哋嘅祖國。",
+                                             "en":  "Which country\u0027s flag is this? Hint: East Asia — our motherland."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "日本",
+                                                          "韓國",
+                                                          "中國",
+                                                          "泰國"
+                                                      ],
+                                          "en":  [
+                                                     "Japan",
+                                                     "South Korea",
+                                                     "China",
+                                                     "Thailand"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇！呢支係中國國旗，叫做「五星紅旗」。大熊貓同萬里長城都係中國好有代表性嘅國寶同古蹟，香港同澳門都係中國嘅特別行政區。",
+                                              "en":  "Well done! This is China\u0027s national flag. Giant pandas and the Great Wall are iconic treasures of China."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-02",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（認識鄰近國家）／MO DSEDJ 多元文化認知",
+                          "thinkingSkill":  "透過日常飲食與自然名勝辨認鄰近國家國旗",
+                          "visualAsset":  "question-visuals/flags/jp.svg",
+                          "visualEmoji":  "🍣 🍜 🗻",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東亞地區，出名富士山同壽司。",
+                                         "en":  "Hint: East Asia — famous for Mt. Fuji \u0026 sushi."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東亞地區，出名富士山同壽司。",
+                                             "en":  "Which country\u0027s flag is this? Hint: East Asia — famous for Mt. Fuji \u0026 sushi."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "日本",
+                                                          "新加坡",
+                                                          "英國",
+                                                          "加拿大"
+                                                      ],
+                                          "en":  [
+                                                     "Japan",
+                                                     "Singapore",
+                                                     "United Kingdom",
+                                                     "Canada"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係日本！好多香港同澳門小朋友去旅行都好鍾意坐新幹線同食日式壽司。",
+                                              "en":  "That\u0027s right, it\u0027s Japan! Famous for bullet trains, Mount Fuji, and delicious Japanese cuisine."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-03",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（認識亞洲鄰國）／MO DSEDJ 亞洲文化認知",
+                          "thinkingSkill":  "由體育運動、音樂及傳統美食辨認國旗",
+                          "visualAsset":  "question-visuals/flags/kr.svg",
+                          "visualEmoji":  "🥋 🎵 🍲",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東亞地區，出名泡菜同 K-Pop。",
+                                         "en":  "Hint: East Asia — famous for kimchi \u0026 K-Pop."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東亞地區，出名泡菜同 K-Pop。",
+                                             "en":  "Which country\u0027s flag is this? Hint: East Asia — famous for kimchi \u0026 K-Pop."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "法國",
+                                                          "德國",
+                                                          "印度",
+                                                          "韓國"
+                                                      ],
+                                          "en":  [
+                                                     "France",
+                                                     "Germany",
+                                                     "India",
+                                                     "South Korea"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係韓國！跆拳道係起源於韓國嘅武術運動，好多小朋友都會去興趣班學呢！",
+                                              "en":  "Correct, it\u0027s South Korea! Taekwondo is a traditional Korean martial art practiced by kids around the world."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-04",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界地標與交通）／MO DSEDJ 世界各地文化",
+                          "thinkingSkill":  "從城市交通特色與歷史鐘樓連結國家國旗",
+                          "visualAsset":  "question-visuals/flags/gb.svg",
+                          "visualEmoji":  "🚌 🕰️ 🍵",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西歐地區，出名大笨鐘。",
+                                         "en":  "Hint: Western Europe — famous for Big Ben."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西歐地區，出名大笨鐘。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Europe — famous for Big Ben."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "澳洲",
+                                                          "英國",
+                                                          "西班牙",
+                                                          "葡萄牙"
+                                                      ],
+                                          "en":  [
+                                                     "Australia",
+                                                     "United Kingdom",
+                                                     "Spain",
+                                                     "Portugal"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "係英國呀！香港以前同現代都有好多雙層巴士，其實都係受英國交通文化影響架。",
+                                              "en":  "It\u0027s the United Kingdom! Double-decker buses and Big Ben in London are world-famous icons."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-05",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界著名建築與飲食）／MO DSEDJ 文化多樣性",
+                          "thinkingSkill":  "透過著名鐵塔地標與麵包點心辨認國旗",
+                          "visualAsset":  "question-visuals/flags/fr.svg",
+                          "visualEmoji":  "🗼 🥐 🎨",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西歐地區，出名巴黎鐵塔。",
+                                         "en":  "Hint: Western Europe — famous for the Eiffel Tower."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西歐地區，出名巴黎鐵塔。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Europe — famous for the Eiffel Tower."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "瑞士",
+                                                          "比利時",
+                                                          "法國",
+                                                          "荷蘭"
+                                                      ],
+                                          "en":  [
+                                                     "Switzerland",
+                                                     "Belgium",
+                                                     "France",
+                                                     "Netherlands"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係法國！巴黎嘅艾菲爾鐵塔係世界知名地標，法式牛角包同馬卡龍都好受歡迎。",
+                                              "en":  "Yes, it\u0027s France! Paris is home to the Eiffel Tower and world-famous bakeries."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-06",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界飲食文化）／MO DSEDJ 多元文化認知",
+                          "thinkingSkill":  "由日常受歡迎食物與古蹟連結國家國旗",
+                          "visualAsset":  "question-visuals/flags/it.svg",
+                          "visualEmoji":  "🍕 🍝 🏟️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南歐地區，出名薄餅同意粉。",
+                                         "en":  "Hint: Southern Europe — famous for pizza \u0026 pasta."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南歐地區，出名薄餅同意粉。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southern Europe — famous for pizza \u0026 pasta."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "意大利",
+                                                          "西班牙",
+                                                          "巴西",
+                                                          "法國"
+                                                      ],
+                                          "en":  [
+                                                     "Italy",
+                                                     "Spain",
+                                                     "Brazil",
+                                                     "France"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "係意大利！意式薄餅、意粉同意式雪糕都源自意大利，威尼斯仲可以坐貢多拉小船添。",
+                                              "en":  "It\u0027s Italy! Pizza, pasta, and gelato all come from Italy, and Venice is famous for its canals."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-07",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（科技工藝與故事文化）／MO DSEDJ 世界認知",
+                          "thinkingSkill":  "將工業工藝、童話故事與國家國旗配對",
+                          "visualAsset":  "question-visuals/flags/de.svg",
+                          "visualEmoji":  "🚗 🥨 🏰",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於中歐地區，出名汽車同城堡。",
+                                         "en":  "Hint: Central Europe — famous for cars \u0026 castles."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於中歐地區，出名汽車同城堡。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Central Europe — famous for cars \u0026 castles."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "瑞士",
+                                                          "德國",
+                                                          "英國",
+                                                          "加拿大"
+                                                      ],
+                                          "en":  [
+                                                     "Switzerland",
+                                                     "Germany",
+                                                     "United Kingdom",
+                                                     "Canada"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係德國！好多經典童話故事例如《白雪公主》都係由德國嘅格林兄弟收集整理㗎。",
+                                              "en":  "Correct, it\u0027s Germany! Classic fairy tales like Snow White were collected by the Brothers Grimm in Germany."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-08",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界自然環境與生活）／MO DSEDJ 地理探索",
+                          "thinkingSkill":  "從高山環境、鐘錶工藝與美食辨認國旗",
+                          "visualAsset":  "question-visuals/flags/ch.svg",
+                          "visualEmoji":  "🏔️ ⌚ 🍫",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於中歐地區，出名雪山同朱古力。",
+                                         "en":  "Hint: Central Europe — famous for snowy Alps \u0026 chocolate."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於中歐地區，出名雪山同朱古力。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Central Europe — famous for snowy Alps \u0026 chocolate."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "比利時",
+                                                          "英國",
+                                                          "加拿大",
+                                                          "瑞士"
+                                                      ],
+                                          "en":  [
+                                                     "Belgium",
+                                                     "United Kingdom",
+                                                     "Canada",
+                                                     "Switzerland"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "係瑞士！瑞士唔單止風景靚，亦係世界少數使用正方形國旗嘅國家之一。",
+                                              "en":  "It\u0027s Switzerland! Famous for Alpine scenery, watches, and being one of the very few countries with a square flag."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-09",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界植物與體育）／MO DSEDJ 多元文化認知",
+                          "thinkingSkill":  "連結自然特產、冬季運動與國家國旗",
+                          "visualAsset":  "question-visuals/flags/ca.svg",
+                          "visualEmoji":  "🍁 🥞 🏒",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北美洲，出名楓葉同楓糖。",
+                                         "en":  "Hint: North America — famous for maple leaves \u0026 syrup."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北美洲，出名楓葉同楓糖。",
+                                             "en":  "Which country\u0027s flag is this? Hint: North America — famous for maple leaves \u0026 syrup."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "加拿大",
+                                                          "美國",
+                                                          "澳洲",
+                                                          "紐西蘭"
+                                                      ],
+                                          "en":  [
+                                                     "Canada",
+                                                     "United States",
+                                                     "Australia",
+                                                     "New Zealand"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係加拿大！加拿大秋天周圍都有靚靚嘅楓樹，而且冰上曲棍球係佢哋嘅國球之一。",
+                                              "en":  "That\u0027s right, it\u0027s Canada! Canada produces most of the world\u0027s maple syrup and loves ice hockey."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-10",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（認識世界各地都市與探索）／MO DSEDJ 全球視野",
+                          "thinkingSkill":  "從著名雕塑地標與科技探索辨認國旗",
+                          "visualAsset":  "question-visuals/flags/us.svg",
+                          "visualEmoji":  "🗽 🚀 🏀",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北美洲，出名自由神像。",
+                                         "en":  "Hint: North America — famous for the Statue of Liberty."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北美洲，出名自由神像。",
+                                             "en":  "Which country\u0027s flag is this? Hint: North America — famous for the Statue of Liberty."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "英國",
+                                                          "加拿大",
+                                                          "美國",
+                                                          "澳洲"
+                                                      ],
+                                          "en":  [
+                                                     "United Kingdom",
+                                                     "Canada",
+                                                     "United States",
+                                                     "Australia"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "係美國！美國一共有50個州，自由神像就企喺紐約港口迎接世界各地嘅船隻。",
+                                              "en":  "It\u0027s the United States! The United States has 50 states, and the Statue of Liberty stands in New York Harbor."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-11",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（南半球動物與地標）／MO DSEDJ 世界自然探索",
+                          "thinkingSkill":  "將獨特有袋動物與港口建築連結國旗",
+                          "visualAsset":  "question-visuals/flags/au.svg",
+                          "visualEmoji":  "🦘 🐨 🎭",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於大洋洲，出名袋鼠同樹熊。",
+                                         "en":  "Hint: Oceania — famous for kangaroos \u0026 koalas."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於大洋洲，出名袋鼠同樹熊。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Oceania — famous for kangaroos \u0026 koalas."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "紐西蘭",
+                                                          "澳洲",
+                                                          "英國",
+                                                          "新加坡"
+                                                      ],
+                                          "en":  [
+                                                     "New Zealand",
+                                                     "Australia",
+                                                     "United Kingdom",
+                                                     "Singapore"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係澳洲！澳洲喺南半球，當香港冬天好凍嘅時候，澳洲啱啱係夏天可以去沙灘游水呀！",
+                                              "en":  "Correct, it\u0027s Australia! Located in the Southern Hemisphere, Australia enjoys summer when Hong Kong and Macau have winter."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-12",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（島嶼自然生態與文化）／MO DSEDJ 世界各地認知",
+                          "thinkingSkill":  "區分南半球兩個相鄰島國嘅特色動物與運動",
+                          "visualAsset":  "question-visuals/flags/nz.svg",
+                          "visualEmoji":  "🥝 🐑 🏉",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於大洋洲，出名奇異果同綿羊。",
+                                         "en":  "Hint: Oceania — famous for kiwis \u0026 sheep."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於大洋洲，出名奇異果同綿羊。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Oceania — famous for kiwis \u0026 sheep."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "澳洲",
+                                                          "英國",
+                                                          "印尼",
+                                                          "紐西蘭"
+                                                      ],
+                                          "en":  [
+                                                     "Australia",
+                                                     "United Kingdom",
+                                                     "Indonesia",
+                                                     "New Zealand"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係紐西蘭！奇異鳥同奇異果個英文名都叫 Kiwi，好容易記住呀！",
+                                              "en":  "Yes, it\u0027s New Zealand! The adorable kiwi bird is a national symbol of New Zealand."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-13",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞城市與園林）／MO DSEDJ 鄰近地區認知",
+                          "thinkingSkill":  "從著名城市雕塑與多語言生活辨認鄰近國家國旗",
+                          "visualAsset":  "question-visuals/flags/sg.svg",
+                          "visualEmoji":  "🦁 ⛲ 🌴",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名魚尾獅。",
+                                         "en":  "Hint: Southeast Asia — famous for the Merlion."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名魚尾獅。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for the Merlion."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "馬來西亞",
+                                                          "泰國",
+                                                          "新加坡",
+                                                          "印尼"
+                                                      ],
+                                          "en":  [
+                                                     "Malaysia",
+                                                     "Thailand",
+                                                     "Singapore",
+                                                     "Indonesia"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "係新加坡！新加坡雖然地方細細，但係周圍都種滿綠色植物，所以有「花園城市」嘅美稱。",
+                                              "en":  "It\u0027s Singapore! Singapore is famous for its lush parks, clean streets, and the iconic Merlion."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-14",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞飲食與節慶）／MO DSEDJ 亞洲文化認知",
+                          "thinkingSkill":  "透過熱帶美食、交通與動物文化辨認國旗",
+                          "visualAsset":  "question-visuals/flags/th.svg",
+                          "visualEmoji":  "🐘 🥭 🛺",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名大象同泰菜。",
+                                         "en":  "Hint: Southeast Asia — famous for elephants \u0026 Thai food."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名大象同泰菜。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for elephants \u0026 Thai food."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "泰國",
+                                                          "越南",
+                                                          "菲律賓",
+                                                          "印度"
+                                                      ],
+                                          "en":  [
+                                                     "Thailand",
+                                                     "Vietnam",
+                                                     "Philippines",
+                                                     "India"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係泰國！每年四月泰國仲會慶祝好熱鬧嘅潑水節（宋干節），互相潑水祝福大家。",
+                                              "en":  "That\u0027s right, it\u0027s Thailand! Thailand is also famous for Songkran, the joyful water festival in April."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-15",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞地標與水果）／MO DSEDJ 亞洲探索",
+                          "thinkingSkill":  "從首都地標雙塔與熱帶果王辨認國旗",
+                          "visualAsset":  "question-visuals/flags/my.svg",
+                          "visualEmoji":  "🏙️ 🌺 🏸",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名雙子塔。",
+                                         "en":  "Hint: Southeast Asia — famous for the Twin Towers."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名雙子塔。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for the Twin Towers."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "新加坡",
+                                                          "印尼",
+                                                          "泰國",
+                                                          "馬來西亞"
+                                                      ],
+                                          "en":  [
+                                                     "Singapore",
+                                                     "Indonesia",
+                                                     "Thailand",
+                                                     "Malaysia"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係馬來西亞！吉隆坡嘅國油雙峰塔中間仲有一條高空天橋連住兩座大樓㗎。",
+                                              "en":  "Correct, it\u0027s Malaysia! The Petronas Twin Towers are joined by a high skybridge in Kuala Lumpur."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-16",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞服飾與美食）／MO DSEDJ 多元文化認知",
+                          "thinkingSkill":  "由傳統草帽、美食湯粉同自然奇景連結國旗",
+                          "visualAsset":  "question-visuals/flags/vn.svg",
+                          "visualEmoji":  "🍜 👒 ⛵",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名牛肉河粉。",
+                                         "en":  "Hint: Southeast Asia — famous for pho noodles."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名牛肉河粉。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for pho noodles."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "菲律賓",
+                                                          "越南",
+                                                          "中國",
+                                                          "泰國"
+                                                      ],
+                                          "en":  [
+                                                     "Philippines",
+                                                     "Vietnam",
+                                                     "China",
+                                                     "Thailand"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "係越南！越南河粉配搭新鮮香草同青檸汁，無論喺香港定澳門茶餐廳同餐廳都好常見。",
+                                              "en":  "It\u0027s Vietnam! Vietnamese pho and traditional conical hats are loved and recognized around the world."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-17",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（亞洲島國與動物生態）／MO DSEDJ 世界地理",
+                          "thinkingSkill":  "從千島之國地理特徵與特有巨蜥認識國旗",
+                          "visualAsset":  "question-visuals/flags/id.svg",
+                          "visualEmoji":  "🏝️ 🦎 🌋",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名峇里島。",
+                                         "en":  "Hint: Southeast Asia — famous for Bali island."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名峇里島。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for Bali island."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "印尼",
+                                                          "馬來西亞",
+                                                          "菲律賓",
+                                                          "新加坡"
+                                                      ],
+                                          "en":  [
+                                                     "Indonesia",
+                                                     "Malaysia",
+                                                     "Philippines",
+                                                     "Singapore"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係印尼！印尼由超過一萬七千個大大小小嘅島嶼組成，好似一串海上珍珠。",
+                                              "en":  "That\u0027s right, it\u0027s Indonesia! Indonesia is an archipelago made up of more than 17,000 islands."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-18",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（多元社區文化）／MO DSEDJ 社區與亞洲鄰國",
+                          "thinkingSkill":  "連結香港社區常見鄰國文化、特色交通工具與國旗",
+                          "visualAsset":  "question-visuals/flags/ph.svg",
+                          "visualEmoji":  "🚐 🥭 🏖️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，由過千個海島組成。",
+                                         "en":  "Hint: Southeast Asia — made of thousands of islands."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，由過千個海島組成。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — made of thousands of islands."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "越南",
+                                                          "印尼",
+                                                          "菲律賓",
+                                                          "泰國"
+                                                      ],
+                                          "en":  [
+                                                     "Vietnam",
+                                                     "Indonesia",
+                                                     "Philippines",
+                                                     "Thailand"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係菲律賓！吉普尼小巴畫滿鮮艷花紋，係菲律賓馬路上好有活力嘅日常交通工具。",
+                                              "en":  "Yes, it\u0027s the Philippines! Colorful jeepneys are a cheerful and iconic part of daily life in Philippine cities."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-19",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（亞洲古文明與飲食）／MO DSEDJ 多元文化認知",
+                          "thinkingSkill":  "透過著名白色古建築與香料飲食辨認國旗",
+                          "visualAsset":  "question-visuals/flags/in.svg",
+                          "visualEmoji":  "🕌 🍛 🐅",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南亞地區，出名泰姬陵同咖喱。",
+                                         "en":  "Hint: South Asia — famous for the Taj Mahal \u0026 curry."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南亞地區，出名泰姬陵同咖喱。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South Asia — famous for the Taj Mahal \u0026 curry."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "泰國",
+                                                          "印度",
+                                                          "埃及",
+                                                          "巴西"
+                                                      ],
+                                          "en":  [
+                                                     "Thailand",
+                                                     "India",
+                                                     "Egypt",
+                                                     "Brazil"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "係印度！印度亦係國際象棋同瑜伽起源嘅地方，歷史同文化都非常豐富。",
+                                              "en":  "It\u0027s India! India is also the birthplace of yoga and chess, with a rich history and vibrant festivals."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-20",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（歐洲藝術、建築與體育）／MO DSEDJ 世界文化",
+                          "thinkingSkill":  "將藝術建築、特色食物與足球文化連結國旗",
+                          "visualAsset":  "question-visuals/flags/es.svg",
+                          "visualEmoji":  "🥘 ⚽ ⛪",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南歐地區，出名足球同海鮮飯。",
+                                         "en":  "Hint: Southern Europe — famous for football \u0026 paella."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南歐地區，出名足球同海鮮飯。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southern Europe — famous for football \u0026 paella."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "意大利",
+                                                          "葡萄牙",
+                                                          "阿根廷",
+                                                          "西班牙"
+                                                      ],
+                                          "en":  [
+                                                     "Italy",
+                                                     "Portugal",
+                                                     "Argentina",
+                                                     "Spain"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係西班牙！西班牙建築師高第設計嘅聖家堂造型好似大自然森林一樣奇幻。",
+                                              "en":  "Correct, it\u0027s Spain! Antoni Gaudí\u0027s Sagrada Familia and Spanish paella are loved worldwide."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-21",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（港澳文化與歐洲交流）／MO DSEDJ 澳門文化淵源",
+                          "thinkingSkill":  "運用日常食物同運動線索作跨地域文化推理",
+                          "visualAsset":  "question-visuals/flags/pt.svg",
+                          "visualEmoji":  "🥧 🚋 ⚽",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南歐地區，出名葡撻。",
+                                         "en":  "Hint: Southern Europe — famous for egg tarts."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南歐地區，出名葡撻。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southern Europe — famous for egg tarts."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "葡萄牙",
+                                                          "西班牙",
+                                                          "法國",
+                                                          "巴西"
+                                                      ],
+                                          "en":  [
+                                                     "Portugal",
+                                                     "Spain",
+                                                     "France",
+                                                     "Brazil"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "好叻呀，係葡萄牙！去澳門大三巴同議事亭前地行街，就會見到好多受葡萄牙建築啟發嘅靚靚葡式碎石路同花磚！",
+                                              "en":  "Awesome, it\u0027s Portugal! In Macau, you can see traditional Portuguese-style cobblestone pavements and taste delicious pastel de nata custard tarts."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-22",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（環保交通與自然景觀）／MO DSEDJ 世界生活文化",
+                          "thinkingSkill":  "綜合植物花海、能源風車與環保單車習慣辨認國旗",
+                          "visualAsset":  "question-visuals/flags/nl.svg",
+                          "visualEmoji":  "🌷 🚲 🌬️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西歐地區，出名風車同鬱金香。",
+                                         "en":  "Hint: Western Europe — famous for windmills \u0026 tulips."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西歐地區，出名風車同鬱金香。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Europe — famous for windmills \u0026 tulips."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "法國",
+                                                          "德國",
+                                                          "荷蘭",
+                                                          "瑞士"
+                                                      ],
+                                          "en":  [
+                                                     "France",
+                                                     "Germany",
+                                                     "Netherlands",
+                                                     "Switzerland"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係荷蘭！荷蘭全國嘅單車數量仲多過人口，係非常環保又健康嘅單車王國！",
+                                              "en":  "That\u0027s right, it\u0027s the Netherlands! There are actually more bicycles than people in the Netherlands."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-23",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（歐洲飲食與漫畫藝術）／MO DSEDJ 文化探索",
+                          "thinkingSkill":  "透過多項日常美食與童年讀物推理出正確國旗",
+                          "visualAsset":  "question-visuals/flags/be.svg",
+                          "visualEmoji":  "🧇 🍫 🍟",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西歐地區，出名格仔餅同朱古力。",
+                                         "en":  "Hint: Western Europe — famous for waffles \u0026 chocolate."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西歐地區，出名格仔餅同朱古力。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Europe — famous for waffles \u0026 chocolate."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "德國",
+                                                          "比利時",
+                                                          "荷蘭",
+                                                          "法國"
+                                                      ],
+                                          "en":  [
+                                                     "Germany",
+                                                     "Belgium",
+                                                     "Netherlands",
+                                                     "France"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "好聰明，係比利時！比利時首都布魯塞爾仲有一座專門介紹漫畫藝術嘅漫畫博物館添。",
+                                              "en":  "Smart choice, it\u0027s Belgium! Brussels, the capital of Belgium, even has a whole museum celebrating comic strip art."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-24",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（地球生態雨林與世界體育）／MO DSEDJ 全球環境認知",
+                          "thinkingSkill":  "結合熱帶雨林生態與著名體育文化辨認南美國旗",
+                          "visualAsset":  "question-visuals/flags/br.svg",
+                          "visualEmoji":  "🌴 🦜 ⚽",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南美洲，出名足球同嘉年華。",
+                                         "en":  "Hint: South America — famous for football \u0026 carnival."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南美洲，出名足球同嘉年華。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South America — famous for football \u0026 carnival."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "阿根廷",
+                                                          "葡萄牙",
+                                                          "西班牙",
+                                                          "巴西"
+                                                      ],
+                                          "en":  [
+                                                     "Argentina",
+                                                     "Portugal",
+                                                     "Spain",
+                                                     "Brazil"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係巴西！巴西係世界盃史上唯一五次奪冠嘅球隊，亞馬遜雨林入面仲住住大嘴鳥同好多珍稀動物。",
+                                              "en":  "Correct, it\u0027s Brazil! Brazil has won the World Cup five times, and its Amazon rainforest shelters thousands of wildlife species."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L2-25",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L2",
+                          "level":  2,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 2（6–8 歲）・國家國旗",
+                                             "en":  "Level 2 (Ages 6–8) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（南美洲自然與體育文化）／MO DSEDJ 世界地理",
+                          "thinkingSkill":  "區分南美洲不同國家嘅自然奇景、舞蹈與足球文化",
+                          "visualAsset":  "question-visuals/flags/ar.svg",
+                          "visualEmoji":  "⚽ 💃 🧊",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南美洲，出名足球同探戈舞。",
+                                         "en":  "Hint: South America — famous for football \u0026 tango."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南美洲，出名足球同探戈舞。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South America — famous for football \u0026 tango."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "阿根廷",
+                                                          "巴西",
+                                                          "智利",
+                                                          "哥倫比亞"
+                                                      ],
+                                          "en":  [
+                                                     "Argentina",
+                                                     "Brazil",
+                                                     "Chile",
+                                                     "Colombia"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係阿根廷！阿根廷南部非常接近南極，所以有好多企鵝同壯麗冰川可以睇到。",
+                                              "en":  "Yes, it\u0027s Argentina! Southern Argentina stretches close to Antarctica, where majestic glaciers and penguins live."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-01",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（北歐生活與科學獎項）／MO DSEDJ 世界科技文化",
+                          "thinkingSkill":  "將日常家居生活、肉丸美食與國際科學獎項連結北歐國旗",
+                          "visualAsset":  "question-visuals/flags/se.svg",
+                          "visualEmoji":  "🛋️ 🏅 🦌",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北歐地區，出名 IKEA 同諾貝爾獎。",
+                                         "en":  "Hint: Northern Europe — home of IKEA \u0026 Nobel Prize."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北歐地區，出名 IKEA 同諾貝爾獎。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Europe — home of IKEA \u0026 Nobel Prize."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "挪威",
+                                                          "瑞典",
+                                                          "芬蘭",
+                                                          "丹麥"
+                                                      ],
+                                          "en":  [
+                                                     "Norway",
+                                                     "Sweden",
+                                                     "Finland",
+                                                     "Denmark"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係瑞典！每年頒發嘅諾貝爾物理、化學同醫學等獎項都係由瑞典嘅科學家諾貝爾設立㗎。",
+                                              "en":  "Correct, it\u0027s Sweden! Swedish inventor Alfred Nobel established the Nobel Prizes to honor great achievements."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-02",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（高緯度自然地貌與飲食）／MO DSEDJ 世界地理認知",
+                          "thinkingSkill":  "區分北歐各國獨特自然地貌（峽灣、極光）與漁業特產",
+                          "visualAsset":  "question-visuals/flags/no.svg",
+                          "visualEmoji":  "🐟 🌌 🏔️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北歐地區，出名極光同峽灣。",
+                                         "en":  "Hint: Northern Europe — famous for northern lights \u0026 fjords."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北歐地區，出名極光同峽灣。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Europe — famous for northern lights \u0026 fjords."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "瑞典",
+                                                          "丹麥",
+                                                          "芬蘭",
+                                                          "挪威"
+                                                      ],
+                                          "en":  [
+                                                     "Sweden",
+                                                     "Denmark",
+                                                     "Finland",
+                                                     "Norway"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係挪威！挪威有「峽灣之國」之稱，香港同澳門好多壽司店嘅三文魚都係由挪威運過來㗎！",
+                                              "en":  "Yes, it\u0027s Norway! Known as the Land of the Fjords, Norway is also a major source of fresh salmon."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-03",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（北極圈文化與節慶）／MO DSEDJ 多元文化",
+                          "thinkingSkill":  "透過湖泊地貌、冬季節慶傳說與動物辨認國旗",
+                          "visualAsset":  "question-visuals/flags/fi.svg",
+                          "visualEmoji":  "🎅 🦌 🌲",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北歐地區，聖誕老人嘅故鄉。",
+                                         "en":  "Hint: Northern Europe — home of Santa Claus."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北歐地區，聖誕老人嘅故鄉。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Europe — home of Santa Claus."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "芬蘭",
+                                                          "瑞典",
+                                                          "挪威",
+                                                          "愛爾蘭"
+                                                      ],
+                                          "en":  [
+                                                     "Finland",
+                                                     "Sweden",
+                                                     "Norway",
+                                                     "Ireland"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係芬蘭！每年聖誕節前，世界各地好多小朋友都會寄信去芬蘭嘅聖誕老人郵局。",
+                                              "en":  "That\u0027s right, it\u0027s Finland! Kids from all over the world send holiday letters to Santa Claus Village in Finland."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-04",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（兒童文學與創意玩具）／MO DSEDJ 世界文化",
+                          "thinkingSkill":  "將經典玩具積木、童話故事與國家國旗連結",
+                          "visualAsset":  "question-visuals/flags/dk.svg",
+                          "visualEmoji":  "🧱 🧜‍♀️ 🍪",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北歐地區，LEGO 積木發源地。",
+                                         "en":  "Hint: Northern Europe — birthplace of LEGO."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北歐地區，LEGO 積木發源地。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Europe — birthplace of LEGO."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "瑞士",
+                                                          "奧地利",
+                                                          "丹麥",
+                                                          "挪威"
+                                                      ],
+                                          "en":  [
+                                                     "Switzerland",
+                                                     "Austria",
+                                                     "Denmark",
+                                                     "Norway"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "係丹麥！《醜小鴨》同《賣火柴的小女孩》都係丹麥作家安徒生寫嘅，而 LEGO 呢個名來自丹麥語「玩得好」嘅意思！",
+                                              "en":  "It\u0027s Denmark! Hans Christian Andersen wrote The Ugly Duckling there, and LEGO comes from Danish words meaning \u0027play well\u0027."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-05",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（古代文明與奧運起源）／MO DSEDJ 歷史文化探索",
+                          "thinkingSkill":  "從奧林匹克運動會起源與古代神廟認識國旗",
+                          "visualAsset":  "question-visuals/flags/gr.svg",
+                          "visualEmoji":  "🏛️ 🏅 🫒",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南歐地區，奧運會發源地。",
+                                         "en":  "Hint: Southern Europe — birthplace of the Olympics."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南歐地區，奧運會發源地。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southern Europe — birthplace of the Olympics."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "土耳其",
+                                                          "希臘",
+                                                          "埃及",
+                                                          "意大利"
+                                                      ],
+                                          "en":  [
+                                                     "Turkey",
+                                                     "Greece",
+                                                     "Egypt",
+                                                     "Italy"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係希臘！每一屆現代奧運會嘅聖火都仲會先喺希臘奧林匹亞點燃，再傳遞去主辦城市。",
+                                              "en":  "Correct, it\u0027s Greece! Before every modern Olympic Games, the Olympic torch is lit in Olympia, Greece."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-06",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界音樂文化與山區地理）／MO DSEDJ 藝術視野",
+                          "thinkingSkill":  "透過古典音樂之都與阿爾卑斯山區地理辨認國旗",
+                          "visualAsset":  "question-visuals/flags/at.svg",
+                          "visualEmoji":  "🎻 🎹 🏔️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於中歐地區，古典音樂之都。",
+                                         "en":  "Hint: Central Europe — famous for classical music."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於中歐地區，古典音樂之都。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Central Europe — famous for classical music."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "波蘭",
+                                                          "捷克",
+                                                          "德國",
+                                                          "奧地利"
+                                                      ],
+                                          "en":  [
+                                                     "Poland",
+                                                     "Czech Republic",
+                                                     "Germany",
+                                                     "Austria"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "係奧地利！維也納金色大廳嘅新年音樂會每年都會透過電視轉播畀全世界聽眾欣賞。",
+                                              "en":  "It\u0027s Austria! Vienna\u0027s Musikverein hosts the world-famous New Year\u0027s Concert every January."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-07",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（中歐音樂、科學與美食）／MO DSEDJ 世界文化",
+                          "thinkingSkill":  "由歷史音樂家、天文學家與美食餃子辨認中歐國旗",
+                          "visualAsset":  "question-visuals/flags/pl.svg",
+                          "visualEmoji":  "🎹 🥟 🔭",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於中歐地區，音樂家蕭邦嘅故鄉。",
+                                         "en":  "Hint: Central Europe — homeland of composer Chopin."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於中歐地區，音樂家蕭邦嘅故鄉。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Central Europe — homeland of composer Chopin."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "波蘭",
+                                                          "奧地利",
+                                                          "捷克",
+                                                          "俄羅斯"
+                                                      ],
+                                          "en":  [
+                                                     "Poland",
+                                                     "Austria",
+                                                     "Czech Republic",
+                                                     "Russia"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係波蘭！波蘭首都華沙有一個好靚嘅蕭邦公園，夏天成日都有免費鋼琴演奏會。",
+                                              "en":  "That\u0027s right, it\u0027s Poland! Warsaw hosts open-air Chopin piano concerts in its parks during summer."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-08",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（歐洲城市建築與工藝）／MO DSEDJ 世界文化",
+                          "thinkingSkill":  "從著名古城橋樑、天文鐘與木偶戲辨認國旗",
+                          "visualAsset":  "question-visuals/flags/cz.svg",
+                          "visualEmoji":  "🕰️ 🏰 🎭",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於中歐地區，出名童話古城布拉格。",
+                                         "en":  "Hint: Central Europe — famous for fairy-tale Prague."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於中歐地區，出名童話古城布拉格。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Central Europe — famous for fairy-tale Prague."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "波蘭",
+                                                          "奧地利",
+                                                          "捷克",
+                                                          "俄羅斯"
+                                                      ],
+                                          "en":  [
+                                                     "Poland",
+                                                     "Austria",
+                                                     "Czech Republic",
+                                                     "Russia"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係捷克！布拉格嘅天文鐘已經運作咗超過六百年，每個整點鐘面上面嘅公仔仲會行出來報時添。",
+                                              "en":  "Yes, it\u0027s the Czech Republic! Prague\u0027s astronomical clock has been ticking for over 600 years."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-09",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（島嶼文化與節慶傳統）／MO DSEDJ 多元文化",
+                          "thinkingSkill":  "透過植物象徵、音樂舞蹈與島嶼美稱辨認國旗",
+                          "visualAsset":  "question-visuals/flags/ie.svg",
+                          "visualEmoji":  "☘️ 🎻 🐑",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西歐地區，出名三葉草同綠草原。",
+                                         "en":  "Hint: Western Europe — famous for shamrocks \u0026 green hills."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西歐地區，出名三葉草同綠草原。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Europe — famous for shamrocks \u0026 green hills."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "英國",
+                                                          "愛爾蘭",
+                                                          "芬蘭",
+                                                          "紐西蘭"
+                                                      ],
+                                          "en":  [
+                                                     "United Kingdom",
+                                                     "Ireland",
+                                                     "Finland",
+                                                     "New Zealand"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "係愛爾蘭！因為終年雨水充沛令草木一片翠綠，所以大家都叫愛爾蘭做「翡翠島」。",
+                                              "en":  "It\u0027s Ireland! Rainy mild weather keeps Ireland\u0027s rolling countryside lush and green all year round."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-10",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（歐亞大陸橋樑與人文景觀）／MO DSEDJ 世界地理",
+                          "thinkingSkill":  "由跨洲地理位置、熱氣球景觀與地道美食辨認國旗",
+                          "visualAsset":  "question-visuals/flags/tr.svg",
+                          "visualEmoji":  "🎈 🕌 🍨",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：橫跨歐亞兩洲，出名熱氣球。",
+                                         "en":  "Hint: Spans Europe \u0026 Asia — famous for hot air balloons."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：橫跨歐亞兩洲，出名熱氣球。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Spans Europe \u0026 Asia — famous for hot air balloons."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "土耳其",
+                                                          "埃及",
+                                                          "摩洛哥",
+                                                          "希臘"
+                                                      ],
+                                          "en":  [
+                                                     "Turkey",
+                                                     "Egypt",
+                                                     "Morocco",
+                                                     "Greece"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係土耳其！土耳其卡帕多奇亞嘅火山岩地形奇特，每日日出時幾十個熱氣球一齊升空好似童話世界咁靚。",
+                                              "en":  "That\u0027s right, it\u0027s Turkey! Istanbul even sits across two continents, with Europe on one side and Asia on the other."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-11",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界古代文明與大河）／MO DSEDJ 人類古文明",
+                          "thinkingSkill":  "連結尼羅河古文明、金字塔奇蹟與非洲國旗",
+                          "visualAsset":  "question-visuals/flags/eg.svg",
+                          "visualEmoji":  "🔺 🐪 🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於非洲北部，出名金字塔。",
+                                         "en":  "Hint: Northern Africa — famous for the Pyramids."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於非洲北部，出名金字塔。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Africa — famous for the Pyramids."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "摩洛哥",
+                                                          "沙地阿拉伯",
+                                                          "埃及",
+                                                          "肯雅"
+                                                      ],
+                                          "en":  [
+                                                     "Morocco",
+                                                     "Saudi Arabia",
+                                                     "Egypt",
+                                                     "Kenya"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "係埃及！古埃及人幾千年前就喺尼羅河兩岸建造金字塔同發明象形文字，真係好犀利！",
+                                              "en":  "It\u0027s Egypt! Ancient Egyptians built the pyramids thousands of years ago along the fertile banks of the Nile."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-12",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界多語言社會與地理）／MO DSEDJ 多元種族文化",
+                          "thinkingSkill":  "從非洲最南端地理、企鵝海灘與和平歷史認識國旗",
+                          "visualAsset":  "question-visuals/flags/za.svg",
+                          "visualEmoji":  "🐧 ⛰️ 🦁",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於非洲南部，出名好望角同野生動物。",
+                                         "en":  "Hint: Southern Africa — famous for Cape of Good Hope \u0026 wildlife."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於非洲南部，出名好望角同野生動物。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southern Africa — famous for Cape of Good Hope \u0026 wildlife."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "肯雅",
+                                                          "巴西",
+                                                          "澳洲",
+                                                          "南非"
+                                                      ],
+                                          "en":  [
+                                                     "Kenya",
+                                                     "Brazil",
+                                                     "Australia",
+                                                     "South Africa"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係南非！南非一共有超過十種官方語言，唔同文化嘅人共同生活，所以稱為「彩虹之國」。",
+                                              "en":  "Correct, it\u0027s South Africa! South Africa has rich wildlife, Table Mountain, and celebrates diverse cultures as the Rainbow Nation."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-13",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（草原生態保育與體育）／MO DSEDJ 自然探索",
+                          "thinkingSkill":  "將東非大草原野生動物保護區同長跑運動員連結國旗",
+                          "visualAsset":  "question-visuals/flags/ke.svg",
+                          "visualEmoji":  "🦒 🦓 🏃",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於非洲東部，出名動物大遷徙。",
+                                         "en":  "Hint: Eastern Africa — famous for safari wildlife."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於非洲東部，出名動物大遷徙。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Eastern Africa — famous for safari wildlife."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "南非",
+                                                          "肯雅",
+                                                          "埃及",
+                                                          "摩洛哥"
+                                                      ],
+                                          "en":  [
+                                                     "South Africa",
+                                                     "Kenya",
+                                                     "Egypt",
+                                                     "Morocco"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係肯雅！肯雅嘅馬賽馬拉保護區每年都可以見到數以百萬計野生動物穿越草原，非常壯觀。",
+                                              "en":  "Yes, it\u0027s Kenya! Kenya\u0027s national parks protect lions, elephants, zebras, and giraffes, and its runners excel worldwide."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-14",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（北非城鎮、工藝與自然景觀）／MO DSEDJ 世界文化",
+                          "thinkingSkill":  "透過特色古城、市集工藝與薄荷茶文化辨認國旗",
+                          "visualAsset":  "question-visuals/flags/ma.svg",
+                          "visualEmoji":  "🐪 🫖 🏺",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於非洲北部，鄰近撒哈拉沙漠。",
+                                         "en":  "Hint: Northern Africa — near the Sahara Desert."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於非洲北部，鄰近撒哈拉沙漠。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Northern Africa — near the Sahara Desert."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "摩洛哥",
+                                                          "埃及",
+                                                          "土耳其",
+                                                          "沙地阿拉伯"
+                                                      ],
+                                          "en":  [
+                                                     "Morocco",
+                                                     "Egypt",
+                                                     "Turkey",
+                                                     "Saudi Arabia"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "係摩洛哥！摩洛哥人好客又熱情，當有朋友來探訪時，主人家會從高處倒出冒起泡泡嘅薄荷茶歡迎客人。",
+                                              "en":  "It\u0027s Morocco! Pouring sweet mint tea from high above the glass is a famous Moroccan hospitality tradition."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-15",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（美洲古文明與飲食）／MO DSEDJ 多元文化探索",
+                          "thinkingSkill":  "由美食玉米餅、植物生態與瑪雅古蹟辨認國旗",
+                          "visualAsset":  "question-visuals/flags/mx.svg",
+                          "visualEmoji":  "🌮 🌵 🦜",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於北美洲，出名仙人掌同玉米餅。",
+                                         "en":  "Hint: North America — famous for cacti \u0026 tacos."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於北美洲，出名仙人掌同玉米餅。",
+                                             "en":  "Which country\u0027s flag is this? Hint: North America — famous for cacti \u0026 tacos."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "西班牙",
+                                                          "秘魯",
+                                                          "墨西哥",
+                                                          "巴西"
+                                                      ],
+                                          "en":  [
+                                                     "Spain",
+                                                     "Peru",
+                                                     "Mexico",
+                                                     "Brazil"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係墨西哥！朱古力嘅原材料可可豆、牛油果同玉米，最早都係喺墨西哥一帶種植同流傳去世界各地㗎。",
+                                              "en":  "Correct, it\u0027s Mexico! Corn, avocados, and cacao for making chocolate all have deep roots in Mexican history."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-16",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（南美洲地形與奇景）／MO DSEDJ 世界地理認知",
+                          "thinkingSkill":  "透過獨特狹長國土形狀與島嶼石像奇蹟辨認國旗",
+                          "visualAsset":  "question-visuals/flags/cl.svg",
+                          "visualEmoji":  "🗿 🍒 🏔️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南美洲，國土又長又窄。",
+                                         "en":  "Hint: South America — very long and narrow country."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南美洲，國土又長又窄。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South America — very long and narrow country."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "秘魯",
+                                                          "阿根廷",
+                                                          "墨西哥",
+                                                          "智利"
+                                                      ],
+                                          "en":  [
+                                                     "Peru",
+                                                     "Argentina",
+                                                     "Mexico",
+                                                     "Chile"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係智利！智利東邊係安第斯山脈、西邊係太平洋，由北到南跨越超過四千公里，地形非常特別！",
+                                              "en":  "Yes, it\u0027s Chile! Stretched between the Andes mountains and the Pacific Ocean, Chile is also home to the giant Moai statues of Easter Island."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-17",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（印加古文明與高原動物）／MO DSEDJ 世界文化探索",
+                          "thinkingSkill":  "由高原動物羊駝同古城遺址辨認南美國旗",
+                          "visualAsset":  "question-visuals/flags/pe.svg",
+                          "visualEmoji":  "🦙 🏔️ 🥔",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南美洲，出名羊駝同印加古城。",
+                                         "en":  "Hint: South America — famous for alpacas \u0026 Machu Picchu."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南美洲，出名羊駝同印加古城。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South America — famous for alpacas \u0026 Machu Picchu."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "智利",
+                                                          "秘魯",
+                                                          "哥倫比亞",
+                                                          "墨西哥"
+                                                      ],
+                                          "en":  [
+                                                     "Chile",
+                                                     "Peru",
+                                                     "Colombia",
+                                                     "Mexico"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係秘魯！原來我哋平時食嘅薯仔，最初亦係由秘魯安第斯山區嘅居民馴化種植出來㗎！",
+                                              "en":  "That\u0027s right, it\u0027s Peru! Potatoes were first grown thousands of years ago in the mountains of Peru."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-18",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（南美洲農產與生態多樣性）／MO DSEDJ 世界物產",
+                          "thinkingSkill":  "透過著名農產物資與熱帶生態認識南美國旗",
+                          "visualAsset":  "question-visuals/flags/co.svg",
+                          "visualEmoji":  "☕ 🦋 🌸",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南美洲，出名咖啡豆。",
+                                         "en":  "Hint: South America — famous for coffee beans."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南美洲，出名咖啡豆。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South America — famous for coffee beans."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "哥倫比亞",
+                                                          "巴西",
+                                                          "秘魯",
+                                                          "阿根廷"
+                                                      ],
+                                          "en":  [
+                                                     "Colombia",
+                                                     "Brazil",
+                                                     "Peru",
+                                                     "Argentina"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "係哥倫比亞！哥倫比亞氣候多變、山脈連綿，種出香氣濃郁嘅咖啡豆，仲有超過一千九百種雀仔喺度棲息。",
+                                              "en":  "It\u0027s Colombia! Colombia\u0027s rich mountain climate makes it famous for smooth coffee and incredible bird diversity."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-19",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界國土面積、童玩與建築）／MO DSEDJ 世界地理",
+                          "thinkingSkill":  "由國土面積之最、傳統手工藝與太空歷史辨認國旗",
+                          "visualAsset":  "question-visuals/flags/ru.svg",
+                          "visualEmoji":  "🪆 ❄️ 🩰",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：橫跨歐亞大陸，全球面積最大。",
+                                         "en":  "Hint: Spans Europe \u0026 Asia — largest country on Earth."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：橫跨歐亞大陸，全球面積最大。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Spans Europe \u0026 Asia — largest country on Earth."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "加拿大",
+                                                          "波蘭",
+                                                          "俄羅斯",
+                                                          "蒙古"
+                                                      ],
+                                          "en":  [
+                                                     "Canada",
+                                                     "Poland",
+                                                     "Russia",
+                                                     "Mongolia"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係俄羅斯！俄羅斯橫跨東歐同北亞，國土大到一共跨越十一個時區，亦係全球第一個送太空人上太空嘅國家。",
+                                              "en":  "Correct, it\u0027s Russia! Russia spans 11 time zones across Europe and Asia and is known for wooden matryoshka dolls and ballet."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-20",
+                          "tier":  "basic",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（中東沙漠地理與資源）／MO DSEDJ 世界區域認識",
+                          "thinkingSkill":  "從半島沙漠綠洲、椰棗美食與體育發展辨認中東國旗",
+                          "visualAsset":  "question-visuals/flags/sa.svg",
+                          "visualEmoji":  "🐪 🌴 🏜️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西亞地區，出名沙漠同石油。",
+                                         "en":  "Hint: Western Asia — famous for deserts \u0026 oil."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西亞地區，出名沙漠同石油。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Asia — famous for deserts \u0026 oil."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "埃及",
+                                                          "阿聯酋",
+                                                          "摩洛哥",
+                                                          "沙地阿拉伯"
+                                                      ],
+                                          "en":  [
+                                                     "Egypt",
+                                                     "United Arab Emirates",
+                                                     "Morocco",
+                                                     "Saudi Arabia"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係沙地阿拉伯！沙地阿拉伯係世界上面積最大嘅無常年河流國家之一，以前靠綠洲同地下水維持生活，依家現代化發展好快。",
+                                              "en":  "Yes, it\u0027s Saudi Arabia! Known for desert oases and sweet dates, it is the largest country on the Arabian Peninsula."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-21",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（世界現代建築奇觀與航空交通）／MO DSEDJ 全球化都市",
+                          "thinkingSkill":  "比較兩個中東鄰國特色，由現代摩天大樓與航運樞紐推理國旗",
+                          "visualAsset":  "question-visuals/flags/ae.svg",
+                          "visualEmoji":  "🏙️ ✈️ 🏜️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於西亞地區，有全球最高哈利法塔。",
+                                         "en":  "Hint: Western Asia — home to the tallest skyscraper."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於西亞地區，有全球最高哈利法塔。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Western Asia — home to the tallest skyscraper."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "沙地阿拉伯",
+                                                          "阿聯酋",
+                                                          "土耳其",
+                                                          "埃及"
+                                                      ],
+                                          "en":  [
+                                                     "Saudi Arabia",
+                                                     "United Arab Emirates",
+                                                     "Turkey",
+                                                     "Egypt"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係阿聯酋（阿拉伯聯合酋長國）！杜拜同首都阿布札比都屬於阿聯酋，哈利法塔高達 828 米，係建築奇觀。",
+                                              "en":  "Awesome, it\u0027s the United Arab Emirates! The UAE brings together seven emirates, including Abu Dhabi and Dubai, home to the 828-meter Burj Khalifa."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-22",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（喜馬拉雅山地貌與文化）／MO DSEDJ 亞洲地理之最",
+                          "thinkingSkill":  "連結世界最高山脈與非矩形國旗特徵作跨領域推理",
+                          "visualAsset":  "question-visuals/flags/np.svg",
+                          "visualEmoji":  "🏔️ 🥾 🙏",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於南亞地區，珠穆朗瑪峰所在地。",
+                                         "en":  "Hint: South Asia — home to Mount Everest."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於南亞地區，珠穆朗瑪峰所在地。",
+                                             "en":  "Which country\u0027s flag is this? Hint: South Asia — home to Mount Everest."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "印度",
+                                                          "老撾",
+                                                          "尼泊爾",
+                                                          "蒙古"
+                                                      ],
+                                          "en":  [
+                                                     "India",
+                                                     "Laos",
+                                                     "Nepal",
+                                                     "Mongolia"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "好勁呀，係尼泊爾！尼泊爾喺香港亦有唔少尼泊爾裔社區朋友，佢哋嘅傳統節日同喜馬拉雅山一樣充滿熱情與色彩。",
+                                              "en":  "Well done, it\u0027s Nepal! Nepal sits high in the Himalayas and has a truly unique national flag shape."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-23",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞古蹟與文物保育）／MO DSEDJ 亞洲文化遺產",
+                          "thinkingSkill":  "從世界文化遺產古建築群與東南亞地理位置辨認國旗",
+                          "visualAsset":  "question-visuals/flags/kh.svg",
+                          "visualEmoji":  "🛕 🌴 🌾",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，出名吳哥窟。",
+                                         "en":  "Hint: Southeast Asia — famous for Angkor Wat."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，出名吳哥窟。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — famous for Angkor Wat."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "柬埔寨",
+                                                          "老撾",
+                                                          "泰國",
+                                                          "越南"
+                                                      ],
+                                          "en":  [
+                                                     "Cambodia",
+                                                     "Laos",
+                                                     "Thailand",
+                                                     "Vietnam"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係柬埔寨！建造於超過八百年前嘅吳哥窟係世界上最大嘅古廟建築群之一，亦係柬埔寨人民好自豪嘅象徵。",
+                                              "en":  "That\u0027s right, it\u0027s Cambodia! Angkor Wat is one of the largest ancient monument complexes in the world and a proud symbol of Cambodia."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-24",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（東南亞地貌與湄公河流域）／MO DSEDJ 地理比較",
+                          "thinkingSkill":  "透過「內陸國」地理特徵與湄公河文化比較相鄰國家",
+                          "visualAsset":  "question-visuals/flags/la.svg",
+                          "visualEmoji":  "🐘 ⛵ ⛰️",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東南亞地區，東南亞唯一內陸國。",
+                                         "en":  "Hint: Southeast Asia — only landlocked country in SE Asia."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東南亞地區，東南亞唯一內陸國。",
+                                             "en":  "Which country\u0027s flag is this? Hint: Southeast Asia — only landlocked country in SE Asia."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "柬埔寨",
+                                                          "越南",
+                                                          "緬甸",
+                                                          "老撾"
+                                                      ],
+                                          "en":  [
+                                                     "Cambodia",
+                                                     "Vietnam",
+                                                     "Myanmar",
+                                                     "Laos"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "冇錯，係老撾！老撾四面都被中國、越南、柬埔寨、泰國同緬甸包圍，主要靠湄公河作水上交通同灌溉農田。",
+                                              "en":  "Correct, it\u0027s Laos! Surrounded by five neighbors, Laos relies on the mighty Mekong River for transport, fishing, and farming."
+                                          }
+                      },
+                      {
+                          "id":  "FLG-L3-25",
+                          "tier":  "bonus",
+                          "subject":  "flags",
+                          "grade":  "L3",
+                          "level":  3,
+                          "gradeLabel":  {
+                                             "zh-Hant":  "Level 3（8–10 歲）・國家國旗",
+                                             "en":  "Level 3 (Ages 8–10) · Countries \u0026 Flags"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（遊牧文化、草原生態與歷史）／MO DSEDJ 亞洲多元生活",
+                          "thinkingSkill":  "綜合遊牧住屋、騎馬傳統與「藍天之國」氣候特徵推理國旗",
+                          "visualAsset":  "question-visuals/flags/mn.svg",
+                          "visualEmoji":  "🐎 ⛺ 🦅",
+                          "prompt":  {
+                                         "zh-Hant":  "提示：位於東亞地區，出名大草原同蒙古包。",
+                                         "en":  "Hint: East Asia — famous for vast grasslands \u0026 yurts."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢支係邊個國家嘅國旗？提示：位於東亞地區，出名大草原同蒙古包。",
+                                             "en":  "Which country\u0027s flag is this? Hint: East Asia — famous for vast grasslands \u0026 yurts."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "俄羅斯",
+                                                          "蒙古",
+                                                          "尼泊爾",
+                                                          "哈薩克"
+                                                      ],
+                                          "en":  [
+                                                     "Russia",
+                                                     "Mongolia",
+                                                     "Nepal",
+                                                     "Kazakhstan"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "答啱喇，係蒙古！每年夏天蒙古都會舉辦傳統「那達慕」大會，有賽馬、摔角同射箭三項精彩比賽添！",
+                                              "en":  "Well done, it\u0027s Mongolia! Every summer, Mongolians celebrate the Naadam Festival with traditional horse racing, wrestling, and archery."
+                                          }
+                      }
+                  ]
+}

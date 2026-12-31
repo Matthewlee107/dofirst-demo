@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "K1",
+  "level": 1,
+  "age": 3,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K1 幼小班：1–5 點數、分類配對、大小長短、基本圖形與空間方位）",
+  "questions": [
+    {
+      "id": "MATH-K1-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學探索 / MO DSEDJ 幼兒基本學力（5 以內分類點數）",
+      "thinkingSkill": "生活分類觀察與 5 以內實物點數",
+      "visualEmoji": "🍎🍎🍎 + 🍌🍌",
+      "visualAsset": "question-visuals/l1_b01_fruit.svg",
+      "prompt": {
+        "zh-Hant": "媽媽買咗一盤生果放喺枱面（3 個紅蘋果、2 隻黃香蕉）。望下幅圖，數一數入面一共有幾多個「紅蘋果」呀？",
+        "en": "Mom put a plate of fruit on the table (3 red apples and 2 yellow bananas). Look at the picture — how many red apples are there?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽買咗一盤生果放喺枱面。望下幅圖，數一數入面一共有幾多個紅蘋果呀？",
+        "en": "Mom put a plate of fruit on the table. Look at the picture and count how many red apples there are."
+      },
+      "options": {
+        "zh-Hant": ["2 個", "3 個", "5 個"],
+        "en": ["2 apples", "3 apples", "5 apples"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "盤入面雖然有 5 件生果，但紅蘋果只有 1、2、3，一共有 3 個！",
+        "en": "There are 5 fruits in total, and 1, 2, 3 of them are red apples!"
+      }
+    },
+    {
+      "id": "MATH-K1-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（1–5 實物點數）",
+      "thinkingSkill": "逐一點數與數詞對應",
+      "visualEmoji": "🛁 🐥🐥🐥🐥",
+      "prompt": {
+        "zh-Hant": "沖涼時間到！浴缸入面浮住一隊黃色小鴨子（🐥🐥🐥🐥）。用手指點住數下，一共有幾多隻小鴨？",
+        "en": "Bath time! Some yellow rubber ducks are floating in the tub. Point and count — how many ducks are there?"
+      },
+      "speechText": {
+        "zh-Hant": "沖涼時間到！浴缸入面浮住一隊黃色小鴨子。用手指點住數下，一共有幾多隻小鴨？",
+        "en": "Bath time! Yellow rubber ducks are floating in the tub. Point and count how many ducks there are."
+      },
+      "options": {
+        "zh-Hant": ["4 隻", "3 隻", "5 隻"],
+        "en": ["4 ducks", "3 ducks", "5 ducks"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "由左到右逐隻數：1、2、3、4，總共有 4 隻黃色小鴨陪你沖涼！",
+        "en": "Count one by one from left to right: 1, 2, 3, 4 — there are 4 little ducks!"
+      }
+    },
+    {
+      "id": "MATH-K1-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學 / MO DSEDJ 幼兒基本學力（認識數量 5）",
+      "thinkingSkill": "生活場景點數 1–5",
+      "visualEmoji": "🥟🥟🥟🥟🥟 🥢",
+      "prompt": {
+        "zh-Hant": "假日同爺爺嫲嫲去飲茶！蒸籠入面擺滿咗熱辣辣嘅蝦餃（🥟🥟🥟🥟🥟），數一數一籠有幾多粒？",
+        "en": "Dim sum time with Grandma and Grandpa! Count the steaming shrimp dumplings in the basket. How many are there?"
+      },
+      "speechText": {
+        "zh-Hant": "假日去飲茶！蒸籠入面擺滿咗熱辣辣嘅蝦餃，數一數一籠有幾多粒？",
+        "en": "Dim sum time! Count the shrimp dumplings in the steamer basket. How many are there?"
+      },
+      "options": {
+        "zh-Hant": ["3 粒", "4 粒", "5 粒"],
+        "en": ["3 dumplings", "4 dumplings", "5 dumplings"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "點一點籠入面嘅蝦餃：1、2、3、4、5，剛剛好有 5 粒！",
+        "en": "Count each dumpling: 1, 2, 3, 4, 5 — there are 5 dumplings!"
+      }
+    },
+    {
+      "id": "MATH-K1-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量概念 / MO DSEDJ 幼兒基本學力（比較大小）",
+      "thinkingSkill": "生活物件大小比較",
+      "visualEmoji": "👞（爸爸） vs 👟（BB）",
+      "prompt": {
+        "zh-Hant": "門口鞋架放咗爸爸嘅返工皮鞋，同埋小朋友嘅波鞋。邊一隻鞋比較「大」隻？",
+        "en": "On the shoe rack are Dad's work shoe and a toddler's sneaker. Which shoe is BIGGER?"
+      },
+      "speechText": {
+        "zh-Hant": "門口鞋架放咗爸爸嘅返工皮鞋，同埋小朋友嘅波鞋。邊一隻鞋比較大隻？",
+        "en": "On the shoe rack are Dad's work shoe and a toddler's sneaker. Which shoe is bigger?"
+      },
+      "options": {
+        "zh-Hant": ["爸爸嘅皮鞋", "小朋友嘅波鞋", "兩隻一樣大"],
+        "en": ["Dad's work shoe", "Toddler's sneaker", "Same size"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "爸爸嘅腳掌大好多，所以爸爸嘅皮鞋會比小朋友嘅波鞋大隻！",
+        "en": "Dad has much bigger feet, so Dad's work shoe is bigger than the toddler's sneaker!"
+      }
+    },
+    {
+      "id": "MATH-K1-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量概念 / MO DSEDJ 幼兒基本學力（比較大小）",
+      "thinkingSkill": "直觀分辨物體大細",
+      "visualEmoji": "🍉 vs 🍊 vs 🍓",
+      "prompt": {
+        "zh-Hant": "去街市生果檔買生果！枱上有西瓜（🍉）、橙（🍊）同士多啤梨（🍓），邊一種生果最「細粒」？",
+        "en": "At the fruit stall, there is a watermelon, an orange, and a strawberry. Which fruit is the SMALLEST?"
+      },
+      "speechText": {
+        "zh-Hant": "去街市生果檔買生果！枱上有西瓜、橙同士多啤梨，邊一種生果最細粒？",
+        "en": "At the fruit stall, there is a watermelon, an orange, and a strawberry. Which fruit is the smallest?"
+      },
+      "options": {
+        "zh-Hant": ["🍉 西瓜", "🍊 橙", "🍓 士多啤梨"],
+        "en": ["🍉 Watermelon", "🍊 Orange", "🍓 Strawberry"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "西瓜最大個，橙細個啲，而一粒士多啤梨係三樣入面最細粒嘅！",
+        "en": "A watermelon is the biggest, an orange is medium, and a strawberry is the smallest of the three!"
+      }
+    },
+    {
+      "id": "MATH-K1-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量概念 / MO DSEDJ 幼兒基本學力（比較長短）",
+      "thinkingSkill": "生活交通工具長度比較",
+      "visualEmoji": "🚇（港鐵列車） vs 🚗（私家車）",
+      "prompt": {
+        "zh-Hant": "一列有好多卡嘅港鐵列車（🚇），同一架私家車（🚗）相比，邊一樣比較「短」？",
+        "en": "Compare a multi-car MTR train with a family car. Which one is SHORTER?"
+      },
+      "speechText": {
+        "zh-Hant": "一列有好多卡嘅港鐵列車，同一架私家車相比，邊一樣比較短？",
+        "en": "Compare a long MTR train with a family car. Which one is shorter?"
+      },
+      "options": {
+        "zh-Hant": ["港鐵列車", "私家車", "兩樣一樣長"],
+        "en": ["The MTR train", "The family car", "They are the same length"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "港鐵列車有好多卡好長好長，私家車細架好多，所以私家車比較短！",
+        "en": "An MTR train has many cars and is very long, so the family car is much shorter!"
+      }
+    },
+    {
+      "id": "MATH-K1-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒度量概念 / MO DSEDJ 幼兒基本學力（比較長短）",
+      "thinkingSkill": "日常用品長短分辨",
+      "visualEmoji": "🥖（長法包） vs 🥐（牛角包）",
+      "prompt": {
+        "zh-Hant": "朝早行過麵包店，櫥窗擺住一條長法包（🥖）同一個牛角包（🥐）。邊一個麵包比較「長」？",
+        "en": "At the bakery window, there is a baguette and a croissant. Which bread is LONGER?"
+      },
+      "speechText": {
+        "zh-Hant": "朝早行過麵包店，櫥窗擺住一條長法包同一個牛角包。邊一個麵包比較長？",
+        "en": "At the bakery window, there is a baguette and a croissant. Which bread is longer?"
+      },
+      "options": {
+        "zh-Hant": ["🥖 長法包", "🥐 牛角包", "一樣咁長"],
+        "en": ["🥖 Baguette", "🥐 Croissant", "Same length"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "長法包似條長棍咁伸到好遠，比牛角包長好多呢！",
+        "en": "A baguette stretches out like a long stick, so it is much longer than a croissant!"
+      }
+    },
+    {
+      "id": "MATH-K1-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數與量 / MO DSEDJ 幼兒基本學力（比較多少）",
+      "thinkingSkill": "無須計算直觀比較「多與少」",
+      "visualEmoji": "碟A：🧁🧁  |  碟B：🧁🧁🧁🧁",
+      "prompt": {
+        "zh-Hant": "茶點時間有兩隻碟：碟 A 有 2 個紙杯蛋糕（🧁🧁），碟 B 有 4 個紙杯蛋糕（🧁🧁🧁🧁）。邊一隻碟嘅蛋糕比較「多」？",
+        "en": "Snack time! Plate A has 2 cupcakes and Plate B has 4 cupcakes. Which plate has MORE cupcakes?"
+      },
+      "speechText": {
+        "zh-Hant": "茶點時間有兩隻碟：碟 A 有兩個紙杯蛋糕，碟 B 有四個紙杯蛋糕。邊一隻碟嘅蛋糕比較多？",
+        "en": "Snack time! Plate A has 2 cupcakes and Plate B has 4 cupcakes. Which plate has more cupcakes?"
+      },
+      "options": {
+        "zh-Hant": ["碟 A（2 個）", "兩碟一樣多", "碟 B（4 個）"],
+        "en": ["Plate A (2)", "Both have the same", "Plate B (4)"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "4 個比 2 個多，所以碟 B 嘅紙杯蛋糕比較多！",
+        "en": "4 is more than 2, so Plate B has more cupcakes!"
+      }
+    },
+    {
+      "id": "MATH-K1-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數與量 / MO DSEDJ 幼兒基本學力（比較多少）",
+      "thinkingSkill": "比較集合數量「少」嘅概念",
+      "visualEmoji": "🔵（1個） vs 🔴🔴🔴🔴🔴（5個）",
+      "prompt": {
+        "zh-Hant": "生日會佈置氣球！媽媽吹咗 1 個藍色氣球（🔵）同 5 個紅色氣球（🔴🔴🔴🔴🔴）。邊隻顏色嘅氣球比較「少」？",
+        "en": "Birthday balloons! Mom blew up 1 blue balloon and 5 red balloons. Which color has FEWER balloons?"
+      },
+      "speechText": {
+        "zh-Hant": "生日會佈置氣球！媽媽吹咗一個藍色氣球同五個紅色氣球。邊隻顏色嘅氣球比較少？",
+        "en": "Birthday balloons! Mom blew up 1 blue balloon and 5 red balloons. Which color has fewer balloons?"
+      },
+      "options": {
+        "zh-Hant": ["紅色氣球", "藍色氣球", "一樣咁少"],
+        "en": ["Red balloons", "Blue balloons", "Same amount"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "藍色氣球只有 1 個，紅色氣球有成 5 個，所以藍色氣球少好多！",
+        "en": "There is only 1 blue balloon and 5 red ones, so there are fewer blue balloons!"
+      }
+    },
+    {
+      "id": "MATH-K1-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（認識圓形）",
+      "thinkingSkill": "生活物品與圓形特徵連結",
+      "visualEmoji": "⭕ 圓碌碌：🕒 圓掛鐘 / 📦 方紙盒 / 🚩 三角旗",
+      "prompt": {
+        "zh-Hant": "望下屋企嘅物件，邊一樣嘅形狀圓碌碌、冇尖角，同「圓形」一樣？",
+        "en": "Look at these items around home. Which one is round with no corners, shaped like a CIRCLE?"
+      },
+      "speechText": {
+        "zh-Hant": "望下屋企嘅物件，邊一樣嘅形狀圓碌碌、冇尖角，同圓形一樣？",
+        "en": "Look at these items around home. Which one is round with no corners, like a circle?"
+      },
+      "options": {
+        "zh-Hant": ["🕒 圓形掛鐘", "📦 正方形紙盒面", "🚩 三角形小彩旗"],
+        "en": ["🕒 Round wall clock", "📦 Square box top", "🚩 Triangle pennant"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "圓形掛鐘嘅邊緣滑溜溜又圓碌碌、冇尖角，就係圓形啦！",
+        "en": "A round wall clock goes smoothly all the way around with no corners — that's a circle!"
+      }
+    },
+    {
+      "id": "MATH-K1-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（認識正方形）",
+      "thinkingSkill": "生活物品與正方形特徵連結",
+      "visualEmoji": "🟦 正方形：🍕 / 🪙 / 🟨 梳打餅",
+      "prompt": {
+        "zh-Hant": "茶點盒入面有三種零食：切開嘅薄餅角（🍕）、圓圓朱古力金幣（🪙）、四邊一樣長嘅梳打餅（🟨）。邊一種係「正方形」？",
+        "en": "In the snack box are a pizza slice, a round chocolate coin, and a soda cracker with 4 equal sides. Which one is a SQUARE?"
+      },
+      "speechText": {
+        "zh-Hant": "茶點盒入面有切開嘅薄餅角、圓圓嘅朱古力金幣，同四條邊一樣長嘅梳打餅。邊一種係正方形？",
+        "en": "In the snack box are a pizza slice, a round chocolate coin, and a cracker with four equal sides. Which one is a square?"
+      },
+      "options": {
+        "zh-Hant": ["🍕 薄餅角", "🪙 朱古力金幣", "🟨 梳打餅"],
+        "en": ["🍕 Pizza slice", "🪙 Chocolate coin", "🟨 Soda cracker"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "梳打餅有 4 條一樣長嘅直邊同 4 隻角，四四方方就係正方形！",
+        "en": "A soda cracker has 4 equal straight sides and 4 corners — that's a square!"
+      }
+    },
+    {
+      "id": "MATH-K1-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與空間 / MO DSEDJ 幼兒基本學力（認識三角形）",
+      "thinkingSkill": "生活物品與三角形特徵連結",
+      "visualEmoji": "🔺 三角形：🍙 飯糰 / 🏀 籃球 / 🪟 方窗",
+      "prompt": {
+        "zh-Hant": "便利店架上面有 3 隻尖角嘅飯糰（🍙）、圓碌碌籃球（🏀）同方方正正小手帕（🟦）。邊一樣係「三角形」？",
+        "en": "Which item has 3 pointy corners and 3 straight sides like a TRIANGLE?"
+      },
+      "speechText": {
+        "zh-Hant": "便利店架上面有三個尖角嘅飯糰、圓碌碌嘅籃球同方方正正嘅小手帕。邊一樣係三角形？",
+        "en": "Which item has three pointy corners and three straight sides, like a triangle?"
+      },
+      "options": {
+        "zh-Hant": ["🏀 籃球", "🍙 飯糰", "🟦 小手帕"],
+        "en": ["🏀 Basketball", "🍙 Rice ball", "🟦 Handkerchief"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "飯糰有 3 條邊同 3 隻尖角，所以佢嘅外形似三角形！",
+        "en": "A triangular rice ball has 3 sides and 3 corners, just like a triangle!"
+      }
+    },
+    {
+      "id": "MATH-K1-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學配對 / MO DSEDJ 幼兒基本學力（一對一配對）",
+      "thinkingSkill": "根據顏色與款式進行生活配對",
+      "visualEmoji": "🧦（藍間條襪）➡️ 配 ❓",
+      "prompt": {
+        "zh-Hant": "幫媽媽摺衫！你手上拎住一隻「藍色格仔短襪」，要喺衫籃入面搵邊一隻先可以配成一對？",
+        "en": "Helping Mom fold laundry! You are holding one blue checkered sock. Which sock makes a matching pair?"
+      },
+      "speechText": {
+        "zh-Hant": "幫媽媽摺衫！你手上拎住一隻藍色格仔短襪，要搵邊一隻先可以配成一對？",
+        "en": "Helping Mom fold laundry! You are holding one blue checkered sock. Which sock makes a matching pair?"
+      },
+      "options": {
+        "zh-Hant": ["另一隻藍色格仔短襪", "紅色波點長襪", "黃色手套"],
+        "en": ["Another blue checkered sock", "Red polka-dot long sock", "Yellow glove"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "一對襪要同顏色、同花紋同埋同樣係襪，搵返另一隻藍色格仔短襪就配成一對啦！",
+        "en": "A matching pair needs the same color and pattern — find the other blue checkered sock!"
+      }
+    },
+    {
+      "id": "MATH-K1-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒分類思維 / MO DSEDJ 幼兒基本學力（按屬性分類）",
+      "thinkingSkill": "食物與玩具分類辨別",
+      "visualEmoji": "🍎 🍌 🍊 🚗",
+      "prompt": {
+        "zh-Hant": "枱上面放咗蘋果（🍎）、香蕉（🍌）、橙（🍊）同埋玩具車仔（🚗）。邊一樣「唔屬於」生果類？",
+        "en": "On the table are an apple, a banana, an orange, and a toy car. Which one does NOT belong to the fruit group?"
+      },
+      "speechText": {
+        "zh-Hant": "枱上面放咗蘋果、香蕉、橙同埋玩具車仔。邊一樣唔屬於生果類？",
+        "en": "On the table are an apple, a banana, an orange, and a toy car. Which one does not belong to the fruit group?"
+      },
+      "options": {
+        "zh-Hant": ["🍎 蘋果", "🍊 橙", "🚗 玩具車仔"],
+        "en": ["🍎 Apple", "🍊 Orange", "🚗 Toy car"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "蘋果、香蕉同橙都係可以食落肚嘅生果，只有玩具車仔係攞嚟玩嘅玩具！",
+        "en": "Apples, bananas, and oranges are fruits we eat, while a toy car is a toy to play with!"
+      }
+    },
+    {
+      "id": "MATH-K1-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒空間概念 / MO DSEDJ 幼兒基本學力（分辨上下方位）",
+      "thinkingSkill": "空間上下方位觀察",
+      "visualEmoji": "🌳 ⬆️ 🐦（樹頂） / ⬇️ 🐶（樹下草地）",
+      "prompt": {
+        "zh-Hant": "去公園散步！望下棵大樹，小鳥（🐦）喺樹枝上面唱歌，狗仔（🐶）喺草地上面行。邊隻小動物喺「上面」？",
+        "en": "At the park, a bird is singing on a high branch, and a puppy is walking on the grass below. Which animal is UP high?"
+      },
+      "speechText": {
+        "zh-Hant": "去公園散步！小鳥喺樹枝上面唱歌，狗仔喺草地上面行。邊隻小動物喺上面？",
+        "en": "At the park, a bird is singing on a high branch and a puppy is walking on the grass below. Which animal is up high?"
+      },
+      "options": {
+        "zh-Hant": ["🐦 小鳥", "🐶 狗仔", "兩隻都喺下面"],
+        "en": ["🐦 The bird", "🐶 The puppy", "Both are below"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "小鳥飛上高高嘅樹枝，喺「上面」；狗仔踩住草地，喺「下面」！",
+        "en": "The bird is high up on the branch, while the puppy is down below on the grass!"
+      }
+    },
+    {
+      "id": "MATH-K1-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1（幼小班・3歲）",
+        "en": "K1 / Pre-K (Age 3)"
+      },
+      "curriculumStandard": "HK EDB 幼兒空間概念 / MO DSEDJ 幼兒基本學力（分辨內外方位）",
+      "thinkingSkill": "空間裡面與外面概念",
+      "visualEmoji": "📦[🧸]  ⚽（喺盒隔離）",
+      "prompt": {
+        "zh-Hant": "執玩具啦！啤啤熊（🧸）已經放返入玩具箱「裡面」，足球（⚽）仲留喺玩具箱「外面」嘅地板。邊樣玩具喺「裡面」？",
+        "en": "Tidy-up time! The teddy bear is INSIDE the toy box, and the soccer ball is on the floor OUTSIDE the box. Which toy is INSIDE?"
+      },
+      "speechText": {
+        "zh-Hant": "執玩具啦！啤啤熊已經放返入玩具箱裡面，足球仲留喺玩具箱外面嘅地板。邊樣玩具喺裡面？",
+        "en": "Tidy-up time! The teddy bear is inside the toy box, and the soccer ball is outside on the floor. Which toy is inside?"
+      },
+      "options": {
+        "zh-Hant": ["⚽ 足球", "🧸 啤啤熊", "兩樣都喺外面"],
+        "en": ["⚽ Soccer ball", "🧸 Teddy bear", "Both are outside"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "啤啤熊坐喺玩具箱「裡面」，足球就喺箱「外面」，要執埋入去喇！",
+        "en": "The teddy bear is inside the toy box, while the soccer ball is still outside!"
+      }
+    },
+    {
+      "id": "MATH-K1-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1 期末挑戰（分類＋點數）",
+        "en": "K1 Year-End (Classify & Count)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學綜合 / MO DSEDJ 幼兒小班期末要求（分類後點數 1–5）",
+      "thinkingSkill": "先排除干擾物再點算目標數量",
+      "visualEmoji": "🧺：🍊🍊 + 🍌🍌🍌 + 🧴（水樽）",
+      "prompt": {
+        "zh-Hant": "去郊遊野餐！野餐籃入面有 2 個橙（🍊🍊）、3 隻香蕉（🍌🍌🍌）同 1 個水樽（🧴）。數一數籃入面一共有幾多件「生果」？",
+        "en": "Picnic time! The basket has 2 oranges, 3 bananas, and 1 water bottle. How many FRUITS are in the basket altogether?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！野餐籃入面有兩個橙、三隻香蕉同一個水樽。數一數籃入面一共有幾多件生果？",
+        "en": "Year-end challenge! The picnic basket has 2 oranges, 3 bananas, and 1 water bottle. How many fruits are there altogether?"
+      },
+      "options": {
+        "zh-Hant": ["3 件", "4 件", "5 件"],
+        "en": ["3 fruits", "4 fruits", "5 fruits"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "水樽唔係生果，唔使數佢！淨係數橙同香蕉：1、2、3、4、5，一共有 5 件生果！",
+        "en": "The water bottle is not a fruit! Count only the oranges and bananas: 1, 2, 3, 4, 5 fruits!"
+      }
+    },
+    {
+      "id": "MATH-K1-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1 期末挑戰（一一對應）",
+        "en": "K1 Year-End (1-to-1 Matching)"
+      },
+      "curriculumStandard": "HK EDB 幼兒數學（一一對應比較）/ MO DSEDJ 幼兒小班期末要求",
+      "thinkingSkill": "人與物品一一對應比較夠唔夠分",
+      "visualEmoji": "👧👦👧👦（4人） vs 🥤🥤🥤（3隻杯）",
+      "prompt": {
+        "zh-Hant": "4 位小朋友坐喺茶點枱等飲水，但桌上只係準備咗 3 隻水杯（🥤🥤🥤）。每人攞 1 隻杯，夠唔夠分？",
+        "en": "4 children are waiting at the snack table, and there are 3 cups on the table. If each child gets 1 cup, are there enough?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！四位小朋友坐喺枱等飲水，桌上只有三隻水杯。每人攞一隻杯，夠唔夠分呀？",
+        "en": "Year-end challenge! Four children are at the table, and there are 3 cups. Are there enough cups for one each?"
+      },
+      "options": {
+        "zh-Hant": ["剛好夠分", "唔夠，差 1 隻杯", "多咗 1 隻杯"],
+        "en": ["Just enough", "Not enough, 1 cup short", "1 cup left over"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "3 隻杯分俾頭 3 位小朋友後，第 4 位小朋友就冇杯啦！所以唔夠，差 1 隻杯！",
+        "en": "3 cups go to 3 children, leaving 1 child without a cup — so it's 1 cup short!"
+      }
+    },
+    {
+      "id": "MATH-K1-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1 期末挑戰（方位＋大小）",
+        "en": "K1 Year-End (Position & Size)"
+      },
+      "curriculumStandard": "HK EDB 幼兒空間與比較 / MO DSEDJ 幼兒小班期末要求",
+      "thinkingSkill": "雙重線索篩選（上下位置＋大小）",
+      "visualEmoji": "書架上層：📕（大書） | 書架下層：📒（細書）",
+      "prompt": {
+        "zh-Hant": "書架「上面」嗰層放咗一本大本紅色故事書，「下面」嗰層放咗一本細本黃色圖畫書。媽媽叫你拎「下面」嗰本，應該拎邊本？",
+        "en": "The big red book is on the TOP shelf, and the small yellow book is on the BOTTOM shelf. Mom asks for the book on the BOTTOM shelf. Which one?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！書架上面嗰層放咗大本紅色書，下面嗰層放咗細本黃色書。媽媽叫你拎下面嗰本，應該拎邊本？",
+        "en": "Year-end challenge! The big red book is on the top shelf and the small yellow book is on the bottom shelf. Which one is on the bottom shelf?"
+      },
+      "options": {
+        "zh-Hant": ["📒 細本黃色書", "📕 大本紅色書", "兩本都係"],
+        "en": ["📒 Small yellow book", "📕 Big red book", "Both books"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "向下望書架「下面」嗰層，就見到細本黃色圖畫書啦！",
+        "en": "Look down at the bottom shelf — that's where the small yellow book sits!"
+      }
+    },
+    {
+      "id": "MATH-K1-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "K1",
+      "gradeLabel": {
+        "zh-Hant": "K1 期末挑戰（圖形＋多少）",
+        "en": "K1 Year-End (Shapes & More/Less)"
+      },
+      "curriculumStandard": "HK EDB 幼兒圖形與數量比較 / MO DSEDJ 幼兒小班期末要求",
+      "thinkingSkill": "先辨認形狀再比較數量多少",
+      "visualEmoji": "⭕⭕（2 個圓圈積木） vs 🟦🟦🟦（3 個正方形積木）",
+      "prompt": {
+        "zh-Hant": "地板上有 2 個圓形積木（⭕⭕）同 3 個正方形積木（🟦🟦🟦）。邊一種形狀嘅積木數量比較「多」？",
+        "en": "On the floor are 2 circle blocks and 3 square blocks. Which shape has MORE blocks?"
+      },
+      "speechText": {
+        "zh-Hant": "期末小挑戰！地板上有兩個圓形積木同三個正方形積木。邊一種形狀嘅積木比較多？",
+        "en": "Year-end challenge! On the floor are 2 circle blocks and 3 square blocks. Which shape has more blocks?"
+      },
+      "options": {
+        "zh-Hant": ["⭕ 圓形積木", "兩種一樣多", "🟦 正方形積木"],
+        "en": ["⭕ Circle blocks", "Same amount", "🟦 Square blocks"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "數下：圓形有 2 個，正方形有 3 個。3 個多過 2 個，所以正方形積木比較多！",
+        "en": "There are 2 circle blocks and 3 square blocks. Since 3 is more than 2, there are more square blocks!"
+      }
+    }
+  ]
+}

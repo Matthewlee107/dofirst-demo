@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "science",
+  "subjectName": {
+    "zh-Hant": "科學與自然",
+    "en": "Science & Nature"
+  },
+  "grade": "P4",
+  "level": 3,
+  "age": 9,
+  "curriculumScope": "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小四探究與公平測試）",
+  "questions": [
+    {
+      "id": "SCI-P4-01",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－熱傳導）／ MO DSEDJ 小四（熱的傳遞與物料）",
+      "thinkingSkill": "比較金屬與木頭的導熱速度",
+      "visualEmoji": "🍜♨️ 🥄金屬匙(🔥) vs 🥄木匙(🙂)",
+      "prompt": {
+        "zh-Hant": "飲滾燙雲吞麵湯時，把不鏽鋼金屬匙同木匙同時浸入湯碗，好快覺得金屬匙手柄變燙手。點解？",
+        "en": "You leave a stainless steel spoon and a wooden spoon in a bowl of piping hot wonton soup. Soon the metal handle feels hot! Why?"
+      },
+      "speechText": {
+        "zh-Hant": "喝滾燙雲吞麵湯時，把不鏽鋼金屬匙和木匙同時浸入湯碗，很快覺得金屬匙手柄變燙手。為什麼？",
+        "en": "You leave a stainless steel spoon and a wooden spoon in a bowl of piping hot wonton soup. Soon the metal handle feels hot. Why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "金屬匙自己有電池發熱",
+          "熱湯爬上金屬表面",
+          "金屬係良導熱體，熱量好快沿住匙柄傳導到雙手",
+          "木頭把所有熱量吸走咗"
+        ],
+        "en": [
+          "Metal has its own tiny batteries",
+          "Soup climbs up the metal surface",
+          "Metal is a good heat conductor, transferring heat rapidly to your hand",
+          "Wood absorbs all the heat in the bowl"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "金屬（銅、鋁、鐵、鋼）傳熱非常快，叫「良導熱體」；木材同塑膠傳熱慢，叫「熱的不良導體」（隔熱體），所以煲蓋手柄多數用塑膠或木造！",
+        "en": "Metals conduct heat very quickly, so heat travels rapidly up the handle; wood and plastic are heat insulators, which is why pot handles use them!"
+      }
+    },
+    {
+      "id": "SCI-P4-02",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－保溫瓶原理）／ MO DSEDJ 小四（隔熱設計）",
+      "thinkingSkill": "分析保溫壺如何減少熱量散失",
+      "visualEmoji": "🫖 保溫壺 🍲♨️",
+      "prompt": {
+        "zh-Hant": "冬天帶熱湯去學校用真空保溫壺裝住，點解過咗四個鐘仲係暖笠笠？",
+        "en": "In winter you bring hot soup to school in a vacuum flask (thermos). Four hours later it is still warm! Why?"
+      },
+      "speechText": {
+        "zh-Hant": "冬天帶熱湯去學校用真空保溫壺裝著，為什麼過了四個小時還是暖暖的？",
+        "en": "In winter you bring hot soup to school in a vacuum flask. Four hours later it is still warm. Why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雙層夾層抽走空氣（真空）加隔熱蓋，減慢熱量流失",
+          "壺入面有個小型電磁爐加熱",
+          "不鏽鋼會自己製造熱量",
+          "因為熱湯唔願意離開個壺"
+        ],
+        "en": [
+          "The vacuum layer and insulated lid greatly slow down heat escaping",
+          "There is a mini heater hidden inside the lid",
+          "Stainless steel creates new heat by itself",
+          "Hot soup refuses to cool down inside metal"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "保溫壺唔係自己發熱，而係用「真空夾層」同緊密膠蓋阻擋熱量散去，同時亦可以用嚟保冷！",
+        "en": "A vacuum flask doesn't make heat—its airless vacuum wall and tight insulating cap trap heat inside (or keep cold drinks cold too)!"
+      }
+    },
+    {
+      "id": "SCI-P4-03",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－顏色與熱輻射吸收）／ MO DSEDJ 小四（吸熱與散熱）",
+      "thinkingSkill": "應用深淺色吸熱差異選擇夏季衣物",
+      "visualEmoji": "☀️👕(白色) vs ☀️🖤(黑色)",
+      "prompt": {
+        "zh-Hant": "炎炎夏日喺公園踢波，點解著白色或淺色波衫會比著黑色波衫涼爽啲？",
+        "en": "Playing football under the bright summer sun, why does wearing a white jersey feel cooler than wearing a black jersey?"
+      },
+      "speechText": {
+        "zh-Hant": "炎炎夏日去公園踢球，為什麼穿白色或淺色球衣會比穿黑色球衣涼爽一些？",
+        "en": "Playing football under the bright summer sun, why does wearing a white jersey feel cooler than wearing a black jersey?"
+      },
+      "options": {
+        "zh-Hant": [
+          "白色布料入面藏住好多冰水",
+          "黑色波衫永遠比白色厚三倍",
+          "風只會吹向白色衣服",
+          "淺色反射較多陽光熱量，黑色吸收較多熱量"
+        ],
+        "en": [
+          "White cloth hides ice inside its threads",
+          "Black jerseys are always three times thicker",
+          "Wind only blows toward white shirts",
+          "Light colours reflect more sunlight, while black absorbs more heat"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "深色物體吸熱快、淺色或反光物體反射大部分陽光！所以夏天校服多數淺色，冬天深色外套吸熱保暖。",
+        "en": "Dark surfaces absorb more heat from sunlight, while white and light colours reflect most of it away!"
+      }
+    },
+    {
+      "id": "SCI-P4-04",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－熱脹冷縮工程應用）／ MO DSEDJ 小四（熱脹冷縮）",
+      "thinkingSkill": "解釋橋樑與路軌伸縮縫的工程目的",
+      "visualEmoji": "🌉(青馬大橋 / 西灣大橋) 🔩 ↔️ 🔩 伸縮縫",
+      "prompt": {
+        "zh-Hant": "經過香港行車天橋（如青馬大橋）或澳門跨海大橋時，見到橋面每隔一段就有鋸齒形金屬「伸縮縫」留住空隙。點解要刻意留空隙？",
+        "en": "On major bridges in Hong Kong and Macau, you can spot zig-zag metal expansion joints leaving small gaps. Why do engineers build these gaps?"
+      },
+      "speechText": {
+        "zh-Hant": "經過香港行車天橋或澳門跨海大橋時，看到橋面每隔一段就有鋸齒形金屬伸縮縫留住空隙。為什麼要刻意留空隙？",
+        "en": "On major bridges in Hong Kong and Macau, you can spot zig-zag metal expansion joints leaving small gaps. Why do engineers build these gaps?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔夠鋼材起橋所以慳番一節",
+          "防止夏天高溫令金屬與混凝土「熱脹」時擠壓變形爆裂",
+          "方便雨水由橋面直接滴落海面洗車",
+          "等汽車經過時可以彈跳玩"
+        ],
+        "en": [
+          "To save money by leaving out steel",
+          "To give metal and concrete room to expand in summer heat without buckling or cracking",
+          "So rainwater falls straight down to wash boats",
+          "To make cars bounce slightly for fun"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "固體都會「熱脹冷縮」！夏天太陽曬熱橋身會膨脹伸長，留咗伸縮縫就有空間安全伸縮唔會逼爆橋面！",
+        "en": "Solids expand when heated and contract when cooled! Expansion joints let bridges safely expand on scorching summer days without cracking."
+      }
+    },
+    {
+      "id": "SCI-P4-05",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－光沿直線傳播與影子）／ MO DSEDJ 小四（光與影）",
+      "thinkingSkill": "推論影子形成與光的傳播路徑",
+      "visualEmoji": "💡 ➡️ 🧍‍♂️ ➡️ 👥(影子)",
+      "prompt": {
+        "zh-Hant": "夜晚行過尖沙咀海旁路燈下面，地下會出現你嘅影子。點解人可以擋住燈光形成影子？",
+        "en": "Walking under a streetlight along Tsim Sha Tsui promenade at night, your shadow appears on the ground. Why does your body form a shadow?"
+      },
+      "speechText": {
+        "zh-Hant": "夜晚走過尖沙咀海旁路燈下面，地上會出現你的影子。為什麼人可以擋住燈光形成影子？",
+        "en": "Walking under a streetlight along Tsim Sha Tsui promenade at night, your shadow appears on the ground. Why does your body form a shadow?"
+      },
+      "options": {
+        "zh-Hant": [
+          "光沿直線傳播，唔透光嘅身體擋住光線，背後形成陰影區",
+          "路燈把黑色油漆射落地面",
+          "因為光會自動轉彎避開人類",
+          "地面自己發出黑色光線"
+        ],
+        "en": [
+          "Light travels in straight lines, so an opaque body blocks it and leaves a dark area behind",
+          "Streetlights spray black paint onto the ground",
+          "Light bends completely around people",
+          "The pavement shines dark light upward"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "光線沿住「直線」前進，唔會自己轉彎繞過不透明嘅身體，所以被擋住後面就形成影子！",
+        "en": "Light travels in straight lines and cannot bend around an opaque object, creating a shadow behind you!"
+      }
+    },
+    {
+      "id": "SCI-P4-06",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－光的反射）／ MO DSEDJ 小四（鏡子與反射）",
+      "thinkingSkill": "解釋停車場凸面鏡轉角安全原理",
+      "visualEmoji": "🚗 ↩️ 🪞(轉角凸面鏡) 🚙",
+      "prompt": {
+        "zh-Hant": "香港停車場同窄街轉角位成日裝一面圓形大鏡，幫司機睇到彎位對面有無車行緊過嚟。呢面鏡運用咗光嘅咩特性？",
+        "en": "Hong Kong car parks and narrow street corners often have big curved mirrors so drivers can check around blind corners. Which property of light makes this work?"
+      },
+      "speechText": {
+        "zh-Hant": "香港停車場和窄街轉角位常裝一面圓形大鏡，幫司機看到彎位對面有沒有車開過來。這面鏡運用了光的什麼特性？",
+        "en": "Hong Kong car parks and narrow street corners often have big curved mirrors so drivers can check around blind corners. Which property of light makes this work?"
+      },
+      "options": {
+        "zh-Hant": [
+          "光嘅蒸發",
+          "光嘅吸收",
+          "光嘅反射",
+          "光嘅導電"
+        ],
+        "en": [
+          "Evaporation of light",
+          "Absorption of light",
+          "Reflection of light",
+          "Conduction of light"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "光線射到光滑鏡面會改變方向「反射」入司機眼睛，加上凸面鏡視野更闊，睇清盲點防止碰撞！",
+        "en": "Smooth mirrors reflect light from around the corner straight to the driver's eyes, and a curved convex mirror gives an extra-wide view!"
+      }
+    },
+    {
+      "id": "SCI-P4-07",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－視覺與光線來源）／ MO DSEDJ 小四（光源與看見物體）",
+      "thinkingSkill": "辨清「看見非發光體」需要反射光入眼",
+      "visualEmoji": "⬛🚪🔒(全黑房間) 🍎❓👀",
+      "prompt": {
+        "zh-Hant": "入咗一間完全無窗又熄晒燈、漆黑一片嘅儲物室，明明桌上有個紅蘋果，但你點解完全睇唔見佢？",
+        "en": "Inside a completely dark, windowless storeroom with the lights off, there is a bright red apple on the table, yet you cannot see it. Why?"
+      },
+      "speechText": {
+        "zh-Hant": "進了一間完全沒窗又關了燈、漆黑一片的儲物室，明明桌上有個紅蘋果，但你為什麼完全看不見它？",
+        "en": "Inside a completely dark, windowless storeroom with the lights off, there is a bright red apple on the table, yet you cannot see it. Why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "蘋果喺黑暗中變成隱形透明",
+          "人眼要靠自己發射激光去掃描蘋果",
+          "蘋果唔鍾意黑房所以縮細咗",
+          "蘋果唔係光源；要有光照射佢再反射入我哋眼睛先睇到"
+        ],
+        "en": [
+          "The apple turns invisible in the dark",
+          "Human eyes must shoot lasers to scan objects",
+          "The apple shrinks in dark rooms",
+          "The apple doesn't make its own light—light must hit it and reflect into our eyes"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "只有光源（例如太陽、開著嘅燈）先會自己發光；蘋果唔發光，必須有光線照到蘋果再反射進入眼睛，我哋先會睇到！",
+        "en": "Unlike the Sun or a lit lamp, an apple makes no light of its own. Our eyes only see it when light bounces off it and enters our eyes!"
+      }
+    },
+    {
+      "id": "SCI-P4-08",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－色散與彩虹）／ MO DSEDJ 小四（光的三原色與七色光）",
+      "thinkingSkill": "理解太陽白光可被水滴分散成七色",
+      "visualEmoji": "☀️ + 🌧️(小水點) ➡️ 🌈",
+      "prompt": {
+        "zh-Hant": "夏日午後一場陣雨後突然出太陽，維多利亞港上空出現靚彩虹！彩虹係點樣形成？",
+        "en": "After a summer shower, the sun peeks out and a bright rainbow arcs over the harbour! How does a rainbow form?"
+      },
+      "speechText": {
+        "zh-Hant": "夏日午後一場陣雨後突然出太陽，維多利亞港上空出現漂亮彩虹！彩虹是怎樣形成的？",
+        "en": "After a summer shower, the sun peeks out and a bright rainbow arcs over the harbour! How does a rainbow form?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雲朵自己塗上七色水彩",
+          "陽光穿過空氣中小水點時折射並分散成七種色光",
+          "太陽公公換咗彩色眼鏡",
+          "海水蒸發把魚鱗帶上天空"
+        ],
+        "en": [
+          "Clouds paint themselves with watercolours",
+          "Sunlight passes through tiny raindrops, which bend and split white light into seven colours",
+          "The Sun puts on rainbow glasses",
+          "Ocean waves throw shiny fish scales into the sky"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "看似白色嘅太陽光其實由紅、橙、黃、綠、藍、靛、紫七種色光組成！水點就好似小三稜鏡咁把白光折射分散出彩虹。",
+        "en": "White sunlight is actually made of seven colours mixed together! Raindrops act like tiny prisms, bending and spreading the colours into a rainbow."
+      }
+    },
+    {
+      "id": "SCI-P4-09",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－大氣壓力）／ MO DSEDJ 小四（空氣的壓力）",
+      "thinkingSkill": "糾正飲管吸水迷思，認識大氣壓力作用",
+      "visualEmoji": "🧃🥤 ⬇️空氣壓力 ➡️ ⬆️豆奶入口",
+      "prompt": {
+        "zh-Hant": "用飲管飲紙包豆奶時，你吸走飲管裡面啲空氣後，真正「推」啲豆奶升上飲管入口嘅力量係咩？",
+        "en": "When drinking soya milk through a straw, you suck air out of the straw. What actually PUSHES the milk up the straw into your mouth?"
+      },
+      "speechText": {
+        "zh-Hant": "用吸管喝紙盒豆奶時，你吸走吸管裡面的空氣後，真正推豆奶升上吸管入口的力量是什麼？",
+        "en": "When drinking soya milk through a straw, you suck air out of the straw. What actually pushes the milk up the straw into your mouth?"
+      },
+      "options": {
+        "zh-Hant": [
+          "紙盒外面較大嘅大氣壓力壓落液面，把豆奶推上飲管",
+          "飲管入面有隱藏小磁石吸住豆奶",
+          "地球重力向上推起液體",
+          "豆奶自己覺得悶想跳出嚟"
+        ],
+        "en": [
+          "Higher outside air pressure pushes down on the milk, forcing it up the straw",
+          "Hidden magnets inside the straw pull milk up",
+          "Gravity pushes liquids upward",
+          "The soya milk jumps upward by itself"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "吸走飲管內空氣後，飲管內氣壓變低，外面強大嘅「大氣壓力」壓住紙盒內液面，就會把豆奶推上去！（試過封實紙盒完全唔入空氣就吸唔到啦！）",
+        "en": "Sucking lowers the air pressure inside the straw, so the stronger outside air pressure pushes down on the drink and forces it right up!"
+      }
+    },
+    {
+      "id": "SCI-P4-10",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－大氣壓力應用）／ MO DSEDJ 小四（大氣壓力現象）",
+      "thinkingSkill": "用內外氣壓差解釋吸盤掛鉤固定原理",
+      "visualEmoji": "🛁🧱 ⬅️🔘(橡膠吸盤) ⬅️💨大氣壓力",
+      "prompt": {
+        "zh-Hant": "屋企沖涼房光滑瓷磚牆上，用膠吸盤掛鉤用力撳實就掛到毛巾唔跌落嚟。點解唔用膠水都吸得咁實？",
+        "en": "A rubber suction cup hook sticks tightly to smooth bathroom tiles to hold a towel with no glue. Why does it hold so firmly?"
+      },
+      "speechText": {
+        "zh-Hant": "家裡浴室光滑瓷磚牆上，用膠吸盤掛鉤用力按緊就掛到毛巾不掉下來。為什麼不用膠水也吸得這麼緊？",
+        "en": "A rubber suction cup hook sticks tightly to smooth bathroom tiles to hold a towel with no glue. Why does it hold so firmly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "瓷磚表面用鐵造，吸住吸盤",
+          "橡膠遇水會溶化變膠水",
+          "毛巾重量越重會越輕",
+          "撳扁吸盤趕走入面空氣後，外面大氣壓力把吸盤緊緊壓實喺牆上"
+        ],
+        "en": [
+          "Tiles are made of iron and attract rubber",
+          "Rubber melts into glue when wet",
+          "Heavier towels make hooks lighter",
+          "Pressing pushes air out of the cup, so higher outside air pressure presses it firmly against the tile"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "趕走吸盤裡面空氣後，裡面氣壓極低，外面無處不在嘅大氣壓力從四方八面把吸盤緊緊壓貼光滑瓷磚！",
+        "en": "Squeezing air out leaves very low pressure inside the cup, so strong outside air pressure pins the suction cup tightly onto the smooth tile!"
+      }
+    },
+    {
+      "id": "SCI-P4-11",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－呼吸系統機制）／ MO DSEDJ 小四（人體呼吸與肺部）",
+      "thinkingSkill": "觀察吸氣時胸腔體積變化",
+      "visualEmoji": "🫁⬆️💨(吸氣時胸腔擴大)",
+      "prompt": {
+        "zh-Hant": "體育堂跑完步深呼吸，雙手摸住胸口「吸氣」時覺得肋骨向上向外擴張、橫膈膜向下壓。點解要擴大胸腔？",
+        "en": "Taking a deep breath after running in PE class, your ribs move up and out while your diaphragm moves down. Why does your chest cavity expand?"
+      },
+      "speechText": {
+        "zh-Hant": "體育課跑完步深呼吸，雙手摸著胸口吸氣時覺得肋骨向上向外擴張、橫膈膜向下壓。為什麼要擴大胸腔？",
+        "en": "Taking a deep breath after running in PE class, your ribs move up and out while your diaphragm moves down. Why does your chest cavity expand?"
+      },
+      "options": {
+        "zh-Hant": [
+          "把肺部所有空氣擠壓出去",
+          "令心臟可以跌落肚皮",
+          "增大胸腔空間令肺內氣壓降低，外面空氣就流入肺部",
+          "純粹令件運動衫睇起嚟大件啲"
+        ],
+        "en": [
+          "To squeeze all air out of the lungs",
+          "So the heart can drop lower",
+          "More space lowers pressure inside the lungs, drawing fresh air in",
+          "Just to stretch your PE shirt"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "胸腔變大、肺部張開時氣壓變低，外面空氣就會自然湧入肺部；呼氣時胸腔收細，就將廢氣推出體外！",
+        "en": "When your chest expands, pressure inside your lungs drops so outside air rushes in! When your chest relaxes smaller, air is pushed out."
+      }
+    },
+    {
+      "id": "SCI-P4-12",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－吸入與呼出氣體比較）／ MO DSEDJ 小四（氣體交換）",
+      "thinkingSkill": "對比吸入與呼出氣體成分差異",
+      "visualEmoji": "😮‍💨 ➡️ 🪞(水氣霧) ／ 🧪石灰水(變混濁)",
+      "prompt": {
+        "zh-Hant": "科學實驗中，對住凍鏡呵氣會起霧，向澄清石灰水吹氣會變混濁。相比吸進去嘅空氣，我哋「呼出嚟」嘅氣體邊兩樣含量更多？",
+        "en": "Breathing onto a cold mirror fogs it up, and blowing into limewater turns it milky. Compared with inhaled air, what does EXHALED air contain MORE of?"
+      },
+      "speechText": {
+        "zh-Hant": "科學實驗中，對著冷鏡子哈氣會起霧，向澄清石灰水吹氣會變混濁。相比吸進去的空氣，我們呼出來的氣體哪兩樣含量更多？",
+        "en": "Breathing onto a cold mirror fogs it up, and blowing into limewater turns it milky. Compared with inhaled air, what does exhaled air contain more of?"
+      },
+      "options": {
+        "zh-Hant": [
+          "更多氧氣同更少水蒸氣",
+          "更多二氧化碳同更多水蒸氣",
+          "全部變成純氧氣",
+          "只有氮氣，完全無水蒸氣"
+        ],
+        "en": [
+          "More oxygen and less water vapour",
+          "More carbon dioxide and more water vapour",
+          "100% pure oxygen",
+          "Only nitrogen and zero water vapour"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "身體吸入氧氣幫助細胞產生能量後，會排出更多「二氧化碳」（令石灰水變混濁）同「水蒸氣」（喺冷鏡面起霧）！",
+        "en": "Our body uses oxygen and releases more carbon dioxide (turning limewater milky) and water vapour (fogging a cold mirror) when we breathe out!"
+      }
+    },
+    {
+      "id": "SCI-P4-13",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－脊椎與無脊椎動物）／ MO DSEDJ 小四（動物分類）",
+      "thinkingSkill": "根據有無脊柱分類本地常見動物",
+      "visualEmoji": "🐗野豬 ｜ 🐦翠鳥 ｜ 🐟彈塗魚 ｜ 🦋蝴蝶",
+      "prompt": {
+        "zh-Hant": "去香港郊野公園或紅樹林見到四種動物：野豬、翠鳥、彈塗魚、蝴蝶。邊一種屬於「無脊椎動物」（體內沒有脊柱骨）？",
+        "en": "Spotting four animals in Hong Kong parks and wetlands: wild boar, kingfisher, mudskipper, and butterfly. Which one is an INVERTEBRATE (has no backbone)?"
+      },
+      "speechText": {
+        "zh-Hant": "去香港郊野公園或紅樹林看到四種動物：野豬、翠鳥、彈塗魚、蝴蝶。哪一種屬於無脊椎動物，體內沒有脊柱骨呢？",
+        "en": "Spotting four animals in Hong Kong parks and wetlands: wild boar, kingfisher, mudskipper, and butterfly. Which one is an invertebrate with no backbone?"
+      },
+      "options": {
+        "zh-Hant": [
+          "蝴蝶（昆蟲）",
+          "野豬（哺乳類）",
+          "翠鳥（鳥類）",
+          "彈塗魚（魚類）"
+        ],
+        "en": [
+          "Butterfly (insect)",
+          "Wild boar (mammal)",
+          "Kingfisher (bird)",
+          "Mudskipper (fish)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "魚類、兩棲類、爬行類、鳥類同哺乳類都有脊骨；昆蟲（如蝴蝶、蜜蜂、蜻蜓）體內無脊柱，靠外骨骼支撐身體！",
+        "en": "Mammals, birds, fish, amphibians, and reptiles all have backbones! Insects like butterflies have no backbone—they have an outer exoskeleton instead."
+      }
+    },
+    {
+      "id": "SCI-P4-14",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－哺乳類特徵分辨）／ MO DSEDJ 小四（脊椎動物特徵）",
+      "thinkingSkill": "破除外形迷思，以生理特徵判斷物種分類",
+      "visualEmoji": "🐬(香港大嶼山中華白海豚) ❓",
+      "prompt": {
+        "zh-Hant": "大嶼山海域嘅中華白海豚成世喺水入面游水，外形好似魚，點解科學家把佢歸類為「哺乳類」而唔係魚類？",
+        "en": "The Chinese white dolphin off Lantau Island swims in the sea and looks fish-shaped, yet scientists classify it as a MAMMAL, not a fish. Why?"
+      },
+      "speechText": {
+        "zh-Hant": "大嶼山海域的中華白海豚一生在水裡面游泳，外形很像魚，為什麼科學家把牠歸類為哺乳類而不是魚類？",
+        "en": "The Chinese white dolphin off Lantau Island swims in the sea and looks fish-shaped, yet scientists classify it as a mammal, not a fish. Why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為佢係粉紅色，魚類唔會係粉紅色",
+          "因為佢游水速度比所有魚類慢",
+          "因為佢只會喺海邊沙灘行路",
+          "因為佢用肺呼吸空氣、胎生，而且會用乳汁餵哺幼豚"
+        ],
+        "en": [
+          "Because it is pink and fish cannot be pink",
+          "Because it swims slower than all fish",
+          "Because it walks on sandy beaches",
+          "Because it breathes air with lungs, gives live birth, and feeds calves with milk"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "海豚定期要浮上水面用氣孔（連接肺部）呼吸！加上係胎生、媽媽餵奶畀 BB，完全符合哺乳動物特徵！",
+        "en": "Dolphins must surface to breathe air into their lungs, give birth to live babies, and nurse them with milk—all key mammal traits!"
+      }
+    },
+    {
+      "id": "SCI-P4-15",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－食物鏈與生產者）／ MO DSEDJ 小四（生態食物鏈）",
+      "thinkingSkill": "辨別食物鏈起點的生產者",
+      "visualEmoji": "☀️ ➡️ 🌿水生植物 ➡️ 🐟小魚 ➡️ 🦩白鷺",
+      "prompt": {
+        "zh-Hant": "喺米埔濕地食物鏈「水生植物 → 小魚 → 白鷺」入面，邊一種生物係「生產者」，可以靠陽光自己製造養分？",
+        "en": "In a Mai Po wetland food chain: Water plants → Small fish → Egret. Which living thing is the PRODUCER that makes its own food from sunlight?"
+      },
+      "speechText": {
+        "zh-Hant": "在米埔濕地食物鏈「水生植物到小魚到白鷺」裡面，哪一種生物是生產者，可以靠陽光自己製造養分？",
+        "en": "In a Mai Po wetland food chain: Water plants to Small fish to Egret. Which living thing is the producer that makes its own food from sunlight?"
+      },
+      "options": {
+        "zh-Hant": [
+          "白鷺",
+          "小魚",
+          "水生植物",
+          "濕地嘅泥巴"
+        ],
+        "en": [
+          "Egret",
+          "Small fish",
+          "Water plants",
+          "Wetland mud"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "綠色植物可以透過光合作用把陽光、水同二氧化碳變成養分，所以喺食物鏈排第一位叫「生產者」；小魚同白鷺係消費者！",
+        "en": "Green plants use sunlight, water, and carbon dioxide to make their own food, so they are producers at the start of the food chain!"
+      }
+    },
+    {
+      "id": "SCI-P4-16",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（生命與環境－食物鏈平衡）／ MO DSEDJ 小四（生態平衡影響）",
+      "thinkingSkill": "推論食物鏈中某物種減少的連鎖反應",
+      "visualEmoji": "🌱青草 ➡️ 🦗蚱蜢 ➡️ 🐦麻雀(❌消失)",
+      "prompt": {
+        "zh-Hant": "公園草地有條食物鏈：「青草 → 蚱蜢 → 麻雀」。如果因為噴太多殺蟲藥令所有「麻雀」都消失晒，最先會發生咩事？",
+        "en": "In a park food chain (Grass → Grasshopper → Sparrow), suppose all SPARROWS disappear from the area. What is most likely to happen first?"
+      },
+      "speechText": {
+        "zh-Hant": "公園草地有一條食物鏈：青草到蚱蜢到麻雀。如果所有麻雀都消失了，最先會發生什麼事？",
+        "en": "In a park food chain: Grass to Grasshopper to Sparrow. Suppose all sparrows disappear from the area. What is most likely to happen first?"
+      },
+      "options": {
+        "zh-Hant": [
+          "蚱蜢減少，青草變成大樹",
+          "蚱蜢因為無天敵捕食而大增，大量食草令青草減少",
+          "青草開始捕食蚱蜢",
+          "完全無任何改變"
+        ],
+        "en": [
+          "Grasshoppers shrink and grass turns into tall trees",
+          "Grasshoppers multiply without predators and eat much more grass, reducing grass",
+          "Grass starts eating grasshoppers",
+          "Nothing changes at all"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "生物之間互相牽連！少咗捕食者麻雀，蚱蜢數量急升並瘋狂食草，連草地都受害，說明保護生態平衡好重要！",
+        "en": "Every link in a food chain matters! With sparrows gone, grasshoppers boom and devour more grass—showing how ecosystem balance works!"
+      }
+    },
+    {
+      "id": "SCI-P4-17",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（科學探究－公平測試變項控制）／ MO DSEDJ 小四（變因控制）",
+      "thinkingSkill": "識別公平測試中錯誤改變多個變項的問題",
+      "visualEmoji": "☀️🥤200mL膠杯黑水 vs 🌳🥤100mL金屬杯清水",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】阿湯想測試「深色水係咪比清水喺陽光下升溫更快」。佢把 200 mL 黑墨水裝入膠杯擺太陽底；另把 100 mL 清水裝入金屬杯擺樹蔭底！點解呢個實驗結果唔可信？",
+        "en": "Year-end challenge! Tom tests if dark water warms faster in the sun than clear water. He puts 200 mL dark water in a plastic cup in the SUN, and 100 mL clear water in a metal mug in the SHADE! Why is this test unfair?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！阿湯想測試深色水是不是比清水在陽光下升溫更快。他把二百毫升黑墨水裝進膠杯放在太陽下；另外把一百毫升清水裝進金屬杯放在樹蔭下！為什麼這個實驗結果不可信？",
+        "en": "Year-end challenge! Tom tests if dark water warms faster in the sun than clear water. He puts 200 millilitres of dark water in a plastic cup in the sun, and 100 millilitres of clear water in a metal mug in the shade. Why is this test unfair?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為應該用汽水唔應該用水",
+          "因為兩杯水都未落鹽",
+          "因為佢唔可以用手摸水杯",
+          "佢同時改變咗水量、杯物料同日曬位置！公平測試每次只可以改變「顏色」一個變項"
+        ],
+        "en": [
+          "He should have used soda instead of water",
+          "He forgot to add salt to both cups",
+          "He didn't touch the cups with his fingers",
+          "He changed water volume, cup material, AND sunlight all at once—a fair test only changes ONE variable (colour)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "科學公平測試黃金法則：「每次只改變一個你要測試嘅變項，其他條件全部保持一樣」！如果唔係，就唔知邊個原因令溫度唔同。",
+        "en": "Fair-test golden rule: change ONLY the one variable you want to test (water colour) and keep volume, cup material, and location identical!"
+      }
+    },
+    {
+      "id": "SCI-P4-18",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（科學探究－設計保溫公平測試）／ MO DSEDJ 小四（實驗設計）",
+      "thinkingSkill": "自行規劃「改變變項」與「保持不變變項」",
+      "visualEmoji": "🧪 📰報紙 vs 🫧氣泡紙 vs 🪙錫紙 ｜ 🍼🌡️",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】小雯想比較「報紙、氣泡紙、錫紙」邊種包住熱水樽 30 分鐘後最保暖。做一個公平測試時，應該點安排變項？",
+        "en": "Year-end challenge! Amy tests whether newspaper, bubble wrap, or aluminium foil keeps a bottle of hot water warmest after 30 minutes. How should she design a fair test?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！小雯想比較報紙、氣泡紙、錫紙哪種包住熱水瓶三十分鐘後最保暖。做一個公平測試時，應該怎樣安排變項？",
+        "en": "Year-end challenge! Amy tests whether newspaper, bubble wrap, or aluminium foil keeps a bottle of hot water warmest after 30 minutes. How should she design a fair test?"
+      },
+      "options": {
+        "zh-Hant": [
+          "只改變包裝物料種類；三個樽大細、水量、起始水溫、包裝層數同擺放地點全部相同",
+          "用三個唔同大細嘅水樽，各自裝唔同溫度嘅水",
+          "錫紙樽擺雪櫃，報紙樽擺太陽底",
+          "每個樽量溫度嘅時間一個 10 分鐘、一個 60 分鐘"
+        ],
+        "en": [
+          "Change ONLY the wrapping material; keep bottle size, water volume, starting temperature, layers, and location identical",
+          "Use three different-sized bottles with different starting temperatures",
+          "Put the foil bottle in the fridge and the newspaper bottle in the sun",
+          "Measure one bottle after 10 minutes and another after 60 minutes"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "好嚴謹！想公平比較三種物料保溫效果，唯一改變（自變項）就係物料種類，其他所有條件都要完全一致！",
+        "en": "Spot on! Changing only the wrapping material while keeping bottle, water amount, starting temperature, and room spot identical gives a true fair test!"
+      }
+    },
+    {
+      "id": "SCI-P4-19",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（熱縮與大氣壓力綜合推論）／ MO DSEDJ 小四（氣體壓力實驗）",
+      "thinkingSkill": "綜合氣體冷縮與外部氣壓壓扁膠樽現象",
+      "visualEmoji": "🍼♨️(倒熱水再倒走即扭緊蓋) ➡️ ❄️ ➡️ 💥(膠樽凹陷)",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】把熱水倒入空膠樽搖一搖再倒出所有水，即刻扭緊樽蓋放喺桌面上。幾分鐘後膠樽自己「嘭」一聲凹扁入去！點解會咁？",
+        "en": "Year-end challenge! You rinse an empty plastic bottle with hot water, pour all the water out, and screw the cap on tightly. Minutes later, the bottle crumples inward! Why?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！把熱水倒進空膠瓶搖一搖再倒出所有水，立刻扭緊瓶蓋放在桌面上。幾分鐘後膠瓶自己嘭一聲凹扁進去！為什麼會這樣？",
+        "en": "Year-end challenge! You rinse an empty plastic bottle with hot water, pour all the water out, and screw the cap on tightly. Minutes later, the bottle crumples inward. Why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "膠樽遇到熱水會永久變成紙",
+          "重力突然加大十倍拉扁膠樽",
+          "樽內熱空氣冷卻收縮令內部氣壓大幅降低，外面較高嘅大氣壓力把膠樽壓扁",
+          "樽蓋漏氣吸晒塑膠入面啲水"
+        ],
+        "en": [
+          "Warm plastic turns permanently into paper",
+          "Gravity suddenly grows ten times stronger",
+          "Hot air inside cools and shrinks, lowering internal pressure so stronger outside air pressure crushes the bottle inward",
+          "The cap sucks plastic inward"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "兩個科學原理合體：熱空氣冷卻「遇冷收縮」加埋部分水蒸氣凝結，令樽內氣壓低過外面，強大嘅大氣壓力從外面把樽壁壓凹！",
+        "en": "Two science ideas team up! Warm air and steam inside cool and contract, dropping inside pressure below outside air pressure—so the surrounding air crushes the bottle!"
+      }
+    },
+    {
+      "id": "SCI-P4-20",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9–10歲）",
+        "en": "P4 / Grade 4 (Age 9–10)"
+      },
+      "curriculumStandard": "HK EDB 小學科學（光與熱實驗數據預測）／ MO DSEDJ 小四（光熱吸收應用）",
+      "thinkingSkill": "綜合光反射、熱輻射與公平對照預測溫度",
+      "visualEmoji": "💡 🔦 ➡️ 🌡️(閃亮銀紙) vs 🌡️(啞面黑紙)",
+      "prompt": {
+        "zh-Hant": "【年終挑戰】兩支相同溫度計分別包住「閃亮銀色鋁箔紙」同「啞面黑紙」，並排擺喺同一盞強光燈泡下 10 分鐘。邊支讀數會更高？點解？",
+        "en": "Year-end challenge! Two identical thermometers are wrapped—one in shiny silver foil and one in matte black paper—and placed side by side under the same bright lamp for 10 minutes. Which reads higher, and why?"
+      },
+      "speechText": {
+        "zh-Hant": "年終挑戰！兩支相同溫度計分別包住閃亮銀色鋁箔紙和啞面黑紙，並排擺在同一盞強光燈泡下十分鐘。哪支讀數會更高？為什麼？",
+        "en": "Year-end challenge! Two identical thermometers are wrapped, one in shiny silver foil and one in matte black paper, and placed side by side under the same bright lamp for 10 minutes. Which reads higher, and why?"
+      },
+      "options": {
+        "zh-Hant": [
+          "閃亮鋁箔紙，因為銀色最容易發熱",
+          "啞面黑紙，因為黑色吸收最多光同熱輻射，而閃亮銀箔會反射大部分光熱",
+          "兩支溫度計讀數完全一模一樣",
+          "兩支都會結冰跌到零度"
+        ],
+        "en": [
+          "Shiny silver foil, because silver makes the most heat",
+          "Matte black paper, because black absorbs the most light and heat radiation while shiny foil reflects most of it",
+          "Both thermometers show the exact same reading",
+          "Both drop to freezing point"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "呢個實驗好清楚：啞面深黑吸熱最多，溫度急升；閃亮銀色反射光線同熱輻射，所以救生保溫毯（急救錫紙毯）同隔熱遮陽擋都係銀閃閃㗎！",
+        "en": "Matte black absorbs radiation fastest and heats up quickly, while shiny silver reflects it—that's why emergency space blankets and car sunshades are shiny silver!"
+      }
+    }
+  ]
+}

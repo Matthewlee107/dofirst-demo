@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="beamCommon" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldBot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5B700"/>
+      <stop offset="100%" stop-color="#D98A00"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft Sky-Blue Light Beam (70% Common) -->
+  <polygon points="118,266 56,42 456,42 394,266" fill="url(#beamCommon)"/>
+  <!-- Open Lid Flipped Back -->
+  <path d="M98 258 L126 146 C158 118, 354 118, 386 146 L414 258 Z" fill="#D97706" stroke="#92400E" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M126 248 L148 166 C178 144, 334 144, 364 166 L386 248 Z" fill="#78350F"/>
+  <!-- Floating Common Rewards: Star & Sparkles -->
+  <polygon points="256,82 272,118 312,122 282,148 290,188 256,168 222,188 230,148 200,122 240,118" fill="#FFE066" stroke="#D97706" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="164" cy="148" r="12" fill="#38BDF8"/>
+  <circle cx="352" cy="136" r="10" fill="#7DD3FC"/>
+  <circle cx="332" cy="196" r="8" fill="#FEF08A"/>
+  <!-- Ground Shadow -->
+  <ellipse cx="256" cy="436" rx="164" ry="22" fill="#0F172A" opacity="0.14"/>
+  <!-- Chest Base -->
+  <rect x="86" y="256" width="340" height="164" rx="28" fill="url(#goldBot)" stroke="#92400E" stroke-width="10"/>
+  <rect x="132" y="260" width="30" height="156" rx="8" fill="#B45309" opacity="0.35"/>
+  <rect x="350" y="260" width="30" height="156" rx="8" fill="#B45309" opacity="0.35"/>
+  <!-- Checkmark Badge -->
+  <circle cx="256" cy="332" r="36" fill="#10B981" stroke="#92400E" stroke-width="8"/>
+  <path d="M240 332 L251 343 L274 320" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

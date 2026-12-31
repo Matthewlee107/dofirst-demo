@@ -1,0 +1,618 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "P3",
+  "level": 2,
+  "age": 8,
+  "curriculumScope": "香港 EDB《小學數學課程》(3N / 3M / 3S / 3D) ＆ 澳門 DSEDJ《基本學力要求》(小三生活應用)",
+  "questions": [
+    {
+      "id": "MATH-P3-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N4（分數概念）/ MO DSEDJ 小三（認識幾分之幾與整體關係）",
+      "thinkingSkill": "由平均分割圖形建立分數整體觀念",
+      "visualAsset": "question-visuals/l2_b03_pizza.svg",
+      "visualEmoji": "🍕 (平均8塊・食咗3塊)",
+      "prompt": {
+        "zh-Hant": "爸爸將一個薄餅平均切成 8 塊，圖入面有圖案嗰 3 塊係你食咗嘅，即係食咗成個薄餅嘅幾分之幾？",
+        "en": "Dad cut a pizza into 8 equal slices. You ate the 3 highlighted slices. What fraction of the pizza did you eat?"
+      },
+      "speechText": {
+        "zh-Hant": "爸爸將一個薄餅平均切成八塊，你食咗其中三塊，即係食咗成個薄餅嘅幾分之幾？",
+        "en": "A pizza is cut into 8 equal slices and you ate 3 of them. What fraction of the whole pizza did you eat?"
+      },
+      "options": {
+        "zh-Hant": ["3/5", "3/8", "5/8", "1/3"],
+        "en": ["3/5", "3/8", "5/8", "1/3"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "成個薄餅平均分成 8 份（分母係 8），食咗其中 3 份（分子係 3），所以係 3/8！",
+        "en": "The whole pizza has 8 equal parts, and you ate 3 parts — that's 3/8!"
+      }
+    },
+    {
+      "id": "MATH-P3-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3M2（時間間隔）/ MO DSEDJ 小三（時、分計算）",
+      "thinkingSkill": "睇鐘面推算經過時間（滿 60 分進 1 小時）",
+      "visualAsset": "question-visuals/l2_b04_cinema.svg",
+      "visualEmoji": "🎬 下午 3:15 + 45分鐘",
+      "prompt": {
+        "zh-Hant": "一套小魔王卡通片喺下午 3:15 開場，播映時間係 45 分鐘，套戲幾點會散場？",
+        "en": "A cartoon movie starts at 3:15 PM and lasts 45 minutes. What time does it finish?"
+      },
+      "speechText": {
+        "zh-Hant": "一套卡通片喺下午三點十五分開場，播映四十五分鐘，套戲幾點會散場？",
+        "en": "A movie starts at 3:15 PM and lasts 45 minutes. When does it end?"
+      },
+      "options": {
+        "zh-Hant": ["下午 3:50", "下午 4:00", "下午 4:05", "下午 4:15"],
+        "en": ["3:50 PM", "4:00 PM", "4:05 PM", "4:15 PM"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "由 3:15 加 45 分鐘：15 + 45 = 60 分鐘，剛好夠 1 小時，所以變成下午 4:00 散場！",
+        "en": "15 minutes + 45 minutes = 60 minutes (1 whole hour), so 3:15 PM moves to 4:00 PM!"
+      }
+    },
+    {
+      "id": "MATH-P3-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N2（有餘數除法：去尾法）/ MO DSEDJ 小三（有餘數除法生活判斷）",
+      "thinkingSkill": "買嘢時餘錢唔夠買多一個，需要合理捨去餘數",
+      "visualEmoji": "💵 $50 ÷ 🥧 $8/個",
+      "prompt": {
+        "zh-Hant": "冰室蛋撻每個賣 $8，媽媽帶咗 $50 去買蛋撻，最多可以買到幾多個？",
+        "en": "Egg tarts cost $8 each at a café. Mom brings $50. What is the greatest number of egg tarts she can buy?"
+      },
+      "speechText": {
+        "zh-Hant": "每個蛋撻賣八元，媽媽帶咗五十元，最多可以買到幾多個蛋撻？",
+        "en": "Egg tarts cost 8 dollars each. With 50 dollars, how many whole egg tarts can Mom buy at most?"
+      },
+      "options": {
+        "zh-Hant": ["6 個", "7 個", "8 個", "5 個"],
+        "en": ["6 tarts", "7 tarts", "8 tarts", "5 tarts"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "50 ÷ 8 = 6 餘 2。買 6 個要 $48，剩返 $2 唔夠買第 7 個，所以最多買到 6 個！",
+        "en": "6 × $8 = $48 with $2 left over — $2 is not enough for a 7th tart, so 6 tarts is the most!"
+      }
+    },
+    {
+      "id": "MATH-P3-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N2（有餘數除法：進一法）/ MO DSEDJ 小三（包裝進一法）",
+      "thinkingSkill": "裝盒時剩低嘅月餅都要有盒裝，理解進一法",
+      "visualEmoji": "🥮×29 → 📦(每盒4個)",
+      "prompt": {
+        "zh-Hant": "中秋節前，義工整咗 29 個冰皮月餅送畀長者，每 4 個裝成 1 盒。如果要裝晒全部月餅，最少要準備幾多個盒？",
+        "en": "Volunteers made 29 snowy mooncakes and pack 4 into each box. How many boxes are needed to pack all of them?"
+      },
+      "speechText": {
+        "zh-Hant": "有二十九個月餅，每四個裝一盒，要裝晒全部月餅最少要幾多個盒？",
+        "en": "29 mooncakes are packed 4 to a box. How many boxes are needed so none are left out?"
+      },
+      "options": {
+        "zh-Hant": ["6 個", "7 個", "8 個", "9 個"],
+        "en": ["6 boxes", "7 boxes", "8 boxes", "9 boxes"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "7 個盒只裝到 4 × 7 = 28 個，仲剩低 1 個月餅！都要多用 1 個盒裝起佢，所以最少要 8 個盒！",
+        "en": "7 boxes hold 28 mooncakes, leaving 1 extra mooncake that still needs its own box — 8 boxes total!"
+      }
+    },
+    {
+      "id": "MATH-P3-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3M2（經過時間計算）/ MO DSEDJ 小三（跨小時時間差）",
+      "thinkingSkill": "用「湊整點」策略計算跨小時經過時間",
+      "visualEmoji": "⛴️ 10:20 開船 → 11:05 靠岸",
+      "prompt": {
+        "zh-Hant": "周末搭渡輪去長洲玩！隻船喺上午 10:20 由中環開出，上午 11:05 到達長洲碼頭，呢程船搭咗幾多分鐘？",
+        "en": "A ferry leaves Central at 10:20 AM and reaches Cheung Chau at 11:05 AM. How many minutes did the ferry ride take?"
+      },
+      "speechText": {
+        "zh-Hant": "隻船上午十點二十分開出，上午十一點零五分到達長洲，呢程船搭咗幾多分鐘？",
+        "en": "A ferry departs at 10:20 AM and arrives at 11:05 AM. How many minutes was the trip?"
+      },
+      "options": {
+        "zh-Hant": ["35 分鐘", "40 分鐘", "55 分鐘", "45 分鐘"],
+        "en": ["35 minutes", "40 minutes", "55 minutes", "45 minutes"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "先由 10:20 數到整點 11:00，經過 40 分鐘；再由 11:00 數到 11:05，多 5 分鐘；合共 40 + 5 = 45 分鐘！",
+        "en": "From 10:20 to 11:00 is 40 minutes, plus 5 minutes to 11:05 — 45 minutes in total!"
+      }
+    },
+    {
+      "id": "MATH-P3-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3M2（推算結束時間）/ MO DSEDJ 小三（時與分的加法）",
+      "thinkingSkill": "由開始時間加上分鐘數（跨過整點）",
+      "visualEmoji": "🎹 下午 4:40 + 35分鐘",
+      "prompt": {
+        "zh-Hant": "小朗下午 4:40 開始練鋼琴，練習咗 35 分鐘先休息。佢幾點鐘停手休息？",
+        "en": "Long starts practicing piano at 4:40 PM and plays for 35 minutes. What time does he finish practicing?"
+      },
+      "speechText": {
+        "zh-Hant": "小朗下午四點四十分開始練鋼琴，練咗三十五分鐘，佢幾點鐘停手？",
+        "en": "Long starts piano practice at 4:40 PM for 35 minutes. What time does he stop?"
+      },
+      "options": {
+        "zh-Hant": ["下午 5:15", "下午 5:05", "下午 5:25", "下午 4:55"],
+        "en": ["5:15 PM", "5:05 PM", "5:25 PM", "4:55 PM"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "把 35 分鐘拆開：先加 20 分鐘去到 5:00，仲剩 15 分鐘就去到下午 5:15！",
+        "en": "Split 35 minutes: 20 minutes takes you from 4:40 to 5:00, and the remaining 15 minutes take you to 5:15 PM!"
+      }
+    },
+    {
+      "id": "MATH-P3-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N4（分數作為整體一部分）/ MO DSEDJ 小三（求剩餘部分的分數）",
+      "thinkingSkill": "由剩餘件數寫出佔原本整體嘅分數",
+      "visualEmoji": "🍫 12格 − 5格 = ?/12",
+      "prompt": {
+        "zh-Hant": "一排朱古力平均分成 12 格，你送咗 5 格畀妹妹食。而家仲剩低整排朱古力嘅幾分之幾？",
+        "en": "A chocolate bar has 12 equal squares. You give 5 squares to your sister. What fraction of the whole bar is left?"
+      },
+      "speechText": {
+        "zh-Hant": "一排朱古力有十二格，送咗五格畀妹妹，仲剩低幾分之幾？",
+        "en": "A chocolate bar has 12 squares and you give 5 to your sister. What fraction of the bar is left?"
+      },
+      "options": {
+        "zh-Hant": ["5/12", "5/7", "7/12", "1/7"],
+        "en": ["5/12", "5/7", "7/12", "1/7"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "原本有 12 格，送咗 5 格就剩 12 − 5 = 7 格。7 格佔原本 12 格嘅 7/12！",
+        "en": "12 − 5 = 7 squares left out of 12 equal squares — that's 7/12!"
+      }
+    },
+    {
+      "id": "MATH-P3-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N4（同分子分數比較大小）/ MO DSEDJ 小三（單位分數比較）",
+      "thinkingSkill": "明白「分得越細份、每份就越細」而比較分數大小",
+      "visualEmoji": "🍰 1/3 vs 1/6",
+      "prompt": {
+        "zh-Hant": "兩條一模一樣大嘅瑞士卷：阿明食咗其中一條嘅 1/3，小芬食咗另一條嘅 1/6。邊個食得多啲？",
+        "en": "Two Swiss rolls are the exact same size. Ming ate 1/3 of one roll, and Siu Fan ate 1/6 of the other. Who ate more?"
+      },
+      "speechText": {
+        "zh-Hant": "兩條一樣大嘅瑞士卷，阿明食咗三分之一條，小芬食咗六分之一條，邊個食得多啲？",
+        "en": "Ming ate one-third of a Swiss roll and Siu Fan ate one-sixth of an identical roll. Who ate more?"
+      },
+      "options": {
+        "zh-Hant": ["小芬（1/6）", "兩人一樣多", "唔夠資料比較", "阿明（1/3）"],
+        "en": ["Siu Fan (1/6)", "Both ate the same", "Cannot tell", "Ming (1/3)"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "想像切蛋糕：切成 3 大份嘅其中 1 份（1/3），一定大過切成 6 細份嘅其中 1 份（1/6），所以阿明食得多啲！",
+        "en": "Cutting a roll into 3 big pieces gives larger slices than cutting it into 6 small pieces, so 1/3 is greater than 1/6 — Ming ate more!"
+      }
+    },
+    {
+      "id": "MATH-P3-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3M3（重量單位：克與公斤）/ MO DSEDJ 小三（克與千克換算）",
+      "thinkingSkill": "喺街市買生果磅重情境理解 1 公斤 = 1000 克",
+      "visualEmoji": "🍉 2公斤 400克 = ? 克",
+      "prompt": {
+        "zh-Hant": "去街市買西瓜，電子磅顯示呢個西瓜重 2 公斤 400 克，即係幾多克？",
+        "en": "At the market, a watermelon weighs 2 kilograms and 400 grams on the scale. How many grams is that?"
+      },
+      "speechText": {
+        "zh-Hant": "喺街市買西瓜，個西瓜重兩公斤四百克，即係一共幾多克？",
+        "en": "A watermelon weighs 2 kilograms and 400 grams. How many grams is that in total?"
+      },
+      "options": {
+        "zh-Hant": ["2400 克", "2040 克", "240 克", "2004 克"],
+        "en": ["2400 g", "2040 g", "240 g", "2004 g"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "1 公斤 = 1000 克，所以 2 公斤係 2000 克，再加 400 克就等於 2400 克！",
+        "en": "1 kilogram = 1000 grams, so 2 kg is 2000 g, plus 400 g equals 2400 g!"
+      }
+    },
+    {
+      "id": "MATH-P3-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3M4（容量單位：毫升與升）/ MO DSEDJ 小三（升與毫升計算）",
+      "thinkingSkill": "把升換算成毫升再減出剩餘飲水量",
+      "visualEmoji": "🫗 1升250毫升 − 400毫升",
+      "prompt": {
+        "zh-Hant": "大水壺原本裝住 1 升 250 毫升清水，你倒咗 400 毫升入水杯飲，水壺入面仲剩幾多毫升水？",
+        "en": "A pitcher holds 1 liter and 250 milliliters of water. You pour out 400 mL into a glass. How many milliliters are left in the pitcher?"
+      },
+      "speechText": {
+        "zh-Hant": "大水壺有一升二百五十毫升水，倒咗四百毫升入水杯，仲剩幾多毫升水？",
+        "en": "A pitcher has 1 liter 250 milliliters of water. You pour out 400 milliliters. How much water is left?"
+      },
+      "options": {
+        "zh-Hant": ["650 毫升", "750 毫升", "850 毫升", "950 毫升"],
+        "en": ["650 mL", "750 mL", "850 mL", "950 mL"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "1 升 = 1000 毫升，所以水壺原本有 1250 毫升；1250 − 400 = 850 毫升！",
+        "en": "1 L = 1000 mL, so the pitcher had 1250 mL. 1250 − 400 = 850 mL left!"
+      }
+    },
+    {
+      "id": "MATH-P3-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3N3（乘加兩步應用）/ MO DSEDJ 小三（兩步生活購物）",
+      "thinkingSkill": "真實買明信片同郵票時先計乘再加總",
+      "visualEmoji": "🖼️$7 × 4張 + 📮$5",
+      "prompt": {
+        "zh-Hant": "喺澳門旅遊寄明信片畀朋友！每張風景明信片 $7，郵票每張 $5。買 4 張明信片加 1 張郵票，一共要畀幾多錢？",
+        "en": "Postcards cost $7 each and a stamp costs $5. You buy 4 postcards and 1 stamp. How much do you pay in total?"
+      },
+      "speechText": {
+        "zh-Hant": "每張明信片七元，郵票五元。買四張明信片加一張郵票，一共要幾多錢？",
+        "en": "Postcards are 7 dollars each and a stamp is 5 dollars. How much for 4 postcards and 1 stamp?"
+      },
+      "options": {
+        "zh-Hant": ["$28", "$35", "$48", "$33"],
+        "en": ["$28", "$35", "$48", "$33"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "先計 4 張明信片：4 × $7 = $28；再加 1 張郵票 $5：$28 + $5 = $33！",
+        "en": "4 postcards cost 4 × $7 = $28, plus $5 for the stamp = $33!"
+      }
+    },
+    {
+      "id": "MATH-P3-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3S2（角的認識與直角）/ MO DSEDJ 小三（認識生活中的直角）",
+      "thinkingSkill": "喺日常物件入面辨認方方正正嘅直角",
+      "visualEmoji": "📐 搵出生活入面嘅直角",
+      "prompt": {
+        "zh-Hant": "望下身邊嘅日常用品，以下邊一個角正正係「直角」（同三角尺嘅直角一樣）？",
+        "en": "Look at everyday objects around you. Which of these forms a right angle (just like the corner of a set square)?"
+      },
+      "speechText": {
+        "zh-Hant": "望下身邊日常用品，邊一個角正正係直角呢？",
+        "en": "Which of these everyday corners is a right angle?"
+      },
+      "options": {
+        "zh-Hant": ["薄餅尖尖嘅角", "微微張開嘅鉸剪口", "衣架頂部張開嘅角", "數學書封面嘅角"],
+        "en": ["Tip of a pizza slice", "Slightly opened scissors", "Wide top angle of a coat hanger", "Corner of a textbook cover"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "數學書封面、黑板同門框四隻角都係方方正正嘅直角；薄餅尖同微開鉸剪比直角細（銳角），衣架頂比直角大（鈍角）！",
+        "en": "Book covers, doors, and whiteboards have square right-angle corners!"
+      }
+    },
+    {
+      "id": "MATH-P3-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3S1（平行線概念）/ MO DSEDJ 小三（認識生活中的平行線）",
+      "thinkingSkill": "從港鐵路軌同斑馬線建立平行線直覺",
+      "visualEmoji": "🚆 港鐵兩條筆直路軌 ═══",
+      "prompt": {
+        "zh-Hant": "港鐵車站兩條筆直嘅路軌（或者馬路斑馬線啲白線），點樣延長都唔會相交、之間距離一直保持一樣，呢種線叫咩？",
+        "en": "Two straight MTR train tracks stay the exact same distance apart and never meet, no matter how far they go. What are these lines called?"
+      },
+      "speechText": {
+        "zh-Hant": "兩條筆直嘅路軌點延長都唔會相交，距離保持一樣，呢種線叫咩名？",
+        "en": "Two straight lines that stay the same distance apart and never cross are called what?"
+      },
+      "options": {
+        "zh-Hant": ["平行線", "垂直線", "彎曲線", "直角邊"],
+        "en": ["Parallel lines", "Perpendicular lines", "Curved lines", "Right-angle sides"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "永不相交、距離處處相等嘅兩條直線就係「平行線」，港鐵路軌、斑馬線同作業簿橫線都係平行線！",
+        "en": "Straight lines that stay evenly spaced and never meet are called parallel lines!"
+      }
+    },
+    {
+      "id": "MATH-P3-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3S1（垂直線概念）/ MO DSEDJ 小三（認識生活中的垂直）",
+      "thinkingSkill": "以相交成直角理解「互相垂直」",
+      "visualEmoji": "🧱 牆身直立 ⊥ 地面水平",
+      "prompt": {
+        "zh-Hant": "操場上面，筆直企喺度嘅旗桿同平坦嘅地面相交成一個直角，咁旗桿同地面之間係咩關係？",
+        "en": "In the playground, a straight flagpole meets the flat ground at a right angle. How are the flagpole and ground related?"
+      },
+      "speechText": {
+        "zh-Hant": "筆直嘅旗桿同平坦嘅地面相交成一個直角，佢哋之間係咩關係？",
+        "en": "A straight flagpole meets the flat ground at a right angle. What is the relationship between them?"
+      },
+      "options": {
+        "zh-Hant": ["互相平行", "一樣長", "互相垂直", "成曲線"],
+        "en": ["Parallel", "Equal in length", "Perpendicular", "Curved"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "兩條直線相交成直角，就叫做「互相垂直」，例如牆壁同地板、十字路口嘅直路！",
+        "en": "Two lines that meet to form a right angle are perpendicular!"
+      }
+    },
+    {
+      "id": "MATH-P3-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3D1（棒形圖讀取與比較）/ MO DSEDJ 小三（條形統計圖）",
+      "thinkingSkill": "從棒形圖數據比較兩類數量嘅差距",
+      "visualEmoji": "📊 芒果8・士多啤梨12・蘋果6・香蕉10",
+      "prompt": {
+        "zh-Hant": "睇下 3B 班最受歡迎水果棒形圖：芒果 8 票、士多啤梨 12 票、蘋果 6 票、香蕉 10 票。鍾意士多啤梨比鍾意蘋果多幾多人？",
+        "en": "A bar chart of favorite fruits shows: Mango 8, Strawberry 12, Apple 6, Banana 10. How many MORE students like Strawberry than Apple?"
+      },
+      "speechText": {
+        "zh-Hant": "棒形圖顯示芒果八票、士多啤梨十二票、蘋果六票、香蕉十票。鍾意士多啤梨比蘋果多幾多人？",
+        "en": "The bar chart shows Mango 8, Strawberry 12, Apple 6, and Banana 10. How many more students chose Strawberry than Apple?"
+      },
+      "options": {
+        "zh-Hant": ["4 人", "6 人", "8 人", "18 人"],
+        "en": ["4 students", "6 students", "8 students", "18 students"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "士多啤梨有 12 票，蘋果有 6 票，兩者相差 12 − 6 = 6 人！",
+        "en": "Strawberry has 12 and Apple has 6, so the difference is 12 − 6 = 6 students!"
+      }
+    },
+    {
+      "id": "MATH-P3-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8歲）",
+        "en": "P3 / Grade 3 (Age 8)"
+      },
+      "curriculumStandard": "HK EDB 3D1（棒形圖求總數）/ MO DSEDJ 小三（數據匯總）",
+      "thinkingSkill": "由棒形圖各項讀數計算四日借書總量",
+      "visualEmoji": "📊 一:15 二:20 三:25 四:10",
+      "prompt": {
+        "zh-Hant": "圖書館棒形圖記錄咗小三同學借書數目：星期一 15 本、星期二 20 本、星期三 25 本、星期四 10 本。呢四日一共借咗幾多本書？",
+        "en": "A bar chart shows books borrowed by P3: Mon 15, Tue 20, Wed 25, Thu 10. How many books were borrowed across these 4 days?"
+      },
+      "speechText": {
+        "zh-Hant": "棒形圖顯示星期一借十五本、星期二二十本、星期三二十五本、星期四十本。四日一共借咗幾多本書？",
+        "en": "A bar chart shows 15 books on Monday, 20 on Tuesday, 25 on Wednesday, and 10 on Thursday. How many books in total?"
+      },
+      "options": {
+        "zh-Hant": ["50 本", "60 本", "65 本", "70 本"],
+        "en": ["50 books", "60 books", "65 books", "70 books"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "把四日加起來：15 + 25 = 40，再加 20 + 10 = 30，一共 40 + 30 = 70 本！",
+        "en": "Add them neatly: (15 + 25) + (20 + 10) = 40 + 30 = 70 books!"
+      }
+    },
+    {
+      "id": "MATH-P3-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3 期末挑戰（餘數生活進一法）",
+        "en": "P3 Year-End (Remainder in Real Life)"
+      },
+      "curriculumStandard": "HK EDB 3N2（除法與餘數解題）/ MO DSEDJ 小三期末（按生活情境處理餘數）",
+      "thinkingSkill": "餘數生活判斷（理解剩低嘅人都要坐車，唔好留低佢哋！）",
+      "visualAsset": "question-visuals/l2_x01_cablecar.svg",
+      "visualEmoji": "🚠 每架最多坐4人｜共18個小朋友",
+      "prompt": {
+        "zh-Hant": "去主題公園搭纜車，每架纜車最多坐 4 個人。而家有 18 個小朋友一齊去，最少要搭幾架纜車先載得晒全部人？",
+        "en": "Each cable car seats up to 4 people. 18 kids are going together. What is the fewest cable cars needed for everyone?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！每架纜車最多坐四個人，十八個小朋友一齊出發，最少要搭幾架纜車先載得晒全部人？",
+        "en": "Year-end challenge! Each cable car fits 4 people. How many cable cars do 18 kids need so nobody is left behind?"
+      },
+      "options": {
+        "zh-Hant": ["4 架", "5 架", "6 架", "14 架"],
+        "en": ["4 cars", "5 cars", "6 cars", "14 cars"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "4 架車只能坐 16 個人（4 × 4 = 16），仲剩低 2 個小朋友！呢 2 個人都要多坐 1 架，所以最少要 5 架纜車！",
+        "en": "4 cars hold 16 kids, leaving 2 kids still waiting — so they need 1 more car: 5 cable cars in total!"
+      }
+    },
+    {
+      "id": "MATH-P3-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3 期末挑戰（購物找續兩步應用）",
+        "en": "P3 Year-End (2-Step Shopping Change)"
+      },
+      "curriculumStandard": "HK EDB 3N3（乘減混合應用題）/ MO DSEDJ 小三期末（兩步生活解題）",
+      "thinkingSkill": "由生活購物自然理解「先計買咗幾錢，再計找續」而唔係死背先乘除",
+      "visualAsset": "question-visuals/l2_x02_shop.svg",
+      "visualEmoji": "💵 $50 − 🧃$6 × 3枝",
+      "prompt": {
+        "zh-Hant": "你拎住一張 $50 紙幣去便利店，買咗 3 枝每枝賣 $6 嘅果汁，收銀員應該找返幾多錢畀你？",
+        "en": "You bring a $50 note to a shop and buy 3 bottles of juice at $6 each. How much change should you get back?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！你拎住五十元去便利店買三枝每枝六元嘅果汁，收銀員應該找返幾多錢畀你？",
+        "en": "Year-end challenge! You pay with 50 dollars for 3 bottles of juice at 6 dollars each. How much change do you get?"
+      },
+      "options": {
+        "zh-Hant": ["$18", "$32", "$38", "$41"],
+        "en": ["$18", "$32", "$38", "$41"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "先計 3 枝果汁一共要幾錢：3 × $6 = $18；再用 $50 減去 $18，就找返 $32！",
+        "en": "First find the cost of 3 juices: 3 × $6 = $18. Then $50 − $18 = $32 change!"
+      }
+    },
+    {
+      "id": "MATH-P3-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3 期末挑戰（容量乘減兩步解題）",
+        "en": "P3 Year-End (Capacity Two-Step)"
+      },
+      "curriculumStandard": "HK EDB 3M4 & 3N3（升與毫升乘減應用）/ MO DSEDJ 小三期末（容量應用題）",
+      "thinkingSkill": "換算 2 升成 2000 毫升後再分杯計算剩餘量",
+      "visualEmoji": "🍏 2升 − 🥛300毫升 × 6杯",
+      "prompt": {
+        "zh-Hant": "派對上有一大枝 2 升裝蘋果汁，爸爸倒滿咗 6 杯，每杯 300 毫升。大枝裝入面仲剩幾多毫升蘋果汁？",
+        "en": "A large bottle holds 2 liters of apple juice. Dad pours 6 cups of 300 mL each. How many milliliters are left in the bottle?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！一大枝兩升裝蘋果汁，倒滿六杯每杯三百毫升之後，大枝入面仲剩幾多毫升？",
+        "en": "Year-end challenge! From a 2-liter bottle of apple juice, Dad pours 6 cups of 300 milliliters. How much juice is left?"
+      },
+      "options": {
+        "zh-Hant": ["200 毫升", "300 毫升", "400 毫升", "1700 毫升"],
+        "en": ["200 mL", "300 mL", "400 mL", "1700 mL"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "2 升等於 2000 毫升；倒出咗 6 × 300 = 1800 毫升；仲剩 2000 − 1800 = 200 毫升！",
+        "en": "2 L = 2000 mL. Poured out: 6 × 300 = 1800 mL. Left over: 2000 − 1800 = 200 mL!"
+      }
+    },
+    {
+      "id": "MATH-P3-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3 期末挑戰（棒形圖與全班人數）",
+        "en": "P3 Year-End (Bar Chart Reasoning)"
+      },
+      "curriculumStandard": "HK EDB 3D1（統計圖表綜合分析）/ MO DSEDJ 小三期末（棒形圖推算）",
+      "thinkingSkill": "由投票棒形圖總數推算連同缺席同學嘅全班人數",
+      "visualEmoji": "📊 魚蛋8・雞蛋仔10・燒賣6・菠蘿包4 (+缺席3人)",
+      "prompt": {
+        "zh-Hant": "3A 班投票揀旅行小食（每人投 1 票）：魚蛋 8 票、雞蛋仔 10 票、燒賣 6 票、菠蘿包 4 票。當日有 3 位同學請假無投到票，3A 班全班一共有幾多人？",
+        "en": "Class 3A voted for picnic snacks (1 vote per student): Fishballs 8, Egg waffles 10, Siu mai 6, Pineapple bun 4. If 3 students were absent and couldn't vote, how many students are in Class 3A?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！三A班每人投一票：魚蛋八票、雞蛋仔十票、燒賣六票、菠蘿包四票，另外有三位同學請假。全班一共有幾多人？",
+        "en": "Year-end challenge! Votes in Class 3A were 8, 10, 6, and 4, and 3 students were absent. How many students are in the whole class?"
+      },
+      "options": {
+        "zh-Hant": ["25 人", "28 人", "31 人", "34 人"],
+        "en": ["25 students", "28 students", "31 students", "34 students"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "當日有投票嘅有 8 + 10 + 6 + 4 = 28 人，再加埋請假嘅 3 位同學，全班一共 28 + 3 = 31 人！",
+        "en": "Students who voted: 8 + 10 + 6 + 4 = 28, plus the 3 absent students = 31 students altogether!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "chinese",
+  "subjectName": {
+    "zh-Hant": "中文",
+    "en": "Chinese"
+  },
+  "grade": "P2",
+  "level": 2,
+  "age": 7,
+  "curriculumScope": "香港 EDB《小學中國語文課程》＆澳門 DSEDJ《小學語文基本學力要求》（小二：口語與書面語轉換、關聯詞、生動詞語與短文理解）",
+  "questions": [
+    {
+      "id": "CHI-P2-01",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（粵語口語與規範書面語對譯）/ MO DSEDJ 小二（生活詞彙書面表達）",
+      "thinkingSkill": "分辨日常粵語口語同功課作文用嘅書面語",
+      "visualEmoji": "🎒🏫🚶‍♂️",
+      "prompt": {
+        "zh-Hant": "寫日記嘅時候，你想表達「我今朝八點返學」，邊一句先係正確嘅書面語？",
+        "en": "When writing a Chinese diary, how do you turn the spoken Cantonese '返學' (going to school) into proper written Chinese?"
+      },
+      "speechText": {
+        "zh-Hant": "寫日記嘅時候，你想表達我今朝八點返學，邊一句先係正確嘅書面語？",
+        "en": "When writing a Chinese diary, how do you write 'going to school at eight this morning' in standard written Chinese?"
+      },
+      "options": {
+        "zh-Hant": [
+          "我今天早上八時上學。",
+          "我今朝八點返學。",
+          "我今天早上八點回校走。",
+          "我昨天晚上八時上學。"
+        ],
+        "en": [
+          "我今天早上八時上學。(I went to school at 8 a.m. today.)",
+          "我今朝八點返學。(Colloquial Cantonese wording)",
+          "我今天早上八點回校走。(Awkward mixed phrasing)",
+          "我昨天晚上八時上學。(Wrong time: last night)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「今朝」書面語係「今天早上」，「返學」書面語係「上學」。寫日記用標準書面語就最清楚啦！",
+        "en": "In standard written Chinese, '今朝' becomes '今天早上' (this morning) and '返學' becomes '上學' (go to school)."
+      }
+    },
+    {
+      "id": "CHI-P2-02",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（書面語詞彙替換）/ MO DSEDJ 小二（規範漢字詞語）",
+      "thinkingSkill": "將屋企生活口語準確轉換成書面語",
+      "visualEmoji": "🏠📖🛋️",
+      "prompt": {
+        "zh-Hant": "媽媽問你放學做咩，你想喺週記寫：「我喺屋企睇書。」改成書面語應該係邊句？",
+        "en": "You want to write 'I read books at home' (喺屋企睇書) in your weekly journal. Which sentence uses standard written Chinese?"
+      },
+      "speechText": {
+        "zh-Hant": "你想喺週記寫「我喺屋企睇書」，改成書面語應該係邊一句呢？",
+        "en": "You want to write 'I read books at home' in your journal. Which sentence uses standard written Chinese?"
+      },
+      "options": {
+        "zh-Hant": [
+          "我在屋企看書。",
+          "我在家裡睇書。",
+          "我在家裡看書。",
+          "我喺家裡讀字。"
+        ],
+        "en": [
+          "我在屋企看書。(Still has Cantonese '屋企')",
+          "我在家裡睇書。(Still has Cantonese '睇書')",
+          "我在家裡看書。(I read books at home.)",
+          "我喺家裡讀字。(Still has '喺' and awkward verb)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「喺」要寫成「在」，「屋企」係「家裡」，「睇書」係「看書」，合起來就係「我在家裡看書。」",
+        "en": "'喺' becomes '在' (at), '屋企' becomes '家裡' (home), and '睇書' becomes '看書' (read books)."
+      }
+    },
+    {
+      "id": "CHI-P2-03",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（因果複句：因為……所以……）/ MO DSEDJ 小二（基本關聯詞運用）",
+      "thinkingSkill": "根據天氣同出街生活情境配對因果關聯詞",
+      "visualEmoji": "🌧️☔🧒",
+      "prompt": {
+        "zh-Hant": "（　　）外面正下著大雨，（　　）小文出門時帶了一把雨傘。括號應該填咩關聯詞？",
+        "en": "(__) it is raining heavily outside, (__) Siu Man brings an umbrella when going out. Which pair fits best?"
+      },
+      "speechText": {
+        "zh-Hant": "括號外面正下著大雨，括號小文出門時帶了一把雨傘。應該填邊一組關聯詞？",
+        "en": "Blank it is raining heavily outside, blank Siu Man brings an umbrella when going out. Which connecting pair fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雖然……但是……",
+          "因為……所以……",
+          "不但……而且……",
+          "如果……但是……"
+        ],
+        "en": [
+          "雖然……但是…… (Although... yet...)",
+          "因為……所以…… (Because... therefore...)",
+          "不但……而且…… (Not only... but also...)",
+          "如果……但是…… (Incorrect pair)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「下大雨」係原因，「帶雨傘」係結果，用「因為……所以……」最合理！",
+        "en": "Heavy rain is the cause, and bringing an umbrella is the result, so '因為……所以……' (because... therefore...) fits best."
+      }
+    },
+    {
+      "id": "CHI-P2-04",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（轉折複句：雖然……但是……）/ MO DSEDJ 小二（關聯詞理解與造句）",
+      "thinkingSkill": "理解句子前後轉折意思，選擇合適關聯詞",
+      "visualEmoji": "⛰️💦😄",
+      "prompt": {
+        "zh-Hant": "行山去太平山頂（　　）很累，（　　）看到美麗的維港風景，大家都非常開心！",
+        "en": "Hiking up Victoria Peak was (__) very tiring, (__) everyone felt happy seeing the beautiful harbour view!"
+      },
+      "speechText": {
+        "zh-Hant": "行山去太平山頂，括號很累，括號看到美麗的維港風景，大家都非常開心。應該填邊一組詞語？",
+        "en": "Hiking up Victoria Peak was blank very tiring, blank everyone was happy seeing the harbour view. Which pair fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為……所以……",
+          "不但……而且……",
+          "先……然後……",
+          "雖然……但是……"
+        ],
+        "en": [
+          "因為……所以…… (Because... therefore...)",
+          "不但……而且…… (Not only... but also...)",
+          "先……然後…… (First... then...)",
+          "雖然……但是…… (Although... yet...)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "前面講「很累」，後面卻「非常開心」，意思有轉折，所以要用「雖然……但是……」。",
+        "en": "Feeling tired contrasts with feeling very happy, so we use the contrasting pair '雖然……但是……' (although... yet...)."
+      }
+    },
+    {
+      "id": "CHI-P2-05",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（遞進複句：不但……而且……）/ MO DSEDJ 小二（複句表達）",
+      "thinkingSkill": "分辨表揚同學優點時嘅遞進關係",
+      "visualEmoji": "🎨🎹🌟",
+      "prompt": {
+        "zh-Hant": "小樂（　　）畫畫很好看，（　　）很樂意借顏色筆給同學，大家都喜歡她。",
+        "en": "Siu Lok is (__) great at drawing, (__) happy to lend colour pencils to classmates, so everyone likes her."
+      },
+      "speechText": {
+        "zh-Hant": "小樂括號畫畫很好看，括號很樂意借顏色筆給同學，大家都喜歡她。應該填邊一組關聯詞？",
+        "en": "Siu Lok is blank good at drawing, blank happy to lend pencils to classmates. Which pair fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "不但……而且……",
+          "雖然……但是……",
+          "因為……但是……",
+          "寧可……也不……"
+        ],
+        "en": [
+          "不但……而且…… (Not only... but also...)",
+          "雖然……但是…… (Although... yet...)",
+          "因為……但是…… (Incorrect pair)",
+          "寧可……也不…… (Would rather... than...)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「畫畫好看」同「樂意借筆」都係小樂嘅優點，加多一層稱讚就要用「不但……而且……」。",
+        "en": "Both drawing well and sharing pencils are positive traits, so '不但……而且……' (not only... but also...) connects them smoothly."
+      }
+    },
+    {
+      "id": "CHI-P2-06",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（生動形容詞與疊詞運用）/ MO DSEDJ 小二（ABB式形容詞）",
+      "thinkingSkill": "用感官形容詞描寫茶餐廳剛出爐食物",
+      "visualEmoji": "🥐🔥😋",
+      "prompt": {
+        "zh-Hant": "剛從茶餐廳焗爐拿出來嘅菠蘿包（　　）的，遠遠就能聞到牛油香味！",
+        "en": "The pineapple bun fresh from the cha chaan teng oven smells (__) with a buttery aroma from afar!"
+      },
+      "speechText": {
+        "zh-Hant": "剛從茶餐廳焗爐拿出來的菠蘿包點點點的，遠遠就能聞到牛油香味！應該填邊個詞語？",
+        "en": "The pineapple bun fresh from the bakery oven smells blank, with buttery aroma from afar. Which describing word fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "冷冰冰",
+          "香噴噴",
+          "靜悄悄",
+          "濕漉漉"
+        ],
+        "en": [
+          "冷冰冰 (ice-cold)",
+          "香噴噴 (fragrant and delicious)",
+          "靜悄悄 (quietly)",
+          "濕漉漉 (dripping wet)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "聞到好香嘅牛油味，用「香噴噴」就可以令讀者好似都聞到麵包香一樣！",
+        "en": "Since you can smell the rich butter aroma, '香噴噴' (fragrant and delicious) brings the smell to life."
+      }
+    },
+    {
+      "id": "CHI-P2-07",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（準確動詞選用）/ MO DSEDJ 小二（動作詞語辨析）",
+      "thinkingSkill": "根據動作安全同力度揀選最貼切嘅動詞",
+      "visualEmoji": "🥣🚶‍♀️😊",
+      "prompt": {
+        "zh-Hant": "碗裡裝滿了熱湯，哥哥小心翼翼地雙手（　　）著碗送到餐桌上。",
+        "en": "The bowl is full of hot soup. Big brother carefully (__) the bowl with both hands to the dining table."
+      },
+      "speechText": {
+        "zh-Hant": "碗裡裝滿了熱湯，哥哥小心翼翼地雙手點點點著碗送到餐桌上。邊個動詞最準確？",
+        "en": "The bowl is full of hot soup. Big brother carefully blanks the bowl with both hands to the table. Which verb fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "拋",
+          "踢",
+          "捧",
+          "拉"
+        ],
+        "en": [
+          "拋 (throw)",
+          "踢 (kick)",
+          "捧 (hold carefully with both hands)",
+          "拉 (pull)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "雙手小心托住裝滿熱湯嘅碗，用「捧」字最能表現出小心翼翼嘅動作！",
+        "en": "'捧' means holding something carefully with both hands—perfect for carrying hot soup safely."
+      }
+    },
+    {
+      "id": "CHI-P2-08",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（粵語與書面語時間詞轉換）/ MO DSEDJ 小二（常用書面語）",
+      "thinkingSkill": "將時間口語詞彙轉換為書面語",
+      "visualEmoji": "📅⚽🌳",
+      "prompt": {
+        "zh-Hant": "小豪想寫：「尋日我同朋友去公園踢波。」以下邊一句係正確嘅書面語？",
+        "en": "Siu Ho wants to turn his spoken sentence '尋日我同朋友去公園踢波' (Yesterday I played soccer with friends) into written Chinese. Which is right?"
+      },
+      "speechText": {
+        "zh-Hant": "小豪想將「尋日我同朋友去公園踢波」改寫成書面語，邊一句最正確？",
+        "en": "Siu Ho wants to write 'Yesterday I played football at the park with friends' in standard written Chinese. Which is correct?"
+      },
+      "options": {
+        "zh-Hant": [
+          "尋日我和朋友去公園踢波。",
+          "昨天我同朋友去公園踢球。",
+          "明天我和朋友去公園踢足球。",
+          "昨天我和朋友去公園踢足球。"
+        ],
+        "en": [
+          "尋日我和朋友去公園踢波。(Still uses '尋日' and '波')",
+          "昨天我同朋友去公園踢球。(Still uses '同')",
+          "明天我和朋友去公園踢足球。(Wrong time: tomorrow)",
+          "昨天我和朋友去公園踢足球。(Yesterday I played soccer with friends at the park.)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「尋日」係「昨天」，「同」係「和」，「踢波」係「踢足球」，整句變成「昨天我和朋友去公園踢足球。」",
+        "en": "'尋日' becomes '昨天' (yesterday), '同' becomes '和' (and/with), and '踢波' becomes '踢足球' (play soccer)."
+      }
+    },
+    {
+      "id": "CHI-P2-09",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（量詞配搭生活應用）/ MO DSEDJ 小二（常用名量詞）",
+      "thinkingSkill": "為香港澳門日常事物配對正確量詞",
+      "visualEmoji": "🚋🚋🚋",
+      "prompt": {
+        "zh-Hant": "喺港島大街上，我們看到一（　　）綠色的雙層電車慢慢駛過。括號應該填邊個量詞？",
+        "en": "On Hong Kong Island streets, we saw a (__) green double-decker tram passing slowly. Which measure word fits?"
+      },
+      "speechText": {
+        "zh-Hant": "在港島大街上，我們看到一括號綠色的雙層電車慢慢駛過。應該填邊個量詞？",
+        "en": "On Hong Kong Island streets, we saw one blank green double-decker tram passing by. Which measure word fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "輛",
+          "張",
+          "條",
+          "朵"
+        ],
+        "en": [
+          "輛 (for vehicles)",
+          "張 (for flat objects like paper/tables)",
+          "條 (for long thin objects/fish)",
+          "朵 (for flowers/clouds)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "電車、巴士、私家車都係陸上交通工具，書面語通常用「一輛」或者「一架」來數呀！",
+        "en": "Trams, buses, and cars are land vehicles, so '輛' is the standard written measure word for them."
+      }
+    },
+    {
+      "id": "CHI-P2-10",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（準確形容詞描寫觸覺）/ MO DSEDJ 小二（生活觀察寫話）",
+      "thinkingSkill": "運用合適觸覺形容詞描寫寵物或玩具",
+      "visualEmoji": "🐰☁️🤲",
+      "prompt": {
+        "zh-Hant": "剛洗完澡的小白兔，毛髮摸起來（　　）的，好像一團棉花糖。",
+        "en": "After a bath, the little white rabbit's fur feels (__) like a piece of cotton candy."
+      },
+      "speechText": {
+        "zh-Hant": "剛洗完澡的小白兔，毛髮摸起來點點點的，好像一團棉花糖。邊個詞語最適合？",
+        "en": "After a bath, the little white rabbit's fur feels blank, just like cotton candy. Which word fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "硬邦邦",
+          "軟綿綿",
+          "急匆匆",
+          "光禿禿"
+        ],
+        "en": [
+          "硬邦邦 (rock-hard)",
+          "軟綿綿 (soft and fluffy)",
+          "急匆匆 (in a hurry)",
+          "光禿禿 (bare and bald)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "兔仔毛似棉花糖咁軟，所以用「軟綿綿」形容摸起來嘅感覺就最貼切！",
+        "en": "Rabbit fur is soft like cotton candy, so '軟綿綿' (soft and fluffy) describes the touch best."
+      }
+    },
+    {
+      "id": "CHI-P2-11",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（標點符號生活運用）/ MO DSEDJ 小二（句號、問號與感嘆號）",
+      "thinkingSkill": "根據說話語氣揀選正確標點符號",
+      "visualEmoji": "❓🚇🗺️",
+      "prompt": {
+        "zh-Hant": "「請問地鐵站怎麼走（　　）」這句話正在向路人問路，括號裡應該填什麼標點符號？",
+        "en": "'Excuse me, how do I get to the MTR station (__)' This sentence is asking for directions. Which punctuation mark goes in the blank?"
+      },
+      "speechText": {
+        "zh-Hant": "請問地鐵站怎麼走？這句話正在向路人問路，句尾應該用邊一個標點符號？",
+        "en": "Excuse me, how do I get to the MTR station? This sentence is asking a question. Which punctuation mark belongs at the end?"
+      },
+      "options": {
+        "zh-Hant": [
+          "。",
+          "、",
+          "？",
+          "！"
+        ],
+        "en": [
+          "。 (full stop)",
+          "、 (enumeration comma)",
+          "？ (question mark)",
+          "！ (exclamation mark)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "句子有「怎麼走」，係向人提出疑問，所以句尾一定要用問號「？」。",
+        "en": "Asking 'how do I get there' is a question, so it must end with a question mark '？'."
+      }
+    },
+    {
+      "id": "CHI-P2-12",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（粵語動詞轉書面語）/ MO DSEDJ 小二（口語書面語辨識）",
+      "thinkingSkill": "將日常「著衫、飲水」口語轉換為書面語",
+      "visualEmoji": "🧥🥤🌞",
+      "prompt": {
+        "zh-Hant": "出門去遠足前，爸爸提醒：「記得著多件衫同飲多啲水。」呢句轉成書面語應該點寫？",
+        "en": "Before hiking, Dad says '記得著多件衫同飲多啲水' (Remember to wear more clothes and drink more water). How is that written in standard Chinese?"
+      },
+      "speechText": {
+        "zh-Hant": "爸爸講「記得著多件衫同飲多啲水」，轉成書面語應該係邊一句呢？",
+        "en": "How do you write Dad's reminder 'remember to wear more clothes and drink more water' in standard written Chinese?"
+      },
+      "options": {
+        "zh-Hant": [
+          "記得穿多件衫和飲多些水。",
+          "記得著衣服和喝水。",
+          "記得多穿衣服和多飲水。",
+          "記得多穿一件衣服和多喝一些水。"
+        ],
+        "en": [
+          "記得穿多件衫和飲多些水。(Still uses '衫' and '飲')",
+          "記得著衣服和喝水。(Still uses '著')",
+          "記得多穿衣服和多飲水。(Still uses '飲')",
+          "記得多穿一件衣服和多喝一些水。(Standard written Chinese)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「著衫」書面語係「穿衣服」，「飲水」係「喝水」，「多啲」係「多一些」，全部轉啱就最順暢！",
+        "en": "'著衫' becomes '穿衣服' (wear clothes), '飲水' becomes '喝水' (drink water), and '多啲' becomes '多一些' (some more)."
+      }
+    },
+    {
+      "id": "CHI-P2-13",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（句子語序重組）/ MO DSEDJ 小二（完整通順句子）",
+      "thinkingSkill": "將生活事件詞語排成通順合理嘅句子",
+      "visualEmoji": "🏮🌕👨‍👩‍👧‍👦",
+      "prompt": {
+        "zh-Hant": "請把「中秋節晚上／一家人／去維園／高高興興地／看花燈」排成一句最通順嘅句子。",
+        "en": "Arrange these phrases into the smoothest sentence: 'Mid-Autumn evening / the whole family / went to Victoria Park / happily / to see lanterns'."
+      },
+      "speechText": {
+        "zh-Hant": "將中秋節晚上、一家人、去維園、高高興興地、看花燈，排成一句最通順嘅句子，應該係邊一句？",
+        "en": "Which option arranges Mid-Autumn evening, the whole family, went to Victoria Park, happily, and see lanterns into the smoothest sentence?"
+      },
+      "options": {
+        "zh-Hant": [
+          "中秋節晚上，一家人高高興興地去維園看花燈。",
+          "一家人看花燈高高興興地去維園中秋節晚上。",
+          "高高興興地維園一家人中秋節晚上去看花燈。",
+          "中秋節晚上去維園看花燈一家人高高興興地。"
+        ],
+        "en": [
+          "中秋節晚上，一家人高高興興地去維園看花燈。(On Mid-Autumn evening, the family happily went to Victoria Park to see lanterns.)",
+          "一家人看花燈高高興興地去維園中秋節晚上。(Mixed-up order)",
+          "高高興興地維園一家人中秋節晚上去看花燈。(Mixed-up order)",
+          "中秋節晚上去維園看花燈一家人高高興興地。(Mixed-up order)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "先講時間「中秋節晚上」，再講人物「一家人」，跟住講心情「高高興興地」同動作「去維園看花燈」，好清晰！",
+        "en": "Time first ('Mid-Autumn evening'), then who ('the family'), mood ('happily'), and action ('went to Victoria Park to see lanterns')."
+      }
+    },
+    {
+      "id": "CHI-P2-14",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（近義詞在生活語境辨析）/ MO DSEDJ 小二（禮貌用語）",
+      "thinkingSkill": "根據校園求助情境揀選有禮貌又準確嘅動詞",
+      "visualEmoji": "✏️🙋‍♂️😊",
+      "prompt": {
+        "zh-Hant": "小晴忘記帶擦膠，她很有禮貌地向鄰座同學（　　）一塊擦膠。",
+        "en": "Siu Ching forgot her eraser. She politely (__) an eraser from her classmate next to her."
+      },
+      "speechText": {
+        "zh-Hant": "小晴忘記帶擦膠，她很有禮貌地向鄰座同學點點點一塊擦膠。應該填邊個詞語？",
+        "en": "Siu Ching forgot her eraser. She politely blanks an eraser from her classmate. Which word fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "搶",
+          "借",
+          "送",
+          "賣"
+        ],
+        "en": [
+          "搶 (snatch)",
+          "借 (borrow)",
+          "送 (give as a gift)",
+          "賣 (sell)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "自己忘記帶文具，有禮貌向同學暫時拿來用之後再歸還，呢個動作係「借」。",
+        "en": "Asking nicely to use a classmate's eraser and return it later is '借' (borrow)."
+      }
+    },
+    {
+      "id": "CHI-P2-15",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（條件關聯詞：如果……就……）/ MO DSEDJ 小二（生活因果推想）",
+      "thinkingSkill": "理解「如果……就……」嘅條件關係",
+      "visualEmoji": "📚⏰🎮",
+      "prompt": {
+        "zh-Hant": "（　　）你專心在五點前完成功課，晚飯後（　　）可以玩一會兒積木。",
+        "en": "(__) you focus and finish your homework before 5 p.m., (__) you can play with blocks for a while after dinner."
+      },
+      "speechText": {
+        "zh-Hant": "括號你專心在五點前完成功課，晚飯後括號可以玩一會兒積木。應該填邊一組關聯詞？",
+        "en": "Blank you focus and finish homework before five, blank you can play with blocks after dinner. Which connecting pair fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雖然……但是……",
+          "因為……所以……",
+          "如果……就……",
+          "不但……而且……"
+        ],
+        "en": [
+          "雖然……但是…… (Although... yet...)",
+          "因為……所以…… (Because... therefore...)",
+          "如果……就…… (If... then...)",
+          "不但……而且…… (Not only... but also...)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "五點前完成功課係一個條件，做到之後先會有獎勵，所以用「如果……就……」。",
+        "en": "Finishing homework before 5 p.m. is a condition leading to playtime, so '如果……就……' (if... then...) fits best."
+      }
+    },
+    {
+      "id": "CHI-P2-16",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（生動動作與聲音詞）/ MO DSEDJ 小二（擬聲詞與動態描寫）",
+      "thinkingSkill": "配對自然景象與合適嘅聲音描寫詞",
+      "visualEmoji": "🌬️🍃🌳",
+      "prompt": {
+        "zh-Hant": "颱風來臨前，大風（　　）地吹過樹梢，樹葉不停沙沙作響。",
+        "en": "Before the typhoon arrives, the strong wind blows (__) through the treetops, making the leaves rustle."
+      },
+      "speechText": {
+        "zh-Hant": "颱風來臨前，大風點點點地吹過樹梢，樹葉不停沙沙作響。邊個擬聲詞最描寫到大風嘅聲音？",
+        "en": "Before the typhoon arrives, the strong wind blows blank through the treetops. Which sound word best describes strong wind?"
+      },
+      "options": {
+        "zh-Hant": [
+          "汪汪",
+          "叮噹",
+          "滴滴答答",
+          "呼呼"
+        ],
+        "en": [
+          "汪汪 (woof woof)",
+          "叮噹 (ding-dong)",
+          "滴滴答答 (drip-drop)",
+          "呼呼 (whoosh / howling wind)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「呼呼」用來形容大風吹過嘅聲音，「汪汪」係狗叫，「叮噹」係鈴聲，「滴滴答答」係雨聲。",
+        "en": "'呼呼' describes strong howling wind, whereas the others are dog barks, bell rings, and raindrops."
+      }
+    },
+    {
+      "id": "CHI-P2-17",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（實用文：學校通告理解）/ MO DSEDJ 小二（提取多項關鍵訊息）",
+      "thinkingSkill": "從學校通告準確搵出日期、集合地點同要帶嘅物品",
+      "visualEmoji": "📄🚌🎒",
+      "prompt": {
+        "zh-Hant": "【學校通告】二年級將於五月十日（星期五）到香港動植物公園參觀。請同學穿整齊夏季校服，帶備水壺及小食，並於早上八時十五分在學校操場集合。請問同學需要穿什麼衣服，以及幾點集合？",
+        "en": "[School Notice] P2 will visit the HK Zoological & Botanical Gardens on Friday, 10 May. Please wear neat summer uniform, bring a water bottle and snack, and gather at the school playground at 8:15 a.m. What should students wear and when do they gather?"
+      },
+      "speechText": {
+        "zh-Hant": "學校通告：二年級將於五月十日星期五到香港動植物公園參觀。請同學穿整齊夏季校服，帶備水壺及小食，並於早上八時十五分在學校操場集合。請問同學需要穿什麼衣服，以及幾點集合？",
+        "en": "School notice: P2 will visit the Botanical Gardens on Friday May 10. Wear neat summer uniform, bring water and snacks, and gather at the playground at 8:15 a.m. What should students wear and when do they gather?"
+      },
+      "options": {
+        "zh-Hant": [
+          "穿整齊夏季校服，早上八時十五分集合。",
+          "穿便服，早上八時正集合。",
+          "穿整齊夏季校服，早上十時集合。",
+          "穿冬季校服，早上八時十五分集合。"
+        ],
+        "en": [
+          "Neat summer uniform, gather at 8:15 a.m.",
+          "Casual clothes, gather at 8:00 a.m.",
+          "Neat summer uniform, gather at 10:00 a.m.",
+          "Winter uniform, gather at 8:15 a.m."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "通告清楚寫明「穿整齊夏季校服」同「早上八時十五分在學校操場集合」，睇通告逐項核對就唔會遺漏啦！",
+        "en": "The notice clearly states 'neat summer uniform' and 'gather at 8:15 a.m.' Checking item by item prevents mistakes."
+      }
+    },
+    {
+      "id": "CHI-P2-18",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（短篇日記閱讀與細節推理）/ MO DSEDJ 小二（人物心情與事件因果）",
+      "thinkingSkill": "讀懂日記中事件先後次序同作者心情變化",
+      "visualEmoji": "📔🍰👵",
+      "prompt": {
+        "zh-Hant": "【日記】今天是婆婆的生日。下午我和媽媽一起坐渡海小輪去尖沙咀買蛋糕。雖然在餅店排了二十分鐘隊，但我一點也不覺得累，因為婆婆吃蛋糕時笑得像花兒一樣甜。為什麼「我」排隊排了二十分鐘也不覺得累？",
+        "en": "[Diary] Today is Grandma's birthday. Mum and I took the ferry to Tsim Sha Tsui for a cake. Although we queued for 20 minutes, I wasn't tired at all because Grandma smiled as sweetly as a flower when eating it. Why wasn't the writer tired?"
+      },
+      "speechText": {
+        "zh-Hant": "日記：今天是婆婆的生日。下午我和媽媽一起坐渡海小輪去尖沙咀買蛋糕。雖然在餅店排了二十分鐘隊，但我一點也不覺得累，因為婆婆吃蛋糕時笑得像花兒一樣甜。為什麼作者排隊排了二十分鐘也不覺得累？",
+        "en": "Diary: Today is Grandma's birthday. We queued 20 minutes for a cake, yet I wasn't tired at all because Grandma smiled sweetly eating it. Why wasn't the writer tired?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為餅店免費送了一個蛋糕。",
+          "因為看到婆婆吃蛋糕時開心的笑容。",
+          "因為搭渡海小輪很好玩所以不用排隊。",
+          "因為媽媽幫她吃掉整個蛋糕。"
+        ],
+        "en": [
+          "Because the bakery gave a free cake.",
+          "Because seeing Grandma's happy smile made it worthwhile.",
+          "Because taking the ferry meant no queue.",
+          "Because Mum ate the whole cake."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "日記用「因為婆婆吃蛋糕時笑得像花兒一樣甜」解釋點解唔覺得累，孝順又溫馨！",
+        "en": "The diary says 'because Grandma smiled as sweetly as a flower when eating the cake'—showing love makes waiting worthwhile."
+      }
+    },
+    {
+      "id": "CHI-P2-19",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（看段意選擇合適書面語改寫與關聯詞）/ MO DSEDJ 小二（綜合句子修辭）",
+      "thinkingSkill": "綜合運用書面語與關聯詞寫出通順日記句",
+      "visualEmoji": "📚🏫🌧️",
+      "prompt": {
+        "zh-Hant": "小敏想把口語：「雖然今日落雨，但我地依然好早返到學校圖書館睇書。」改寫成滿分書面語句子，邊一句最準確？",
+        "en": "Siu Man wants to turn '雖然今日落雨，但我地依然好早返到學校圖書館睇書' into a top-mark standard written Chinese sentence. Which is best?"
+      },
+      "speechText": {
+        "zh-Hant": "小敏想把「雖然今日落雨，但我地依然好早返到學校圖書館睇書」改寫成標準書面語句子，邊一句最準確？",
+        "en": "Which option accurately turns 'Although it rained today, we still arrived early at the school library to read books' into standard written Chinese?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雖然今天落雨，但是我地依然很早回到學校圖書館看書。",
+          "雖然今日下雨，但是我們依然很早返到學校圖書館睇書。",
+          "雖然今天下雨，但是我們依然很早回到學校圖書館看書。",
+          "因為今天下雨，所以我們很早去學校圖書館睇書。"
+        ],
+        "en": [
+          "雖然今天落雨，但是我地依然很早回到學校圖書館看書。(Still has '落雨' and '我地')",
+          "雖然今日下雨，但是我們依然很早返到學校圖書館睇書。(Still has '今日', '返到', '睇書')",
+          "雖然今天下雨，但是我們依然很早回到學校圖書館看書。(Complete standard written Chinese)",
+          "因為今天下雨，所以我們很早去學校圖書館睇書。(Wrong connector & still has '睇書')"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「今日→今天」、「落雨→下雨」、「我地→我們」、「返到→回到」、「睇書→看書」，仲保留「雖然……但是……」轉折語氣，滿分！",
+        "en": "Every Cantonese word is properly converted (今日→今天, 落雨→下雨, 我地→我們, 返到→回到, 睇書→看書) while keeping '雖然……但是……'."
+      }
+    },
+    {
+      "id": "CHI-P2-20",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7–8歲）",
+        "en": "P2 / Grade 2 (Age 7–8)"
+      },
+      "curriculumStandard": "HK EDB 小二語文（實用文：留言便條理解與禮貌回應）/ MO DSEDJ 小二（生活應用文閱讀）",
+      "thinkingSkill": "讀懂屋企餐桌留言條，推斷時間順序同應該做嘅事",
+      "visualEmoji": "📝🥛🥟",
+      "prompt": {
+        "zh-Hant": "餐桌上貼著媽媽的便條：「心心：媽媽下午去街市買魚，四時回家。雪櫃裡有鮮奶，先洗乾淨雙手才拿小點心吃，做完功課不要看太多電視喔！」請問心心回家後應該先做什麼？",
+        "en": "Mum left a note on the table: 'Sum Sum: Mum went to the market for fish and will be back at 4 p.m. There is milk in the fridge. Wash your hands cleanly before eating snacks, and don't watch too much TV after homework!' What should Sum Sum do first before eating snacks?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽留低便條：心心，媽媽下午去街市買魚，四時回家。雪櫃裡有鮮奶，先洗乾淨雙手才拿小點心吃，做完功課不要看太多電視喔！請問心心吃點心前應該先做什麼？",
+        "en": "Mum's note says: Wash your hands cleanly before eating snacks, and don't watch too much TV after homework. What should Sum Sum do first before eating snacks?"
+      },
+      "options": {
+        "zh-Hant": [
+          "先去街市幫媽媽拿魚。",
+          "先看電視，再做功課。",
+          "先打開雪櫃喝完鮮奶。",
+          "先洗乾淨雙手。"
+        ],
+        "en": [
+          "Go to the market to carry fish first.",
+          "Watch TV first, then do homework.",
+          "Drink the milk from the fridge first.",
+          "Wash her hands cleanly first."
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "便條寫住「先洗乾淨雙手才拿小點心吃」，「先……才……」代表一定要做完洗手呢一步先至可以食點心呀！",
+        "en": "The note says 'first wash your hands cleanly before eating snacks' ('先……才……'), showing handwashing comes first."
+      }
+    }
+  ]
+}

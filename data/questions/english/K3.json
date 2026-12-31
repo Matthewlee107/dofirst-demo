@@ -1,0 +1,614 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "english",
+  "subjectName": {
+    "zh-Hant": "英文",
+    "en": "English"
+  },
+  "grade": "K3",
+  "level": 1,
+  "age": 5,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K3 生活動作、地點與簡單英語對話）",
+  "questions": [
+    {
+      "id": "ENG-K3-01",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常動作詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "生活動作與英語動詞配對",
+      "visualEmoji": "🍽️🥐😊",
+      "prompt": {
+        "zh-Hant": "早餐時間咬一啖暖笠笠嘅麵包，「食／進食」用英文應該點講？",
+        "en": "At breakfast, you take a yummy bite of warm toast. Which action word matches?"
+      },
+      "speechText": {
+        "zh-Hant": "早餐時間咬一啖暖笠笠嘅麵包，食，用英文應該點講？",
+        "en": "At breakfast, you take a yummy bite of warm toast. Which action word matches?"
+      },
+      "options": {
+        "zh-Hant": ["Sleep", "Eat", "Jump"],
+        "en": ["Sleep", "Eat", "Jump"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "張開嘴巴食嘢嘅動作，英文係「Eat」！",
+        "en": "When we chew and swallow yummy food, the action word is Eat!"
+      }
+    },
+    {
+      "id": "ENG-K3-02",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常動作詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "日常健康習慣與動詞配對",
+      "visualEmoji": "🥛💧",
+      "prompt": {
+        "zh-Hant": "每日都要飲多啲清水同牛奶先會快高長大，「飲」嘅英文係邊個字？",
+        "en": "Every day we sip clean water and milk to grow strong. Which action word is it?"
+      },
+      "speechText": {
+        "zh-Hant": "每日都要飲多啲清水同牛奶先會快高長大，飲嘅英文係邊個字？",
+        "en": "Every day we sip clean water and milk to grow strong. Which action word is it?"
+      },
+      "options": {
+        "zh-Hant": ["Drink", "Run", "Eat"],
+        "en": ["Drink", "Run", "Eat"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "飲水、飲奶嘅動作英文係「Drink」！",
+        "en": "When we sip water or milk from a cup, we Drink!"
+      }
+    },
+    {
+      "id": "ENG-K3-03",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常作息詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "作息時間與動作對應",
+      "visualEmoji": "🛏️😴🌙",
+      "prompt": {
+        "zh-Hant": "夜晚九點鐘蓋好棉被熄燈休息，「睡覺」英文點講？",
+        "en": "At night, you pull up your cozy blanket and close your eyes. What do you do?"
+      },
+      "speechText": {
+        "zh-Hant": "夜晚九點鐘蓋好棉被熄燈休息，睡覺英文點講？",
+        "en": "At night, you pull up your cozy blanket and close your eyes. What do you do?"
+      },
+      "options": {
+        "zh-Hant": ["Jump", "Drink", "Sleep"],
+        "en": ["Jump", "Drink", "Sleep"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "閉上眼睛瞓覺休息，英文就係「Sleep」！",
+        "en": "Closing your eyes in bed at night means it is time to Sleep!"
+      }
+    },
+    {
+      "id": "ENG-K3-04",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（體能動作詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "肢體運動觀察與動詞配對",
+      "visualEmoji": "🐇⬆️",
+      "prompt": {
+        "zh-Hant": "體能堂老師叫大家學小白兔「向上跳」兩下，「跳躍」英文係邊個字？",
+        "en": "During PE class, hop up high like a little bunny! Which action word is this?"
+      },
+      "speechText": {
+        "zh-Hant": "體能堂老師叫大家學小白兔向上跳兩下，跳躍英文係邊個字？",
+        "en": "During PE class, hop up high like a little bunny! Which action word is this?"
+      },
+      "options": {
+        "zh-Hant": ["Sleep", "Jump", "Wash"],
+        "en": ["Sleep", "Jump", "Wash"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "雙腳離地向上彈起嘅「跳」，英文係「Jump」！",
+        "en": "Bouncing both feet up off the ground means Jump!"
+      }
+    },
+    {
+      "id": "ENG-K3-05",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（個人衛生習慣）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "衛生習慣與英語指令理解",
+      "visualEmoji": "🧼👐💧",
+      "prompt": {
+        "zh-Hant": "食茶點之前要開水喉搓肥皂泡泡清潔小手，「洗手」英文點講？",
+        "en": "Before snacks, you rub soap and water over your fingers. What are you doing?"
+      },
+      "speechText": {
+        "zh-Hant": "食茶點之前要開水喉搓肥皂泡泡清潔小手，洗手英文點講？",
+        "en": "Before snacks, you rub soap and water over your fingers. What are you doing?"
+      },
+      "options": {
+        "zh-Hant": ["Wash hands", "Run fast", "Go to sleep"],
+        "en": ["Wash hands", "Run fast", "Go to sleep"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "用肥皂同清水清潔雙手就係「Wash hands」呀！",
+        "en": "Cleaning your fingers with soap and water means Wash hands!"
+      }
+    },
+    {
+      "id": "ENG-K3-06",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（戶外運動詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "動作速度辨識與動詞應用",
+      "visualEmoji": "🏃💨🌳",
+      "prompt": {
+        "zh-Hant": "喺運動場草地上好快咁向前跑，「跑」用英文點講？",
+        "en": "Zoom! You move your legs fast across the playground grass. Which word matches?"
+      },
+      "speechText": {
+        "zh-Hant": "喺運動場草地上好快咁向前跑，跑用英文點講？",
+        "en": "Zoom! You move your legs fast across the playground grass. Which word matches?"
+      },
+      "options": {
+        "zh-Hant": ["Eat", "Sleep", "Run"],
+        "en": ["Eat", "Sleep", "Run"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "兩隻腳快步向前奔跑，英文係「Run」！",
+        "en": "Moving quickly on your feet is called Run!"
+      }
+    },
+    {
+      "id": "ENG-K3-07",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（社區與地點詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "生活場所功能辨識",
+      "visualEmoji": "🏫🎒👩‍🏫",
+      "prompt": {
+        "zh-Hant": "星期一至五揹起書包見老師同學、唱歌畫畫嘅地方係邊度？",
+        "en": "Where do you wear your backpack on weekdays to see your teacher and classmates?"
+      },
+      "speechText": {
+        "zh-Hant": "星期一至五揹起書包見老師同學、唱歌畫畫嘅地方係邊度？",
+        "en": "Where do you wear your backpack on weekdays to see your teacher and classmates?"
+      },
+      "options": {
+        "zh-Hant": ["Park", "School", "Bed"],
+        "en": ["Park", "School", "Bed"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "返學見老師同學、一齊學習玩耍嘅學校，英文係「School」！",
+        "en": "The place where we learn and play with teachers and friends is School!"
+      }
+    },
+    {
+      "id": "ENG-K3-08",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（社區與地點詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "社區設施與地點名稱配對",
+      "visualEmoji": "🛝🌳🐦",
+      "prompt": {
+        "zh-Hant": "星期六爸爸媽媽帶你去玩瀡滑梯同盪鞦韆，「公園」英文點講？",
+        "en": "On Saturday, Mom and Dad take you to ride the slide and swings. Where are you?"
+      },
+      "speechText": {
+        "zh-Hant": "星期六爸爸媽媽帶你去玩瀡滑梯同盪鞦韆，公園英文點講？",
+        "en": "On Saturday, Mom and Dad take you to ride the slide and swings. Where are you?"
+      },
+      "options": {
+        "zh-Hant": ["Park", "Home", "Library"],
+        "en": ["Park", "Home", "Library"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "有大樹、草地同瀡滑梯嘅公園，英文係「Park」！",
+        "en": "An outdoor place with slides, swings, and green trees is a Park!"
+      }
+    },
+    {
+      "id": "ENG-K3-09",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（生活地點詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "家庭歸屬與地點詞彙",
+      "visualEmoji": "🏠👨‍👩‍👧💖",
+      "prompt": {
+        "zh-Hant": "放學之後同爸爸媽媽一齊返去食晚飯同休息嘅溫暖地方，英文係咩？",
+        "en": "After school, you go back to this cozy place to eat dinner with your family. What is it?"
+      },
+      "speechText": {
+        "zh-Hant": "放學之後同爸爸媽媽一齊返去食晚飯同休息嘅溫暖地方，英文係咩？",
+        "en": "After school, you go back to this cozy place to eat dinner with your family. What is it?"
+      },
+      "options": {
+        "zh-Hant": ["School", "Park", "Home"],
+        "en": ["School", "Park", "Home"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "同家人一齊住嘅溫暖屋企，英文係「Home」！",
+        "en": "The cozy place where you live with your family is Home!"
+      }
+    },
+    {
+      "id": "ENG-K3-10",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（社區設施詞彙）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "公共場所規則與名稱配對",
+      "visualEmoji": "📚🤫🏛️",
+      "prompt": {
+        "zh-Hant": "入面放滿好多圖書，大家都要保持安靜睇書借書，「圖書館」英文點講？",
+        "en": "This quiet building is full of picture books you can read and borrow. Where is it?"
+      },
+      "speechText": {
+        "zh-Hant": "入面放滿好多圖書，大家都要保持安靜睇書借書，圖書館英文點講？",
+        "en": "This quiet building is full of picture books you can read and borrow. Where is it?"
+      },
+      "options": {
+        "zh-Hant": ["Park", "Library", "Kitchen"],
+        "en": ["Park", "Library", "Kitchen"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "安靜借書睇書嘅圖書館，英文係「Library」！",
+        "en": "A quiet place filled with books to read and borrow is a Library!"
+      }
+    },
+    {
+      "id": "ENG-K3-11",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（日常英語對話）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "問候對話應答能力",
+      "visualEmoji": "👩‍🏫💬😊",
+      "prompt": {
+        "zh-Hant": "外籍英語老師笑住問你：「How are you?」你覺得好精神好開心，應該點答？",
+        "en": "Your teacher smiles and asks, How are you? You feel great today! How do you answer?"
+      },
+      "speechText": {
+        "zh-Hant": "外籍英語老師笑住問你：How are you? 你覺得好精神好開心，應該點答？",
+        "en": "Your teacher smiles and asks, How are you? You feel great today! How do you answer?"
+      },
+      "options": {
+        "zh-Hant": ["I'm fine, thank you!", "Bye-bye, School!", "Wash hands, please!"],
+        "en": ["I'm fine, thank you!", "Bye-bye, School!", "Wash hands, please!"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "人哋關心問候「How are you?」，禮貌回答「I'm fine, thank you!」就最棒！",
+        "en": "When someone asks How are you, we politely reply I'm fine, thank you!"
+      }
+    },
+    {
+      "id": "ENG-K3-12",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（自我介紹對話）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "提問理解與自我介紹",
+      "visualEmoji": "🙋‍♂️📛",
+      "prompt": {
+        "zh-Hant": "新同學問你：「What is your name?」假設你叫 Leo，應該點回答？",
+        "en": "A new classmate asks, What is your name? If your name is Leo, what do you say?"
+      },
+      "speechText": {
+        "zh-Hant": "新同學問你：What is your name? 假設你叫 Leo，應該點回答？",
+        "en": "A new classmate asks, What is your name? If your name is Leo, what do you say?"
+      },
+      "options": {
+        "zh-Hant": ["I like apples.", "It is a park.", "My name is Leo."],
+        "en": ["I like apples.", "It is a park.", "My name is Leo."]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "人哋問你叫咩名，用「My name is Leo.」介紹自己最清楚有禮貌！",
+        "en": "To answer What is your name, we introduce ourselves with My name is Leo."
+      }
+    },
+    {
+      "id": "ENG-K3-13",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（禮貌應對對話）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "友善回應與社交禮儀",
+      "visualEmoji": "🖍️🤝😊",
+      "prompt": {
+        "zh-Hant": "你借咗支顏色筆俾同學仔，佢同你講「Thank you!」，你可以微笑點回應？",
+        "en": "You lend a crayon to a friend and they say Thank you! What kind reply can you say?"
+      },
+      "speechText": {
+        "zh-Hant": "你借咗支顏色筆俾同學仔，佢同你講 Thank you，你可以微笑點回應？",
+        "en": "You lend a crayon to a friend and they say Thank you! What kind reply can you say?"
+      },
+      "options": {
+        "zh-Hant": ["Good night!", "You're welcome!", "I am hungry!"],
+        "en": ["Good night!", "You're welcome!", "I am hungry!"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "人哋多謝你嘅時候，講「You're welcome!」（唔使客氣）就最有禮貌！",
+        "en": "When someone thanks us, we smile and say You're welcome!"
+      }
+    },
+    {
+      "id": "ENG-K3-14",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（課室日常指令）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "課室指令理解與行動配對",
+      "visualEmoji": "🪑👧👦",
+      "prompt": {
+        "zh-Hant": "開始聽故事啦，老師想請小朋友全部乖乖坐低，老師會講邊句英文指令？",
+        "en": "Story time is starting! The teacher wants everyone to sit nicely on their seats. What does she say?"
+      },
+      "speechText": {
+        "zh-Hant": "開始聽故事啦，老師想請小朋友全部乖乖坐低，老師會講邊句英文指令？",
+        "en": "Story time is starting! The teacher wants everyone to sit nicely on their seats. What does she say?"
+      },
+      "options": {
+        "zh-Hant": ["Sit down, please.", "Jump up, please.", "Go to sleep."],
+        "en": ["Sit down, please.", "Jump up, please.", "Go to sleep."]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "請大家坐低嘅課室指令係「Sit down, please.」！",
+        "en": "Sit down, please is the polite classroom instruction to take a seat!"
+      }
+    },
+    {
+      "id": "ENG-K3-15",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（表達喜好句式）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "個人喜好完整短句表達",
+      "visualEmoji": "🍓❤️😋",
+      "prompt": {
+        "zh-Hant": "你最鍾意食香甜嘅士多啤梨！用一句完整英文表達「我鍾意士多啤梨」，係邊句？",
+        "en": "You really love sweet strawberries! Which sentence tells others what you like?"
+      },
+      "speechText": {
+        "zh-Hant": "你最鍾意食香甜嘅士多啤梨！用一句完整英文表達我鍾意士多啤梨，係邊句？",
+        "en": "You really love sweet strawberries! Which sentence tells others what you like?"
+      },
+      "options": {
+        "zh-Hant": ["This is a park.", "I can sleep.", "I like strawberries."],
+        "en": ["This is a park.", "I can sleep.", "I like strawberries."]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "講出自己鍾意咩可以用「I like ...」，所以係「I like strawberries.」！",
+        "en": "We use I like to share our favorites, so we say I like strawberries!"
+      }
+    },
+    {
+      "id": "ENG-K3-16",
+      "tier": "basic",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（介紹物件句式）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "指示代詞與句子理解",
+      "visualEmoji": "🐕👈😊",
+      "prompt": {
+        "zh-Hant": "帶住你嘅小狗去寵物公園散步，想同朋友介紹「呢隻係我隻小狗」，應該點講？",
+        "en": "You walk your puppy in the park and want to introduce it to a friend. What do you say?"
+      },
+      "speechText": {
+        "zh-Hant": "帶住你嘅小狗去寵物公園散步，想同朋友介紹呢隻係我隻小狗，應該點講？",
+        "en": "You walk your puppy in the park and want to introduce it to a friend. What do you say?"
+      },
+      "options": {
+        "zh-Hant": ["I drink milk.", "This is my dog.", "Go to school."],
+        "en": ["I drink milk.", "This is my dog.", "Go to school."]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "介紹身邊屬於自己嘅物件或者寵物，用「This is my dog.」就好清楚！",
+        "en": "We use This is my to point and introduce something special to us!"
+      }
+    },
+    {
+      "id": "ENG-K3-17",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（生活先後順序推理）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "健康習慣與動作順序判斷",
+      "visualEmoji": "🏖️👐🥧",
+      "prompt": {
+        "zh-Hant": "喺公園玩完泥沙之後想食蛋撻（Eat），媽媽話一定要做咗第一步先！第一步係咩？",
+        "en": "Your hands are dusty from the playground and you want to eat an egg tart. What MUST you do first?"
+      },
+      "speechText": {
+        "zh-Hant": "喺公園玩完泥沙之後想食蛋撻，媽媽話一定要做咗第一步先！第一步係咩？",
+        "en": "Your hands are dusty from the playground and you want to eat an egg tart. What MUST you do first?"
+      },
+      "options": {
+        "zh-Hant": ["Jump on the bed.", "Run to the park.", "Wash hands first!"],
+        "en": ["Jump on the bed.", "Run to the park.", "Wash hands first!"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "玩完泥沙雙手好多細菌，食嘢前一定要「Wash hands first!」洗乾淨隻手先食！",
+        "en": "Always Wash hands first before eating after playing outside!"
+      }
+    },
+    {
+      "id": "ENG-K3-18",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（Show and Tell 短句應用）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "情境句式建構（This is...）",
+      "visualEmoji": "🚂👦🗣️",
+      "prompt": {
+        "zh-Hant": "課室分享時間（Show and Tell），Sam 舉起佢最心愛嘅玩具火車向大家介紹，佢應該點講？",
+        "en": "During Show and Tell, Sam holds up his toy train to show the class. Which sentence fits best?"
+      },
+      "speechText": {
+        "zh-Hant": "課室分享時間，Sam 舉起佢最心愛嘅玩具火車向大家介紹，佢應該點講？",
+        "en": "During Show and Tell, Sam holds up his toy train to show the class. Which sentence fits best?"
+      },
+      "options": {
+        "zh-Hant": ["This is my train.", "I am a library.", "Sit down, train."],
+        "en": ["This is my train.", "I am a library.", "Sit down, train."]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "拎住自己件玩具向同學介紹，講「This is my train.」就最自然流暢啦！",
+        "en": "Sam holds his toy and introduces it by saying This is my train."
+      }
+    },
+    {
+      "id": "ENG-K3-19",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（線索推理與地點配對）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "語境線索推斷地點",
+      "visualEmoji": "👟🛝❓",
+      "prompt": {
+        "zh-Hant": "媽媽話：「Put on your sports shoes! We are going to play on the slide.」你哋準備去邊度？",
+        "en": "Mom says: Put on your sports shoes! We are going to play on the slide. Where are you going?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽話：快啲著波鞋啦，我哋去玩瀡滑梯。你哋準備去邊度？",
+        "en": "Mom says: Put on your sports shoes! We are going to play on the slide. Where are you going?"
+      },
+      "options": {
+        "zh-Hant": ["To sleep in bed", "To the park", "To the library"],
+        "en": ["To sleep in bed", "To the park", "To the library"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "要著運動鞋同玩瀡滑梯（slide），即係準備去「To the park」公園玩啦！",
+        "en": "Slides and sports shoes are clues that you are heading To the park!"
+      }
+    },
+    {
+      "id": "ENG-K3-20",
+      "tier": "bonus",
+      "subject": "english",
+      "grade": "K3",
+      "gradeLabel": {
+        "zh-Hant": "K3（幼高班・5–6歲）",
+        "en": "K3 / Kindergarten (Age 5–6)"
+      },
+      "curriculumStandard": "HK EDB 語文（喜好短句組合）/ MO DSEDJ 幼兒基本學力",
+      "thinkingSkill": "興趣表達與句意匹配",
+      "visualEmoji": "🏊‍♀️☀️😄",
+      "prompt": {
+        "zh-Hant": "夏天你最鍾意去泳池游水！想用一句英文話俾朋友知你鍾意游水，揀邊句？",
+        "en": "You love splashing and swimming at the pool on hot days! Which sentence shares what you like?"
+      },
+      "speechText": {
+        "zh-Hant": "夏天你最鍾意去泳池游水！想用一句英文話俾朋友知你鍾意游水，揀邊句？",
+        "en": "You love splashing and swimming at the pool on hot days! Which sentence shares what you like?"
+      },
+      "options": {
+        "zh-Hant": ["This is my bed.", "Wash hands, please.", "I like swimming."],
+        "en": ["This is my bed.", "Wash hands, please.", "I like swimming."]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「I like swimming.」代表我鍾意游水，講完仲可以約朋友一齊游添！",
+        "en": "I like swimming is the clear way to tell friends about your favorite activity!"
+      }
+    }
+  ]
+}

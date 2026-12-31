@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "canvasSpec": {
+    "characterPx": 512,
+    "chestPx": 512,
+    "iconPx": 128,
+    "preferredStaticFormat": "png",
+    "placeholderFormat": "svg",
+    "preferredAnimationFormat": "lottie-json"
+  },
+  "activeSkinId": "teal_demon",
+  "skins": [
+    {
+      "id": "teal_demon",
+      "release": "v1_default",
+      "isPaidDLC": false,
+      "name": {
+        "zh-Hant": "湖水藍小魔王",
+        "en": "Teal Little Demon"
+      },
+      "palette": {
+        "primary": "#2EC4B6",
+        "primaryDark": "#1B9AAA",
+        "accent": "#F5B700",
+        "softTint": "#CBF3F0"
+      },
+      "basePath": "skins/teal_demon",
+      "characterStates": {
+        "idle": "character/idle.svg",
+        "thinking": "character/thinking.svg",
+        "happy": "character/happy.svg",
+        "encourage": "character/encourage.svg",
+        "gentle_warn": "character/gentle_warn.svg",
+        "proud": "character/proud.svg",
+        "sleeping": "character/sleeping.svg"
+      },
+      "chestStates": {
+        "locked": "chest/locked.svg",
+        "ready": "chest/ready.svg",
+        "open_common": "chest/open_common.svg",
+        "open_delight": "chest/open_delight.svg",
+        "open_legendary": "chest/open_legendary.svg"
+      }
+    },
+    {
+      "id": "dino_buddy",
+      "release": "v2_dlc_planned",
+      "isPaidDLC": true,
+      "name": {
+        "zh-Hant": "小恐龍隊友（V2 預留）",
+        "en": "Dino Buddy (V2 DLC)"
+      },
+      "palette": {
+        "primary": "#52B788",
+        "primaryDark": "#2D6A4F",
+        "accent": "#F4A261",
+        "softTint": "#D8F3DC"
+      },
+      "basePath": "skins/dino_buddy",
+      "status": "placeholder_reserved"
+    },
+    {
+      "id": "space_bot",
+      "release": "v2_dlc_planned",
+      "isPaidDLC": true,
+      "name": {
+        "zh-Hant": "太空小隊長（V2 預留）",
+        "en": "Space Bot (V2 DLC)"
+      },
+      "palette": {
+        "primary": "#6366F1",
+        "primaryDark": "#4338CA",
+        "accent": "#38BDF8",
+        "softTint": "#E0E7FF"
+      },
+      "basePath": "skins/space_bot",
+      "status": "placeholder_reserved"
+    }
+  ]
+}

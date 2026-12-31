@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>做完先玩 / DoFirst — 手機試玩 Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stage">
+    <!-- Phone Frame -->
+    <div class="phone-shell" id="phoneShell">
+      <!-- Top App Bar -->
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-dot">✓</div>
+          <div>
+            <div class="brand-name" id="appName">做完先玩</div>
+            <div class="brand-sub" id="appSub">DoFirst</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="chip-btn" id="btnSoundToggle" title="語音開關">🔊</button>
+          <button class="chip-btn" id="btnLangToggle">EN</button>
+          <button class="chip-btn parent-chip" id="btnParentZone">🛡️ <span id="lblParentBtn">家長設定</span></button>
+        </div>
+      </header>
+
+      <!-- Main Screen Container -->
+      <main class="screen" id="screen"></main>
+
+      <!-- Toast Banner -->
+      <div class="toast" id="toast"></div>
+
+      <!-- Confetti Layer -->
+      <div class="confetti-layer" id="confettiLayer"></div>
+
+      <!-- Modal Layer (Parental Gate / Parent Settings / Confirm) -->
+      <div class="modal-backdrop hidden" id="modalBackdrop">
+        <div class="modal-card" id="modalCard"></div>
+      </div>
+    </div>
+
+    <!-- Demo Fast-Test Bar (Outside Main Kid View) -->
+    <section class="demo-bar" id="demoBar">
+      <div class="demo-bar-head" id="demoBarToggle">
+        <span id="demoBarTitle">🧪 Demo 測試快捷工具列</span>
+        <span class="demo-chevron" id="demoChevron">▾</span>
+      </div>
+      <div class="demo-bar-body" id="demoBarBody">
+        <button class="demo-btn" id="dtSkipCooldown">⏩ 跳過 30 分鐘冷卻</button>
+        <button class="demo-btn" id="dtJump5Min">⏱️ 快轉到剩 5 分鐘</button>
+        <button class="demo-btn" id="dtJump10Sec">⚡ 快轉到剩 10 秒</button>
+        <button class="demo-btn" id="dtToggleBedtime">🌙 切換睡前宵禁</button>
+        <button class="demo-btn" id="dtAddStars">⭐ 測試 +3 粒星</button>
+        <button class="demo-btn" id="dtAddYear">🎂 模擬用滿 +1 年</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="data_bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

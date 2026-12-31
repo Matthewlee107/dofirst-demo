@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160">
+  <rect width="360" height="160" rx="18" fill="#FEFCE8"/>
+  <!-- 4 Boxes of 6 Egg Tarts -->
+  <g transform="translate(18,28)">
+    <rect width="74" height="104" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+    <circle cx="24" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(102,28)">
+    <rect width="74" height="104" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+    <circle cx="24" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(186,28)">
+    <rect width="74" height="104" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+    <circle cx="24" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(270,28)">
+    <rect width="74" height="104" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+    <circle cx="24" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="26" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="52" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+    <circle cx="24" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/><circle cx="50" cy="78" r="10" fill="#FACC15" stroke="#B45309" stroke-width="2.5"/>
+  </g>
+</svg>

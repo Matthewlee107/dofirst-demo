@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)">  <rect x="20" y="138" width="320" height="44" rx="12" fill="#38BDF8" opacity="0.4"/>
+  <path d="M110 132 H250 L232 164 H128 Z" fill="#D97706" stroke="#78350F" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="180" y="154" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">限重 80 kg</text>
+  <rect x="34" y="42" width="84" height="68" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.5"/><text x="76" y="72" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">👨 爸爸</text><text x="76" y="96" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369A1" text-anchor="middle">80 kg</text>
+  <rect x="138" y="42" width="84" height="68" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5"/><text x="180" y="72" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">👧 姐姐</text><text x="180" y="96" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857" text-anchor="middle">40 kg</text>
+  <rect x="242" y="42" width="84" height="68" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/><text x="284" y="72" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">👦 細佬</text><text x="284" y="96" font-family="sans-serif" font-size="14" font-weight="bold" fill="#B45309" text-anchor="middle">40 kg</text></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#0284C7' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>三個人都識撐船，最少過河幾多轉？</text>
+</svg>

@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "locale": "en",
+    "speechLang": "en-US",
+    "displayName": "English"
+  },
+  "app": {
+    "name": "DoFirst",
+    "subtitle": "Playful Parent-Child Screen Gatekeeper",
+    "switchLang": "繁中"
+  },
+  "levels": {
+    "1": "Level 1 (Ages 3–5 · Pre-K/K)",
+    "2": "Level 2 (Ages 6–8 · Lower Primary)",
+    "3": "Level 3 (Ages 9–10 · Upper Primary)"
+  },
+  "subjects": {
+    "math": "Math",
+    "chinese": "Chinese",
+    "english": "English",
+    "science": "Science & Nature",
+    "humanities": "Humanities & Life",
+    "geography": "World Geography (L2–3)",
+    "flags": "Countries & Flags (L2–3)",
+    "capitals": "World Capitals (L2–3)",
+    "logic": "Logic & Reasoning (L2–3)",
+    "iq": "IQ & Brain Teasers (L2–3)",
+    "daily_life": "Daily Life Smarts (L2–3)"
+  },
+  "home": {
+    "greetingIdle": "Hi there! Ready to unlock playtime? Let's do 4 quick warm-up questions first!",
+    "greetingCooldown": "Eye-rest break time! Little Demon is recharging with you.",
+    "greetingBedtime": "Bedtime lock is on! Little Demon is asleep — see you at 7:00 AM!",
+    "greetingNoQuota": "All 3 daily quests are done for today! Let's play again tomorrow!",
+    "quotaLabel": "Quests Left Today",
+    "starsLabel": "Star Pity Progress",
+    "starsPityReady": "10 Stars Full! Guaranteed Legendary Prize!",
+    "redeemStarBtn": "Redeem 10 Stars for Legendary Prize",
+    "startTaskBtn": "Start Basic Quest (4 Questions)",
+    "parentZoneBtn": "Parent Zone",
+    "cooldownRemaining": "Cooldown Remaining",
+    "bedtimeNotice": "Bedtime Lock Active (21:00–07:00)"
+  },
+  "quiz": {
+    "basicHeader": "Basic Quest · Question {current} / {total}",
+    "bonusHeader": "Bonus Challenge · Stage {current} / 3 (Year-End)",
+    "readAloud": "Read Aloud",
+    "replayAudioBtn": "🔊 Replay",
+    "showPromptBtn": "📄 Question",
+    "promptModalTitle": "📄 Question Text",
+    "iqAudioHint": "🎧 Listen carefully & look at the picture (tap anytime to replay)",
+    "earnedMinutes": "Playtime Earned: {minutes} min",
+    "floorHint": "10-Min Safety Floor: You always get at least 10 min!",
+    "abandonBtn": "Give Up Round",
+    "abandonConfirm": "Give up this round? This uses 1 daily quest attempt and resets progress.",
+    "correctFeedback": "You got it right! Great job, +{add} min!",
+    "correctSpeechFirst": "You got it right! Great job, plus {add} minutes!",
+    "correctSpeechStreak": "You got it right again! You are awesome, plus {add} minutes!",
+    "wrongFeedback": "That's okay, you're already doing great! Let's check the little hint and keep going!",
+    "hintBtn": "💡 Little Hint",
+    "hintModalTitle": "💡 Little Hint",
+    "hintReadBtn": "🔊 Read Hint",
+    "hintCloseBtn": "Got it!",
+    "nextBtn": "Next Question",
+    "finishBasicBtn": "See My Playtime!"
+  },
+  "basicSummary": {
+    "title": "Basic Quest Complete!",
+    "scoreText": "You got {correct} / 4 right!",
+    "floorApplied": "10-Min Safety Floor activated — you still get to play!",
+    "totalMinutes": "{minutes} Minutes Unlocked",
+    "startPlayBtn": "Start Playing ({minutes} min)",
+    "tryBonusBtn": "Try Bonus Challenge (Up to +20 min + Mystery Chest!)",
+    "bonusDesc": "2 harder questions (+10 min each) + 1 Real-Life Action Card to open the Mystery Chest!"
+  },
+  "actionCard": {
+    "badge": "Bonus Stage 3 · Real-Life Action Card",
+    "weekendBadge": "Weekend Special",
+    "parentPrompt": "Once finished, hand the device to a parent to confirm:",
+    "parentConfirmBtn": "Parent Confirm → Open Mystery Chest!",
+    "skipToPlayBtn": "Skip Action Card & Start Playing"
+  },
+  "chest": {
+    "readyTitle": "Golden Chest Unlocked!",
+    "readyHint": "Tap the chest to see what surprise awaits!",
+    "tapToOpen": "Tap to Open!",
+    "pityBanner": "✨ 10-Star Pity Triggered: Guaranteed Legendary Prize!",
+    "capShiftedNotice": "(Weekly Legendary cap reached — 5% odds automatically shifted to Little Delight!)",
+    "ratesHint": "Drop Rates: Common 70% | Delight 25% | Legendary 5% (Max 1/week)",
+    "collectBtn": "Claim & Start Playing ({minutes} min)",
+    "collectOnlyBtn": "Claim & Return Home"
+  },
+  "playTimer": {
+    "title": "Happy Playtime",
+    "remainingLabel": "Time Remaining",
+    "gentleWarnBanner": "Gentle Heads-Up: Under 5 minutes left — getting ready to wrap up?",
+    "readyToStopBtn": "I'm Ready to Put It Away! (Bonus ⭐ +1 Star)",
+    "handBackSuccess": "So responsible! Little Demon awards you +1 Shiny Star!",
+    "timeUpTitle": "Time's Up!",
+    "timeUpDesc": "Hope you had fun! Starting a 30-minute eye-rest cooldown now.",
+    "backHomeBtn": "Hand Back Device (Start 30-Min Cooldown)"
+  },
+  "parentGate": {
+    "title": "Parental Gate",
+    "desc": "Ask a grown-up to solve this quick math check:",
+    "placeholder": "Enter answer",
+    "confirmBtn": "Unlock Parent Zone",
+    "wrongAnswer": "Not quite right — please let a parent try again!",
+    "cancelBtn": "Cancel"
+  },
+  "parentSettings": {
+    "title": "Parent Controls",
+    "ageSetting": "Child's Current Age (3–10 yrs)",
+    "ageAutoHint": "Question Level automatically advances as the app is used over time. Editing the age resets auto-progression.",
+    "ageStatusLabel": "Base {baseAge}y + {years}y used = Active Age {effectiveAge} ({grade} · Level {level})",
+    "ageResetToast": "Age updated to {age}. Auto-progression reset — now on {grade} (Level {level})!",
+    "simulateYearBtn": "Simulate +1 Year of Usage (Test Auto-Level)",
+    "subjectSetting": "Active Subjects (Pick at least 1)",
+    "subjectSelectAll": "Select All",
+    "subjectClearAll": "Clear All",
+    "subjectMinWarn": "Please pick at least 1 subject before saving!",
+    "voiceSetting": "Read-Aloud Voice",
+    "voiceAuto": "✨ Auto-Pick Best Natural Voice",
+    "voiceTestBtn": "🔊 Preview Voice",
+    "voiceSample": "Hi there! I am Little Demon. Finish 4 quick quests to unlock your golden chest and playtime!",
+    "voiceTip": "Tip: Microsoft Edge includes free Natural Neural voices (Aria / Jenny / HiuMaan). On iPhone, download Enhanced voices in iOS Accessibility settings.",
+    "voiceNone": "(Browser did not list custom voices; using default system voice)",
+    "levelSetting": "Active Question Level",
+    "weekendSetting": "Weekend Mode (Enable Weekend-Only Action Cards)",
+    "bedtimeSetting": "Bedtime Lock (Default 21:00–07:00)",
+    "weeklyLegendaryStatus": "Legendary Prizes Won This Week",
+    "dailyDelightStatus": "Little Delights Won Today",
+    "rewardLogTitle": "Recent Chest Rewards",
+    "rewardLogEmpty": "No chests opened yet — complete a Bonus Action Card to unlock one!",
+    "resetTodayBtn": "Reset Today's Quota & Cooldown (Test)",
+    "resetAllBtn": "Clear All Local Data",
+    "closeBtn": "Done"
+  },
+  "demoTools": {
+    "barTitle": "🧪 Demo Fast-Test Controls",
+    "fastForwardCooldown": "Skip 30m Cooldown",
+    "jumpTo5Min": "Jump to 5m Left",
+    "jumpTo10Sec": "Jump to 10s Left",
+    "toggleBedtime": "Toggle Bedtime",
+    "add3Stars": "Test +3 Stars",
+    "add1Year": "Simulate +1 Year"
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "chinese",
+  "subjectName": {
+    "zh-Hant": "中文",
+    "en": "Chinese"
+  },
+  "grade": "K2",
+  "level": 1,
+  "age": 4,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K2 量詞、情緒與生活短句理解）",
+  "questions": [
+    {
+      "id": "CHI-K2-01",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（常用量詞）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+      "thinkingSkill": "動物量詞配對",
+      "visualEmoji": "🐶",
+      "prompt": {
+        "zh-Hant": "草地上面有可愛嘅小狗喺度跑，應該點樣講先啱？",
+        "en": "A cute puppy is running on the grass. Which Chinese measure word matches 'one dog'?"
+      },
+      "speechText": {
+        "zh-Hant": "草地上面有可愛嘅小狗喺度跑，應該點樣講先啱？",
+        "en": "A cute puppy is running on the grass. Which Chinese measure word matches one dog?"
+      },
+      "options": {
+        "zh-Hant": ["一隻狗", "一本狗", "一架狗"],
+        "en": ["一隻狗 (zhi - for animals)", "一本狗 (ben - for books)", "一架狗 (jia - for vehicles)"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "小狗、小貓、小鳥等好多小動物，量詞都會用「隻」，所以係「一隻狗」！",
+        "en": "For animals like dogs, cats, and birds, we use the measure word '隻' (zhi)—一隻狗!"
+      }
+    },
+    {
+      "id": "CHI-K2-02",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（常用量詞）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+      "thinkingSkill": "物品量詞配對",
+      "visualEmoji": "📖",
+      "prompt": {
+        "zh-Hant": "老師叫我哋喺書架攞故事書嚟睇，應該講……",
+        "en": "Teacher asks us to pick a storybook from the shelf. Which phrase is right for 'one book'?"
+      },
+      "speechText": {
+        "zh-Hant": "老師叫我哋喺書架攞故事書嚟睇，應該點講呢？",
+        "en": "Teacher asks us to pick a storybook from the shelf. Which phrase is right for one book?"
+      },
+      "options": {
+        "zh-Hant": ["一隻書", "一本書", "一架書"],
+        "en": ["一隻書 (zhi - for animals)", "一本書 (ben - for books)", "一架書 (jia - for vehicles)"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "一頁一頁裝訂埋一齊嘅書本，要用量詞「本」，所以係「一本書」！",
+        "en": "Bound books use the measure word '本' (ben), so it is 一本書!"
+      }
+    },
+    {
+      "id": "CHI-K2-03",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（常用量詞）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+      "thinkingSkill": "生果量詞配對",
+      "visualEmoji": "🍎",
+      "prompt": {
+        "zh-Hant": "茶點時間，爸爸切咗一個紅蘋果俾你，正確嘅講法係邊個？",
+        "en": "At snack time, Dad slices a red apple for you. Which phrase correctly says 'one apple'?"
+      },
+      "speechText": {
+        "zh-Hant": "茶點時間，爸爸切咗一個紅蘋果俾你，正確嘅講法係邊個？",
+        "en": "At snack time, Dad slices a red apple for you. Which phrase correctly says one apple?"
+      },
+      "options": {
+        "zh-Hant": ["一本蘋果", "一架蘋果", "一個蘋果"],
+        "en": ["一本蘋果 (ben - for books)", "一架蘋果 (jia - for vehicles)", "一個蘋果 (ge - for round fruits/objects)"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "蘋果圓碌碌，我哋會講「一個蘋果」！",
+        "en": "For a round fruit like an apple, we say 一個蘋果!"
+      }
+    },
+    {
+      "id": "CHI-K2-04",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（常用量詞）／ MO DSEDJ 幼兒基本學力（交通工具量詞）",
+      "thinkingSkill": "交通工具量詞配對",
+      "visualEmoji": "🚌",
+      "prompt": {
+        "zh-Hant": "車站有巴士埋站喇，我哋會話見到……",
+        "en": "A bus is pulling into the bus stop! How do we say 'one bus' in Chinese?"
+      },
+      "speechText": {
+        "zh-Hant": "車站有巴士埋站喇，我哋會話見到邊一個呢？",
+        "en": "A bus is pulling into the bus stop! How do we say one bus in Chinese?"
+      },
+      "options": {
+        "zh-Hant": ["一架巴士", "一隻巴士", "一本巴士"],
+        "en": ["一架巴士 (jia - for vehicles)", "一隻巴士 (zhi - for animals)", "一本巴士 (ben - for books)"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "汽車、巴士、的士同單車呢啲交通工具，喺香港同澳門都會用量詞「架」，即係「一架巴士」！",
+        "en": "Vehicles like cars, buses, and bicycles use the measure word '架' (jia) in Hong Kong and Macau: 一架巴士!"
+      }
+    },
+    {
+      "id": "CHI-K2-05",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（生活動詞）／ MO DSEDJ 幼兒基本學力（生活自理詞彙）",
+      "thinkingSkill": "衛生習慣動詞配對",
+      "visualEmoji": "🧼💧🤲",
+      "prompt": {
+        "zh-Hant": "去完洗手間同食茶點之前，我哋一定要用番梘同清水做咩呀？",
+        "en": "After using the toilet and before snack time, what must we do with soap and water?"
+      },
+      "speechText": {
+        "zh-Hant": "去完洗手間同食茶點之前，我哋一定要用番梘同清水做咩呀？",
+        "en": "After using the toilet and before snack time, what must we do with soap and water?"
+      },
+      "options": {
+        "zh-Hant": ["刷牙", "洗手", "睡覺"],
+        "en": ["Brush teeth", "Wash hands", "Sleep"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "用番梘「洗手」可以洗走細菌，咁食嘢先會健康！",
+        "en": "Washing our hands with soap removes germs so we stay healthy!"
+      }
+    },
+    {
+      "id": "CHI-K2-06",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（生活動詞）／ MO DSEDJ 幼兒基本學力（生活自理詞彙）",
+      "thinkingSkill": "生活動詞識別",
+      "visualEmoji": "🪥😁✨",
+      "prompt": {
+        "zh-Hant": "食完晚飯臨瞓前，媽媽提醒你要「______」，保護牙齒唔好蛀牙！",
+        "en": "After dinner and before bed, Mom reminds you to '...' so your teeth stay cavity-free!"
+      },
+      "speechText": {
+        "zh-Hant": "食完晚飯臨瞓前，媽媽提醒你要做咩動作嚟保護牙齒唔好蛀牙呀？",
+        "en": "After dinner and before bed, what does Mom remind you to do to keep your teeth cavity-free?"
+      },
+      "options": {
+        "zh-Hant": ["著鞋", "跳繩", "刷牙"],
+        "en": ["Put on shoes", "Jump rope", "Brush teeth"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "早晚「刷牙」可以刷走食物殘渣，唔會蛀牙！",
+        "en": "Brushing our teeth every morning and night keeps cavities away!"
+      }
+    },
+    {
+      "id": "CHI-K2-07",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（生活動詞）／ MO DSEDJ 幼兒基本學力（日常動作詞彙）",
+      "thinkingSkill": "生活作息動詞識別",
+      "visualEmoji": "🍚🥢🍲",
+      "prompt": {
+        "zh-Hant": "中午十二點半，同學仔齊齊坐喺飯枱前拎起湯匙，大家準備做咩？",
+        "en": "At 12:30 PM, everyone sits neatly at the dining table holding their spoons. What are they ready to do?"
+      },
+      "speechText": {
+        "zh-Hant": "中午十二點半，同學仔齊齊坐喺飯枱前拎起湯匙，大家準備做咩？",
+        "en": "At 12:30 PM, everyone sits neatly at the dining table holding their spoons. What are they ready to do?"
+      },
+      "options": {
+        "zh-Hant": ["食飯", "踢波", "沖涼"],
+        "en": ["Eat lunch", "Play football", "Take a bath"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "坐喺飯枱拎起湯匙，就係準備「食飯」喇！食飯前記得洗手呀。",
+        "en": "Sitting at the table with a spoon means it's time to eat! Remember to wash your hands first."
+      }
+    },
+    {
+      "id": "CHI-K2-08",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（閱讀習慣與動詞）／ MO DSEDJ 幼兒基本學力（學習活動詞彙）",
+      "thinkingSkill": "場所與動詞匹配",
+      "visualEmoji": "📚👀🤫",
+      "prompt": {
+        "zh-Hant": "星期六爸爸帶你去社區圖書館，坐低之後我哋會安靜咁……",
+        "en": "On Saturday, Dad takes you to the community library. After sitting down, what do we quietly do?"
+      },
+      "speechText": {
+        "zh-Hant": "星期六爸爸帶你去社區圖書館，坐低之後我哋會安靜咁做咩呀？",
+        "en": "On Saturday, Dad takes you to the community library. After sitting down, what do we quietly do?"
+      },
+      "options": {
+        "zh-Hant": ["游水", "睇書", "唱歌"],
+        "en": ["Swim", "Read books", "Sing"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "喺圖書館入面要安靜「睇書」，唔可以大聲叫或者跑嚟跑去。",
+        "en": "In the library, we quietly read books and do not shout or run around."
+      }
+    },
+    {
+      "id": "CHI-K2-09",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 個人與群體（情緒表達詞彙）／ MO DSEDJ 幼兒基本學力（情緒認知）",
+      "thinkingSkill": "情境情緒識別",
+      "visualEmoji": "🎡🎉😄",
+      "prompt": {
+        "zh-Hant": "今日係你生日，爸爸媽媽帶你去海洋公園睇熊貓同坐摩天輪！你覺得點呀？",
+        "en": "Today is your birthday, and Mom and Dad take you to Ocean Park to see pandas and ride the Ferris wheel! How do you feel?"
+      },
+      "speechText": {
+        "zh-Hant": "今日係你生日，爸爸媽媽帶你去海洋公園睇熊貓同坐摩天輪！你覺得點呀？",
+        "en": "Today is your birthday, and Mom and Dad take you to Ocean Park to see pandas and ride the Ferris wheel! How do you feel?"
+      },
+      "options": {
+        "zh-Hant": ["傷心", "嬲", "開心"],
+        "en": ["Sad", "Angry", "Happy"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "生日又去玩，心情一定好「開心」啦！",
+        "en": "Celebrating your birthday at the park makes you feel super happy!"
+      }
+    },
+    {
+      "id": "CHI-K2-10",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 個人與群體（情緒表達詞彙）／ MO DSEDJ 幼兒基本學力（情緒認知）",
+      "thinkingSkill": "情境情緒識別",
+      "visualEmoji": "🍦⬇️😢",
+      "prompt": {
+        "zh-Hant": "剛買嘅士多啤梨雪糕唔小心跌咗落地食唔到，妹妹眼濕濕，佢覺得好……",
+        "en": "Little sister's brand new strawberry ice cream fell on the ground and her eyes got watery. How does she feel?"
+      },
+      "speechText": {
+        "zh-Hant": "剛買嘅士多啤梨雪糕唔小心跌咗落地食唔到，妹妹眼濕濕，佢覺得好點樣呀？",
+        "en": "Little sister's brand new strawberry ice cream fell on the ground and her eyes got watery. How does she feel?"
+      },
+      "options": {
+        "zh-Hant": ["傷心", "開心", "肚餓"],
+        "en": ["Sad", "Happy", "Hungry"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "心愛嘅雪糕跌咗落地下，感覺失落想喊，就係「傷心」。",
+        "en": "When a favorite treat falls on the ground and you feel like crying, that feeling is 'sad'."
+      }
+    },
+    {
+      "id": "CHI-K2-11",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 個人與群體（情緒表達詞彙）／ MO DSEDJ 幼兒基本學力（情緒管理認知）",
+      "thinkingSkill": "情緒詞彙與社交理解",
+      "visualEmoji": "🚗✋😠",
+      "prompt": {
+        "zh-Hant": "小強未問過你就搶走你手上玩緊嘅玩具車，你覺得好……",
+        "en": "Siu Keung snatches your toy car right out of your hands without asking. How do you feel?"
+      },
+      "speechText": {
+        "zh-Hant": "小強未問過你就搶走你手上玩緊嘅玩具車，你覺得好點樣呀？",
+        "en": "Siu Keung snatches your toy car right out of your hands without asking. How do you feel?"
+      },
+      "options": {
+        "zh-Hant": ["開心", "嬲", "眼訓"],
+        "en": ["Happy", "Angry", "Sleepy"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "俾人搶走玩具會覺得「嬲」，但唔可以打人，要講出嚟或者請老師幫手。",
+        "en": "Having a toy snatched makes us feel angry—instead of hitting, we should use our words or ask a teacher for help."
+      }
+    },
+    {
+      "id": "CHI-K2-12",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 個人與群體（情緒表達詞彙）／ MO DSEDJ 幼兒基本學力（情緒認知）",
+      "thinkingSkill": "情緒詞彙識別",
+      "visualEmoji": "⛈️⚡🐻",
+      "prompt": {
+        "zh-Hant": "夜晚行雷「轟隆」一聲好大聲，小熊縮埋喺被窩入面，佢覺得好……",
+        "en": "At night, loud thunder goes 'BOOM!' and Little Bear hides under his blanket. How does he feel?"
+      },
+      "speechText": {
+        "zh-Hant": "夜晚行雷轟隆一聲好大聲，小熊縮埋喺被窩入面，佢覺得好點樣呀？",
+        "en": "At night, loud thunder goes BOOM and Little Bear hides under his blanket. How does he feel?"
+      },
+      "options": {
+        "zh-Hant": ["開心", "口渴", "驚"],
+        "en": ["Happy", "Thirsty", "Scared"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "行雷好大聲會令人覺得「驚」（害怕），有爸爸媽媽抱住就會安心好多！",
+        "en": "Loud thunder can make us feel scared—a warm hug from Mom or Dad helps us feel safe!"
+      }
+    },
+    {
+      "id": "CHI-K2-13",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（短句聆聽理解）／ MO DSEDJ 幼兒基本學力（聽覺理解）",
+      "thinkingSkill": "單句聆聽與行動推論",
+      "visualEmoji": "🛏️🥱🌙",
+      "prompt": {
+        "zh-Hant": "聽一聽呢句話：「弟弟好眼訓，佢上床蓋好被。」弟弟準備做咩呀？",
+        "en": "Listen to this sentence: 'Little brother is very sleepy; he climbs into bed and pulls up the blanket.' What is he about to do?"
+      },
+      "speechText": {
+        "zh-Hant": "聽一聽呢句話：弟弟好眼訓，佢上床蓋好被。弟弟準備做咩呀？",
+        "en": "Listen to this sentence: Little brother is very sleepy; he climbs into bed and pulls up the blanket. What is he about to do?"
+      },
+      "options": {
+        "zh-Hant": ["瞓覺", "食早餐", "去公園"],
+        "en": ["Go to sleep", "Eat breakfast", "Go to the park"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "弟弟好眼訓又蓋好被，即係準備「瞓覺」喇！",
+        "en": "He is sleepy and pulled up the blanket, which means he is going to sleep!"
+      }
+    },
+    {
+      "id": "CHI-K2-14",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（短句聆聽理解）／ MO DSEDJ 幼兒基本學力（語意理解）",
+      "thinkingSkill": "單句線索推理",
+      "visualEmoji": "👨☂️🚪",
+      "prompt": {
+        "zh-Hant": "聽一聽呢句話：「爸爸拎起把遮先至行出門口。」估下出面嘅天氣係點？",
+        "en": "Listen to this sentence: 'Dad picks up an umbrella before walking out the door.' What is the weather likely like outside?"
+      },
+      "speechText": {
+        "zh-Hant": "聽一聽呢句話：爸爸拎起把遮先至行出門口。估下出面嘅天氣係點？",
+        "en": "Listen to this sentence: Dad picks up an umbrella before walking out the door. What is the weather likely like outside?"
+      },
+      "options": {
+        "zh-Hant": ["落雪", "落雨", "打風停課"],
+        "en": ["Snowing", "Raining", "A typhoon signal"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "出門口要帶遮，通常就係因為出面「落雨」或者準備落雨！",
+        "en": "Taking an umbrella when going out means it is raining or about to rain!"
+      }
+    },
+    {
+      "id": "CHI-K2-15",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（成雙物品量詞）／ MO DSEDJ 幼兒基本學力（量詞運用）",
+      "thinkingSkill": "成雙物品量詞辨識",
+      "visualEmoji": "👟👟",
+      "prompt": {
+        "zh-Hant": "上體能課要着白色運動鞋，左腳一隻、右腳一隻加埋一齊，我哋叫……",
+        "en": "For PE class we wear white sneakers—one for the left foot and one for the right foot. Together we call them..."
+      },
+      "speechText": {
+        "zh-Hant": "上體能課要着白色運動鞋，左腳一隻、右腳一隻加埋一齊，我哋叫咩呢？",
+        "en": "For PE class we wear white sneakers, one for the left foot and one for the right foot. Together what do we call them?"
+      },
+      "options": {
+        "zh-Hant": ["一條鞋", "一本鞋", "一對鞋"],
+        "en": ["一條鞋 (tiao - for long things)", "一本鞋 (ben - for books)", "一對鞋 (dui - a pair)"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "鞋係左右成雙嘅，所以香港同澳門都會講「一對鞋」（或者「一雙鞋」）！",
+        "en": "Shoes come in twos, so we say 一對鞋 (a pair of shoes)!"
+      }
+    },
+    {
+      "id": "CHI-K2-16",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（生活動詞）／ MO DSEDJ 幼兒基本學力（良好自理習慣）",
+      "thinkingSkill": "生活好習慣動詞識別",
+      "visualEmoji": "🧸📦✨",
+      "prompt": {
+        "zh-Hant": "玩完積木同公仔，將佢哋整齊放返入玩具箱，呢個動作叫做……",
+        "en": "After playing with blocks and plushies, putting them neatly back into the toy box is called..."
+      },
+      "speechText": {
+        "zh-Hant": "玩完積木同公仔，將佢哋整齊放返入玩具箱，呢個動作叫做咩呀？",
+        "en": "After playing with blocks and plushies, putting them neatly back into the toy box is called what?"
+      },
+      "options": {
+        "zh-Hant": ["執玩具", "掟玩具", "買玩具"],
+        "en": ["Tidying up toys", "Throwing toys", "Buying toys"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "玩完自己「執玩具」放返原位，係負責任嘅好習慣！",
+        "en": "Tidying up toys and putting them back after playing is a great, responsible habit!"
+      }
+    },
+    {
+      "id": "CHI-K2-17",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（綜合量詞搭配）／ MO DSEDJ 幼兒基本學力（量詞分類應用）",
+      "thinkingSkill": "雙物品量詞分類配對",
+      "visualEmoji": "🍎➕📖",
+      "prompt": {
+        "zh-Hant": "媽媽喺超級市場同書店買咗兩樣嘢返嚟，邊一組量詞全部講啱晒？",
+        "en": "Mom bought an apple and a book from the supermarket and bookstore. Which option uses BOTH measure words correctly?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽喺超級市場同書店買咗蘋果同圖書返嚟，邊一組量詞全部講啱晒？",
+        "en": "Mom bought an apple and a book from the supermarket and bookstore. Which option uses both measure words correctly?"
+      },
+      "options": {
+        "zh-Hant": ["一隻蘋果、一本書", "一個蘋果、一本書", "一架蘋果、一個書"],
+        "en": ["一隻蘋果、一本書", "一個蘋果、一本書", "一架蘋果、一個書"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "蘋果用量詞「個」，書本用量詞「本」，所以「一個蘋果、一本書」兩個都啱晒！",
+        "en": "Apples use '個' and books use '本', so '一個蘋果、一本書' is completely right!"
+      }
+    },
+    {
+      "id": "CHI-K2-18",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 個人與群體（社交禮貌與寬容）／ MO DSEDJ 幼兒基本學力（同理心對話）",
+      "thinkingSkill": "情緒轉化與禮貌回應",
+      "visualEmoji": "🎨📄🤝",
+      "prompt": {
+        "zh-Hant": "小明唔小心整皺咗你張畫紙，佢好唔好意思咁同你講「對唔住」。你有禮貌咁原諒佢，應該點回應？",
+        "en": "Siu Ming accidentally crinkled your drawing paper and says 'I'm sorry' shyly. How do you politely forgive him?"
+      },
+      "speechText": {
+        "zh-Hant": "小明唔小心整皺咗你張畫紙，佢好唔好意思咁同你講對唔住。你有禮貌咁原諒佢，應該點回應？",
+        "en": "Siu Ming accidentally crinkled your drawing paper and says I'm sorry shyly. How do you politely forgive him?"
+      },
+      "options": {
+        "zh-Hant": ["多謝你！", "我好肚餓！", "唔緊要，一齊整返平佢啦！"],
+        "en": ["Thank you!", "I'm hungry!", "It's okay, let's flatten it together!"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "聽到別人講「對唔住」，用溫柔嘅語氣講「唔緊要」，大家又可以開心一齊玩！",
+        "en": "When someone says 'I'm sorry', replying kindly with 'It's okay' helps everyone stay happy friends!"
+      }
+    },
+    {
+      "id": "CHI-K2-19",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（短句理解與推論）／ MO DSEDJ 幼兒基本學力（生活因果推論）",
+      "thinkingSkill": "生活因果閱讀推論",
+      "visualEmoji": "🏃‍♀️💦🍶",
+      "prompt": {
+        "zh-Hant": "「妹妹帶住水壺同毛巾，喺公園跑嚟跑去，流晒大汗。」點解佢要帶水壺呀？",
+        "en": "'Little sister brings a water bottle and towel, runs around the park, and gets sweaty.' Why did she bring a water bottle?"
+      },
+      "speechText": {
+        "zh-Hant": "妹妹帶住水壺同毛巾，喺公園跑嚟跑去，流晒大汗。點解佢要帶水壺呀？",
+        "en": "Little sister brings a water bottle and towel, runs around the park, and gets sweaty. Why did she bring a water bottle?"
+      },
+      "options": {
+        "zh-Hant": ["口渴嗰陣可以飲水", "用嚟畫畫", "用嚟刷牙"],
+        "en": ["To drink water when thirsty", "To paint pictures", "To brush teeth"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "做運動流汗會流失水分，帶「水壺」就係為咗口渴嗰陣隨時飲水補充水分！",
+        "en": "Running and sweating makes us thirsty, so bringing a water bottle lets us drink water anytime!"
+      }
+    },
+    {
+      "id": "CHI-K2-20",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4歲）",
+        "en": "K2 / Nursery (Age 4)"
+      },
+      "curriculumStandard": "HK EDB 幼兒語文（因果詞句理解）／ MO DSEDJ 幼兒基本學力（生活解難理解）",
+      "thinkingSkill": "情境因果理解",
+      "visualEmoji": "☀️🍦💧",
+      "prompt": {
+        "zh-Hant": "「今日太陽好猛，雪糕就嚟溶晒喇！」爸爸叫我哋點做呀？",
+        "en": "'The sun is so bright today and the ice cream is about to melt!' What does Dad want us to do?"
+      },
+      "speechText": {
+        "zh-Hant": "今日太陽好猛，雪糕就嚟溶晒喇！爸爸叫我哋點做呀？",
+        "en": "The sun is so bright today and the ice cream is about to melt! What does Dad want us to do?"
+      },
+      "options": {
+        "zh-Hant": ["放喺太陽下面曬", "快啲食咗支雪糕", "拎去煲熱佢"],
+        "en": ["Leave it in the sun", "Eat the ice cream quickly", "Boil it hot"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "天氣熱雪糕會溶化成水，所以要快啲食晒先唔會滴到周圍都係！",
+        "en": "Ice cream melts quickly in hot weather, so eating it quickly keeps it from dripping everywhere!"
+      }
+    }
+  ]
+}

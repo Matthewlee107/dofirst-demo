@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bodyGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#4EE3D4"/>
+      <stop offset="70%" stop-color="#2EC4B6"/>
+      <stop offset="100%" stop-color="#1B9AAA"/>
+    </radialGradient>
+    <linearGradient id="chestGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#F5B700"/>
+    </linearGradient>
+  </defs>
+  <!-- Ground Shadow -->
+  <ellipse cx="256" cy="456" rx="125" ry="20" fill="#0F172A" opacity="0.12"/>
+  <!-- Cute Tiny Bat Wings -->
+  <path d="M115 245 C70 210, 52 245, 76 285 C92 276, 102 288, 122 285 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M397 245 C442 210, 460 245, 436 285 C420 276, 410 288, 390 285 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Rounded Little Horns -->
+  <path d="M172 135 C150 92, 178 75, 202 108 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M340 135 C362 92, 334 75, 310 108 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Round Feet -->
+  <ellipse cx="195" cy="426" rx="34" ry="22" fill="#1B9AAA"/>
+  <ellipse cx="317" cy="426" rx="34" ry="22" fill="#1B9AAA"/>
+  <!-- Round Body -->
+  <rect x="116" y="108" width="280" height="316" rx="135" fill="url(#bodyGrad)" stroke="#13727E" stroke-width="7"/>
+  <!-- Soft Belly -->
+  <ellipse cx="256" cy="316" rx="95" ry="86" fill="#CBF3F0" opacity="0.88"/>
+  <!-- Eyes -->
+  <circle cx="206" cy="212" r="24" fill="#1E293B"/>
+  <circle cx="199" cy="204" r="8" fill="#FFFFFF"/>
+  <circle cx="214" cy="219" r="4" fill="#FFFFFF"/>
+  <circle cx="306" cy="212" r="24" fill="#1E293B"/>
+  <circle cx="299" cy="204" r="8" fill="#FFFFFF"/>
+  <circle cx="314" cy="219" r="4" fill="#FFFFFF"/>
+  <!-- Blush -->
+  <ellipse cx="168" cy="236" rx="18" ry="10" fill="#FF9F9F" opacity="0.7"/>
+  <ellipse cx="344" cy="236" rx="18" ry="10" fill="#FF9F9F" opacity="0.7"/>
+  <!-- Friendly Smile with Tiny Cute Tooth -->
+  <path d="M230 245 Q256 268 282 245" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="244,251 251,260 256,253" fill="#FFFFFF"/>
+  <!-- Golden Treasure Chest Held in Front -->
+  <rect x="168" y="294" width="176" height="114" rx="22" fill="url(#chestGrad)" stroke="#B45309" stroke-width="7"/>
+  <path d="M168 338 H344" stroke="#B45309" stroke-width="7"/>
+  <rect x="192" y="294" width="16" height="114" fill="#D97706" opacity="0.35"/>
+  <rect x="304" y="294" width="16" height="114" fill="#D97706" opacity="0.35"/>
+  <!-- Checkmark Shield Lock -->
+  <circle cx="256" cy="342" r="28" fill="#10B981" stroke="#B45309" stroke-width="6"/>
+  <path d="M243 342 L252 351 L270 332" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Chubby Hands Holding Chest -->
+  <ellipse cx="162" cy="346" rx="26" ry="22" fill="#2EC4B6" stroke="#13727E" stroke-width="6"/>
+  <ellipse cx="350" cy="346" rx="26" ry="22" fill="#2EC4B6" stroke="#13727E" stroke-width="6"/>
+</svg>

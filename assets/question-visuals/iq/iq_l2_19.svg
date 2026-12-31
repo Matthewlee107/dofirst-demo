@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#FEFCE8"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)">  <path d="M84 114 H276 Q266 174 180 174 Q94 174 84 114 Z" fill="#FFFFFF" stroke="#E11D48" stroke-width="4"/>
+  <text x="180" y="102" font-family="sans-serif" font-size="28" text-anchor="middle">🍓🍓🍓🍓</text>
+  <rect x="230" y="34" width="106" height="44" rx="14" fill="#FFE4E6" stroke="#F43F5E" stroke-width="2.5"/>
+  <text x="283" y="63" font-family="sans-serif" font-size="20" font-weight="bold" fill="#BE123C" text-anchor="middle">你攞走 🍓🍓</text></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#E11D48' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>你伸手攞走 2 粒，咁「你」有幾多粒？</text>
+</svg>

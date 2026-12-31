@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160">
+  <rect width="360" height="160" rx="18" fill="#EFF6FF"/>
+  <!-- Bus A Row -->
+  <rect x="20" y="24" width="320" height="46" rx="12" fill="#FFFFFF" stroke="#EF4444" stroke-width="2.5"/>
+  <rect x="30" y="33" width="54" height="28" rx="8" fill="#EF4444"/>
+  <text x="57" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A 線</text>
+  <text x="98" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E293B">9:00 起，每 4 分鐘一班</text>
+  <!-- Bus B Row -->
+  <rect x="20" y="88" width="320" height="46" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="30" y="97" width="54" height="28" rx="8" fill="#2563EB"/>
+  <text x="57" y="116" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B 線</text>
+  <text x="98" y="116" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E293B">9:00 起，每 6 分鐘一班</text>
+</svg>

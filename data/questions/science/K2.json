@@ -1,0 +1,622 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "science",
+  "subjectName": {
+    "zh-Hant": "科學與自然",
+    "en": "Science & Nature"
+  },
+  "grade": "K2",
+  "level": 1,
+  "age": 4,
+  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（大自然與生活）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與科學領域・K2 生物與物質初探）",
+  "questions": [
+    {
+      "id": "SCI-K2-01",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（植物生長需要）",
+      "thinkingSkill": "觀察植物基本生存條件",
+      "visualEmoji": "🌱 ☀️ 💧",
+      "prompt": {
+        "zh-Hant": "幼稚園課室窗台種咗一盤綠豆苗，小朋友每日要幫佢做啲咩先可以健康長大呀？",
+        "en": "Your class planted mung bean sprouts on the windowsill. What do they need every day to grow healthy and tall?"
+      },
+      "speechText": {
+        "zh-Hant": "幼稚園課室窗台種咗一盤綠豆苗，小朋友每日要幫佢做啲咩先可以健康長大呀？",
+        "en": "Your class planted mung bean sprouts on the windowsill. What do they need every day to grow healthy and tall?"
+      },
+      "options": {
+        "zh-Hant": ["倒汽水落泥土", "放喺全黑嘅櫃入面", "淋適量清水同曬太陽"],
+        "en": ["Pour soda into the soil", "Hide them inside a dark cupboard", "Give them water and sunlight"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "植物好似我哋飲水一樣，需要清水、陽光同空氣先會慢慢長大開花！",
+        "en": "Just like we drink water, plants need clean water, sunlight, and air to grow strong!"
+      }
+    },
+    {
+      "id": "SCI-K2-02",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（植物生長觀察）",
+      "thinkingSkill": "因果觀察與植物照顧",
+      "visualEmoji": "🥀 🪴 💧",
+      "prompt": {
+        "zh-Hant": "窗邊盤小盆栽嘅泥土乾晒，啲葉仲垂低晒，最急切需要啲咩？",
+        "en": "The soil in a potted plant by the window is bone dry and its leaves are drooping. What does it need right away?"
+      },
+      "speechText": {
+        "zh-Hant": "窗邊盤小盆栽嘅泥土乾晒，啲葉仲垂低晒，最急切需要啲咩？",
+        "en": "The soil in a potted plant by the window is bone dry and its leaves are drooping. What does it need right away?"
+      },
+      "options": {
+        "zh-Hant": ["淋啲水落泥土", "擺多啲玩具喺旁邊", "用布蓋住啲葉"],
+        "en": ["Water the soil", "Put more toys beside it", "Cover the leaves with cloth"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "盆栽缺水就會垂低葉片，淋返適量清水之後，樹根飲到水就會精神返啦！",
+        "en": "Drooping leaves and dry soil tell us the plant is thirsty. Watering the roots helps it perk back up!"
+      }
+    },
+    {
+      "id": "SCI-K2-03",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（浮與沉生活經驗）",
+      "thinkingSkill": "物質浮沉直覺預測",
+      "visualEmoji": "🛁 🦆 🪨",
+      "prompt": {
+        "zh-Hant": "沖涼時將黃色膠鴨仔同重重嘅小石頭一齊放入水盆，邊樣會浮喺水面？",
+        "en": "At bath time, you put a yellow rubber duck and a heavy pebble into the tub. Which one floats on top?"
+      },
+      "speechText": {
+        "zh-Hant": "沖涼時將黃色膠鴨仔同重重嘅小石頭一齊放入水盆，邊樣會浮喺水面？",
+        "en": "At bath time, you put a yellow rubber duck and a heavy pebble into the tub. Which one floats on top?"
+      },
+      "options": {
+        "zh-Hant": ["小石頭", "黃色膠鴨仔", "兩樣一齊沉底"],
+        "en": ["The pebble", "The yellow rubber duck", "Both sink to the bottom"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "膠鴨仔入面裝滿空氣又好輕，所以會浮喺水面；石頭又實又重，就會沉落水底！",
+        "en": "The rubber duck is light and filled with air, so it floats, while the heavy stone sinks to the bottom!"
+      }
+    },
+    {
+      "id": "SCI-K2-04",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（浮與沉生活經驗）",
+      "thinkingSkill": "物件沉浮分類",
+      "visualEmoji": "🪣 💧 🔑 🪵",
+      "prompt": {
+        "zh-Hant": "做浮沉小實驗時，邊一樣物件放入水桶後會沉落水底？",
+        "en": "In a sink-or-float experiment, which object will sink to the bottom of a bucket of water?"
+      },
+      "speechText": {
+        "zh-Hant": "做浮沉小實驗時，邊一樣物件放入水桶後會沉落水底？",
+        "en": "In a sink-or-float experiment, which object will sink to the bottom of a bucket of water?"
+      },
+      "options": {
+        "zh-Hant": ["吹脹咗嘅氣球", "發泡膠板", "鐵鎖匙"],
+        "en": ["An inflated balloon", "A piece of foam board", "A metal key"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "鐵鎖匙係金屬做嘅，又重又實，一放入水就會沉落底；氣球同發泡膠就會浮起。",
+        "en": "A metal key is dense and heavy for its size so it sinks, whereas balloons and foam float easily."
+      }
+    },
+    {
+      "id": "SCI-K2-05",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（生物與非生物分辨）",
+      "thinkingSkill": "生命特徵分類（需要食物與長大）",
+      "visualEmoji": "🐶 vs 🤖 🚗",
+      "prompt": {
+        "zh-Hant": "小狗、玩具機械人同積木車入面，邊一個係有生命、需要飲水同食嘢先會長大嘅「生物」？",
+        "en": "Between a puppy, a toy robot, and a toy car, which one is a living thing that needs food and water to grow?"
+      },
+      "speechText": {
+        "zh-Hant": "小狗、玩具機械人同積木車入面，邊一個係有生命、需要飲水同食嘢先會長大嘅生物？",
+        "en": "Between a puppy, a toy robot, and a toy car, which one is a living thing that needs food and water to grow?"
+      },
+      "options": {
+        "zh-Hant": ["小狗", "玩具機械人", "積木車"],
+        "en": ["The puppy", "The toy robot", "The brick toy car"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "小狗會呼吸、飲水、食狗糧同慢慢長大，係有生命嘅生物；玩具就唔會自己長大。",
+        "en": "A puppy breathes, drinks, eats, and grows — that makes it alive! Toys cannot grow on their own."
+      }
+    },
+    {
+      "id": "SCI-K2-06",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（生物與非生物分辨）",
+      "thinkingSkill": "植物也是生物的認知",
+      "visualEmoji": "🌻 🪴 vs ⚽ 🧸",
+      "prompt": {
+        "zh-Hant": "太陽花、足球同膠公仔入面，邊樣雖然唔會行路，但都係有生命、會慢慢長高？",
+        "en": "Among a sunflower, a soccer ball, and a plastic doll, which one cannot walk yet is still a living thing that grows?"
+      },
+      "speechText": {
+        "zh-Hant": "太陽花、足球同膠公仔入面，邊樣雖然唔會行路，但都係有生命、會慢慢長高？",
+        "en": "Among a sunflower, a soccer ball, and a plastic doll, which one cannot walk yet is still a living thing that grows?"
+      },
+      "options": {
+        "zh-Hant": ["足球", "太陽花", "膠公仔"],
+        "en": ["The soccer ball", "The sunflower", "The plastic doll"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "植物雖然唔會四圍走，但太陽花會吸水、長高同開花，係有生命嘅生物呀！",
+        "en": "Even though plants stay in one spot, a sunflower drinks water, grows taller, and blooms — plants are alive!"
+      }
+    },
+    {
+      "id": "SCI-K2-07",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物成長變化）",
+      "thinkingSkill": "動物生命週期觀察",
+      "visualEmoji": "🐛 🍃 ➡️ 🦋",
+      "prompt": {
+        "zh-Hant": "喺公園樹葉上面爬緊嘅毛毛蟲，慢慢結繭之後，長大會變成邊種靚靚動物？",
+        "en": "A caterpillar crawls on park leaves and makes a cocoon. When it grows up, what beautiful creature does it become?"
+      },
+      "speechText": {
+        "zh-Hant": "喺公園樹葉上面爬緊嘅毛毛蟲，慢慢結繭之後，長大會變成邊種靚靚動物？",
+        "en": "A caterpillar crawls on park leaves and makes a cocoon. When it grows up, what beautiful creature does it become?"
+      },
+      "options": {
+        "zh-Hant": ["青蛙", "小鳥", "蝴蝶"],
+        "en": ["A frog", "A bird", "A butterfly"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "毛毛蟲食飽樹葉後會變成蛹，再破繭而出變成靚靚嘅蝴蝶飛去採花蜜！",
+        "en": "After eating leaves and resting inside its chrysalis, a caterpillar transforms into a butterfly!"
+      }
+    },
+    {
+      "id": "SCI-K2-08",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物幼體與成體配對）",
+      "thinkingSkill": "動物成長變化配對",
+      "visualEmoji": "🐸 💧 ❓",
+      "prompt": {
+        "zh-Hant": "池塘入面有條黑色、拖住長尾巴游水嘅「蝌蚪」，佢長大後會變成邊個？",
+        "en": "In a pond, a little dark tadpole swims with its long tail. Who does it grow up to be?"
+      },
+      "speechText": {
+        "zh-Hant": "池塘入面有條黑色、拖住長尾巴游水嘅蝌蚪，佢長大後會變成邊個？",
+        "en": "In a pond, a little dark tadpole swims with its long tail. Who does it grow up to be?"
+      },
+      "options": {
+        "zh-Hant": ["青蛙", "金魚", "鴨仔"],
+        "en": ["A frog", "A goldfish", "A duckling"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "蝌蚪係青蛙嘅 BB！佢會先長出四隻腳，尾巴慢慢收短，變成上岸跳嘅青蛙。",
+        "en": "A tadpole is a baby frog! It grows four legs, loses its tail, and hops onto land as a frog."
+      }
+    },
+    {
+      "id": "SCI-K2-09",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物飲食習慣）",
+      "thinkingSkill": "動物食性與食物配對",
+      "visualEmoji": "🐼 🎋 ❓",
+      "prompt": {
+        "zh-Hant": "去海洋公園睇大熊貓「盈盈」「樂樂」同佢哋嘅熊貓 BB，大熊貓每日最鍾意咬咩嚟食？",
+        "en": "At Ocean Park, giant pandas spend hours munching their favorite food. What do giant pandas love to eat?"
+      },
+      "speechText": {
+        "zh-Hant": "去海洋公園睇大熊貓盈盈樂樂同佢哋嘅熊貓寶寶，大熊貓每日最鍾意咬咩嚟食？",
+        "en": "At Ocean Park, giant pandas spend hours munching their favorite food. What do giant pandas love to eat?"
+      },
+      "options": {
+        "zh-Hant": ["小魚乾", "新鮮竹葉同竹筍", "芝士蛋糕"],
+        "en": ["Dried little fish", "Fresh bamboo leaves and shoots", "Cheesecake"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "大熊貓幾乎成日都喺度咬青翠嘅竹葉同竹筍，竹子係佢哋最主要嘅食物！",
+        "en": "Giant pandas love crunching on fresh green bamboo leaves and shoots every day!"
+      }
+    },
+    {
+      "id": "SCI-K2-10",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物飲食習慣）",
+      "thinkingSkill": "動物食性觀察",
+      "visualEmoji": "🐰 🥬 🥕",
+      "prompt": {
+        "zh-Hant": "長耳朵嘅小白兔最鍾意食邊類食物呢？",
+        "en": "Which kind of food does a floppy-eared white rabbit love to eat?"
+      },
+      "speechText": {
+        "zh-Hant": "長耳朵嘅小白兔最鍾意食邊類食物呢？",
+        "en": "Which kind of food does a floppy-eared white rabbit love to eat?"
+      },
+      "options": {
+        "zh-Hant": ["骨頭", "朱古力", "菜葉同紅蘿蔔"],
+        "en": ["Bones", "Chocolate", "Leafy greens and carrots"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "兔仔係食草動物，鍾意食草、菜葉同少量紅蘿蔔，唔可以食朱古力架！",
+        "en": "Rabbits are plant-eaters that enjoy hay, leafy greens, and bits of carrot — never chocolate!"
+      }
+    },
+    {
+      "id": "SCI-K2-11",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物親子與特徵）",
+      "thinkingSkill": "動物幼體與父母特徵比較",
+      "visualEmoji": "🐣 🐥 ➡️ 🐔",
+      "prompt": {
+        "zh-Hant": "蛋殼裂開走出嚟一隻毛茸茸嘅黃色小雞，佢媽媽係邊個？",
+        "en": "A fluffy yellow chick hatches out of an egg! Who is its mother?"
+      },
+      "speechText": {
+        "zh-Hant": "蛋殼裂開走出嚟一隻毛茸茸嘅黃色小雞，佢媽媽係邊個？",
+        "en": "A fluffy yellow chick hatches out of an egg! Who is its mother?"
+      },
+      "options": {
+        "zh-Hant": ["母雞", "山羊", "貓咪"],
+        "en": ["A hen", "A goat", "A cat"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "小雞係由母雞生嘅蛋孵出嚟，長大之後都會似爸爸媽媽咁生出羽毛同雞冠！",
+        "en": "Chicks hatch from eggs laid by a mother hen and grow up to look like their parents!"
+      }
+    },
+    {
+      "id": "SCI-K2-12",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（光與影生活探索）",
+      "thinkingSkill": "影子形成基本條件",
+      "visualEmoji": "☀️ 👧🏻 ⬛",
+      "prompt": {
+        "zh-Hant": "晴天去操場跑步時，點解地下會有一個黑媽媽嘅影子跟住你跑呀？",
+        "en": "When you run on the sunny playground, why does a dark shadow follow you on the ground?"
+      },
+      "speechText": {
+        "zh-Hant": "晴天去操場跑步時，點解地下會有一個黑媽媽嘅影子跟住你跑呀？",
+        "en": "When you run on the sunny playground, why does a dark shadow follow you on the ground?"
+      },
+      "options": {
+        "zh-Hant": ["因為地下畫咗黑色油漆", "因為身體擋住咗太陽光", "因為鞋底跌咗黑色顏料"],
+        "en": ["Someone painted the ground black", "Your body blocks the sunlight", "Your shoes dropped black paint"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "太陽光射過嚟時，我哋嘅身體擋住咗光線，後面光線照唔到嘅地方就變成影子啦！",
+        "en": "Sunlight cannot pass through your body, so the blocked spot behind you forms your shadow!"
+      }
+    },
+    {
+      "id": "SCI-K2-13",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（光與影生活探索）",
+      "thinkingSkill": "手影遊戲與光源關係",
+      "visualEmoji": "🔦 ✋ 🐰⬛",
+      "prompt": {
+        "zh-Hant": "夜晚喺黑房入面玩手影戲，除咗用隻手擺出兔仔形狀，仲一定要有咩先照到影子喺牆上？",
+        "en": "To play shadow puppets on the wall in a dark room, besides shaping your hands like a bunny, what else do you need?"
+      },
+      "speechText": {
+        "zh-Hant": "夜晚喺黑房入面玩手影戲，除咗用隻手擺出兔仔形狀，仲一定要有咩先照到影子喺牆上？",
+        "en": "To play shadow puppets on the wall in a dark room, besides shaping your hands like a bunny, what else do you need?"
+      },
+      "options": {
+        "zh-Hant": ["一把風扇", "一個水壺", "電筒或燈光"],
+        "en": ["A fan", "A water bottle", "A flashlight or lamp"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "一定要有光先會有影子！電筒照住隻手，牆上面就會出現可愛嘅兔仔影子。",
+        "en": "You always need light to make a shadow! Shining a flashlight at your hand puts a bunny shadow on the wall."
+      }
+    },
+    {
+      "id": "SCI-K2-14",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（植物部分觀察）",
+      "thinkingSkill": "觀察植物吸收水分的部位",
+      "visualEmoji": "🌳 💧 🌱",
+      "prompt": {
+        "zh-Hant": "我哋幫花盆淋水喺泥土上面，植物用埋喺泥土入面邊個部分飲水？",
+        "en": "When we water the soil in a flowerpot, which part hidden under the soil drinks up the water?"
+      },
+      "speechText": {
+        "zh-Hant": "我哋幫花盆淋水喺泥土上面，植物用埋喺泥土入面邊個部分飲水？",
+        "en": "When we water the soil in a flowerpot, which part hidden under the soil drinks up the water?"
+      },
+      "options": {
+        "zh-Hant": ["樹根", "花瓣", "樹葉"],
+        "en": ["The roots", "The flower petals", "The leaves"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "植物嘅根好似飲管咁藏喺泥土入面，幫植物吸晒泥土嘅水同營養上去！",
+        "en": "Roots hide in the soil like little straws, soaking up water and nutrients for the whole plant!"
+      }
+    },
+    {
+      "id": "SCI-K2-15",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（浮與沉日常應用）",
+      "thinkingSkill": "浮力生活安全聯繫",
+      "visualEmoji": "🏊 🛟 💧",
+      "prompt": {
+        "zh-Hant": "去泳池學游水時，點解充氣水泡可以幫小朋友浮喺水面唔沉落去？",
+        "en": "At the swimming pool, why does an inflatable swim ring help keep you floating on top of the water?"
+      },
+      "speechText": {
+        "zh-Hant": "去泳池學游水時，點解充氣水泡可以幫小朋友浮喺水面唔沉落去？",
+        "en": "At the swimming pool, why does an inflatable swim ring help keep you floating on top of the water?"
+      },
+      "options": {
+        "zh-Hant": ["因為水泡入面裝滿石頭", "因為水泡入面充滿輕輕嘅空氣", "因為水泡好重"],
+        "en": ["Because it is filled with rocks", "Because it is filled with light air", "Because it is very heavy"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "吹脹咗嘅水泡入面裝滿空氣，空氣好輕，會向上浮起托住我哋！",
+        "en": "An inflated swim ring is full of light air, which pushes upward and helps you float in the water!"
+      }
+    },
+    {
+      "id": "SCI-K2-16",
+      "tier": "basic",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（生物照顧責任）",
+      "thinkingSkill": "生物需求與愛護動物",
+      "visualEmoji": "🐠 🍲 🫧",
+      "prompt": {
+        "zh-Hant": "屋企養咗一條小金魚，除咗定時餵少量魚糧，仲要注意邊樣先令金魚住得舒服？",
+        "en": "If your family keeps a pet goldfish, besides feeding it a pinch of fish food, what else keeps it comfortable?"
+      },
+      "speechText": {
+        "zh-Hant": "屋企養咗一條小金魚，除咗定時餵少量魚糧，仲要注意邊樣先令金魚住得舒服？",
+        "en": "If your family keeps a pet goldfish, besides feeding it a pinch of fish food, what else keeps it comfortable?"
+      },
+      "options": {
+        "zh-Hant": ["日日抱佢出嚟散步", "將魚缸放喺太陽暴曬下", "保持魚缸嘅水乾淨同有空氣"],
+        "en": ["Take it out of water for a walk", "Put its tank in blazing hot sun", "Keep its tank water clean with fresh air"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "金魚唔可以離開水，又需要乾淨又有氧氣嘅水先可以健康游水！",
+        "en": "Goldfish must stay in clean water with enough oxygen bubbles so they can breathe and swim happily!"
+      }
+    },
+    {
+      "id": "SCI-K2-17",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（植物生長對比觀察）",
+      "thinkingSkill": "簡單對比實驗觀察（陽光的重要性）",
+      "visualEmoji": "🪴☀️ vs 🪴📦",
+      "prompt": {
+        "zh-Hant": "老師種咗兩盆一樣嘅豆苗，都有淋水：A 盆擺喺陽光窗邊，B 盆蓋住個紙盒擺喺暗角。一星期後邊盆會生得翠綠又壯？",
+        "en": "Teacher watered two identical bean pots: Pot A sits by a sunny window, while Pot B is under a box in a dark corner. After a week, which grows green and strong?"
+      },
+      "speechText": {
+        "zh-Hant": "老師種咗兩盆一樣嘅豆苗，都有淋水：A 盆擺喺陽光窗邊，B 盆蓋住個紙盒擺喺暗角。一星期後邊盆會生得翠綠又壯？",
+        "en": "Teacher watered two identical bean pots: Pot A sits by a sunny window, while Pot B is under a box in a dark corner. After a week, which grows green and strong?"
+      },
+      "options": {
+        "zh-Hant": ["陽光窗邊嘅 A 盆", "紙盒入面嘅 B 盆", "兩盆生得完全一樣"],
+        "en": ["Pot A by the sunny window", "Pot B inside the dark box", "Both grow the exact same way"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "植物淨係飲水唔夠架，仲要靠陽光幫樹葉變綠同製造養分，所以 A 盆會生得最健康！",
+        "en": "Water alone is not enough — plants need sunlight to keep their leaves green and strong, so Pot A thrives!"
+      }
+    },
+    {
+      "id": "SCI-K2-18",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（影子方向觀察）",
+      "thinkingSkill": "光源位置與影子方向推理",
+      "visualEmoji": "☀️⬅️ 👧🏻 ➡️⬛",
+      "prompt": {
+        "zh-Hant": "下晝太陽喺你前面照過嚟，你嘅影子會出現喺邊一邊？",
+        "en": "In the afternoon, if the sun is shining in front of your face, which side of you will your shadow appear on?"
+      },
+      "speechText": {
+        "zh-Hant": "下晝太陽喺你前面照過嚟，你嘅影子會出現喺邊一邊？",
+        "en": "In the afternoon, if the sun is shining in front of your face, which side of you will your shadow appear on?"
+      },
+      "options": {
+        "zh-Hant": ["頭頂正上方", "你嘅身後面", "你嘅前面"],
+        "en": ["Straight above your head", "Behind your back", "In front of you"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "光線由前面照過嚟，身體擋住咗光，所以影子永遠會出現喺光源相反嘅後面！",
+        "en": "When light shines from in front, your body blocks it, so your shadow always falls behind you on the opposite side!"
+      }
+    },
+    {
+      "id": "SCI-K2-19",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（浮沉材質比較）",
+      "thinkingSkill": "多物件浮沉預測與材料觀察",
+      "visualEmoji": "🥣 💧 🥄🪵 vs 🪙",
+      "prompt": {
+        "zh-Hant": "將「木匙羹」、「膠飲管」同「一元硬幣」放落裝滿水嘅碗度，邊幾樣會浮起呀？",
+        "en": "You place a wooden spoon, a plastic straw, and a one-dollar coin into a bowl of water. Which ones will float?"
+      },
+      "speechText": {
+        "zh-Hant": "將木匙羹、膠飲管同埋一元硬幣放落裝滿水嘅碗度，邊幾樣會浮起呀？",
+        "en": "You place a wooden spoon, a plastic straw, and a one-dollar coin into a bowl of water. Which ones will float?"
+      },
+      "options": {
+        "zh-Hant": ["只有一元硬幣浮起", "三樣一齊沉底", "木匙羹同膠飲管浮起，硬幣沉底"],
+        "en": ["Only the coin floats", "All three sink", "The wooden spoon and straw float, while the coin sinks"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "木頭同輕身嘅膠飲管會浮喺水面，金屬做嘅硬幣就會沉落碗底！",
+        "en": "Wood and a light plastic straw float on top of the water, while the metal coin sinks to the bottom!"
+      }
+    },
+    {
+      "id": "SCI-K2-20",
+      "tier": "bonus",
+      "subject": "science",
+      "grade": "K2",
+      "gradeLabel": {
+        "zh-Hant": "K2（幼中班・4–5歲）",
+        "en": "K2 / Nursery (Age 4–5)"
+      },
+      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物成長與食物變化）",
+      "thinkingSkill": "生活情境下的生物特徵推理",
+      "visualEmoji": "🐶 🥛 ➡️ 🦴",
+      "prompt": {
+        "zh-Hant": "點解幼稚園玩具角隻電池機械狗唔使每日食狗糧、又唔會由細變大，但屋企真小狗就一定要？",
+        "en": "Why doesn't the battery toy dog in the classroom need dog food or grow bigger, while a real puppy at home does?"
+      },
+      "speechText": {
+        "zh-Hant": "點解幼稚園玩具角隻電池機械狗唔使每日食狗糧、又唔會由細變大，但屋企真小狗就一定要？",
+        "en": "Why doesn't the battery toy dog in the classroom need dog food or grow bigger, while a real puppy at home does?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為真小狗係有生命嘅生物，機械狗係非生物",
+          "因為機械狗只會喺夜晚食飯",
+          "因為真小狗肚入面裝咗電池"
+        ],
+        "en": [
+          "Because a real puppy is alive and a toy robot is non-living",
+          "Because the toy robot only eats at midnight",
+          "Because a real puppy runs on batteries"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "真小狗係生物，需要營養同水嚟成長；機械狗只係靠電池郁動嘅玩具，屬於非生物！",
+        "en": "Real puppies are living creatures that need food and water to grow, whereas a robot dog just runs on batteries!"
+      }
+    }
+  ]
+}

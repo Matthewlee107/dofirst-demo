@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bodyGrad" cx="40%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#4EE3D4"/>
+      <stop offset="70%" stop-color="#2EC4B6"/>
+      <stop offset="100%" stop-color="#1B9AAA"/>
+    </radialGradient>
+  </defs>
+  <!-- Jumping Ground Shadow -->
+  <ellipse cx="256" cy="468" rx="95" ry="14" fill="#0F172A" opacity="0.12"/>
+  <!-- Sparkle Stars -->
+  <polygon points="94,116 102,134 122,136 106,149 111,168 94,158 77,168 82,149 66,136 86,134" fill="#F5B700"/>
+  <polygon points="424,104 431,119 448,121 435,132 439,148 424,140 409,148 413,132 400,121 417,119" fill="#FFB703"/>
+  <circle cx="436" cy="212" r="9" fill="#FF9F9F"/>
+  <circle cx="78" cy="218" r="8" fill="#10B981"/>
+  <!-- Wings Raised -->
+  <path d="M116 218 C64 172, 54 216, 82 258 C96 248, 104 256, 122 252 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M396 218 C448 172, 458 216, 430 258 C416 248, 408 256, 390 252 Z" fill="#1B9AAA" stroke="#13727E" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Horns -->
+  <path d="M172 114 C150 72, 178 55, 202 88 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M340 114 C362 72, 334 55, 310 88 Z" fill="#FFB703" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Raised Cheering Arms -->
+  <ellipse cx="122" cy="182" rx="24" ry="34" fill="#2EC4B6" stroke="#13727E" stroke-width="6" transform="rotate(-32 122 182)"/>
+  <ellipse cx="390" cy="182" rx="24" ry="34" fill="#2EC4B6" stroke="#13727E" stroke-width="6" transform="rotate(32 390 182)"/>
+  <!-- Jumping Feet -->
+  <ellipse cx="192" cy="404" rx="34" ry="20" fill="#1B9AAA" transform="rotate(-15 192 404)"/>
+  <ellipse cx="320" cy="404" rx="34" ry="20" fill="#1B9AAA" transform="rotate(15 320 404)"/>
+  <!-- Body (Lifted Up) -->
+  <rect x="118" y="88" width="276" height="314" rx="135" fill="url(#bodyGrad)" stroke="#13727E" stroke-width="7"/>
+  <ellipse cx="256" cy="298" rx="92" ry="82" fill="#CBF3F0" opacity="0.88"/>
+  <!-- Happy Crescent Eyes -->
+  <path d="M180 198 Q206 168 232 198" fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M280 198 Q306 168 332 198" fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+  <!-- Rosy Cheeks -->
+  <ellipse cx="168" cy="222" rx="20" ry="11" fill="#FF9F9F" opacity="0.8"/>
+  <ellipse cx="344" cy="222" rx="20" ry="11" fill="#FF9F9F" opacity="0.8"/>
+  <!-- Big Open Cheerful Smile -->
+  <path d="M218 228 Q256 286 294 228 Z" fill="#F43F5E" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M236 254 Q256 268 276 254" fill="#FB7185"/>
+</svg>

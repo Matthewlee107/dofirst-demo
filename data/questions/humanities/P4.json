@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "humanities",
+  "subjectName": {
+    "zh-Hant": "人文與生活",
+    "en": "Humanities & Life"
+  },
+  "grade": "P4",
+  "level": 3,
+  "age": 9,
+  "curriculumScope": "香港 EDB 2025/26《小學人文》課程（小四）＆ 澳門 DSEDJ《基本學力要求》品德與公民／社會（小四）",
+  "questions": [
+    {
+      "id": "HUM-P4-01",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（精明消費者與食物安全）／ MO DSEDJ 常識小四（認識食品標籤）",
+      "thinkingSkill": "分辨「此日期前食用」安全警示，不被減價標籤誤導",
+      "visualEmoji": "🥛🏷️📅 ⚠️💲",
+      "prompt": {
+        "zh-Hant": "喺超級市場見到凍櫃嘅鮮奶乳酪做半價優惠，但樽身寫住「此日期前食用（Use By）」係昨日。你應該點決定？",
+        "en": "In a supermarket chiller, a yogurt is half price, but its 'Use By' date was yesterday. What should you decide?"
+      },
+      "speechText": {
+        "zh-Hant": "喺超級市場見到減價半價嘅乳酪，但寫住「此日期前食用」係昨日。你應該點決定？",
+        "en": "In a supermarket, yogurt is half price, but its Use By date was yesterday. What should you decide?"
+      },
+      "options": {
+        "zh-Hant": [
+          "半價好抵，買返去雪凍應該無事",
+          "唔好買亦唔好食！過咗「此日期前食用」嘅易腐壞食物可能已經滋生細菌，會食壞肚皮",
+          "聞落唔臭就照買嚟飲",
+          "買返去煮滾佢再飲"
+        ],
+        "en": [
+          "Buy it because half price is a great bargain",
+          "Do not buy or eat it! Food past its 'Use By' date can grow harmful bacteria and make you sick",
+          "Buy it as long as it smells okay",
+          "Buy it and boil it before eating"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「此日期前食用（Use By）」通常印喺鮮奶、肉類等易變壞食物上，過咗期即使外觀無異味都可能有風險！健康遠比平幾蚊重要。",
+        "en": "'Use By' dates apply to perishable foods like dairy and meat. Even if it smells fine, eating past that date risks food poisoning!"
+      }
+    },
+    {
+      "id": "HUM-P4-02",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（閱讀營養標籤與健康選擇）／ MO DSEDJ 常識小四（合理飲食與消費判斷）",
+      "thinkingSkill": "透過營養標籤比較含糖量，看穿包裝宣傳字眼",
+      "visualEmoji": "🧃🔍 📊🍬",
+      "prompt": {
+        "zh-Hant": "便利店兩款紙包飲品正面都大大隻字寫住「天然維他命Ｃ！」，想揀真正較健康少糖嘅一款，最可靠係睇邊度？",
+        "en": "Two boxed drinks at a convenience store both say 'Natural Vitamin C!' in big letters on the front. What is the most reliable way to pick the healthier, lower-sugar option?"
+      },
+      "speechText": {
+        "zh-Hant": "兩款紙包飲品正面都印住天然維他命Ｃ，點樣揀先至最可靠搵到少糖較健康嘅一款？",
+        "en": "Two boxed drinks both say Natural Vitamin C on the front. What is the most reliable way to pick the lower-sugar one?"
+      },
+      "options": {
+        "zh-Hant": [
+          "反轉盒背睇「營養標籤」，比較每 100 毫升嘅「糖分」同「能量」數值",
+          "揀包裝顏色較綠色同有生果圖案嗰盒",
+          "揀價錢最貴嗰盒就一定健康",
+          "兩盒都買晒返嚟試味"
+        ],
+        "en": [
+          "Check the nutrition label on the back and compare the sugar per 100 ml",
+          "Pick whichever box has greener colours and fruit pictures",
+          "Pick the most expensive drink",
+          "Buy both just to taste them"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "正面宣傳字句好多時只係吸引眼球嘅廣告技巧！學識睇包裝背面「營養標籤」嘅糖含量（例如每 100 毫升少於 5 克先算低糖），先係精明消費者。",
+        "en": "Front-of-pack slogans are marketing! Reading the nutrition label on the back—especially sugar per 100 ml—gives you the real facts."
+      }
+    },
+    {
+      "id": "HUM-P4-03",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（抵抗廣告誘惑）／ MO DSEDJ 品德與公民小四（理性消費）",
+      "thinkingSkill": "識破限時促銷廣告心理戰術，避免衝動消費",
+      "visualEmoji": "📱⏳🔥 🛑🧠",
+      "prompt": {
+        "zh-Hant": "上網睇片時突然彈出廣告：「限時 10 分鐘半價搶購！全港最後 3 件發光陀螺！」你原本完全無諗過買，點做最理智？",
+        "en": "While watching a video, an ad pops up: '10-MINUTE FLASH SALE! Last 3 glowing spinners left!' You had never planned to buy one. What is the smartest move?"
+      },
+      "speechText": {
+        "zh-Hant": "上網時突然彈出限時十分鐘半價搶購嘅發光陀螺廣告，你原本完全無諗過買，點做最理智？",
+        "en": "An online pop-up ad shouts ten-minute flash sale on a glowing spinner you never planned to buy. What is the smartest move?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔理係咪需要，趕快叫家長即刻落單",
+          "用晒全部儲蓄買晒最後三件",
+          "深呼吸熄咗廣告，用「冷靜 24 小時」法則問自己係咪真正需要，唔好被倒數計時催促",
+          "即刻分享條連結去班群叫全班搶"
+        ],
+        "en": [
+          "Beg your parents to order it immediately before the timer ends",
+          "Use all your savings to buy all three",
+          "Close the ad and use a 24-hour cooling-off rule to check if you truly need it instead of rushing",
+          "Share the link in your class chat so everyone rushes too"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「限時搶購」、「最後幾件」往往係令我哋緊張而衝動落單嘅廣告手法。冷靜停一停、等第二日再諗，通常就會發現自己根本唔需要佢！",
+        "en": "Countdown timers and 'last 3 left' messages are designed to rush your brain. Waiting 24 hours usually shows you didn't really need it!"
+      }
+    },
+    {
+      "id": "HUM-P4-04",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（比較商品價值）／ MO DSEDJ 常識小四（精明購物計算）",
+      "thinkingSkill": "透過淨重量而非包裝體積判斷性價比",
+      "visualEmoji": "🍟💨 🆚 🍟⚖️💲",
+      "prompt": {
+        "zh-Hant": "兩包同牌子薯片同樣賣 $12：A 包個袋漲卜卜好大包，但「淨重量」寫住 50 克；B 包個袋細少少，但「淨重量」寫住 80 克。點解揀 B 更抵？",
+        "en": "Two snack packs both cost $12. Pack A looks huge and puffy, with a net weight of 50g. Pack B looks smaller, with a net weight of 80g. Why is Pack B better value?"
+      },
+      "speechText": {
+        "zh-Hant": "兩包同樣賣十二元嘅零食，Ａ包睇落大包但淨重五十克，Ｂ包細啲但淨重八十克。點解揀Ｂ更抵？",
+        "en": "Two snack packs cost twelve dollars each. Pack A looks bigger at 50 grams net weight, while Pack B is 80 grams. Why is Pack B better value?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為 B 包個袋顏色比較搶眼",
+          "因為 A 包入面有特別空氣賣貴啲",
+          "其實一樣多，因為價錢都係 $12",
+          "因為 A 包主要係充氣空間，B 包用同樣 $12 買到多 30 克實際食物，睇「淨重量」先最準確"
+        ],
+        "en": [
+          "Because Pack B has brighter colours",
+          "Because Pack A sells special expensive air",
+          "They give the exact same food because both cost $12",
+          "Because Pack A is mostly air inside, while Pack B gives 30g more actual food for the same $12—net weight is what counts"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "大包裝有時只係充入好多空氣去保護零食或令佢睇落大份。精明消費者一定會比較包裝上嘅「淨重量（克／毫升）」同價錢！",
+        "en": "Big puffy bags often hold lots of air. Smart shoppers check the net weight in grams or millilitres, not just bag size!"
+      }
+    },
+    {
+      "id": "HUM-P4-05",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（時間管理與自我照顧）／ MO DSEDJ 品德與公民小四（養成良好作息習慣）",
+      "thinkingSkill": "制定平衡學業、休息與運動的每日時間表",
+      "visualEmoji": "⏰📅 📚➕⚽➕😴",
+      "prompt": {
+        "zh-Hant": "升上小四功課同活動多咗，點樣安排放學後嘅時間，先可以準時完成功課又有時間放鬆玩樂同早瞓？",
+        "en": "In P4, there is more homework and more activities. How should you plan your after-school schedule to finish homework, play, and sleep on time?"
+      },
+      "speechText": {
+        "zh-Hant": "升上小四功課多咗，點樣安排放學後嘅時間，先可以完成功課又有時間玩同早瞓？",
+        "en": "In P4 with more homework, how should you plan your after-school time to get work done, play, and sleep on time?"
+      },
+      "options": {
+        "zh-Hant": [
+          "一放學就玩電子遊戲到晚上十點先開始做功課",
+          "返屋企稍作小休飲水食茶點，列好功課清單專心完成，之後再安排適量運動或自由玩樂時間，準時睡覺",
+          "為咗趕完功課，唔食晚飯亦唔休息直做到半夜",
+          "完全唔做時間規劃，每日睇心情先決定做唔做"
+        ],
+        "en": [
+          "Play video games until 10 p.m. and start homework late at night",
+          "Take a short rest and snack, write a clear homework checklist to finish first, then enjoy play or exercise and sleep on time",
+          "Skip dinner and rest to work non-stop until midnight",
+          "Never plan ahead and just decide randomly"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「先休息充電 → 專心做完重要事 → 再安心享受玩樂時間」，唔單止令你玩得唔使掛住功課，仲可以確保有充足睡眠，第二日精神奕奕！",
+        "en": "Rest briefly, focus on finishing homework first, and then play worry-free! You get to enjoy playtime fully and still get enough sleep."
+      }
+    },
+    {
+      "id": "HUM-P4-06",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（優次排序）／ MO DSEDJ 品德與公民小四（自律與責任感）",
+      "thinkingSkill": "分辨事情的「輕重緩急」，克服拖延習慣",
+      "visualEmoji": "📝🚨明日交 🆚 📺動畫新集",
+      "prompt": {
+        "zh-Hant": "今日放學有兩件事：一係聽日要交嘅閱讀報告仲未寫；二係你最愛嘅動畫啱啱出新一集。你應該點樣排列優先次序？",
+        "en": "After school today, you have two things: a book report due tomorrow morning, and a brand-new episode of your favourite cartoon. How should you prioritise?"
+      },
+      "speechText": {
+        "zh-Hant": "放學後你有兩件事：聽日要交嘅閱讀報告仲未寫，同埋最愛嘅動畫出新一集。應該點樣排先後次序？",
+        "en": "After school, your book report is due tomorrow and your favourite cartoon has a new episode. How should you prioritise?"
+      },
+      "options": {
+        "zh-Hant": [
+          "先集中精神寫好聽日要交嘅閱讀報告（「要緊又急」），做完先安心睇動畫或者留返週末睇",
+          "先睇兩集動畫放鬆兩粒鐘，聽朝早起十分鐘亂寫交差",
+          "叫爸爸媽媽幫你寫好份報告，自己睇動畫",
+          "決定聽日唔交功課，專心睇動畫"
+        ],
+        "en": [
+          "Finish the book report due tomorrow first (important and urgent), then watch the episode calmly afterwards or on the weekend",
+          "Watch cartoons for two hours first and scribble the report in 10 minutes tomorrow morning",
+          "Ask your parents to write the report while you watch TV",
+          "Skip turning in the report so you can watch cartoons"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "動畫可以隨時重溫，但聽日交功課係有期限嘅「要緊又緊急」任務！先完成責任再獎勵自己娛樂，就唔會臨急抱佛腳。",
+        "en": "The cartoon episode will still be there later, while tomorrow's deadline is urgent and important. Doing your duty first lets you enjoy your reward stress-free!"
+      }
+    },
+    {
+      "id": "HUM-P4-07",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（中華文化與科技成就）／ MO DSEDJ 常識小四（中國古代四大發明）",
+      "thinkingSkill": "認識造紙術與指南針如何改變世界文明與生活",
+      "visualEmoji": "📜🧭 🇨🇳🌍",
+      "prompt": {
+        "zh-Hant": "中國古代「四大發明」對全世界貢獻好大。其中東漢蔡倫改進嘅「造紙術」同宋代廣泛用於航海嘅「指南針」，分別帶嚟咩重大改變？",
+        "en": "China's Four Great Inventions shaped world history. How did Papermaking (improved by Cai Lun) and the Magnetic Compass help people around the world?"
+      },
+      "speechText": {
+        "zh-Hant": "中國古代四大發明之中，蔡倫改進嘅造紙術同用於航海嘅指南針，分別帶嚟咩重大改變？",
+        "en": "Among China's Four Great Inventions, how did papermaking and the compass change the world?"
+      },
+      "options": {
+        "zh-Hant": [
+          "造紙術用嚟整玩具飛機，指南針用嚟計時",
+          "兩樣發明只係用嚟做宮廷擺設",
+          "造紙術令書寫同傳播知識變得輕便普及，指南針令船隻喺茫茫大海同陰天都可以辨別方向安全遠航",
+          "造紙術代替咗食物，指南針代替咗船槳"
+        ],
+        "en": [
+          "Paper was only for paper planes, and the compass was a clock",
+          "Both were only used as palace ornaments",
+          "Paper made writing and sharing knowledge affordable and portable, while the compass helped ships navigate safely across oceans",
+          "Paper replaced food, and the compass replaced oars"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "造紙前大家要用笨重竹簡或昂貴絲綢寫字，紙張普及令讀書更容易！而指南針令航海者唔怕迷失方向，促成世界各地交流！",
+        "en": "Before paper, people wrote on heavy bamboo slips or costly silk. Paper spread learning everywhere, and the compass opened up safe ocean travel!"
+      }
+    },
+    {
+      "id": "HUM-P4-08",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（中華古代智慧）／ MO DSEDJ 常識小四（印刷術與文化傳承）",
+      "thinkingSkill": "理解北宋畢昇發明活字印刷術的巧思與意義",
+      "visualEmoji": "🔡🧱🖨️ ➡️ 📚📚",
+      "prompt": {
+        "zh-Hant": "中國四大發明之一嘅「活字印刷術」由宋代畢昇發明。比起整塊木板逐字雕刻，可以拆開重組嘅「活字」有咩好處？",
+        "en": "Bi Sheng of the Song Dynasty invented Movable Type Printing, one of China's Four Great Inventions. Why was movable type much better than carving an entire wooden block for each page?"
+      },
+      "speechText": {
+        "zh-Hant": "宋代畢昇發明嘅活字印刷術，比起整塊木板雕刻，有咩特別好處？",
+        "en": "Why was Bi Sheng's movable type printing much better than carving one whole wooden block per page?"
+      },
+      "options": {
+        "zh-Hant": [
+          "每個字只可以用一次就掉",
+          "令一本書變得重十倍",
+          "只可以用嚟印圖畫唔可以印字",
+          "單個字粒可以重複排版使用，印唔同書本時快好多又慳成本，令更多人買得起書"
+        ],
+        "en": [
+          "Each character block could only be used once",
+          "It made books ten times heavier",
+          "It could only print pictures, not words",
+          "Individual character blocks could be rearranged and reused for many books, making printing faster and books more affordable"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "畢昇將每個漢字做成獨立泥活字粒，印完一本書後拆出嚟重組就可以印下一本！呢個巧思大大加快知識同故事流傳，就似古代嘅拼字積木！",
+        "en": "Movable type worked like reusable letter tiles! After printing one book, the tiles were rearranged to print the next—helping knowledge reach far more people."
+      }
+    },
+    {
+      "id": "HUM-P4-09",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（香港與澳門非物質文化遺產）／ MO DSEDJ 常識小四（傳統工藝保育）",
+      "thinkingSkill": "認識港澳傳統工藝並思考保育意義",
+      "visualEmoji": "🏮🎋 🎭🥣 🇭🇰🇲🇴",
+      "prompt": {
+        "zh-Hant": "香港同澳門有好多珍貴嘅傳統技藝同「非物質文化遺產」，例如竹棚搭建、花燈紮作、廣彩瓷器、涼茶製作同粵劇。點解值得我哋認識同保護？",
+        "en": "Hong Kong and Macau treasure traditional skills like bamboo scaffolding, paper lantern crafting, Cantonese porcelain painting, herbal tea, and Cantonese opera. Why are they worth protecting?"
+      },
+      "speechText": {
+        "zh-Hant": "香港同澳門有竹棚、花燈紮作、廣彩同粵劇等傳統非物質文化遺產。點解呢啲傳統工藝值得我哋認識同保護？",
+        "en": "Hong Kong and Macau have traditional crafts like lantern making, bamboo scaffolding, and Cantonese opera. Why are they worth learning about and protecting?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為呢啲舊嘢好快就會無用，只需留喺博物館影一張相",
+          "因為佢哋承載住前人嘅手藝智慧、社區歷史同文化身份，一旦失傳就無法找回",
+          "因為傳統工藝一定要賣得好貴先有價值",
+          "因為只有老人家先適合欣賞"
+        ],
+        "en": [
+          "Only to keep one old photo in a museum before forgetting them",
+          "Because they carry generations of craftsmanship, local history, and cultural identity that would be lost forever if forgotten",
+          "Only because handmade things are expensive",
+          "Because only elderly people can enjoy them"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "每一項傳統工藝都凝聚咗師傅幾十年嘅心血同生活智慧！認識同欣賞佢哋，就係將港澳獨有嘅文化根脈傳承落去。",
+        "en": "Traditional crafts hold generations of skill, creativity, and community memory. Learning about them keeps our local roots alive!"
+      }
+    },
+    {
+      "id": "HUM-P4-10",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（孝親敬長與家庭責任）／ MO DSEDJ 品德與公民小四（關愛家人）",
+      "thinkingSkill": "將「孝親」化為體貼具體的日常分擔行動",
+      "visualEmoji": "🏡💼😮‍💨 🍵🧹 ❤️",
+      "prompt": {
+        "zh-Hant": "爸爸媽媽放工返到屋企顯得好疲倦，仲要準備晚飯。九歲嘅你可以點樣用實際行動實踐「孝親敬長」？",
+        "en": "Your parents come home from work looking exhausted and still need to prepare dinner. At age 9, how can you put care and filial respect into action?"
+      },
+      "speechText": {
+        "zh-Hant": "爸爸媽媽放工返到屋企好疲倦，仲要準備晚飯。你可以點樣用實際行動表達孝心同體貼？",
+        "en": "Your parents come home tired from work and still need to make dinner. How can you show genuine care and respect?"
+      },
+      "options": {
+        "zh-Hant": [
+          "主動倒杯暖水畀佢哋、安靜做好自己功課、幫手擺放碗筷或者執拾飯桌",
+          "催促佢哋快啲煮飯因為自己好肚餓",
+          "等佢哋煮完飯先慢慢拎出十張要簽名嘅通告",
+          "大聲開電視睇卡通，唔理廚房忙緊咩"
+        ],
+        "en": [
+          "Offer them a warm cup of water, finish your homework quietly, and help set the bowls, chopsticks, or clear the table",
+          "Keep rushing them to cook faster because you are hungry",
+          "Wait until midnight to bring out ten school forms to sign",
+          "Turn the TV volume up loudly and ignore them"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「孝順」唔只係節日送禮物，而係平日細心觀察家人需要、主動分擔力所能及嘅家務，令屋企人感受到被愛同體諒！",
+        "en": "Caring for family isn't just about holiday gifts—noticing when parents are tired and pitching in with chores shows love every day!"
+      }
+    },
+    {
+      "id": "HUM-P4-11",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（誠信品德與中華故事）／ MO DSEDJ 品德與公民小四（言而有信）",
+      "thinkingSkill": "從「曾子殺豬」等誠信故事理解信守承諾的重要",
+      "visualEmoji": "📜🤝 💬➡️✅",
+      "prompt": {
+        "zh-Hant": "古人故事「曾子殺豬」講述曾子太太隨口哄仔話返嚟殺豬畀佢食，點解曾子返到嚟堅持要兌現承諾？呢個故事教曉我哋咩？",
+        "en": "In the classic story 'Zengzi Keeps His Promise', Zengzi's wife jokingly promised their son a pork feast so he would stop crying, and Zengzi insisted on keeping that word. What does this teach us?"
+      },
+      "speechText": {
+        "zh-Hant": "傳統故事「曾子殺豬」入面，曾子點解堅持兌現對小朋友講過嘅承諾？呢個故事教曉我哋咩？",
+        "en": "In the classic story where Zengzi kept a promise made to his young child, what important value does it teach us?"
+      },
+      "options": {
+        "zh-Hant": [
+          "對小朋友講大話無所謂，因為佢哋好快唔記得",
+          "答應咗人嘅事如果覺得麻煩可以隨時反悔",
+          "無論對方係大人定小朋友，答應咗嘅事就要「言而有信」，誠信比金錢更寶貴",
+          "講說話之前唔使諗清楚"
+        ],
+        "en": [
+          "Lying to young kids doesn't matter because they forget",
+          "You can break a promise whenever it feels inconvenient",
+          "Whether speaking to adults or children, keeping your word builds trust—integrity is priceless",
+          "You never need to think before making promises"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "曾子認為父母如果失信，小朋友就會學到唔講信用！喺日常生活入面，無論對朋友、老師定屋企人，應承咗就盡力做到，唔輕易亂開空頭支票。",
+        "en": "Zengzi knew that breaking a promise teaches children not to trust others. Only promise what you mean to keep, and follow through!"
+      }
+    },
+    {
+      "id": "HUM-P4-12",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（認識欺凌與拒絕欺凌）／ MO DSEDJ 品德與公民小四（建立和諧校園，反對欺凌）",
+      "thinkingSkill": "辨識語言嘲笑與刻意排擠屬於校園欺凌行為",
+      "visualEmoji": "🗣️💢 😢 🚫🤝",
+      "prompt": {
+        "zh-Hant": "有幾位同學日日幫一位內向同學改花名、笑佢講話口音，仲叫全班唔好同佢一組做專題。呢種行為屬於咩？",
+        "en": "A few classmates give a quiet student mean nicknames every day, mock their accent, and tell everyone to exclude them from group projects. What is this behaviour?"
+      },
+      "speechText": {
+        "zh-Hant": "有幾個同學日日幫一位同學改花名、笑佢口音，仲叫大家排擠佢。呢種行為屬於咩？",
+        "en": "Some students repeatedly mock a classmate with mean nicknames and tell everyone to leave them out. What is this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "只係普通開玩笑，唔使理會",
+          "幫緊佢訓練膽量",
+          "因為佢太內向所以係佢自己問題",
+          "屬於語言同社交排擠欺凌！持續傷害別人感受絕對唔可以接受"
+        ],
+        "en": [
+          "Just harmless joking that everyone should ignore",
+          "Helpful training to make them tougher",
+          "Their own fault for being quiet",
+          "Verbal and social bullying—repeatedly hurting and excluding someone is never acceptable"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "欺凌唔一定係打人！持續改難聽花名、嘲笑別人特徵或者刻意孤立排擠，一樣會令同學好傷心同唔敢返學。睇到就要識得分清，唔可以參與！",
+        "en": "Bullying isn't only physical! Repeated name-calling, mocking, and leaving someone out hurt deeply. Recognising bullying is the first step to stopping it."
+      }
+    },
+    {
+      "id": "HUM-P4-13",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（旁觀者支援與安全求助）／ MO DSEDJ 品德與公民小四（關懷受害同學）",
+      "thinkingSkill": "作為旁觀者以安全、不訴諸暴力的方式支援受欺凌者",
+      "visualEmoji": "👀➡️ 🛡️🤝 🗣️👩‍🏫",
+      "prompt": {
+        "zh-Hant": "小息時見到走廊有兩個高年級同學推跌一個低年級小師弟仲搶佢水壺。你作為旁觀者，邊個做法既安全又正義？",
+        "en": "During recess, you see two older students push down a younger pupil and grab their water bottle in the corridor. As a bystander, what is the safest, bravest response?"
+      },
+      "speechText": {
+        "zh-Hant": "小息見到有高年級同學推跌低年級師弟仲搶佢水壺。你作為旁觀者，點做既安全又可以幫到佢？",
+        "en": "At recess, you see older students push a younger pupil and take their bottle. As a bystander, what is the safest way to help?"
+      },
+      "options": {
+        "zh-Hant": [
+          "衝上去同兩個高年級打交",
+          "唔好圍觀起鬨，即刻跑去通知最近嘅老師或風紀／大人處理，並喺安全後關心扶起師弟",
+          "企喺旁邊拍手睇熱鬧",
+          "快啲行開扮咩都睇唔到"
+        ],
+        "en": [
+          "Rush in and fight the two older students yourself",
+          "Don't cheer or crowd around—run immediately to alert the nearest teacher or trusted adult, then check on and comfort the younger pupil",
+          "Stand nearby and clap for the drama",
+          "Walk away quickly and pretend you saw nothing"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "勇敢嘅「挺身而出者（Upstander）」唔需要用暴力硬碰！第一時間搵老師／大人阻止危險，再安撫受傷同學，既保護自己又真正幫到人。",
+        "en": "Being an upstander doesn't mean fighting! Getting a teacher immediately stops the harm safely, and checking on the younger pupil shows real care."
+      }
+    },
+    {
+      "id": "HUM-P4-14",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（尊重他人私隱與感受）／ MO DSEDJ 品德與公民小四（網絡道德）",
+      "thinkingSkill": "拒絕拍攝及轉發他人尷尬畫面，守護同儕尊嚴",
+      "visualEmoji": "🍽️💦 😳 🚫📱📸",
+      "prompt": {
+        "zh-Hant": "午膳時有位同學唔小心滑倒跌低，成身沾滿飯菜好尷尬。有人拎出手機想影低佢嘅醜態放上網，你會點做？",
+        "en": "At lunch, a classmate slips and spills food all over themselves, feeling embarrassed. Someone pulls out a phone to film it for laughs online. What should you do?"
+      },
+      "speechText": {
+        "zh-Hant": "午膳時同學唔小心跌低整污糟件衫好尷尬，有人想拎手機影相放上網。你會點做？",
+        "en": "A classmate slips and spills lunch on themselves, and someone tries to film it to post online. What should you do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "出聲勸止「唔好影啦，咁樣好傷人」，即刻搵紙巾扶起同學同幫佢清潔，並通知老師",
+          "用自己部手機影得更近更清楚",
+          "話「好搞笑呀快啲傳入班群」",
+          "企喺度大笑指住佢"
+        ],
+        "en": [
+          "Speak up politely—'Don't film, that hurts!'—help the classmate up with tissues, and notify a teacher",
+          "Film an even closer video on your phone",
+          "Tell them to post it to the class chat right away",
+          "Stand there pointing and laughing"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "將心比心，如果自己跌倒一定唔想被人影低嘲笑或永遠留喺網上！出聲制止拍攝、伸手扶一把，先至係真正重情義嘅同學。",
+        "en": "Put yourself in their shoes—nobody wants an embarrassing fall filmed and shared online! Stopping the camera and lending a hand protects their dignity."
+      }
+    },
+    {
+      "id": "HUM-P4-15",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（保育自然環境與公民責任）／ MO DSEDJ 常識小四（環境保護行動）",
+      "thinkingSkill": "實踐郊野公園及海灘「自己垃圾自己帶走」",
+      "visualEmoji": "⛰️🏖️ 🎒🗑️ ➡️ 🏠♻️",
+      "prompt": {
+        "zh-Hant": "香港好多行山徑同澳門部分郊野區域近年推行「自己垃圾自己帶走」運動，仲減少路邊垃圾桶。點解要帶返落山先棄置或回收？",
+        "en": "Many Hong Kong hiking trails and countryside spots promote 'Take Your Litter Home' with fewer trail bins. Why is carrying rubbish back down to the city better?"
+      },
+      "speechText": {
+        "zh-Hant": "好多行山徑推行「自己垃圾自己帶走」，減少路邊垃圾桶。點解帶返落山先掉或者回收會更好？",
+        "en": "Hiking trails promote Take Your Litter Home with fewer bins along the path. Why is carrying trash back down better?"
+      },
+      "options": {
+        "zh-Hant": [
+          "因為垃圾桶喺山頂太重會跌落山",
+          "因為行山一定要拎多啲嘢練氣力",
+          "因為山路垃圾桶好易爆滿，惹嚟野豬、猴子翻搵誤食塑膠，亦減輕清潔人員喺崎嶇山路搬運嘅危險",
+          "因為山上垃圾唔可以回收，落山先可以變新物件"
+        ],
+        "en": [
+          "Because hilltop bins are too heavy and roll downhill",
+          "Because carrying extra rubbish builds hiking muscles",
+          "Because trail bins overflow and attract wild boars or monkeys that swallow plastic, and carrying litter down keeps cleaners safe on steep paths",
+          "Because rubbish magically disappears in the city"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "郊野垃圾桶滿瀉時，野豬、猴子同海鳥好易食咗膠袋而受傷！自己帶返市區分類回收，既保護野生動物，又體諒辛苦清潔山徑嘅叔叔嬸嬸。",
+        "en": "Overflowing trail bins endanger wild boars, monkeys, and birds that swallow plastic, and haulers face steep climbs. Taking litter home protects wildlife and cleaners!"
+      }
+    },
+    {
+      "id": "HUM-P4-16",
+      "tier": "basic",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（香港與澳門食水資源）／ MO DSEDJ 常識小四（珍惜水資源與區域合作）",
+      "thinkingSkill": "認識港澳食水得來不易並珍惜每一滴水",
+      "visualEmoji": "💧🏞️ 🇭🇰🇲🇴 🚿⏱️",
+      "prompt": {
+        "zh-Hant": "香港同澳門本身天然大河唔多，食水主要由廣東省（例如東江水、西江水）跨越長距離輸水供應，加上本地水塘收集雨水。因此我哋日常應該點對待食水？",
+        "en": "Hong Kong and Macau have few large natural rivers and rely heavily on water piped from Guangdong (Dongjiang and Xijiang rivers) plus local reservoirs. How should we treat tap water daily?"
+      },
+      "speechText": {
+        "zh-Hant": "香港同澳門本身大河唔多，食水靠廣東省長距離輸水加上本地水塘收集雨水。因此我哋日常應該點對待食水？",
+        "en": "Hong Kong and Macau rely on long-distance water pipelines from Guangdong plus local reservoirs. How should we treat tap water every day?"
+      },
+      "options": {
+        "zh-Hant": [
+          "水費好平，日日開大水喉玩水槍都無所謂",
+          "只要唔飲用就唔算浪費水",
+          "夏天下大雨就代表全年一定唔會缺水",
+          "明白食水跨越千里先到屋企水龍頭非常珍貴，養成縮短淋浴時間、用洗米水淋花等節水習慣"
+        ],
+        "en": [
+          "Water is cheap, so spraying water taps for fun is fine",
+          "As long as you don't drink it, letting water run isn't waste",
+          "One heavy rainstorm means we never need to save water",
+          "Appreciate how far clean water travels to reach our taps, and save water by taking shorter showers and reusing rinse water for plants"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "每一滴自來水都經過長距離輸送、水塘儲蓄同水廠淨化先去到我哋屋企！惜水唔只慳錢，更係感恩珍貴自然資源同區域支援。",
+        "en": "Every drop travels hundreds of kilometres and goes through treatment before reaching our taps. Saving water daily respects both nature and hard work!"
+      }
+    },
+    {
+      "id": "HUM-P4-17",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（期末綜合應用：消費判斷與群眾壓力）／ MO DSEDJ 品德與公民小四（獨立思考與理性消費）",
+      "thinkingSkill": "面對同儕催促、促銷優惠與食品標籤時作出綜合理性決定",
+      "visualEmoji": "🥤📣3️⃣➕1️⃣ 🏷️🍬 📅 ⚠️",
+      "prompt": {
+        "zh-Hant": "放學時幾個同學興奮拉你一齊夾錢買網紅珍珠飲品：「買三送一好抵呀！仲送限量貼紙！」你睇一睇餐牌：每杯糖分超高，而且你今個月零用錢只夠買期待已久嘅課外書。點做最明智？",
+        "en": "After school, friends urge you to join a 'Buy 3 Get 1 Free + Free Sticker!' deal on a trendy bubble drink. You check and see huge sugar content, and your remaining allowance is saved for a book you truly want. What is the smartest choice?"
+      },
+      "speechText": {
+        "zh-Hant": "放學時幾個同學拉你一齊買網紅甜飲，話買三送一好抵仲送貼紙，但飲品糖分超高，而且你今個月零用錢只留嚟買心儀課外書。點做最明智？",
+        "en": "Friends push you to split a Buy 3 Get 1 Free trendy drink deal, but the sugar is very high and your allowance is saved for a book you want. What is smartest?"
+      },
+      "options": {
+        "zh-Hant": [
+          "唔好意思拒絕朋友，夾硬出錢買飲品再慢慢唔買本書",
+          "話同學好肥唔准佢哋飲",
+          "禮貌微笑拒絕「唔好意思，我飲水夠啦，而且儲緊錢買書！」，堅守健康意識同儲蓄目標，一齊行去買嘢傾偈照樣做到好朋友",
+          "問同學借錢買晒飲品同書"
+        ],
+        "en": [
+          "Feel too shy to say no, pay for the sugary drink, and give up on your book",
+          "Tease your friends for drinking sugary beverages",
+          "Politely smile and say 'No thanks, I have my water and I'm saving for a book!'—sticking to your health and savings goals while staying friendly",
+          "Borrow money from friends so you can buy both"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "真正嘅友誼唔需要靠跟風消費嚟維持！識得睇清「買三送一」促銷誘惑、照顧自己健康又守護儲蓄目標，禮貌say no係好成熟嘅小四表現！",
+        "en": "True friendship never requires spending money you didn't plan to spend. Spotting promo traps, caring for your health, and politely saying no shows real maturity!"
+      }
+    },
+    {
+      "id": "HUM-P4-18",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（期末綜合應用：友誼忠誠與反欺凌抉擇）／ MO DSEDJ 品德與公民小四（道德勇氣與正義感）",
+      "thinkingSkill": "當好友作出欺凌行為時，在友情與公義間作出合乎道德的選擇",
+      "visualEmoji": "💬😡🎭 👦🤝👦❓",
+      "prompt": {
+        "zh-Hant": "你最要好嘅朋友阿軒整咗張嘲笑新同學樣貌嘅改圖貼紙，仲叫你幫手轉發去班群：「唔轉就唔係我老友！」面對呢個兩難局面，點做先係真正嘅好朋友？",
+        "en": "Your best friend Hin made an embarrassing meme sticker mocking a new classmate and demands you forward it to the class chat: 'Send it, or we aren't real friends!' What is the right ethical choice?"
+      },
+      "speechText": {
+        "zh-Hant": "你最要好嘅朋友阿軒整咗張嘲笑新同學嘅貼紙，仲逼你幫手轉發去班群，話唔轉就唔係老友。點做先係真正有道義嘅好朋友？",
+        "en": "Your best friend Hin made a sticker mocking a new classmate and pressures you to forward it, saying real friends would do it. What is the right choice?"
+      },
+      "options": {
+        "zh-Hant": [
+          "堅定而冷靜拒絕轉發，私下勸阿軒刪除貼紙唔好傷害人；如果佢繼續欺凌，向老師或輔導員求助，真正保護新同學亦幫阿軒及時改過",
+          "為咗保住友情，即刻轉發仲加三個大笑表情",
+          "唔轉發但繼續睇住阿軒傳去其他群組唔出聲",
+          "即刻改張阿軒嘅醜照反擊佢"
+        ],
+        "en": [
+          "Calmly refuse to forward it and tell Hin privately to delete it because it hurts someone; if he persists, seek a teacher's help to protect the classmate and guide Hin",
+          "Forward it right away with laughing emojis to keep Hin happy",
+          "Stay silent and watch him send it to other groups",
+          "Make an ugly meme of Hin to get revenge"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "真正嘅老友係會喺朋友行錯路時提點佢停手，而唔係陪佢一齊欺負無辜嘅同學！拒絕參與轉發同尋求老師協助，係最有道德勇氣嘅決定。",
+        "en": "A true friend stops a buddy from hurting someone—never joins in! Refusing to forward hurtful images and involving a teacher when needed takes real courage."
+      }
+    },
+    {
+      "id": "HUM-P4-19",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（期末綜合應用：誠信與團隊責任）／ MO DSEDJ 品德與公民小四（誠實學習，拒絕抄襲）",
+      "thinkingSkill": "面對時間管理失誤時拒絕抄襲，以誠實補救承擔團隊責任",
+      "visualEmoji": "💻📋❌ ⏰😥 ➡️ 🙇‍♂️✍️✅",
+      "prompt": {
+        "zh-Hant": "你因為連日掛住打機忘記準備四人小組專題報告你負責嗰部分，今晚就要交稿畀組長整合。你忽然諗到不如直接上網抄一段文字貼上去算。應該點做？",
+        "en": "Because you played games all week, you forgot to finish your part of a 4-person group project due to the leader tonight. You are tempted to copy-paste an article straight from the internet. What should you do?"
+      },
+      "speechText": {
+        "zh-Hant": "你因為掛住打機忘記做小組專題你負責嘅部分，今晚要交稿，你諗到不如上網直接抄一段文字算。應該點做？",
+        "en": "You forgot your part of a group project due tonight because you played games, and you are tempted to copy-paste text from online. What should you do?"
+      },
+      "options": {
+        "zh-Hant": [
+          "照抄網上整段文字交畀組長，無人會發現",
+          "推卸話電腦壞咗所以交唔到",
+          "叫組長幫你做埋嗰份",
+          "坦白向組長道歉並承諾即刻專心查資料用自己說話整理完成，註明資料來源，之後檢討做好時間表唔再拖延"
+        ],
+        "en": [
+          "Copy and paste the whole online paragraph hoping nobody notices",
+          "Lie and blame a broken computer",
+          "Tell the group leader to do your part for you",
+          "Apologise honestly to your group, put games away to research and write it in your own words with sources cited, and fix your schedule next time"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "網上抄襲唔單止違反學習誠信，仲可能連累全組組員被扣分！誠實認錯、立刻收心盡力補救並用自己文字整理，再檢討時間管理，先至負責任。",
+        "en": "Copy-pasting breaks academic honesty and hurts your whole team. Owning up, putting in genuine effort right away in your own words, and fixing your time habits is true integrity!"
+      }
+    },
+    {
+      "id": "HUM-P4-20",
+      "tier": "bonus",
+      "subject": "humanities",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 小學人文 P4（期末綜合應用：保育社區傳統老店與生活選擇）／ MO DSEDJ 常識小四（社區變遷與文化傳承）",
+      "thinkingSkill": "思考現代商業衝擊下小學生能如何參與文化保育",
+      "visualEmoji": "🍵🏮👴🏻 🆚 🏬✨ 🤔💡",
+      "prompt": {
+        "zh-Hant": "你屋企樓下有間幾十年歷史嘅傳統涼茶舖／老餅家，老師傅用心煲涼茶整老婆餅，但因為無華麗打卡裝修，好少後生仔幫襯就快結業。小四學生可以點樣有意義咁關心支持？",
+        "en": "A decades-old herbal tea shop or traditional bakery in your neighbourhood makes authentic treats, yet may close because young people prefer flashy chain cafés. How can P4 students meaningfully help?"
+      },
+      "speechText": {
+        "zh-Hant": "社區有間幾十年歷史嘅傳統涼茶舖或老餅家因為少人幫襯就快結業。作為小四學生，可以點樣有意義咁關心支持？",
+        "en": "A decades-old traditional herbal tea shop or bakery near your home is struggling because few young customers visit. How can P4 students help meaningfully?"
+      },
+      "options": {
+        "zh-Hant": [
+          "覺得舊舖太老土，唔好再行入去",
+          "同屋企人去幫襯了解佢嘅歷史，做「社區文化小專題」訪問師傅故事並同同學分享，讓更多人認識背後嘅匠心與文化",
+          "叫師傅全部改賣薯條同汽水",
+          "喺網上寫負評話佢裝修唔靚"
+        ],
+        "en": [
+          "Avoid the old shop because it looks outdated",
+          "Visit with family, learn the shop's story for a school community project, and share its craftsmanship with classmates so more people appreciate it",
+          "Tell the master baker to stop traditional food and only sell fries",
+          "Leave bad comments online about the old shop sign"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "文化保育由關心身邊社區開始！去體驗傳統手藝、聽老師傅講故事再分享出去，唔單止保留城市記憶，仲畀師傅知道佢哋嘅手藝有人欣賞。",
+        "en": "Heritage preservation starts right in our own neighbourhood! Visiting with family, listening to the artisans' stories, and sharing them helps keep local culture valued."
+      }
+    }
+  ]
+}

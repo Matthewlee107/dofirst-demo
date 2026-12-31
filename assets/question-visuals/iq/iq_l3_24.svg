@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="22" fill="url(#bg)"/>
+  <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
+  <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
+  <g filter="url(#sh)"><rect x='126' y='44' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='162' y='44' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='198' y='44' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='126' y='80' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='162' y='80' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='198' y='80' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='126' y='116' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='162' y='116' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='198' y='116' width='34' height='34' rx='4' fill='#EF4444' stroke='#7F1D1D' stroke-width='2.5'/><rect x='162' y='80' width='34' height='34' rx='4' fill='#FEF3C7' stroke='#B45309' stroke-width='3' stroke-dasharray='4,3'/><text x='179' y='103' font-family='sans-serif' font-size='18' font-weight='bold' fill='#B45309' text-anchor='middle'>?</text></g>
+  <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#DC2626' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>3×3×3 大方塊外圍油紅漆，幾粒完全冇漆？</text>
+</svg>

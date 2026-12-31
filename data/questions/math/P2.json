@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "P2",
+  "level": 2,
+  "age": 7,
+  "curriculumScope": "香港 EDB《小學數學課程》(2N / 2M / 2S) ＆ 澳門 DSEDJ《基本學力要求》(小二生活應用)",
+  "questions": [
+    {
+      "id": "MATH-P2-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N2（基本乘法概念）/ MO DSEDJ 小二（乘法意義與生活應用）",
+      "thinkingSkill": "由分組圖示理解「幾組幾多」嘅乘法意義",
+      "visualAsset": "question-visuals/l2_b02_eggtarts.svg",
+      "visualEmoji": "🥧🥧🥧🥧🥧🥧 × 4盒",
+      "prompt": {
+        "zh-Hant": "茶餐廳每盒裝住 6 個熱辣辣蛋撻，爸爸買咗圖入面咁多（4 盒）返屋企，一共有幾多個蛋撻？",
+        "en": "A bakery packs 6 egg tarts per box. Dad bought 4 boxes shown here. How many egg tarts are there in total?"
+      },
+      "speechText": {
+        "zh-Hant": "茶餐廳每盒裝住六個蛋撻，爸爸買咗四盒返屋企，一共有幾多個蛋撻？",
+        "en": "Each box holds 6 egg tarts. Dad bought 4 boxes. How many egg tarts are there altogether?"
+      },
+      "options": {
+        "zh-Hant": ["10 個", "18 個", "24 個", "30 個"],
+        "en": ["10 tarts", "18 tarts", "24 tarts", "30 tarts"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "睇圖就知道係 4 盒、每盒 6 個（6 + 6 + 6 + 6 = 24），即係 4 個 6 等於 24 個！",
+        "en": "4 groups of 6 (6 + 6 + 6 + 6) equals 24 egg tarts!"
+      }
+    },
+    {
+      "id": "MATH-P2-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N1（三位數與位值）/ MO DSEDJ 小二（千以內數的認識）",
+      "thinkingSkill": "由百、十、一分組物件建立三位數位值概念",
+      "visualEmoji": "📚×100 (3疊) + 📖×10 (5疊) + 📕×2",
+      "prompt": {
+        "zh-Hant": "學校圖書角點算故事書：有 3 大疊每疊 100 本、5 細疊每疊 10 本，再加 2 本散裝書，一共有幾多本故事書？",
+        "en": "At the class library, there are 3 big stacks of 100 books, 5 small stacks of 10 books, and 2 single books. How many books in total?"
+      },
+      "speechText": {
+        "zh-Hant": "學校圖書角有三疊一百本嘅書、五疊十本嘅書，再加兩本散裝書，一共有幾多本故事書？",
+        "en": "There are 3 stacks of 100 books, 5 stacks of 10 books, and 2 single books. How many books are there altogether?"
+      },
+      "options": {
+        "zh-Hant": ["352 本", "325 本", "532 本", "305 本"],
+        "en": ["352 books", "325 books", "532 books", "305 books"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "百位有 3 個百（300）、十位有 5 個十（50）、個位有 2 個一（2），夾埋就係 352 本！",
+        "en": "3 hundreds (300), 5 tens (50), and 2 ones (2) make 352 books!"
+      }
+    },
+    {
+      "id": "MATH-P2-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N1（三位數零的佔位意義）/ MO DSEDJ 小二（三位數讀寫）",
+      "thinkingSkill": "理解十位為零嘅三位數構造",
+      "visualEmoji": "📦×100 (4箱) + 🍪×7盒",
+      "prompt": {
+        "zh-Hant": "澳門手信店打包鳳凰卷：有 4 大箱（每箱 100 盒）同 7 盒散裝，沒有十盒裝。一共有幾多盒鳳凰卷？",
+        "en": "A Macau bakery packs 4 big crates of 100 egg-roll boxes and 7 single boxes, with no packs of 10. How many boxes in total?"
+      },
+      "speechText": {
+        "zh-Hant": "澳門手信店有四大箱每箱一百盒鳳凰卷，加七盒散裝，一共係幾多盒？",
+        "en": "A bakery has 4 crates of 100 boxes and 7 single boxes, with no tens. How many boxes altogether?"
+      },
+      "options": {
+        "zh-Hant": ["47 盒", "407 盒", "470 盒", "704 盒"],
+        "en": ["47 boxes", "407 boxes", "470 boxes", "704 boxes"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "4 個百係 400，十位無整盒裝就要寫「0」佔住個十位，再加 7 個一，所以係 407 盒！",
+        "en": "4 hundreds and 7 ones with 0 tens gives 407 boxes — the zero holds the tens place!"
+      }
+    },
+    {
+      "id": "MATH-P2-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N3（三位數進位加法）/ MO DSEDJ 小二（三位數生活加法）",
+      "thinkingSkill": "真實籌款情境中進行兩次進位或進位加法",
+      "visualEmoji": "🏫 2A班 $235 + 2B班 $148",
+      "prompt": {
+        "zh-Hant": "學校慈善步行日，2A 班籌到 $235，2B 班籌到 $148。兩班一共籌到幾多錢？",
+        "en": "For the school charity walk, Class 2A raised $235 and Class 2B raised $148. How much did both classes raise together?"
+      },
+      "speechText": {
+        "zh-Hant": "學校慈善步行日，二A班籌到二百三十五元，二B班籌到一百四十八元，兩班一共籌到幾多錢？",
+        "en": "Class 2A raised 235 dollars and Class 2B raised 148 dollars. How much did they raise together?"
+      },
+      "options": {
+        "zh-Hant": ["$373", "$382", "$393", "$383"],
+        "en": ["$373", "$382", "$393", "$383"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "先計個位 5 + 8 = 13（寫 3 進 1）；十位 30 + 40 + 10 = 80；百位 200 + 100 = 300，合共 $383！",
+        "en": "Ones: 5 + 8 = 13 (carry 1 ten). Tens: 3 + 4 + 1 = 8 tens. Hundreds: 2 + 1 = 3. Total is $383!"
+      }
+    },
+    {
+      "id": "MATH-P2-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N3（三位數退位減法）/ MO DSEDJ 小二（三位數生活減法）",
+      "thinkingSkill": "運動會物資點算中理解退位減法",
+      "visualEmoji": "💧 320枝 − 175枝",
+      "prompt": {
+        "zh-Hant": "學校陸運會準備咗 320 枝飲用水，上晝派咗 175 枝畀同學，仲剩幾多枝飲用水？",
+        "en": "The school sports day prepared 320 bottles of water. 175 bottles were given out in the morning. How many bottles are left?"
+      },
+      "speechText": {
+        "zh-Hant": "陸運會準備咗三百二十枝水，上晝派咗一百七十五枝，仲剩低幾多枝水？",
+        "en": "There were 320 water bottles and 175 were handed out. How many bottles remain?"
+      },
+      "options": {
+        "zh-Hant": ["145 枝", "155 枝", "245 枝", "255 枝"],
+        "en": ["145 bottles", "155 bottles", "245 bottles", "255 bottles"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "320 減 100 係 220，再減 70 係 150，最後減 5 就剩 145 枝！（驗算：145 + 175 = 320）",
+        "en": "Subtract step by step: 320 − 100 = 220, 220 − 70 = 150, 150 − 5 = 145 bottles left!"
+      }
+    },
+    {
+      "id": "MATH-P2-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N2（2–9 乘法生活應用）/ MO DSEDJ 小二（表內乘法）",
+      "thinkingSkill": "點算茶樓點心籠內嘅等組數量",
+      "visualEmoji": "🥟🥟🥟🥟 × 5籠",
+      "prompt": {
+        "zh-Hant": "假日同屋企人去飲茶，點心阿姐推來 5 籠燒賣，每籠有 4 粒，枱面一共有幾多粒燒賣？",
+        "en": "At dim sum with family, there are 5 bamboo steamers of siu mai with 4 pieces in each steamer. How many siu mai in total?"
+      },
+      "speechText": {
+        "zh-Hant": "去飲茶叫咗五籠燒賣，每籠有四粒，一共有幾多粒燒賣？",
+        "en": "There are 5 steamers of siu mai with 4 pieces in each. How many siu mai altogether?"
+      },
+      "options": {
+        "zh-Hant": ["9 粒", "16 粒", "20 粒", "24 粒"],
+        "en": ["9 pieces", "16 pieces", "20 pieces", "24 pieces"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "5 籠、每籠 4 粒，就係 5 個 4 相加（4 + 4 + 4 + 4 + 4），一共 20 粒燒賣！",
+        "en": "5 groups of 4 (5 × 4) makes 20 pieces of siu mai!"
+      }
+    },
+    {
+      "id": "MATH-P2-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N2（2–9 乘法陣列）/ MO DSEDJ 小二（乘法解決排隊問題）",
+      "thinkingSkill": "從課室座位行列（Array）直觀數出總人數",
+      "visualEmoji": "🪑🪑🪑 × 7排",
+      "prompt": {
+        "zh-Hant": "課室嘅座位排得整整齊齊，一共有 7 排，每排有 3 張書枱。如果全部坐滿，可以坐幾多位同學？",
+        "en": "Desks in the classroom are arranged neatly in 7 rows with 3 desks in each row. How many students can sit if all desks are full?"
+      },
+      "speechText": {
+        "zh-Hant": "課室座位有七排，每排有三張書枱，全部坐滿可以坐幾多位同學？",
+        "en": "There are 7 rows of 3 desks in the classroom. How many students can sit altogether?"
+      },
+      "options": {
+        "zh-Hant": ["10 位", "21 位", "24 位", "28 位"],
+        "en": ["10 students", "21 students", "24 students", "28 students"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "7 排、每排 3 位，即係 7 個 3（7 × 3 = 21），可以坐 21 位同學！",
+        "en": "7 rows of 3 desks equals 21 seats!"
+      }
+    },
+    {
+      "id": "MATH-P2-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N2（8 與 9 乘法應用）/ MO DSEDJ 小二（乘法生活應用）",
+      "thinkingSkill": "大數字分組乘法（8 組每組 9 個）",
+      "visualEmoji": "🍪×9 (8盤)",
+      "prompt": {
+        "zh-Hant": "餅店師傅焗咗 8 盤曲奇餅，每盤放咗 9 塊。師傅一共焗咗幾多塊曲奇餅？",
+        "en": "A baker baked 8 trays of cookies with 9 cookies on each tray. How many cookies did the baker make in total?"
+      },
+      "speechText": {
+        "zh-Hant": "餅店師傅焗咗八盤曲奇餅，每盤有九塊，一共焗咗幾多塊曲奇餅？",
+        "en": "A baker baked 8 trays of 9 cookies each. How many cookies is that altogether?"
+      },
+      "options": {
+        "zh-Hant": ["17 塊", "63 塊", "64 塊", "72 塊"],
+        "en": ["17 cookies", "63 cookies", "64 cookies", "72 cookies"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "8 盤、每盤 9 塊，8 × 9 = 72（亦可以諗 8 × 10 = 80 減返 8 個 1 就係 72）！",
+        "en": "8 trays of 9 cookies: 8 × 9 = 72 cookies (or 8 × 10 − 8 = 72)!"
+      }
+    },
+    {
+      "id": "MATH-P2-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N4（基本均分除法）/ MO DSEDJ 小二（除法的初步認識）",
+      "thinkingSkill": "喺野餐均分情境理解「平分畀幾個人」",
+      "visualEmoji": "🍓×18 ÷ 👧🧒👦 (3人)",
+      "prompt": {
+        "zh-Hant": "去維多利亞公園野餐，媽媽帶咗 18 粒士多啤梨，平均分畀 3 個小朋友，每個小朋友分到幾多粒？",
+        "en": "At a park picnic, Mom brings 18 strawberries and shares them equally among 3 kids. How many strawberries does each kid get?"
+      },
+      "speechText": {
+        "zh-Hant": "去公園野餐有十八粒士多啤梨，平均分畀三個小朋友，每人分到幾多粒？",
+        "en": "18 strawberries are shared equally among 3 kids. How many does each kid get?"
+      },
+      "options": {
+        "zh-Hant": ["6 粒", "5 粒", "9 粒", "15 粒"],
+        "en": ["6 strawberries", "5 strawberries", "9 strawberries", "15 strawberries"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "3 個人每人輪流拎 1 粒，分到第 6 輪剛好分晒：3 × 6 = 18，所以每人 6 粒！",
+        "en": "Sharing 18 equally into 3 groups gives 6 each because 3 × 6 = 18!"
+      }
+    },
+    {
+      "id": "MATH-P2-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2N4（包含除法生活應用）/ MO DSEDJ 小二（每幾個一組）",
+      "thinkingSkill": "理解「每 5 張一包」需要幾多包嘅包含分組",
+      "visualEmoji": "⭐×35 → 🛍️(每袋5張)",
+      "prompt": {
+        "zh-Hant": "老師有 35 張動物貼紙，想每 5 張入落一個小禮物袋度，一共可以裝滿幾多個禮物袋？",
+        "en": "A teacher has 35 animal stickers and puts 5 stickers into each gift bag. How many gift bags can she fill?"
+      },
+      "speechText": {
+        "zh-Hant": "老師有三十五張動物貼紙，每五張入一袋，一共可以裝滿幾多袋？",
+        "en": "A teacher puts 35 stickers into bags of 5. How many gift bags can she fill?"
+      },
+      "options": {
+        "zh-Hant": ["5 個", "6 個", "7 個", "8 個"],
+        "en": ["5 bags", "6 bags", "7 bags", "8 bags"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "5 張一袋：5、10、15、20、25、30、35，數咗 7 次（35 ÷ 5 = 7），一共 7 個禮物袋！",
+        "en": "Count by 5s to 35: 5, 10, 15, 20, 25, 30, 35 — that's 7 gift bags!"
+      }
+    },
+    {
+      "id": "MATH-P2-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2M2（香港貨幣與找續）/ MO DSEDJ 小二（元、角計算與找零）",
+      "thinkingSkill": "使用 $50 紙幣購物時心算找續",
+      "visualEmoji": "💵 $50 − 🚗 $38",
+      "prompt": {
+        "zh-Hant": "你拎住一張 $50 紙幣去玩具店買一架 $38 嘅巴士模型，店員應該找返幾多錢畀你？",
+        "en": "You pay with a $50 note for a $38 toy bus. How much change should the cashier give you?"
+      },
+      "speechText": {
+        "zh-Hant": "你拎住五十元紙幣去買一架三十八元嘅巴士模型，應該找返幾多錢？",
+        "en": "You pay 50 dollars for a 38-dollar toy bus. How much change do you get?"
+      },
+      "options": {
+        "zh-Hant": ["$8", "$12", "$22", "$18"],
+        "en": ["$8", "$12", "$22", "$18"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "由 $38 數上 $50：加 $2 變 $40，再加 $10 變 $50，所以找返 $2 + $10 = $12！",
+        "en": "Count up from $38: +$2 makes $40, then +$10 makes $50 — that's $12 change!"
+      }
+    },
+    {
+      "id": "MATH-P2-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2M2（認識紙幣與硬幣組合）/ MO DSEDJ 小二（百元以內貨幣點算）",
+      "thinkingSkill": "由大面額到細面額點算真實利是錢",
+      "visualEmoji": "🧧 $20 + $10×2 + $5×3 + $2×2",
+      "prompt": {
+        "zh-Hant": "農曆新年拆利是！入面有 1 張 $20、2 張 $10、3 個 $5 同 2 個 $2 硬幣，呢封利是一共有幾多錢？",
+        "en": "Inside a red packet there is one $20 note, two $10 notes, three $5 coins, and two $2 coins. How much money is inside?"
+      },
+      "speechText": {
+        "zh-Hant": "利是入面有一張二十元、兩張十元、三個五元同兩個二元硬幣，一共有幾多錢？",
+        "en": "A red packet has one 20-dollar note, two 10-dollar notes, three 5-dollar coins, and two 2-dollar coins. How much altogether?"
+      },
+      "options": {
+        "zh-Hant": ["$49", "$54", "$57", "$59"],
+        "en": ["$49", "$54", "$57", "$59"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "由大數到細：$20 + $10 + $10 = $40，加 3 個 $5（$15）變 $55，再加 2 個 $2（$4）等於 $59！",
+        "en": "Add from largest: $20 + $20 = $40, plus $15 = $55, plus $4 = $59!"
+      }
+    },
+    {
+      "id": "MATH-P2-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2M3（報時：每 5 分鐘為單位）/ MO DSEDJ 小二（鐘面認識 5 分鐘）",
+      "thinkingSkill": "準確讀出鐘面時針同分針（5 分鐘一跳）",
+      "visualEmoji": "🕥 時針過10・分針指7",
+      "prompt": {
+        "zh-Hant": "學校小息時間！課室大掛鐘嘅時針啱啱過咗 10，分針正正指住數字 7，而家係幾點幾分？",
+        "en": "It's recess time! On the classroom clock, the hour hand is just past 10 and the minute hand points straight at 7. What time is it?"
+      },
+      "speechText": {
+        "zh-Hant": "學校小息啦！鐘面嘅時針啱啱過咗十，分針正正指住數字七，而家係幾點幾分？",
+        "en": "On the clock, the hour hand is past 10 and the minute hand points at 7. What time is it?"
+      },
+      "options": {
+        "zh-Hant": ["10:35", "10:07", "7:50", "11:35"],
+        "en": ["10:35", "10:07", "7:50", "11:35"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "分針每行 1 個大數字就係 5 分鐘，指住 7 就係 7 × 5 = 35 分，所以係 10 時 35 分（10:35）！",
+        "en": "Each clock number means 5 minutes for the minute hand: 7 × 5 = 35 minutes, so it's 10:35!"
+      }
+    },
+    {
+      "id": "MATH-P2-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2M3（鐘面報時：將近下一小時）/ MO DSEDJ 小二（5 分鐘報時）",
+      "thinkingSkill": "辨識時針接近下一小時（如 5:45 唔係 6:45）嘅常見陷阱",
+      "visualEmoji": "🕔 時針喺5同6之間・分針指9",
+      "prompt": {
+        "zh-Hant": "下晝放學做功課，睇下錶面：時針喺 5 同 6 之間（未到 6），分針指住數字 9，而家係幾點幾分？",
+        "en": "Looking at your watch after school: the hour hand is between 5 and 6, and the minute hand points at 9. What time is it?"
+      },
+      "speechText": {
+        "zh-Hant": "睇下錶面，時針喺五同六之間，仲未到六，分針指住數字九，而家係幾點幾分？",
+        "en": "The hour hand is between 5 and 6, and the minute hand points to 9. What time is it?"
+      },
+      "options": {
+        "zh-Hant": ["5:09", "6:45", "5:45", "9:25"],
+        "en": ["5:09", "6:45", "5:45", "9:25"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "時針未行到 6，所以仲係 5 點幾；分針指住 9 即係 9 × 5 = 45 分，所以係 5:45！",
+        "en": "Since the hour hand hasn't reached 6 yet, it's still 5-something; minute hand at 9 means 45 minutes — 5:45!"
+      }
+    },
+    {
+      "id": "MATH-P2-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2M1（長度單位：米與厘米）/ MO DSEDJ 小二（米與厘米換算）",
+      "thinkingSkill": "喺體育課跳繩情境理解 1 米 = 100 厘米",
+      "visualEmoji": "🪢 2米 30厘米 = ? 厘米",
+      "prompt": {
+        "zh-Hant": "體育堂用嘅跳繩長 2 米 30 厘米。如果全部用「厘米」做單位，呢條跳繩有幾多厘米長？",
+        "en": "A skipping rope in PE class is 2 meters and 30 centimeters long. How long is it in centimeters?"
+      },
+      "speechText": {
+        "zh-Hant": "一條跳繩長兩米三十厘米，換算成厘米一共係幾多厘米長？",
+        "en": "A skipping rope is 2 meters and 30 centimeters long. How many centimeters is that?"
+      },
+      "options": {
+        "zh-Hant": ["23 厘米", "230 厘米", "203 厘米", "320 厘米"],
+        "en": ["23 cm", "230 cm", "203 cm", "320 cm"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "1 米等於 100 厘米，2 米就係 200 厘米，再加埋 30 厘米，等於 230 厘米！",
+        "en": "1 meter equals 100 cm, so 2 meters = 200 cm, plus 30 cm gives 230 cm!"
+      }
+    },
+    {
+      "id": "MATH-P2-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2（小二・7歲）",
+        "en": "P2 / Grade 2 (Age 7)"
+      },
+      "curriculumStandard": "HK EDB 2S2（四個主要方向：東西南北）/ MO DSEDJ 小二（認識東南西北）",
+      "thinkingSkill": "以身體朝向判斷東南西北四個方向",
+      "visualEmoji": "🧭 面向北 ⬆️ → 右手邊 ➡️",
+      "prompt": {
+        "zh-Hant": "喺公園入面，涼亭喺你正前方嘅北面。如果你面向北面嘅涼亭企好，你右手邊係邊個方向？",
+        "en": "In the park, a pavilion is directly in front of you to the North. While facing North, which direction is to your right?"
+      },
+      "speechText": {
+        "zh-Hant": "喺公園入面，如果你正面向住北面企好，你右手邊係邊個方向呀？",
+        "en": "If you stand facing North in the park, which direction is on your right-hand side?"
+      },
+      "options": {
+        "zh-Hant": ["西面", "南面", "北面", "東面"],
+        "en": ["West", "South", "North", "East"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "記住方向順時針順序「北 → 東 → 南 → 西」：面向北時，背後係南，左邊係西，右邊係東！",
+        "en": "Clockwise from North goes North → East → South → West. Facing North, East is to your right!"
+      }
+    },
+    {
+      "id": "MATH-P2-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2 期末挑戰（購物找續兩步應用）",
+        "en": "P2 Year-End (2-Step Money & Change)"
+      },
+      "curriculumStandard": "HK EDB 2M2 & 2N3（百元內貨幣與兩步應用）/ MO DSEDJ 小二期末（購物找續）",
+      "thinkingSkill": "先加總多件文具價錢，再用 $100 找續",
+      "visualEmoji": "🖍️$18 + 🖍️$18 + 📏$15｜付 $100",
+      "prompt": {
+        "zh-Hant": "開學買文具！一盒蠟筆賣 $18，一把間尺賣 $15。小晴買咗 2 盒蠟筆同 1 把間尺，畀咗一張 $100 紙幣，應該找返幾多錢？",
+        "en": "Crayons cost $18 a box and a ruler costs $15. Ching buys 2 boxes of crayons and 1 ruler with a $100 note. What is her change?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！一盒蠟筆十八元，一把間尺十五元。買兩盒蠟筆同一把間尺，畀一百元應該找返幾多錢？",
+        "en": "Year-end challenge! Crayons are 18 dollars a box and a ruler is 15 dollars. Ching buys 2 boxes and 1 ruler with 100 dollars. What is her change?"
+      },
+      "options": {
+        "zh-Hant": ["$49", "$51", "$64", "$67"],
+        "en": ["$49", "$51", "$64", "$67"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "2 盒蠟筆 = $18 + $18 = $36；加埋 $15 間尺一共 $51；用 $100 − $51 = 找返 $49！",
+        "en": "2 boxes of crayons = $36, plus $15 ruler = $51 total. $100 − $51 = $49 change!"
+      }
+    },
+    {
+      "id": "MATH-P2-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2 期末挑戰（三位數加減兩步應用）",
+        "en": "P2 Year-End (3-Digit Two-Step)"
+      },
+      "curriculumStandard": "HK EDB 2N3（三位數加減混合應用）/ MO DSEDJ 小二期末（兩步加減解題）",
+      "thinkingSkill": "喺麵包店整日出入貨情境中處理兩步加減",
+      "visualEmoji": "🥐 450個 + 280個 − 賣出515個",
+      "prompt": {
+        "zh-Hant": "麵包店朝早整咗 450 個菠蘿包，下晝再整多 280 個。全日一共賣出 515 個，放工前仲剩幾多個菠蘿包？",
+        "en": "A bakery made 450 pineapple buns in the morning and 280 more in the afternoon. They sold 515 buns all day. How many are left?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！麵包店朝早整咗四百五十個包，下晝整多二百八十個，全日賣出五百一十五個，仲剩幾多個？",
+        "en": "Year-end challenge! A bakery made 450 buns in the morning and 280 in the afternoon, then sold 515. How many buns are left?"
+      },
+      "options": {
+        "zh-Hant": ["170 個", "205 個", "215 個", "225 個"],
+        "en": ["170 buns", "205 buns", "215 buns", "225 buns"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "全日一共整咗 450 + 280 = 730 個包；減去賣出嘅 515 個：730 − 515 = 215 個！",
+        "en": "Total buns made: 450 + 280 = 730. Subtract 515 sold: 730 − 515 = 215 buns left!"
+      }
+    },
+    {
+      "id": "MATH-P2-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2 期末挑戰（乘除配合生活分物）",
+        "en": "P2 Year-End (Multiply & Share)"
+      },
+      "curriculumStandard": "HK EDB 2N2 & 2N4（乘除兩步生活應用）/ MO DSEDJ 小二期末（先算總數再均分）",
+      "thinkingSkill": "先計出總數再平均分給朋友嘅兩步思維",
+      "visualEmoji": "🧁×8 (3盒) ÷ 👧🧒👧👦 (4人)",
+      "prompt": {
+        "zh-Hant": "生日會上，爸爸買咗 3 盒小蛋糕，每盒有 8 個。如果將全部小蛋糕平均分畀 4 位小朋友，每人分到幾多個？",
+        "en": "At a birthday party, Dad bought 3 boxes of cupcakes with 8 in each box. If shared equally among 4 kids, how many does each kid get?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！爸爸買咗三盒每盒八個嘅小蛋糕，平均分畀四個小朋友，每人分到幾多個？",
+        "en": "Year-end challenge! Dad bought 3 boxes of 8 cupcakes and shared them equally among 4 kids. How many does each get?"
+      },
+      "options": {
+        "zh-Hant": ["4 個", "6 個", "8 個", "12 個"],
+        "en": ["4 cupcakes", "6 cupcakes", "8 cupcakes", "12 cupcakes"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "先計總共有幾多個：3 × 8 = 24 個；再平均分畀 4 個人：24 ÷ 4 = 6 個！",
+        "en": "First find the total: 3 × 8 = 24 cupcakes. Then share among 4 kids: 24 ÷ 4 = 6 each!"
+      }
+    },
+    {
+      "id": "MATH-P2-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P2",
+      "gradeLabel": {
+        "zh-Hant": "P2 期末挑戰（米同厘米應用剪裁）",
+        "en": "P2 Year-End (Meters & Centimeters)"
+      },
+      "curriculumStandard": "HK EDB 2M1（米與厘米生活減法）/ MO DSEDJ 小二期末（長度換算解題）",
+      "thinkingSkill": "將 1 米轉換成 100 厘米再計剩餘長度",
+      "visualEmoji": "🎀 1米 − 35厘米 − 40厘米",
+      "prompt": {
+        "zh-Hant": "做母親節禮物手工用咗一條 1 米長嘅絲帶。包第一份禮物用咗 35 厘米，包第二份用咗 40 厘米，條絲帶仲剩幾多厘米？",
+        "en": "You start with a 1-meter ribbon for crafts. You use 35 cm for one gift and 40 cm for a second gift. How many centimeters are left?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！一條一米長嘅絲帶，包第一份禮物用咗三十五厘米，第二份用咗四十厘米，仲剩幾多厘米？",
+        "en": "Year-end challenge! From a 1-meter ribbon, you use 35 cm and then 40 cm. How many centimeters are left?"
+      },
+      "options": {
+        "zh-Hant": ["15 厘米", "35 厘米", "75 厘米", "25 厘米"],
+        "en": ["15 cm", "35 cm", "75 cm", "25 cm"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "1 米 = 100 厘米；兩份禮物一共用咗 35 + 40 = 75 厘米；仲剩 100 − 75 = 25 厘米！",
+        "en": "1 meter = 100 cm. Used altogether: 35 + 40 = 75 cm. Left over: 100 − 75 = 25 cm!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="beamLegend" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldBot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <!-- Legendary Rainbow-Gold Burst (5% / 10-Star Pity) -->
+  <polygon points="118,266 24,20 488,20 394,266" fill="url(#beamLegend)"/>
+  <!-- Rainbow Arc -->
+  <path d="M104 206 A152 152 0 0 1 408 206" fill="none" stroke="#F43F5E" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <path d="M122 206 A134 134 0 0 1 390 206" fill="none" stroke="#F59E0B" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <path d="M140 206 A116 116 0 0 1 372 206" fill="none" stroke="#2EC4B6" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <!-- Open Lid -->
+  <path d="M98 258 L126 146 C158 118, 354 118, 386 146 L414 258 Z" fill="#D97706" stroke="#92400E" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M126 248 L148 166 C178 144, 334 144, 364 166 L386 248 Z" fill="#78350F"/>
+  <!-- Legendary Crown Popping Out -->
+  <polygon points="196,178 206,104 238,142 256,88 274,142 306,104 316,178" fill="#FFE066" stroke="#B45309" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="256" cy="152" r="10" fill="#F43F5E"/>
+  <circle cx="226" cy="158" r="7" fill="#10B981"/>
+  <circle cx="286" cy="158" r="7" fill="#3B82F6"/>
+  <!-- Fireworks Sparkles -->
+  <polygon points="94,96 102,114 122,116 106,128 110,146 94,136 78,146 82,128 66,116 86,114" fill="#FACC15"/>
+  <polygon points="418,86 426,104 446,106 430,118 434,136 418,126 402,136 406,118 390,106 410,104" fill="#F472B6"/>
+  <!-- Shadow -->
+  <ellipse cx="256" cy="436" rx="164" ry="22" fill="#0F172A" opacity="0.14"/>
+  <!-- Chest Base -->
+  <rect x="86" y="256" width="340" height="164" rx="28" fill="url(#goldBot)" stroke="#92400E" stroke-width="10"/>
+  <rect x="132" y="260" width="30" height="156" rx="8" fill="#B45309" opacity="0.35"/>
+  <rect x="350" y="260" width="30" height="156" rx="8" fill="#B45309" opacity="0.35"/>
+  <!-- Glowing Checkmark Badge -->
+  <circle cx="256" cy="332" r="38" fill="#FFFBEB" stroke="#D97706" stroke-width="8"/>
+  <circle cx="256" cy="332" r="28" fill="#10B981"/>
+  <path d="M242 332 L252 342 L272 322" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

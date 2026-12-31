@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "chinese",
+  "subjectName": {
+    "zh-Hant": "中文",
+    "en": "Chinese"
+  },
+  "grade": "P3",
+  "level": 2,
+  "age": 8,
+  "curriculumScope": "香港 EDB《小學中國語文課程》＆澳門 DSEDJ《小學語文基本學力要求》（小三：成語故事應用、明喻修辭、禮貌便條與請柬、歸納段意）",
+  "questions": [
+    {
+      "id": "CHI-P3-01",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：畫蛇添足）/ MO DSEDJ 小三（成語故事理解）",
+      "thinkingSkill": "從生活故事分辨成語「畫蛇添足」嘅真正意思",
+      "visualEmoji": "🎨🐍🦶",
+      "prompt": {
+        "zh-Hant": "小軒已經畫好一張整潔的海報，但他硬要加上很多雜亂的貼紙，結果畫面變得不好看，反而扣了分。這正像哪一個成語？",
+        "en": "Siu Hin already finished a neat poster, but he insisted on adding messy extra stickers, making it look worse and lose marks. Which idiom fits this?"
+      },
+      "speechText": {
+        "zh-Hant": "小軒已經畫好一張整潔的海報，但他硬要加上很多雜亂的貼紙，結果畫面變得不好看，反而扣了分。這正像哪一個成語？",
+        "en": "Siu Hin finished a neat poster, then ruined it by adding unnecessary messy stickers. Which Chinese idiom describes this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雪中送炭",
+          "畫蛇添足",
+          "守株待兔",
+          "對牛彈琴"
+        ],
+        "en": [
+          "雪中送炭 (offering help in times of need)",
+          "畫蛇添足 (drawing legs on a snake — ruining by overdoing)",
+          "守株待兔 (waiting by a stump — hoping for luck without effort)",
+          "對牛彈琴 (playing lute to a cow — talking to the wrong audience)"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「畫蛇添足」比喻做多餘嘅事，反而弄巧成拙。已經畫得好好嘅海報加太多雜物，就係畫蛇添足啦！",
+        "en": "'畫蛇添足' (drawing legs on a snake) means ruining something good by adding unnecessary extras."
+      }
+    },
+    {
+      "id": "CHI-P3-02",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：守株待兔）/ MO DSEDJ 小三（成語道理）",
+      "thinkingSkill": "理解「不勞而獲」同成語「守株待兔」嘅聯繫",
+      "visualEmoji": "🐇🌳😴",
+      "prompt": {
+        "zh-Hant": "阿明上次碰巧在公園撿到一張貼紙，之後每天都坐在同一棵樹下不溫習功課，只望再撿到寶物。老師會用哪個成語提醒他？",
+        "en": "Ming once found a sticker by luck under a park tree. Now he sits there every day instead of studying, hoping for more lucky finds. Which idiom warns against this?"
+      },
+      "speechText": {
+        "zh-Hant": "阿明上次碰巧在公園撿到貼紙，之後每天坐在同一棵樹下不溫習，只望再撿到寶物。老師會用邊個成語提醒他？",
+        "en": "Ming sits under the same tree every day hoping to find lucky stickers again instead of studying. Which idiom applies?"
+      },
+      "options": {
+        "zh-Hant": [
+          "守株待兔",
+          "井底之蛙",
+          "一舉兩得",
+          "畫蛇添足"
+        ],
+        "en": [
+          "守株待兔 (waiting by a stump for a rabbit)",
+          "井底之蛙 (a frog in a well — narrow-minded)",
+          "一舉兩得 (killing two birds with one stone)",
+          "畫蛇添足 (overdoing something)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「守株待兔」講一個農夫見過白兔撞樹一次，就天天等奇蹟唔肯耕田，比喻死守經驗、不肯努力！",
+        "en": "'守株待兔' warns against stopping hard work just to wait for a lucky accident to repeat itself."
+      }
+    },
+    {
+      "id": "CHI-P3-03",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：雪中送炭）/ MO DSEDJ 小三（助人美德詞彙）",
+      "thinkingSkill": "在同學有困難時伸出援手嘅成語聯想",
+      "visualEmoji": "☔🤝😊",
+      "prompt": {
+        "zh-Hant": "放學時突然下起傾盆大雨，小欣忘記帶傘正著急時，同學家希主動與她共撐一把傘回家。家希的行為真是（　　）！",
+        "en": "It poured after school and Siu Yan forgot her umbrella. Classmate Ka Hei shared his umbrella with her. Ka Hei's kindness is truly (__)."
+      },
+      "speechText": {
+        "zh-Hant": "放學時突然下起大雨，小欣忘記帶傘，同學家希主動與她共撐一把傘回家。家希的行為真是邊個成語？",
+        "en": "It rained heavily after school and Ka Hei shared his umbrella with Siu Yan who forgot hers. Which idiom praises his timely help?"
+      },
+      "options": {
+        "zh-Hant": [
+          "對牛彈琴",
+          "半途而廢",
+          "亡羊補牢",
+          "雪中送炭"
+        ],
+        "en": [
+          "對牛彈琴 (talking to someone who doesn't understand)",
+          "半途而廢 (giving up halfway)",
+          "亡羊補牢 (fixing a mistake after it happens)",
+          "雪中送炭 (offering help when someone truly needs it)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「雪中送炭」意思係喺別人最需要幫助嘅時候送上溫暖同支援，好似落大雨時借傘一樣！",
+        "en": "'雪中送炭' (sending charcoal in the snow) means giving timely help when someone needs it most."
+      }
+    },
+    {
+      "id": "CHI-P3-04",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：對牛彈琴）/ MO DSEDJ 小三（成語辨析）",
+      "thinkingSkill": "理解「對牛彈琴」所指嘅溝通對象錯配",
+      "visualEmoji": "🐮🎻👦",
+      "prompt": {
+        "zh-Hant": "小健對著剛滿一歲的小弟弟大談小學三年級的分數乘法，弟弟聽得一頭霧水，這簡直是（　　）。",
+        "en": "Siu Kin explained P3 fraction multiplication to his one-year-old baby brother, who was totally confused. This is just like (__)."
+      },
+      "speechText": {
+        "zh-Hant": "小健對著剛滿一歲的小弟弟大談小學三年級的分數乘法，弟弟聽得一頭霧水，這簡直是邊個成語？",
+        "en": "Siu Kin explained Grade 3 math to his one-year-old baby brother, who couldn't understand a word. Which idiom describes this?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雪中送炭",
+          "畫蛇添足",
+          "對牛彈琴",
+          "一舉兩得"
+        ],
+        "en": [
+          "雪中送炭 (timely help)",
+          "畫蛇添足 (overdoing something)",
+          "對牛彈琴 (playing music to a cow — explaining to someone who cannot understand)",
+          "一舉兩得 (two gains from one action)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「對牛彈琴」比喻向聽唔明或者唔識欣賞嘅對象講深奧嘅道理，同向一歲寶寶講乘法一樣！",
+        "en": "'對牛彈琴' means explaining complicated things to someone unable to understand them, just like teaching math to a baby."
+      }
+    },
+    {
+      "id": "CHI-P3-05",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（明喻修辭手法）/ MO DSEDJ 小三（比喻句運用）",
+      "thinkingSkill": "辨識明喻句中嘅喻詞同合適喻體",
+      "visualEmoji": "🏮🌕✨",
+      "prompt": {
+        "zh-Hant": "哪一句運用了「明喻」（像……一樣），把香港維港夜景寫得最生動？",
+        "en": "Which sentence uses a simile ('像……一樣' / like...) to vividly describe Victoria Harbour's night view?"
+      },
+      "speechText": {
+        "zh-Hant": "邊一句運用了明喻，即係像點點點一樣，把香港維港夜景寫得最生動？",
+        "en": "Which sentence uses a simile ('like...') to describe Victoria Harbour's night view most vividly?"
+      },
+      "options": {
+        "zh-Hant": [
+          "維港兩岸的燈火亮晶晶的，像無數顆閃閃發光的寶石一樣。",
+          "維港兩岸晚上有很多大廈和亮著的燈。",
+          "因為維港很大，所以船隻經常在海面行駛。",
+          "維港的燈火不是在白天亮起來的。"
+        ],
+        "en": [
+          "The lights along Victoria Harbour sparkle like countless shining gemstones.",
+          "There are many tall buildings and lights along Victoria Harbour at night.",
+          "Because Victoria Harbour is big, ships often sail across the sea.",
+          "The harbour lights do not turn on during daytime."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "明喻會用「像……一樣」、「好像」呢類喻詞，把夜景燈火比喻成「閃閃發光的寶石」，畫面即刻立體晒！",
+        "en": "A simile uses '像……一樣' (like...) to compare the harbour lights to shining gemstones, creating a vivid image."
+      }
+    },
+    {
+      "id": "CHI-P3-06",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（明喻配對合理性）/ MO DSEDJ 小三（修辭感知）",
+      "thinkingSkill": "選出特徵吻合嘅明喻句",
+      "visualEmoji": "🌅🍊☁️",
+      "prompt": {
+        "zh-Hant": "黃昏時，大澳海面上的太陽紅彤彤的，圓圓地掛在天邊，像（　　）一樣。",
+        "en": "At sunset over Tai O sea, the round red sun hangs on the horizon just like (__)."
+      },
+      "speechText": {
+        "zh-Hant": "黃昏時，大澳海面上的太陽紅彤彤的，圓圓地掛在天邊，像點點點一樣。填邊一個最似？",
+        "en": "At sunset over Tai O sea, the round red sun hangs on the horizon just like blank. Which comparison fits best?"
+      },
+      "options": {
+        "zh-Hant": [
+          "一根長長的木筷子",
+          "一條彎彎的綠香蕉",
+          "一塊方方的白橡皮擦",
+          "一個又大又紅的燈籠"
+        ],
+        "en": [
+          "a long wooden chopstick",
+          "a curved green banana",
+          "a square white eraser",
+          "a big round red lantern"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "比喻要講求相似！「紅彤彤、圓圓地」同「又大又紅的燈籠」無論顏色定形狀都好似。",
+        "en": "Good similes match in shape and colour—a big red lantern matches the round, glowing red sunset."
+      }
+    },
+    {
+      "id": "CHI-P3-07",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（實用文：禮貌便條寫作）/ MO DSEDJ 小三（便條格式與禮貌用語）",
+      "thinkingSkill": "寫給老師或長輩嘅便條須注意稱呼與禮貌語氣",
+      "visualEmoji": "✉️👩‍🏫🙏",
+      "prompt": {
+        "zh-Hant": "小莉今天發燒不能上學，要寫一張便條請同學轉交陳老師。以下哪一句寫得最有禮貌又清楚？",
+        "en": "Siu Lei has a fever and cannot go to school today. She writes a note for Miss Chan. Which opening is most polite and clear?"
+      },
+      "speechText": {
+        "zh-Hant": "小莉發燒不能上學，寫便條給陳老師。邊一句寫得最有禮貌又清楚？",
+        "en": "Siu Lei has a fever and writes an absence note to Miss Chan. Which wording is most polite and clear?"
+      },
+      "options": {
+        "zh-Hant": [
+          "陳老師：我唔返學啦，你幫我寫低功課。",
+          "敬愛的陳老師：您好！我今天因為發燒，未能回校上課，請老師准假一天。謝謝您！",
+          "喂，陳老師：我病咗，唔想返學。",
+          "陳老師：今日功課太多，我留在家休息。"
+        ],
+        "en": [
+          "Miss Chan: I'm not coming, write down homework for me.",
+          "Dear Miss Chan: Hello! Because I have a fever today, I cannot attend school. Please grant me one day of sick leave. Thank you!",
+          "Hey Miss Chan: I'm sick and don't feel like coming.",
+          "Miss Chan: Too much homework today, I'm staying home."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "寫給老師嘅便條要用規範書面語，有禮貌稱呼（「敬愛的陳老師：您好！」）、清楚說明原因同請假請求，最後加「謝謝您！」。",
+        "en": "A note to a teacher should use respectful greeting, standard written Chinese, a clear reason for absence, and a polite thank you."
+      }
+    },
+    {
+      "id": "CHI-P3-08",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（實用文：邀請卡／請柬要素）/ MO DSEDJ 小三（應用文訊息完整度）",
+      "thinkingSkill": "檢查邀請卡必備嘅時間、地點同活動內容",
+      "visualEmoji": "🎉🎂💌",
+      "prompt": {
+        "zh-Hant": "小樂寫生日派對邀請卡給朋友：「親愛的小恩：我想邀請你參加我的九歲生日派對！地點在澳門科學館旁的小餐廳。期待你的到來！小樂上」這張邀請卡漏了哪項最重要的資料？",
+        "en": "Siu Lok wrote a birthday invite: 'Dear Siu Yan: Please come to my 9th birthday party at the cafe near Macao Science Center! Hope to see you! Siu Lok.' What key info is missing?"
+      },
+      "speechText": {
+        "zh-Hant": "小樂寫生日派對邀請卡給朋友，寫了活動內容和地點，但係佢漏咗邊一項最重要嘅資料？",
+        "en": "Siu Lok's birthday invitation mentions the event and location near Macao Science Center. What crucial detail is missing?"
+      },
+      "options": {
+        "zh-Hant": [
+          "沒有寫邀請人的名字",
+          "沒有寫派對的地點",
+          "沒有寫清楚日期和時間",
+          "沒有寫收件人的名字"
+        ],
+        "en": [
+          "The sender's name",
+          "The party venue",
+          "The date and time of the party",
+          "The recipient's name"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "請柬一定要寫清楚「何時（日期、時間）」、「何地（地點）」同「何事（活動）」。佢寫咗地點同人物，但漏咗幾月幾號幾點鐘！",
+        "en": "An invitation must include when (date & time), where (venue), and what (event). Here the date and time are missing!"
+      }
+    },
+    {
+      "id": "CHI-P3-09",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：亡羊補牢）/ MO DSEDJ 小三（知錯能改寓意）",
+      "thinkingSkill": "將成語「亡羊補牢」應用到改掉壞習慣嘅情境",
+      "visualEmoji": "🐑🔧✅",
+      "prompt": {
+        "zh-Hant": "小傑因為常常不檢查功課而答錯很多題，這次測驗後他決定每天做完功課都仔細檢查一遍。媽媽鼓勵他說：「（　　），現在開始養成好習慣還來得及！」",
+        "en": "Siu Kit lost marks because he never checked his work. After this test, he decides to check carefully every day. Mum encourages him: '(__), it's never too late to build a good habit!'"
+      },
+      "speechText": {
+        "zh-Hant": "小傑因為常常不檢查功課而答錯很多題，這次測驗後他決定每天仔細檢查。媽媽用邊一個成語鼓勵他？",
+        "en": "Siu Kit started checking his homework carefully after making careless mistakes on a test. Which idiom encourages fixing a mistake right away?"
+      },
+      "options": {
+        "zh-Hant": [
+          "亡羊補牢",
+          "井底之蛙",
+          "守株待兔",
+          "畫蛇添足"
+        ],
+        "en": [
+          "亡羊補牢 (mending the fold after losing a sheep — fixing a mistake in time)",
+          "井底之蛙 (narrow-minded)",
+          "守株待兔 (waiting passively for luck)",
+          "畫蛇添足 (overdoing something)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「亡羊補牢」講羊走失咗立刻修補羊欄就唔會再蝕更多，比喻發現錯誤後及時補救，未為晚也！",
+        "en": "'亡羊補牢' means fixing the fence after losing a sheep—learning from a mistake and correcting it right away."
+      }
+    },
+    {
+      "id": "CHI-P3-10",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（對話標點：冒號與引號）/ MO DSEDJ 小三（人物對話標點）",
+      "thinkingSkill": "正確使用冒號與開關引號標示人物說話",
+      "visualEmoji": "💬👩‍👧✨",
+      "prompt": {
+        "zh-Hant": "「媽媽微笑著對我說（　）出門前要檢查水壺有沒有放進書包裡（　）」邊一組標點符號完全正確？",
+        "en": "Which punctuation correctly frames Mum's spoken words: 'Mum smiled and said to me __ Check if your water bottle is in your bag before leaving __'?"
+      },
+      "speechText": {
+        "zh-Hant": "媽媽微笑著對我說，出門前要檢查水壺有沒有放進書包裡。邊一個選項嘅標點符號完全正確？",
+        "en": "Which option uses the exact right Chinese punctuation for Mum's spoken dialogue?"
+      },
+      "options": {
+        "zh-Hant": [
+          "媽媽微笑著對我說，「出門前要檢查水壺有沒有放進書包裡。」",
+          "媽媽微笑著對我說：「出門前要檢查水壺有沒有放進書包裡。」",
+          "媽媽微笑著對我說：「出門前要檢查水壺有沒有放進書包裡」。",
+          "媽媽微笑著對我說：「出門前要檢查水壺有沒有放進書包裡？」"
+        ],
+        "en": [
+          "Uses comma instead of colon before quote",
+          "媽媽微笑著對我說：「出門前要檢查水壺有沒有放進書包裡。」(Colon + quote + period inside quote)",
+          "Period placed outside the closing quote",
+          "Wrongly uses question mark for a reminder"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "完整引述別人講的話，「說」後面要用冒號「：」，說話內容用開關引號「……」包住，句號擺喺下引號入面！",
+        "en": "Use a colon '：' after 'said', put the spoken sentence inside quotation marks 「…」, and keep the full stop inside the closing quote."
+      }
+    },
+    {
+      "id": "CHI-P3-11",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：一舉兩得）/ MO DSEDJ 小三（成語運用）",
+      "thinkingSkill": "識別做一件事同時有兩個好處嘅成語",
+      "visualEmoji": "🚲🌳💪",
+      "prompt": {
+        "zh-Hant": "爸爸週末帶我去大埔海濱公園踩單車，既可以呼吸新鮮空氣，又可以鍛鍊身體，真是（　　）！",
+        "en": "Dad takes me cycling at Tai Po Waterfront Park on weekends. We get fresh air AND exercise—truly (__)."
+      },
+      "speechText": {
+        "zh-Hant": "爸爸週末帶我去大埔海濱公園踩單車，既可以呼吸新鮮空氣，又可以鍛鍊身體，真是邊個成語？",
+        "en": "Cycling at the park gives us fresh air and great exercise at the same time. Which idiom describes getting two benefits at once?"
+      },
+      "options": {
+        "zh-Hant": [
+          "半途而廢",
+          "井底之蛙",
+          "一舉兩得",
+          "對牛彈琴"
+        ],
+        "en": [
+          "半途而廢 (quitting halfway)",
+          "井底之蛙 (narrow view)",
+          "一舉兩得 (achieving two benefits with one action)",
+          "對牛彈琴 (wrong audience)"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "「一舉兩得」意思係做一件事同時得到兩個收穫，踩單車又健康又開心，正是一舉兩得！",
+        "en": "'一舉兩得' means gaining two good results from a single action—just like getting fresh air and exercise together."
+      }
+    },
+    {
+      "id": "CHI-P3-12",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（禮貌感謝卡寫作）/ MO DSEDJ 小三（表達謝意）",
+      "thinkingSkill": "在感謝卡中準確表達感激之情與具體原因",
+      "visualEmoji": "💐👵💖",
+      "prompt": {
+        "zh-Hant": "鄰居張婆婆幫忙替我們收了曬在外面的衣服，免被雨水淋濕。寫感謝卡給張婆婆時，哪一句最真誠有禮？",
+        "en": "Neighbour Grandma Cheung brought in our laundry before the rain hit. Which thank-you card message is warmest and most polite?"
+      },
+      "speechText": {
+        "zh-Hant": "鄰居張婆婆幫我們收了衣服免被雨淋濕。寫感謝卡給張婆婆時，邊一句最真誠有禮？",
+        "en": "Neighbour Grandma Cheung saved our laundry from the rain. Which thank-you note sounds most sincere and polite?"
+      },
+      "options": {
+        "zh-Hant": [
+          "張婆婆，多謝你，唔該晒！",
+          "張婆婆：你下次見到落雨再幫我收衫啦。",
+          "親愛的張婆婆：謝謝您剛才幫我們把衣服收好，沒有淋濕，真是十分感激！祝您身體健康！",
+          "張婆婆：收衫好簡單啫，不過都講聲多謝。"
+        ],
+        "en": [
+          "Grandma Cheung, thanks a lot! (Too casual)",
+          "Grandma Cheung: Help us collect clothes again next time it rains.",
+          "Dear Grandma Cheung: Thank you so much for bringing in our clothes so they didn't get wet! We truly appreciate your help and wish you good health!",
+          "Grandma Cheung: Collecting clothes is easy, thanks anyway."
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "真誠嘅感謝卡會用敬稱「您」，清楚寫出感謝對方做嘅事（「幫我們把衣服收好」），仲加上溫暖嘅祝福！",
+        "en": "A warm thank-you card uses respectful '您', mentions the specific kind deed, and adds a thoughtful blessing."
+      }
+    },
+    {
+      "id": "CHI-P3-13",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：半途而廢）/ MO DSEDJ 小三（學習態度成語）",
+      "thinkingSkill": "辨析「堅持」與「半途而廢」嘅意思",
+      "visualEmoji": "🎹⏳😔",
+      "prompt": {
+        "zh-Hant": "妹妹學彈鋼琴才練了兩個星期，覺得指法有點難就想放棄不學了。爸爸說做任何事都不能（　　），要堅持下去。",
+        "en": "Little sister learned piano for just two weeks and wanted to quit because fingering felt hard. Dad says we shouldn't (__) in anything we do."
+      },
+      "speechText": {
+        "zh-Hant": "妹妹學彈鋼琴才練了兩個星期，覺得難就想放棄。爸爸說做任何事都不能點點點，要堅持下去。邊個成語最合適？",
+        "en": "Little sister wants to quit piano after two weeks. Dad says we must never blank, and should keep trying. Which idiom fits?"
+      },
+      "options": {
+        "zh-Hant": [
+          "一舉兩得",
+          "雪中送炭",
+          "畫蛇添足",
+          "半途而廢"
+        ],
+        "en": [
+          "一舉兩得 (two gains at once)",
+          "雪中送炭 (timely help)",
+          "畫蛇添足 (overdoing something)",
+          "半途而廢 (giving up halfway)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「半途而廢」指事情做到一半遇到困難就停止唔做，正正同「堅持下去」相反！",
+        "en": "'半途而廢' means stopping halfway before finishing—the exact opposite of persevering."
+      }
+    },
+    {
+      "id": "CHI-P3-14",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（書面語複習與詞語配搭）/ MO DSEDJ 小三（動詞與賓語配搭）",
+      "thinkingSkill": "選擇配合生活情境嘅準確動賓配搭",
+      "visualEmoji": "🚦🚸👀",
+      "prompt": {
+        "zh-Hant": "過馬路時，我們必須（　　）交通規則，看看綠燈亮起才走過斑馬線。",
+        "en": "When crossing the road, we must (__) traffic rules and wait for the green light before stepping onto the zebra crossing."
+      },
+      "speechText": {
+        "zh-Hant": "過馬路時，我們必須點點點交通規則，看看綠燈亮起才走過斑馬線。應該填邊個動詞？",
+        "en": "When crossing the road, we must blank traffic rules and wait for the green light. Which verb pairs naturally with 'traffic rules'?"
+      },
+      "options": {
+        "zh-Hant": [
+          "遵守",
+          "保護",
+          "愛護",
+          "愛惜"
+        ],
+        "en": [
+          "遵守 (obey / follow)",
+          "保護 (protect)",
+          "愛護 (cherish / care for)",
+          "愛惜 (treasure)"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "「規則」、「秩序」同「紀律」通常配搭動詞「遵守」；「愛惜」配時間或物品，「保護」配環境或動物。",
+        "en": "Rules and laws pair naturally with '遵守' (obey/follow), whereas '保護' (protect) pairs with nature or animals."
+      }
+    },
+    {
+      "id": "CHI-P3-15",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（明喻表達速度與動作）/ MO DSEDJ 小三（生動寫話）",
+      "thinkingSkill": "從運動會情境選擇最貼切速度感嘅明喻",
+      "visualEmoji": "🏃‍♂️💨🏹",
+      "prompt": {
+        "zh-Hant": "學校運動會上，聽到發令槍一響，跑手們就像（　　）一樣衝出起跑線！",
+        "en": "At Sports Day, once the starting gun sounded, the runners dashed off the starting line just like (__)."
+      },
+      "speechText": {
+        "zh-Hant": "學校運動會上，聽到發令槍一響，跑手們就像點點點一樣衝出起跑線。邊個比喻最能表現速度好快？",
+        "en": "At Sports Day, the runners dashed off the starting line like blank. Which simile shows great speed?"
+      },
+      "options": {
+        "zh-Hant": [
+          "慢吞吞的蝸牛",
+          "離弦的箭",
+          "睡著的小貓",
+          "安靜的石頭"
+        ],
+        "en": [
+          "a slow snail",
+          "an arrow leaving a bow",
+          "a sleeping kitten",
+          "a quiet stone"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "「離弦的箭」飛出去速度極快，用嚟形容起跑衝刺嘅跑手最有動感！",
+        "en": "An arrow released from a bow flies super fast, making '離弦的箭' a vivid simile for sprinting runners."
+      }
+    },
+    {
+      "id": "CHI-P3-16",
+      "tier": "basic",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（成語生活應用：井底之蛙）/ MO DSEDJ 小三（開拓眼界寓意）",
+      "thinkingSkill": "理解多讀書多見識，避免做「井底之蛙」",
+      "visualEmoji": "🐸🕳️🌍",
+      "prompt": {
+        "zh-Hant": "多去香港或澳門的博物館參觀和多閱讀課外書，能讓我們認識更廣闊的世界，才不會變成目光短淺的（　　）。",
+        "en": "Visiting museums in Hong Kong or Macau and reading widely helps us see the bigger world instead of being a narrow-minded (__)."
+      },
+      "speechText": {
+        "zh-Hant": "多去博物館參觀和多閱讀課外書，能讓我們認識更廣闊的世界，才不會變成目光短淺的邊個成語？",
+        "en": "Visiting museums and reading widely stops us from having a narrow view like which idiom?"
+      },
+      "options": {
+        "zh-Hant": [
+          "雪中送炭",
+          "守株待兔",
+          "畫蛇添足",
+          "井底之蛙"
+        ],
+        "en": [
+          "雪中送炭 (timely help)",
+          "守株待兔 (waiting for luck)",
+          "畫蛇添足 (overdoing)",
+          "井底之蛙 (a frog at the bottom of a well)"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "「井底之蛙」住喺井底只睇到井口咁大嘅天空，比喻見識少；多睇書同參觀可以開闊眼界！",
+        "en": "A frog in a well only sees a tiny patch of sky; '井底之蛙' refers to someone with limited knowledge of the world."
+      }
+    },
+    {
+      "id": "CHI-P3-17",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（閱讀理解：歸納段落中心思想）/ MO DSEDJ 小三（掌握段意）",
+      "thinkingSkill": "從生活短段提取中心句並歸納整段主要意思",
+      "visualEmoji": "♻️🌊🐢",
+      "prompt": {
+        "zh-Hant": "【閱讀短文】「每年夏天，海灘上常留下許多膠樽和飲管。這些塑膠垃圾被海浪捲走後，海洋生物可能會誤吞而生病。因此，我們去沙灘玩耍時，自備水壺和帶走自己的垃圾，就是愛護海洋最直接的做法。」這段文字主要想告訴我們什麼？",
+        "en": "[Short Passage] 'Every summer, plastic bottles and straws are left on beaches. Washed into the sea, they can be swallowed by marine animals and make them sick. Bringing reusable bottles and taking away our rubbish is the most direct way to protect the ocean.' What is the main idea?"
+      },
+      "speechText": {
+        "zh-Hant": "每年夏天，海灘上常留下許多膠樽和飲管。這些塑膠垃圾被海浪捲走後，海洋生物可能會誤吞而生病。因此，我們去沙灘玩耍時，自備水壺和帶走自己的垃圾，就是愛護海洋最直接的做法。這段文字主要想告訴我們什麼？",
+        "en": "Passage: Plastic waste left on beaches can harm marine animals. Bringing reusable water bottles and taking our rubbish home directly protects the ocean. What is the main idea?"
+      },
+      "options": {
+        "zh-Hant": [
+          "我們應該減少塑膠垃圾並帶走垃圾，以行動愛護海洋。",
+          "夏天去海灘游泳非常涼快好玩。",
+          "海浪在夏天的時候會變得很大。",
+          "海洋生物很喜歡吃膠樽和飲管。"
+        ],
+        "en": [
+          "We should reduce plastic waste and take our rubbish away to protect the ocean.",
+          "Swimming at the beach in summer is fun and cool.",
+          "Ocean waves get very big in summer.",
+          "Marine animals enjoy eating plastic bottles."
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "段尾有「因此……」引出中心句：講出問題之後，重點呼籲大家自備水壺同帶走垃圾去保護海洋！",
+        "en": "The concluding sentence starting with '因此' (therefore) states the main point: protect the ocean by reducing plastic and packing out our waste."
+      }
+    },
+    {
+      "id": "CHI-P3-18",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（閱讀理解：總結人物描寫段意）/ MO DSEDJ 小三（段落主旨歸納）",
+      "thinkingSkill": "透過多個生活細節歸納出人物嘅性格特點",
+      "visualEmoji": "🧹📚👩‍🍳",
+      "prompt": {
+        "zh-Hant": "【閱讀短文】「每天清晨，外婆都會把陽台上的盆栽修剪整齊，替每棵植物澆水。下午買菜回來，她會把環保袋摺好放進籃子裡，再細心擦拭廚房的桌子。就連我的書桌，她也總幫我收拾得井井有條。」這段短文主要描寫外婆是個怎樣的人？",
+        "en": "[Short Passage] 'Every morning Grandma trims and waters her balcony plants. After grocery shopping, she folds her reusable bags into a basket and wipes the kitchen table carefully. She even keeps my desk super tidy.' What main trait of Grandma does this describe?"
+      },
+      "speechText": {
+        "zh-Hant": "每天清晨，外婆把陽台盆栽修剪整齊、澆水；買菜回來摺好環保袋，又擦拭廚房桌子，還幫我收拾書桌。這段短文主要描寫外婆是個怎樣的人？",
+        "en": "Passage: Grandma trims plants every morning, folds reusable bags neatly, wipes the table, and keeps my desk tidy. What is the main trait shown?"
+      },
+      "options": {
+        "zh-Hant": [
+          "外婆最喜歡去超市買很多零食。",
+          "外婆是一位愛整潔、做事細心有條理的長輩。",
+          "外婆每天都覺得做家務很辛苦。",
+          "外婆不懂得照顧陽台上的植物。"
+        ],
+        "en": [
+          "Grandma loves buying lots of snacks.",
+          "Grandma is a neat, caring, and well-organized elder.",
+          "Grandma complains that housework is tiring.",
+          "Grandma doesn't know how to care for plants."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "剪盆栽、摺好環保袋、擦桌子、執整齊書桌，四件事都反映外婆非常「愛整潔、細心有條理」！",
+        "en": "Trimming plants, folding bags, wiping tables, and tidying the desk all show Grandma's neat and organized nature."
+      }
+    },
+    {
+      "id": "CHI-P3-19",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（綜合閱讀：從短文選配最恰當成語）/ MO DSEDJ 小三（語境成語推理）",
+      "thinkingSkill": "綜合讀懂事件轉折同主角做法，配對最精準嘅成語",
+      "visualEmoji": "🏮🌧️🔧",
+      "prompt": {
+        "zh-Hant": "【生活故事】大雄在科學堂做太陽能小車時，發現車輪太鬆經常掉下來，但他沒有放棄，反而重新鎖緊螺絲並多次測試，最後小車成功跑過終點！大雄成功的原因最能用哪句話形容？",
+        "en": "[Story] While building a solar car in Science, Tai Hung noticed the wheels kept falling off. Instead of quitting, he tightened the screws, tested repeatedly, and his car crossed the finish line! Which saying best describes his success?"
+      },
+      "speechText": {
+        "zh-Hant": "大雄做太陽能小車時，車輪太鬆掉下來，但他沒有放棄，重新鎖緊螺絲多次測試，最後成功過終點。大雄冇犯邊個錯，先至成功？",
+        "en": "Tai Hung fixed loose wheels on his solar car and tested repeatedly until it succeeded. Which description fits his attitude?"
+      },
+      "options": {
+        "zh-Hant": [
+          "他像「守株待兔」一樣坐著等老師幫忙。",
+          "他沒有「半途而廢」，發現問題後及時修正並堅持到底。",
+          "他「畫蛇添足」，加了太多沒用的車輪。",
+          "他「對牛彈琴」，不肯聽同學的意見。"
+        ],
+        "en": [
+          "He waited passively like '守株待兔'.",
+          "He did not give up halfway ('半途而廢'), fixing the flaw and persevering.",
+          "He overdid it like '畫蛇添足'.",
+          "He ignored classmates like '對牛彈琴'."
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "大雄遇到困難「沒有放棄」，即係沒有「半途而廢」，仲即時修理測試，最終成功！",
+        "en": "Tai Hung refused to quit halfway ('半途而廢'), adjusted his design, and succeeded through perseverance."
+      }
+    },
+    {
+      "id": "CHI-P3-20",
+      "tier": "bonus",
+      "subject": "chinese",
+      "grade": "P3",
+      "gradeLabel": {
+        "zh-Hant": "P3（小三・8–9歲）",
+        "en": "P3 / Grade 3 (Age 8–9)"
+      },
+      "curriculumStandard": "HK EDB 小三語文（實用文閱讀與禮貌回覆寫作）/ MO DSEDJ 小三（讀懂書信並正確回應）",
+      "thinkingSkill": "讀懂同學邀請便條並作出資料完整嘅禮貌回覆",
+      "visualEmoji": "📩📖🏛️",
+      "prompt": {
+        "zh-Hant": "同學志明留便條給你：「週六上午十時，我想約你一起去香港中央圖書館看兒童故事展，不知你有空嗎？志明」如果你想答應並約定見面方法，哪個回覆便條最完整有禮？",
+        "en": "Classmate Chi Ming left a note: 'Would you like to join me at the HK Central Library story exhibition this Saturday at 10 a.m.? Chi Ming.' Which reply note is complete and polite?"
+      },
+      "speechText": {
+        "zh-Hant": "志明留便條約你週六上午十時去香港中央圖書館看兒童故事展。如果你想答應並約定見面方法，邊個回覆最完整有禮？",
+        "en": "Chi Ming invited you to the HK Central Library exhibition on Saturday at 10 a.m. Which reply note is the most polite and complete?"
+      },
+      "options": {
+        "zh-Hant": [
+          "好呀！週六見。",
+          "親愛的志明：我週六要學游泳，下次再去吧。",
+          "志明：去中央圖書館好遠，我不喜歡看故事展。",
+          "親愛的志明：謝謝你的邀請！我週六上午有空，當天十時正我們在圖書館正門集合，好嗎？期待見面！"
+        ],
+        "en": [
+          "OK! See you Saturday. (Too brief, no meeting spot)",
+          "Dear Chi Ming: I have swimming on Saturday, maybe next time. (Declines instead of accepting)",
+          "Chi Ming: The library is too far and I dislike exhibitions. (Rude)",
+          "Dear Chi Ming: Thanks for the invitation! I'm free this Saturday—shall we meet at the library main entrance at 10:00 a.m.? Looking forward to it!"
+        ]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "完整有禮嘅回覆便條要包含：稱呼、多謝邀請、明確答覆「有空」，仲約實「十時正、圖書館正門集合」，令對方好安心！",
+        "en": "A complete polite reply includes a greeting, thanks for the invite, clear confirmation, and exact meeting time and spot."
+      }
+    }
+  ]
+}

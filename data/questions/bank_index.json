@@ -1,0 +1,589 @@
+{
+    "schemaVersion":  "2.3",
+    "totalQuestions":  1100,
+    "totalBasic":  880,
+    "totalBonus":  220,
+    "subjects":  [
+                     {
+                         "zh":  "數學",
+                         "en":  "Math",
+                         "id":  "math",
+                         "minLevel":  1,
+                         "emoji":  "📐"
+                     },
+                     {
+                         "zh":  "中文",
+                         "en":  "Chinese",
+                         "id":  "chinese",
+                         "minLevel":  1,
+                         "emoji":  "📖"
+                     },
+                     {
+                         "zh":  "英文",
+                         "en":  "English",
+                         "id":  "english",
+                         "minLevel":  1,
+                         "emoji":  "🔤"
+                     },
+                     {
+                         "zh":  "科學與自然",
+                         "en":  "Science \u0026 Nature",
+                         "id":  "science",
+                         "minLevel":  1,
+                         "emoji":  "🔬"
+                     },
+                     {
+                         "zh":  "人文與生活",
+                         "en":  "Humanities \u0026 Life",
+                         "id":  "humanities",
+                         "minLevel":  1,
+                         "emoji":  "🌏"
+                     },
+                     {
+                         "zh":  "世界地理",
+                         "en":  "World Geography",
+                         "id":  "geography",
+                         "minLevel":  2,
+                         "emoji":  "🗺️"
+                     },
+                     {
+                         "zh":  "國家國旗",
+                         "en":  "Countries \u0026 Flags",
+                         "id":  "flags",
+                         "minLevel":  2,
+                         "emoji":  "🚩"
+                     },
+                     {
+                         "zh":  "世界首都",
+                         "en":  "World Capitals",
+                         "id":  "capitals",
+                         "minLevel":  2,
+                         "emoji":  "🏛️"
+                     },
+                     {
+                         "zh":  "推理邏輯",
+                         "en":  "Logic \u0026 Reasoning",
+                         "id":  "logic",
+                         "minLevel":  2,
+                         "emoji":  "🧩"
+                     },
+                     {
+                         "zh":  "IQ 思維挑戰",
+                         "en":  "IQ \u0026 Brain Teasers",
+                         "id":  "iq",
+                         "minLevel":  2,
+                         "emoji":  "🧠"
+                     },
+                     {
+                         "zh":  "日常生活百科",
+                         "en":  "Daily Life Smarts",
+                         "id":  "daily_life",
+                         "minLevel":  2,
+                         "emoji":  "🏠"
+                     }
+                 ],
+    "grades":  [
+                   {
+                       "code":  "K1",
+                       "level":  1,
+                       "age":  3
+                   },
+                   {
+                       "code":  "K2",
+                       "level":  1,
+                       "age":  4
+                   },
+                   {
+                       "code":  "K3",
+                       "level":  1,
+                       "age":  5
+                   },
+                   {
+                       "code":  "P1",
+                       "level":  2,
+                       "age":  6
+                   },
+                   {
+                       "code":  "P2",
+                       "level":  2,
+                       "age":  7
+                   },
+                   {
+                       "code":  "P3",
+                       "level":  2,
+                       "age":  8
+                   },
+                   {
+                       "code":  "P4",
+                       "level":  3,
+                       "age":  9
+                   },
+                   {
+                       "code":  "P5",
+                       "level":  3,
+                       "age":  10
+                   }
+               ],
+    "banks":  [
+                  {
+                      "subject":  "math",
+                      "grade":  "K1",
+                      "level":  1,
+                      "age":  3,
+                      "file":  "math/K1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "K2",
+                      "level":  1,
+                      "age":  4,
+                      "file":  "math/K2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "K3",
+                      "level":  1,
+                      "age":  5,
+                      "file":  "math/K3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "P1",
+                      "level":  2,
+                      "age":  6,
+                      "file":  "math/P1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "P2",
+                      "level":  2,
+                      "age":  7,
+                      "file":  "math/P2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "P3",
+                      "level":  2,
+                      "age":  8,
+                      "file":  "math/P3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "P4",
+                      "level":  3,
+                      "age":  9,
+                      "file":  "math/P4.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "math",
+                      "grade":  "P5",
+                      "level":  3,
+                      "age":  10,
+                      "file":  "math/P5.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "K1",
+                      "level":  1,
+                      "age":  3,
+                      "file":  "chinese/K1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "K2",
+                      "level":  1,
+                      "age":  4,
+                      "file":  "chinese/K2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "K3",
+                      "level":  1,
+                      "age":  5,
+                      "file":  "chinese/K3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "P1",
+                      "level":  2,
+                      "age":  6,
+                      "file":  "chinese/P1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "P2",
+                      "level":  2,
+                      "age":  7,
+                      "file":  "chinese/P2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "P3",
+                      "level":  2,
+                      "age":  8,
+                      "file":  "chinese/P3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "P4",
+                      "level":  3,
+                      "age":  9,
+                      "file":  "chinese/P4.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "chinese",
+                      "grade":  "P5",
+                      "level":  3,
+                      "age":  10,
+                      "file":  "chinese/P5.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "K1",
+                      "level":  1,
+                      "age":  3,
+                      "file":  "english/K1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "K2",
+                      "level":  1,
+                      "age":  4,
+                      "file":  "english/K2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "K3",
+                      "level":  1,
+                      "age":  5,
+                      "file":  "english/K3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "P1",
+                      "level":  2,
+                      "age":  6,
+                      "file":  "english/P1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "P2",
+                      "level":  2,
+                      "age":  7,
+                      "file":  "english/P2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "P3",
+                      "level":  2,
+                      "age":  8,
+                      "file":  "english/P3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "P4",
+                      "level":  3,
+                      "age":  9,
+                      "file":  "english/P4.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "english",
+                      "grade":  "P5",
+                      "level":  3,
+                      "age":  10,
+                      "file":  "english/P5.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "K1",
+                      "level":  1,
+                      "age":  3,
+                      "file":  "science/K1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "K2",
+                      "level":  1,
+                      "age":  4,
+                      "file":  "science/K2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "K3",
+                      "level":  1,
+                      "age":  5,
+                      "file":  "science/K3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "P1",
+                      "level":  2,
+                      "age":  6,
+                      "file":  "science/P1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "P2",
+                      "level":  2,
+                      "age":  7,
+                      "file":  "science/P2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "P3",
+                      "level":  2,
+                      "age":  8,
+                      "file":  "science/P3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "P4",
+                      "level":  3,
+                      "age":  9,
+                      "file":  "science/P4.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "science",
+                      "grade":  "P5",
+                      "level":  3,
+                      "age":  10,
+                      "file":  "science/P5.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "K1",
+                      "level":  1,
+                      "age":  3,
+                      "file":  "humanities/K1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "K2",
+                      "level":  1,
+                      "age":  4,
+                      "file":  "humanities/K2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "K3",
+                      "level":  1,
+                      "age":  5,
+                      "file":  "humanities/K3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "P1",
+                      "level":  2,
+                      "age":  6,
+                      "file":  "humanities/P1.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "P2",
+                      "level":  2,
+                      "age":  7,
+                      "file":  "humanities/P2.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "P3",
+                      "level":  2,
+                      "age":  8,
+                      "file":  "humanities/P3.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "P4",
+                      "level":  3,
+                      "age":  9,
+                      "file":  "humanities/P4.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "humanities",
+                      "grade":  "P5",
+                      "level":  3,
+                      "age":  10,
+                      "file":  "humanities/P5.json",
+                      "count":  20,
+                      "basic":  16,
+                      "bonus":  4
+                  },
+                  {
+                      "subject":  "geography",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "geography/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  },
+                  {
+                      "subject":  "flags",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "flags/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  },
+                  {
+                      "subject":  "capitals",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "capitals/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  },
+                  {
+                      "subject":  "logic",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "logic/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  },
+                  {
+                      "subject":  "iq",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "iq/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  },
+                  {
+                      "subject":  "daily_life",
+                      "grade":  "L2-L3",
+                      "level":  "2-3",
+                      "age":  "6-10",
+                      "file":  "daily_life/L2_L3.json",
+                      "count":  50,
+                      "basic":  40,
+                      "bonus":  10
+                  }
+              ]
+}

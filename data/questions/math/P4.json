@@ -1,0 +1,616 @@
+{
+  "schemaVersion": "2.0",
+  "subject": "math",
+  "subjectName": {
+    "zh-Hant": "數學",
+    "en": "Math"
+  },
+  "grade": "P4",
+  "level": 3,
+  "age": 9,
+  "curriculumScope": "香港 EDB《小學數學課程》(4N / 4M / 4S) ＆ 澳門 DSEDJ《基本學力要求》(小四生活應用)",
+  "questions": [
+    {
+      "id": "MATH-P4-01",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4M1（周界與面積概念分辨）/ MO DSEDJ 小四（長方形周界生活應用）",
+      "thinkingSkill": "區分「圍邊長度（周界）」與「入面大細（面積）」，唔亂套公式",
+      "visualAsset": "question-visuals/l3_b01_garden.svg",
+      "visualEmoji": "🌷 6米 × 4米 花圃圍欄",
+      "prompt": {
+        "zh-Hant": "學校想幫呢個長 6 米、闊 4 米嘅長方形小花圃「四周圍上木圍欄」（見圖棕色外框），一共需要幾多米長嘅圍欄？",
+        "en": "The school wants to build a wooden fence all around this 6 m × 4 m garden. How many meters of fence are needed?"
+      },
+      "speechText": {
+        "zh-Hant": "學校想幫長六米、闊四米嘅長方形小花圃四周圍上木圍欄，一共需要幾多米長嘅圍欄？",
+        "en": "A rectangular garden is 6 meters long and 4 meters wide. How many meters of fence go all the way around it?"
+      },
+      "options": {
+        "zh-Hant": ["10 米", "20 米", "24 米", "16 米"],
+        "en": ["10 m", "20 m", "24 m", "16 m"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "圍欄係圍住四條邊行一圈：6 + 4 + 6 + 4 = 20 米！（24 係入面格仔嘅面積，唔係圍欄長度呀）",
+        "en": "A fence goes around all 4 sides: 6 + 4 + 6 + 4 = 20 m! (24 is the area inside, not the fence!)"
+      }
+    },
+    {
+      "id": "MATH-P4-02",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N2（倍數與公倍數應用）/ MO DSEDJ 小四（公倍數生活情境）",
+      "thinkingSkill": "用巴士班次時間軸理解公倍數，唔係死背詞彙",
+      "visualAsset": "question-visuals/l3_b02_bus.svg",
+      "visualEmoji": "🚌 A線每4分・B線每6分｜9:00同時開",
+      "prompt": {
+        "zh-Hant": "屋企樓下巴士站，A 線每 4 分鐘開一班，B 線每 6 分鐘開一班。兩架車喺 9:00 同時開出，最快幾點會再一齊開出？",
+        "en": "Bus A leaves every 4 minutes and Bus B every 6 minutes. Both left at 9:00. When will they leave together again?"
+      },
+      "speechText": {
+        "zh-Hant": "A 線巴士每四分鐘一班，B 線每六分鐘一班。佢哋喺九點同時開出，最快幾點會再一齊開出？",
+        "en": "Bus A leaves every 4 minutes and Bus B every 6 minutes. Both left at 9:00. When do they next leave together?"
+      },
+      "options": {
+        "zh-Hant": ["9:10", "9:12", "9:16", "9:24"],
+        "en": ["9:10", "9:12", "9:16", "9:24"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "列一列班次時間：A 線喺 04、08、12 分開出；B 線喺 06、12 分開出，所以 9:12 最快撞正一齊開！",
+        "en": "Bus A leaves at :04, :08, :12; Bus B at :06, :12 — they match again at 9:12!"
+      }
+    },
+    {
+      "id": "MATH-P4-03",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4M1（正方形、長方形面積直覺）/ MO DSEDJ 小四（面積單位與鋪砌）",
+      "thinkingSkill": "用「鋪滿幾多塊 1 米×1 米地磚」直覺理解面積，唔靠死背公式",
+      "visualEmoji": "🧱 露台 5米 × 3米 鋪正方形地磚",
+      "prompt": {
+        "zh-Hant": "屋企長方形露台長 5 米、闊 3 米。如果用邊長 1 米嘅正方形地磚鋪滿成個露台地面，一共要幾多塊地磚？",
+        "en": "A rectangular balcony is 5 m long and 3 m wide. How many 1 m × 1 m square floor tiles are needed to cover the whole floor?"
+      },
+      "speechText": {
+        "zh-Hant": "長方形露台長五米、闊三米，用邊長一米嘅正方形地磚鋪滿地面，一共要幾多塊地磚？",
+        "en": "A balcony is 5 meters long and 3 meters wide. How many 1-meter square tiles cover the whole floor?"
+      },
+      "options": {
+        "zh-Hant": ["15 塊", "16 塊", "8 塊", "30 塊"],
+        "en": ["15 tiles", "16 tiles", "8 tiles", "30 tiles"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "一排可以鋪 5 塊地磚，一共鋪 3 排：5 + 5 + 5 = 15 塊（面積係 15 平方米）！",
+        "en": "Each row fits 5 tiles and there are 3 rows: 5 × 3 = 15 tiles (15 square meters)!"
+      }
+    },
+    {
+      "id": "MATH-P4-04",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4M1（正方形周界生活應用）/ MO DSEDJ 小四（周長計算）",
+      "thinkingSkill": "由正方形四條邊一樣長計算相框邊長總和",
+      "visualEmoji": "🖼️ 正方形相框 邊長25厘米",
+      "prompt": {
+        "zh-Hant": "你想幫一個邊長 25 厘米嘅正方形家庭相框四邊貼上彩色花邊，最少需要幾多厘米長嘅花邊？",
+        "en": "You want to glue decorative lace around all 4 edges of a square photo frame with 25 cm sides. How many cm of lace do you need?"
+      },
+      "speechText": {
+        "zh-Hant": "幫一個邊長二十五厘米嘅正方形相框四邊貼花邊，需要幾多厘米長嘅花邊？",
+        "en": "How many centimeters of lace go around all 4 sides of a square frame with 25-centimeter sides?"
+      },
+      "options": {
+        "zh-Hant": ["50 厘米", "75 厘米", "100 厘米", "125 厘米"],
+        "en": ["50 cm", "75 cm", "100 cm", "125 cm"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "正方形四條邊都係 25 厘米：25 + 25 + 25 + 25 = 100 厘米（剛好係 1 米）！",
+        "en": "A square has 4 equal sides of 25 cm: 25 × 4 = 100 cm!"
+      }
+    },
+    {
+      "id": "MATH-P4-05",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N2（因數概念與分組）/ MO DSEDJ 小四（因數生活應用）",
+      "thinkingSkill": "用體育堂「剛好分組無多無少」理解因數",
+      "visualEmoji": "🏃×24 → 分組（唔剩人）",
+      "prompt": {
+        "zh-Hant": "體育課有 24 位同學，老師想將大家分成人數一樣嘅小組，而且唔可以有人多出嚟。以下邊一種分法「做唔到」？",
+        "en": "There are 24 students in PE class. The teacher wants equal teams with nobody left out. Which team size CANNOT work evenly?"
+      },
+      "speechText": {
+        "zh-Hant": "體育課有二十四位同學，想平均分組又唔可以有人剩，以下邊一種每組人數做唔到？",
+        "en": "24 students want to form equal teams with no one left over. Which team size will NOT work evenly?"
+      },
+      "options": {
+        "zh-Hant": ["每組 4 人", "每組 6 人", "每組 8 人", "每組 5 人"],
+        "en": ["4 per team", "6 per team", "8 per team", "5 per team"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "4、6、8 都係 24 嘅因數（可以整除 24）；但每組 5 人只能分 4 組共 20 人，會多出 4 人，所以 5 唔係 24 嘅因數！",
+        "en": "4, 6, and 8 divide 24 evenly, but 24 ÷ 5 leaves 4 students without a full team!"
+      }
+    },
+    {
+      "id": "MATH-P4-06",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N2（找出數字的因數）/ MO DSEDJ 小四（因數分解思維）",
+      "thinkingSkill": "由澳門杏仁餅裝盒情境搵出 36 嘅因數",
+      "visualEmoji": "🍪×36 → 📦(每盒數量一樣)",
+      "prompt": {
+        "zh-Hant": "澳門餅家有 36 塊杏仁餅，想每盒放一樣多嘅餅又剛好裝晒（超過 1 盒）。以下邊一個「每盒數量」可以剛好裝完？",
+        "en": "A Macau bakery has 36 almond biscuits to pack equally into boxes (more than 1 box) with none left over. Which number per box works?"
+      },
+      "speechText": {
+        "zh-Hant": "有三十六塊杏仁餅想平均裝盒又唔剩低，以下邊個每盒數量可以剛好裝完？",
+        "en": "36 almond biscuits need to be packed into equal boxes with none left over. Which amount per box works?"
+      },
+      "options": {
+        "zh-Hant": ["每盒 9 塊", "每盒 7 塊", "每盒 8 塊", "每盒 10 塊"],
+        "en": ["9 per box", "7 per box", "8 per box", "10 per box"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "36 ÷ 9 = 4 盒剛好裝晒，所以 9 係 36 嘅因數；7、8、10 都除唔盡 36！",
+        "en": "36 ÷ 9 = 4 boxes with zero left over! 7, 8, and 10 leave remainders."
+      }
+    },
+    {
+      "id": "MATH-P4-07",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N2（公倍數生活規律）/ MO DSEDJ 小四（最小公倍數應用）",
+      "thinkingSkill": "由定期淋花日子搵出兩個數嘅最小公倍數",
+      "visualEmoji": "🌵每3日淋水・🪴每5日淋水",
+      "prompt": {
+        "zh-Hant": "阿朗照顧屋企植物：仙人掌每 3 日淋一次水，富貴竹每 5 日淋一次水。如果今日兩盆都淋咗水，最快幾多日後會再同一日一齊淋？",
+        "en": "Long waters his cactus every 3 days and his bamboo every 5 days. If he watered both today, in how many days will he water both on the same day again?"
+      },
+      "speechText": {
+        "zh-Hant": "仙人掌每三日淋一次水，富貴竹每五日淋一次水。如果今日一齊淋，最快幾多日後會再同一日淋？",
+        "en": "A cactus is watered every 3 days and bamboo every 5 days. If both are watered today, in how many days will both be watered together again?"
+      },
+      "options": {
+        "zh-Hant": ["8 日後", "12 日後", "15 日後", "30 日後"],
+        "en": ["8 days", "12 days", "15 days", "30 days"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "3 嘅倍數有 3, 6, 9, 12, 15；5 嘅倍數有 5, 10, 15。佢哋最快喺第 15 日撞正一齊淋水！",
+        "en": "Multiples of 3: 3, 6, 9, 12, 15. Multiples of 5: 5, 10, 15. They meet again in 15 days!"
+      }
+    },
+    {
+      "id": "MATH-P4-08",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N3（同分母分數比較）/ MO DSEDJ 小四（分數大小比較）",
+      "thinkingSkill": "喺運動場跑步情境比較同分母分數大細",
+      "visualEmoji": "🏃‍♀️ 5/8圈 vs 7/8圈 vs 3/8圈",
+      "prompt": {
+        "zh-Hant": "運動場熱身跑！嘉敏跑咗 5/8 圈，子軒跑咗 7/8 圈，心怡跑咗 3/8 圈。邊位同學跑嘅距離最短？",
+        "en": "During warm-up runs around the track, Amy ran 5/8 lap, Ben ran 7/8 lap, and Chloe ran 3/8 lap. Who ran the shortest distance?"
+      },
+      "speechText": {
+        "zh-Hant": "運動場熱身跑，嘉敏跑咗八分之五圈，子軒跑咗八分之七圈，心怡跑咗八分之三圈，邊個跑得最短？",
+        "en": "Amy ran five-eighths of a lap, Ben ran seven-eighths, and Chloe ran three-eighths. Who ran the shortest distance?"
+      },
+      "options": {
+        "zh-Hant": ["嘉敏", "子軒", "三人一樣遠", "心怡"],
+        "en": ["Amy", "Ben", "All ran the same", "Chloe"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "分母都係 8（每 1 份一樣大），只睇分子：3 細過 5 同 7，所以心怡跑嘅 3/8 圈最短！",
+        "en": "With the same denominator 8, just compare the numerators: 3 is smaller than 5 and 7, so Chloe (3/8) ran the shortest!"
+      }
+    },
+    {
+      "id": "MATH-P4-09",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N3（同分母分數加法）/ MO DSEDJ 小四（同分母分數相加）",
+      "thinkingSkill": "理解同分母相加只合並分子（份數），分母唔會變大",
+      "visualEmoji": "🍰 2/9 + 4/9 = ?/9",
+      "prompt": {
+        "zh-Hant": "媽媽將一個芝士蛋糕平均切成 9 塊。爸爸食咗 2/9 個，媽媽食咗 4/9 個，佢哋兩個一共食咗成個蛋糕嘅幾分之幾？",
+        "en": "Mom cut a cheesecake into 9 equal pieces. Dad ate 2/9 of it and Mom ate 4/9 of it. What fraction of the cake did they eat altogether?"
+      },
+      "speechText": {
+        "zh-Hant": "芝士蛋糕平均切成九塊，爸爸食咗九分之二個，媽媽食咗九分之四個，佢哋一共食咗幾分之幾？",
+        "en": "Dad ate two-ninths of a cake and Mom ate four-ninths. How much of the cake did they eat together?"
+      },
+      "options": {
+        "zh-Hant": ["6/9", "6/18", "2/9", "8/9"],
+        "en": ["6/9", "6/18", "2/9", "8/9"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "蛋糕仍然係分成 9 份（分母保持 9），2 塊加 4 塊等於 6 塊，所以一共食咗 6/9（約簡後係 2/3）！",
+        "en": "2 pieces plus 4 pieces out of 9 equal pieces makes 6/9 (never add the denominators)!"
+      }
+    },
+    {
+      "id": "MATH-P4-10",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N3（同分母分數減法）/ MO DSEDJ 小四（同分母分數相減）",
+      "thinkingSkill": "由剪彩帶長度情境計算同分母分數減法",
+      "visualEmoji": "🎀 7/10米 − 3/10米",
+      "prompt": {
+        "zh-Hant": "美術堂有一條 7/10 米長嘅紅絲帶，剪走咗 3/10 米去紮蝴蝶結後，條絲帶仲剩幾多米？",
+        "en": "You have 7/10 m of red ribbon for art class. After cutting off 3/10 m to tie a bow, how much ribbon is left?"
+      },
+      "speechText": {
+        "zh-Hant": "一條十分之七米長嘅絲帶，剪走咗十分之三米之後，仲剩低幾多米？",
+        "en": "From seven-tenths of a meter of ribbon, you cut off three-tenths of a meter. How much is left?"
+      },
+      "options": {
+        "zh-Hant": ["10/10 米", "3/10 米", "4/10 米", "4/20 米"],
+        "en": ["10/10 m", "3/10 m", "4/10 m", "4/20 m"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "7 個 1/10 減去 3 個 1/10，剩返 4 個 1/10，即係 4/10 米（亦即 2/5 米）！",
+        "en": "7 tenths minus 3 tenths leaves 4 tenths — 4/10 m!"
+      }
+    },
+    {
+      "id": "MATH-P4-11",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4S2（軸對稱圖形認識）/ MO DSEDJ 小四（生活中的對稱現象）",
+      "thinkingSkill": "從香港／澳門常見標誌與符號辨認對稱圖形",
+      "visualEmoji": "✚ ↱ 7 F (邊個對摺完全重疊？)",
+      "prompt": {
+        "zh-Hant": "喺香港同澳門街頭常見嘅標誌入面，邊一個圖案係「對稱圖形」（沿中間摺埋，左右兩邊完全重疊）？",
+        "en": "Which everyday street symbol or shape is symmetrical (folding it down the middle makes both halves match exactly)?"
+      },
+      "speechText": {
+        "zh-Hant": "邊一個日常標誌或者符號係對稱圖形，沿中間對摺後兩邊會完全重疊呢？",
+        "en": "Which everyday sign or symbol is symmetrical so both halves match when folded in half?"
+      },
+      "options": {
+        "zh-Hant": ["單程路轉彎箭咀 (↱)", "急救箱紅十字標誌 (✚)", "數字「7」", "英文字母「F」"],
+        "en": ["One-way turn arrow (↱)", "First-aid cross sign (✚)", "Number 7", "Letter F"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "紅十字標誌上下左右都整齊一樣，對摺完全重疊，係對稱圖形；轉彎箭咀、7 同 F 都唔對稱！",
+        "en": "The first-aid cross sign folds cleanly down the middle with both halves matching; the turn arrow, 7, and F do not!"
+      }
+    },
+    {
+      "id": "MATH-P4-12",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4S2（找出對稱軸數目）/ MO DSEDJ 小四（長方形對稱軸）",
+      "thinkingSkill": "分辨長方形有 2 條對稱軸（斜對角線唔係對稱軸！）",
+      "visualEmoji": "💳 長方形八達通卡（唔計圖案）",
+      "prompt": {
+        "zh-Hant": "一張普通長方形色紙（長同闊唔一樣長），沿住邊條線摺可以令兩邊完全重疊？呢張長方形色紙一共有幾多條對稱軸？",
+        "en": "How many lines of symmetry does a plain rectangular sheet of paper (not a square) have?"
+      },
+      "speechText": {
+        "zh-Hant": "一張長同闊唔一樣長嘅長方形色紙，一共有幾多條對稱軸呀？",
+        "en": "How many lines of symmetry does a non-square rectangle have?"
+      },
+      "options": {
+        "zh-Hant": ["0 條", "1 條", "4 條", "2 條"],
+        "en": ["0 lines", "1 line", "4 lines", "2 lines"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "長方形只有「上下對摺」同「左右對摺」呢 2 條對稱軸；斜角對摺角仔會凸出嚟，唔會重疊㗎！",
+        "en": "A rectangle folds cleanly lengthwise and widthwise (2 lines). Diagonal folds don't line up!"
+      }
+    },
+    {
+      "id": "MATH-P4-13",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N1（兩位數乘兩位數）/ MO DSEDJ 小四（兩位數乘法購物應用）",
+      "thinkingSkill": "學校書展購書情境中計算兩位數乘兩位數",
+      "visualEmoji": "📖 $45 × 16本",
+      "prompt": {
+        "zh-Hant": "香港書展期間，每本兒童百科故事書特價 $45。學校圖書館買咗 16 本，一共要付幾多錢？",
+        "en": "At the HK Book Fair, a children's storybook costs $45. The school library buys 16 copies. How much does it cost in total?"
+      },
+      "speechText": {
+        "zh-Hant": "書展每本故事書四十五元，學校買咗十六本，一共要幾多錢？",
+        "en": "A storybook costs 45 dollars and the school buys 16 copies. What is the total cost?"
+      },
+      "options": {
+        "zh-Hant": ["$620", "$720", "$680", "$760"],
+        "en": ["$620", "$720", "$680", "$760"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "拆開計好輕鬆：10 本係 $450，6 本係 45 × 6 = $270；加埋 $450 + $270 = $720！",
+        "en": "Break 16 into 10 + 6: 10 books = $450, 6 books = $270. $450 + $270 = $720!"
+      }
+    },
+    {
+      "id": "MATH-P4-14",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N1（兩位數乘法旅遊應用）/ MO DSEDJ 小四（兩位數乘兩位數）",
+      "thinkingSkill": "估算再精算大型校外參觀總人數",
+      "visualEmoji": "🚌 48人 × 12架旅遊巴",
+      "prompt": {
+        "zh-Hant": "全校去濕地公園秋季旅行，租咗 12 架旅遊巴，每架剛好坐滿 48 人，一共有幾多人出發？",
+        "en": "For the school autumn trip to Wetland Park, 12 coaches each carry 48 people. How many people are going altogether?"
+      },
+      "speechText": {
+        "zh-Hant": "秋季旅行租咗十二架旅遊巴，每架坐滿四十八人，一共有幾多人出發？",
+        "en": "12 coaches each hold 48 people for a school trip. How many people go altogether?"
+      },
+      "options": {
+        "zh-Hant": ["486 人", "566 人", "576 人", "586 人"],
+        "en": ["486 people", "566 people", "576 people", "586 people"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "10 架坐 480 人，2 架坐 96 人；480 + 96 = 576 人！",
+        "en": "10 coaches = 480 people, plus 2 coaches = 96 people; 480 + 96 = 576 people!"
+      }
+    },
+    {
+      "id": "MATH-P4-15",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4N1（三位數除以兩位數）/ MO DSEDJ 小四（除數是兩位數的除法）",
+      "thinkingSkill": "用試商思維解決餅乾裝罐問題",
+      "visualEmoji": "🍪×384 ÷ 🥫(每罐24塊)",
+      "prompt": {
+        "zh-Hant": "烘焙坊整咗 384 塊牛油曲奇，每 24 塊裝成 1 個鐵罐出售，一共可以裝滿幾多罐？",
+        "en": "A bakery made 384 butter cookies and packs 24 cookies into each tin. How many tins can be filled?"
+      },
+      "speechText": {
+        "zh-Hant": "烘焙坊整咗三百八十四塊曲奇，每二十四塊裝成一罐，一共可以裝滿幾多罐？",
+        "en": "A bakery packs 384 cookies into tins of 24. How many full tins can they pack?"
+      },
+      "options": {
+        "zh-Hant": ["16 罐", "14 罐", "18 罐", "24 罐"],
+        "en": ["16 tins", "14 tins", "18 tins", "24 tins"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "先裝 10 罐用咗 240 塊，仲剩 384 − 240 = 144 塊；24 × 6 = 144，所以 10 + 6 = 16 罐！",
+        "en": "10 tins use 240 cookies, leaving 144 cookies. 24 × 6 = 144, so 10 + 6 = 16 tins!"
+      }
+    },
+    {
+      "id": "MATH-P4-16",
+      "tier": "basic",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4（小四・9歲）",
+        "en": "P4 / Grade 4 (Age 9)"
+      },
+      "curriculumStandard": "HK EDB 4S1（四邊形特性認識）/ MO DSEDJ 小四（平行四邊形與菱形特性）",
+      "thinkingSkill": "由邊長同角嘅特徵分辨各種常見四邊形",
+      "visualEmoji": "🪁 4條邊一樣長・角唔係直角",
+      "prompt": {
+        "zh-Hant": "一隻風箏（或者屋苑閘口伸縮欄）嘅形狀有 4 條一樣長嘅邊，對邊互相平行，但係 4 隻角都唔係直角。呢個四邊形叫咩名？",
+        "en": "A diamond-shaped kite has 4 equal sides with opposite sides parallel, but none of its corners are right angles. What shape is it?"
+      },
+      "speechText": {
+        "zh-Hant": "一個四邊形有四條一樣長嘅邊，對邊平行，但四角唔係直角，佢叫咩名？",
+        "en": "A shape has 4 equal sides, opposite sides parallel, and no right angles. What quadrilateral is it?"
+      },
+      "options": {
+        "zh-Hant": ["長方形", "梯形", "正方形", "菱形"],
+        "en": ["Rectangle", "Trapezium", "Square", "Rhombus"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "四條邊一樣長、又唔一定有直角嘅平行四邊形就係「菱形」（如果有直角就變正方形）！",
+        "en": "A quadrilateral with 4 equal sides and no right angles is a rhombus!"
+      }
+    },
+    {
+      "id": "MATH-P4-17",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4 期末挑戰（周界推算面積）",
+        "en": "P4 Year-End (Perimeter to Area)"
+      },
+      "curriculumStandard": "HK EDB 4M1（周界與面積綜合應用）/ MO DSEDJ 小四期末（正方形周界與面積）",
+      "thinkingSkill": "先由周界長度搵出正方形邊長，再數出鋪滿幾多格（面積）",
+      "visualEmoji": "🪢 24米繩圍正方形 → 面積幾多平方米？",
+      "prompt": {
+        "zh-Hant": "校工叔叔用一條長 24 米嘅麻繩，啱啱好圍成一個正方形小花圃。呢個花圃入面嘅面積係幾多平方米？",
+        "en": "A gardener uses a 24-meter rope to form the exact border of a square flower bed. What is the area of the flower bed?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！用一條二十四米長嘅繩剛好圍成一個正方形花圃，呢個花圃嘅面積係幾多平方米？",
+        "en": "Year-end challenge! A 24-meter rope forms the border of a square garden. What is the area inside in square meters?"
+      },
+      "options": {
+        "zh-Hant": ["24 平方米", "32 平方米", "36 平方米", "48 平方米"],
+        "en": ["24 m²", "32 m²", "36 m²", "48 m²"]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "zh-Hant": "正方形 4 條邊一樣長，所以每條邊係 24 ÷ 4 = 6 米；入面可以鋪 6 排、每排 6 格 1 平方米：6 × 6 = 36 平方米！",
+        "en": "Each of the 4 equal sides is 24 ÷ 4 = 6 m. Inside fits 6 rows of 6 square meters: 6 × 6 = 36 m²!"
+      }
+    },
+    {
+      "id": "MATH-P4-18",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4 期末挑戰（租車餘數與空位）",
+        "en": "P4 Year-End (Division & Remaining Seats)"
+      },
+      "curriculumStandard": "HK EDB 4N1（兩位數除法生活應用）/ MO DSEDJ 小四期末（除法餘數進一與餘數分析）",
+      "thinkingSkill": "同時計算最少需要幾多架車同最後一架車剩餘空位",
+      "visualEmoji": "🚌 340位同學 ÷ 每架45人",
+      "prompt": {
+        "zh-Hant": "340 位同學搭旅遊巴去海洋公園參觀，每架旅遊巴最多坐 45 人。最少要租幾架旅遊巴？坐滿前幾架後，最後一架仲剩幾多個空位？",
+        "en": "340 students are taking coaches to Ocean Park, with 45 seats per coach. What is the fewest coaches needed, and how many empty seats remain on the last coach?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！三百四十位同學搭旅遊巴，每架最多坐四十五人，最少要租幾架車？最後一架仲有幾多個空位？",
+        "en": "Year-end challenge! 340 students ride coaches holding 45 each. How many coaches are needed, and how many empty seats are left on the last coach?"
+      },
+      "options": {
+        "zh-Hant": ["7 架，剩 25 個空位", "8 架，剩 20 個空位", "8 架，剩 25 個空位", "7 架，剩 20 個空位"],
+        "en": ["7 coaches, 25 empty seats", "8 coaches, 20 empty seats", "8 coaches, 25 empty seats", "7 coaches, 20 empty seats"]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "zh-Hant": "7 架車坐 45 × 7 = 315 人，仲有 340 − 315 = 25 位同學要搭第 8 架車；第 8 架車有 45 個位，坐咗 25 人，仲剩 45 − 25 = 20 個空位！",
+        "en": "7 coaches hold 45 × 7 = 315 students, leaving 25 students for an 8th coach. Empty seats on the 8th coach: 45 − 25 = 20!"
+      }
+    },
+    {
+      "id": "MATH-P4-19",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4 期末挑戰（四邊形特性與多圈路程）",
+        "en": "P4 Year-End (Parallelogram Laps)"
+      },
+      "curriculumStandard": "HK EDB 4S1 & 4M1（平行四邊形對邊相等與周界）/ MO DSEDJ 小四期末（幾何與路程）",
+      "thinkingSkill": "運用平行四邊形對邊相等嘅特性計算跑 2 圈路程",
+      "visualEmoji": "🏃 平行四邊形公園（18米、12米）× 2圈",
+      "prompt": {
+        "zh-Hant": "屋苑有個平行四邊形慢跑徑，其中兩條相鄰邊分別長 18 米同 12 米。爺爺沿住慢跑徑外圍行咗 2 個圈，佢一共行咗幾多米？",
+        "en": "A park path forms a parallelogram with two neighboring sides of 18 m and 12 m. Grandpa walks 2 full laps around the outside. How many meters did he walk?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！平行四邊形慢跑徑相鄰兩條邊長十八米同十二米，爺爺沿外圍行兩個圈，一共行咗幾多米？",
+        "en": "Year-end challenge! A parallelogram park path has adjacent sides of 18 meters and 12 meters. Grandpa walks 2 full laps. How many meters is that?"
+      },
+      "options": {
+        "zh-Hant": ["120 米", "60 米", "90 米", "216 米"],
+        "en": ["120 m", "60 m", "90 m", "216 m"]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "zh-Hant": "平行四邊形對邊相等，所以 1 圈係 18 + 12 + 18 + 12 = 60 米；行 2 個圈就係 60 × 2 = 120 米！",
+        "en": "Opposite sides of a parallelogram are equal, so 1 lap = 18 + 12 + 18 + 12 = 60 m; 2 laps = 120 m!"
+      }
+    },
+    {
+      "id": "MATH-P4-20",
+      "tier": "bonus",
+      "subject": "math",
+      "grade": "P4",
+      "gradeLabel": {
+        "zh-Hant": "P4 期末挑戰（公倍數範圍推理）",
+        "en": "P4 Year-End (Common Multiple Puzzle)"
+      },
+      "curriculumStandard": "HK EDB 4N2（公倍數生活推理）/ MO DSEDJ 小四期末（公倍數條件解題）",
+      "thinkingSkill": "根據條件範圍搵出同時符合兩個分法嘅公倍數",
+      "visualEmoji": "🍫 30～40粒之間｜÷4剛好、÷6又剛好",
+      "prompt": {
+        "zh-Hant": "一盒朱古力嘅數量喺 30 同 40 粒之間。無論平均分畀 4 個小朋友，定係平均分畀 6 個小朋友，都啱啱好無剩低！呢盒朱古力有幾多粒？",
+        "en": "A box has between 30 and 40 chocolates. Whether shared equally among 4 kids or 6 kids, there are zero leftovers! How many chocolates are in the box?"
+      },
+      "speechText": {
+        "zh-Hant": "期末應用挑戰！一盒朱古力喺三十到四十粒之間，分畀四個或者六個小朋友都剛好無剩低，呢盒朱古力有幾多粒？",
+        "en": "Year-end challenge! A box has between 30 and 40 chocolates, and shares evenly among 4 kids or 6 kids with none left. How many chocolates are there?"
+      },
+      "options": {
+        "zh-Hant": ["24 粒", "30 粒", "32 粒", "36 粒"],
+        "en": ["24 chocolates", "30 chocolates", "32 chocolates", "36 chocolates"]
+      },
+      "correctIndex": 3,
+      "explanation": {
+        "zh-Hant": "同時係 4 同 6 嘅倍數（12 嘅倍數）有 12、24、36、48… 只有 36 喺 30 同 40 之間（36 ÷ 4 = 9、36 ÷ 6 = 6）！",
+        "en": "Common multiples of 4 and 6 are 12, 24, 36, 48… Only 36 is between 30 and 40!"
+      }
+    }
+  ]
+}

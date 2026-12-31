@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160">
+  <rect width="360" height="160" rx="18" fill="#F8FAFC"/>
+  <!-- 6x4 Grid Rectangle (cell = 26px -> 156x104) at x=78..234, y=24..128 -->
+  <rect x="78" y="24" width="156" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="3"/>
+  <!-- Shaded Triangle inside rectangle: base bottom (78,128)-(234,128), apex top (156,24) -> exact half of rectangle! -->
+  <polygon points="78,128 234,128 156,24" fill="#2EC4B6" fill-opacity="0.55" stroke="#0F766E" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Grid overlay -->
+  <g stroke="#94A3B8" stroke-width="1.2">
+    <line x1="104" y1="24" x2="104" y2="128"/><line x1="130" y1="24" x2="130" y2="128"/>
+    <line x1="156" y1="24" x2="156" y2="128"/><line x1="182" y1="24" x2="182" y2="128"/>
+    <line x1="208" y1="24" x2="208" y2="128"/>
+    <line x1="78" y1="50" x2="234" y2="50"/><line x1="78" y1="76" x2="234" y2="76"/>
+    <line x1="78" y1="102" x2="234" y2="102"/>
+  </g>
+  <!-- Center Vertical Dashed Hint showing symmetry -->
+  <line x1="156" y1="24" x2="156" y2="128" stroke="#0F766E" stroke-width="2" stroke-dasharray="5,4"/>
+  <!-- Labels -->
+  <text x="156" y="148" font-family="sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">底 6 格（長方形共 24 格）</text>
+  <text x="294" y="74" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0F766E" text-anchor="middle">高 4 格</text>
+  <text x="294" y="96" font-family="sans-serif" font-size="12" fill="#64748B" text-anchor="middle">每格 1 cm²</text>
+</svg>

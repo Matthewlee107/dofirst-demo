@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160">
+  <rect width="360" height="160" rx="18" fill="#FFFBEB"/>
+  <ellipse cx="180" cy="126" rx="145" ry="22" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3"/>
+  <ellipse cx="180" cy="120" rx="135" ry="18" fill="#FFFFFF"/>
+  <!-- 3 Red Apples -->
+  <g transform="translate(76,72)">
+    <circle cx="0" cy="18" r="22" fill="#EF4444" stroke="#B91C1C" stroke-width="3"/>
+    <path d="M0 -4 Q4 -16 12 -14" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-8" rx="9" ry="5" fill="#22C55E" transform="rotate(-25 -8 -8)"/>
+  </g>
+  <g transform="translate(132,76)">
+    <circle cx="0" cy="18" r="22" fill="#EF4444" stroke="#B91C1C" stroke-width="3"/>
+    <path d="M0 -4 Q4 -16 12 -14" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-8" rx="9" ry="5" fill="#22C55E" transform="rotate(-25 -8 -8)"/>
+  </g>
+  <g transform="translate(188,72)">
+    <circle cx="0" cy="18" r="22" fill="#EF4444" stroke="#B91C1C" stroke-width="3"/>
+    <path d="M0 -4 Q4 -16 12 -14" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-8" rx="9" ry="5" fill="#22C55E" transform="rotate(-25 -8 -8)"/>
+  </g>
+  <!-- 2 Yellow Bananas -->
+  <path d="M235 66 Q268 78 262 110 Q246 98 228 84 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M268 62 Q302 74 294 108 Q278 96 260 80 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="3" stroke-linejoin="round"/>
+</svg>
