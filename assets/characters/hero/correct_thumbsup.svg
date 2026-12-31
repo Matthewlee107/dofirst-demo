@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+      <polygon points="88,108 96,126 116,128 100,140 105,158 88,148 71,158 76,140 60,128 80,126" fill="#FACC15" stroke="#D97706" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="424,96 431,111 448,113 435,124 439,140 424,132 409,140 413,124 400,113 417,111" fill="#F59E0B" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="76" cy="216" r="9" fill="#FB7185"/>
+  <circle cx="436" cy="210" r="9" fill="#34D399"/>
+  <ellipse cx="256" cy="466" rx="100" ry="14" fill="#0F172A" opacity="0.12"/>
+  <g class='fluffy-tail'><path d='M365 362 C416 356, 446 318, 424 292 C408 274, 386 296, 396 316 C384 306, 370 318, 378 332 Z' fill='#10B981' stroke='#047857' stroke-width='6' stroke-linejoin='round'/><circle cx='424' cy='298' r='18' fill='#10B981' stroke='#047857' stroke-width='5'/><circle cx='434' cy='312' r='13' fill='#10B981' stroke='#047857' stroke-width='4'/></g>
+    <path d="M168 148 C144 102, 174 82, 198 118 Z" fill="#FBBF24" stroke="#B45309" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M344 148 C368 102, 338 82, 314 118 Z" fill="#FBBF24" stroke="#B45309" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="118" cy="212" rx="22" ry="30" fill="#10B981" stroke="#047857" stroke-width="6" transform="rotate(-18 118 212)"/>
+  <ellipse cx="394" cy="212" rx="22" ry="30" fill="#10B981" stroke="#047857" stroke-width="6" transform="rotate(18 394 212)"/>
+  <ellipse cx="196" cy="418" rx="30" ry="18" fill="#059669" transform="rotate(-14 196 418)"/>
+  <ellipse cx="316" cy="418" rx="30" ry="18" fill="#059669" transform="rotate(14 316 418)"/>
+  <rect x="122" y="98" width="268" height="314" rx="132" fill="#10B981" stroke="#047857" stroke-width="7"/>
+  <g transform="translate(0,-16)">  <path d="M132 290 Q256 272 380 290 L388 412 Q256 432 124 412 Z" fill="#FB7185" stroke="#BE123C" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M132 290 L102 332 L134 352" fill="#F97316" stroke="#BE123C" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M380 290 L410 332 L378 352" fill="#F97316" stroke="#BE123C" stroke-width="6" stroke-linejoin="round"/>
+  <text x="256" y="348" font-family="PingFang HK, Microsoft JhengHei, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF" text-anchor="middle">做完先玩!</text></g>
+  <path d="M180 198 Q206 168 232 198" fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M280 198 Q306 168 332 198" fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="168" cy="222" rx="20" ry="10" fill="#FDA4AF" opacity="0.85"/>
+  <ellipse cx="344" cy="222" rx="20" ry="10" fill="#FDA4AF" opacity="0.85"/>
+  <path d="M218 228 Q256 282 294 228 Z" fill="#F43F5E" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="236,230 245,246 254,230" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <ellipse cx="116" cy="272" rx="24" ry="28" fill="#10B981" stroke="#047857" stroke-width="6" transform="rotate(-30 116 272)"/>
+    <g transform="translate(398, 264)">
+    <rect x="-26" y="-12" width="54" height="46" rx="18" fill="#10B981" stroke="#047857" stroke-width="6"/>
+    <rect x="-10" y="-44" width="22" height="42" rx="11" fill="#10B981" stroke="#047857" stroke-width="6"/>
+    <line x1="6" y1="0" x2="22" y2="0" stroke="#047857" stroke-width="4" stroke-linecap="round"/>
+    <line x1="6" y1="12" x2="22" y2="12" stroke="#047857" stroke-width="4" stroke-linecap="round"/>
+    <line x1="6" y1="24" x2="20" y2="24" stroke="#047857" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

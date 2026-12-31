@@ -4,14 +4,12 @@
       <stop offset="0%" stop-color="#F0FDFA"/>
       <stop offset="100%" stop-color="#FEF3C7"/>
     </linearGradient>
-    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
-    </filter>
+    
   </defs>
   <rect width="360" height="240" rx="22" fill="url(#bg)"/>
   <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
   <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
-  <g filter="url(#sh)">  <polygon points="180,36 106,108 180,178" fill="#5EEAD4" fill-opacity="0.5" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
+  <g>  <polygon points="180,36 106,108 180,178" fill="#5EEAD4" fill-opacity="0.5" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
   <polygon points="180,36 254,108 180,178" fill="#FDE047" fill-opacity="0.5" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
   <line x1="180" y1="36" x2="180" y2="178" stroke="#EF4444" stroke-width="7" stroke-linecap="round"/></g>
   <rect x='24' y='198' width='312' height='30' rx='15' fill='#FFFFFF' fill-opacity='0.92' stroke='#0D9488' stroke-width='1.5'/><text x='180' y='218' font-family='PingFang HK, Microsoft JhengHei, sans-serif' font-size='14' font-weight='bold' fill='#1E293B' text-anchor='middle'>兩個三角形共用中間 1 條邊！</text>

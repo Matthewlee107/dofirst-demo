@@ -4,14 +4,12 @@
       <stop offset="0%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#CCFBF1"/>
     </linearGradient>
-    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
-    </filter>
+    
   </defs>
   <rect width="360" height="240" rx="22" fill="url(#bg)"/>
   <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
   <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
-  <g filter="url(#sh)">  <circle cx="96" cy="84" r="24" fill="#94A3B8" stroke="#334155" stroke-width="3"/><text x="96" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFF" text-anchor="middle">爺爺</text>
+  <g>  <circle cx="96" cy="84" r="24" fill="#94A3B8" stroke="#334155" stroke-width="3"/><text x="96" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFF" text-anchor="middle">爺爺</text>
   <circle cx="180" cy="84" r="24" fill="#2EC4B6" stroke="#0F766E" stroke-width="3"/><text x="180" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFF" text-anchor="middle">爸爸</text>
   <circle cx="264" cy="84" r="24" fill="#F59E0B" stroke="#B45309" stroke-width="3"/><text x="264" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#FFF" text-anchor="middle">仔仔</text>
   <text x="180" y="154" font-family="sans-serif" font-size="34" text-anchor="middle">🐟   🐟   🐟</text></g>

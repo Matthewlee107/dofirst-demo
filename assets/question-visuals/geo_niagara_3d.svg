@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="sky3d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="waterFall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="30%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cliffL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <linearGradient id="grass3d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <linearGradient id="riverPool" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <radialGradient id="cloudG" cx="40%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </radialGradient>
+  </defs>
+  <!-- Sunny Sky -->
+  <rect width="400" height="300" rx="22" fill="url(#sky3d)"/>
+  <!-- Soft Rainbow Arc in Mist -->
+  <path d="M98 186 A102 102 0 0 1 302 186" fill="none" stroke="#FB7185" stroke-width="6" opacity="0.55" stroke-linecap="round"/>
+  <path d="M104 186 A96 96 0 0 1 296 186" fill="none" stroke="#FBBF24" stroke-width="6" opacity="0.55" stroke-linecap="round"/>
+  <path d="M110 186 A90 90 0 0 1 290 186" fill="none" stroke="#34D399" stroke-width="6" opacity="0.55" stroke-linecap="round"/>
+  <!-- Cute 3D Clouds -->
+  <g fill="url(#cloudG)">
+    <circle cx="68" cy="48" r="18"/><circle cx="88" cy="42" r="22"/><circle cx="110" cy="48" r="17"/>
+    <circle cx="308" cy="54" r="16"/><circle cx="326" cy="48" r="20"/><circle cx="346" cy="54" r="15"/>
+  </g>
+  <!-- Left & Right Cliffs -->
+  <path d="M0 108 L108 108 L118 228 L0 228 Z" fill="url(#cliffL)"/>
+  <path d="M292 108 L400 108 L400 228 L282 228 Z" fill="url(#cliffL)"/>
+  <!-- Rounded 3D Grass Caps & Cute Mini Trees -->
+  <path d="M0 98 Q58 84 114 102 L110 120 L0 120 Z" fill="url(#grass3d)"/>
+  <path d="M286 102 Q342 84 400 98 L400 120 L290 120 Z" fill="url(#grass3d)"/>
+  <circle cx="38" cy="78" r="20" fill="#22C55E"/><circle cx="32" cy="72" r="7" fill="#86EFAC" opacity="0.7"/>
+  <circle cx="76" cy="84" r="16" fill="#16A34A"/><circle cx="72" cy="78" r="5" fill="#86EFAC" opacity="0.7"/>
+  <circle cx="332" cy="82" r="18" fill="#22C55E"/><circle cx="327" cy="76" r="6" fill="#86EFAC" opacity="0.7"/>
+  <circle cx="368" cy="76" r="21" fill="#16A34A"/><circle cx="362" cy="70" r="7" fill="#86EFAC" opacity="0.7"/>
+  <!-- Upper River Lip -->
+  <path d="M98 106 Q200 124 302 106 L292 122 Q200 138 108 122 Z" fill="#0EA5E9"/>
+  <!-- Grand Horseshoe Waterfall Curtain -->
+  <path d="M108 112 Q200 130 292 112 L286 226 L114 226 Z" fill="url(#waterFall)"/>
+  <!-- Glossy Falling Water Streaks -->
+  <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.78">
+    <line x1="132" y1="122" x2="130" y2="210" stroke-width="6"/>
+    <line x1="164" y1="128" x2="164" y2="214" stroke-width="8"/>
+    <line x1="200" y1="130" x2="200" y2="216" stroke-width="9"/>
+    <line x1="236" y1="128" x2="236" y2="214" stroke-width="7"/>
+    <line x1="268" y1="122" x2="270" y2="210" stroke-width="6"/>
+  </g>
+  <!-- Lower River Pool -->
+  <rect x="0" y="218" width="400" height="82" fill="url(#riverPool)"/>
+  <!-- Fluffy 3D Mist Clouds at Waterfall Base -->
+  <g fill="#FFFFFF" opacity="0.92">
+    <circle cx="116" cy="222" r="22"/><circle cx="152" cy="226" r="26"/><circle cx="194" cy="224" r="28"/>
+    <circle cx="236" cy="226" r="26"/><circle cx="276" cy="222" r="22"/>
+  </g>
+  <!-- Cute 3D Sightseeing Boat with Tiny Yellow Raincoat Passengers -->
+  <g transform="translate(154,234)">
+    <ellipse cx="46" cy="40" rx="50" ry="9" fill="#0C4A6E" opacity="0.3"/>
+    <path d="M6 20 H86 L74 38 H18 Z" fill="#FFFFFF" stroke="#0369A1" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="14" y="26" width="64" height="6" rx="3" fill="#EF4444"/>
+    <!-- 3 Tiny Cute Passengers in Yellow Raincoats -->
+    <circle cx="30" cy="12" r="8" fill="#FACC15" stroke="#B45309" stroke-width="2"/>
+    <circle cx="48" cy="10" r="8" fill="#FACC15" stroke="#B45309" stroke-width="2"/>
+    <circle cx="66" cy="12" r="8" fill="#FACC15" stroke="#B45309" stroke-width="2"/>
+  </g>
+</svg>

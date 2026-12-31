@@ -28,10 +28,10 @@
     "daily_life": "日常生活百科（L2–3）"
   },
   "home": {
-    "greetingIdle": "Hello！想開寶箱玩遊戲？先同我玩 4 題輕鬆小任務喇！",
-    "greetingCooldown": "啱啱先玩完要畀眼睛休息下㗎～小魔王同你一齊叉電中！",
-    "greetingBedtime": "夜深喇，小魔王已經戴好睡帽去瞓覺Lu，聽朝 07:00 再見！",
-    "greetingNoQuota": "今日 3 次任務已經全部完成晒啦，聽日再一齊闖關！",
+    "greetingIdle": "Hello！完成 4 題輕鬆小任務，就可以開寶箱玩遊戲！",
+    "greetingCooldown": "啱啱玩完要畀眼睛休息下，魔王媽媽陪你一齊叉電！",
+    "greetingBedtime": "晚上 9 點熄燈喇！魔王媽媽陪你準備瞓覺，聽朝 07:00 見！",
+    "greetingNoQuota": "今日 3 次任務全部完成晒，聽日再一齊闖關！",
     "quotaLabel": "今日剩餘次數",
     "starsLabel": "星星保底進度",
     "starsPityReady": "儲滿 10 粒星！可即換傳說大獎",
@@ -62,16 +62,23 @@
     "hintReadBtn": "🔊 朗讀小提示",
     "hintCloseBtn": "明白啦！",
     "nextBtn": "下一題",
-    "finishBasicBtn": "睇下我贏咗幾多時間！"
+    "seeResultBtn": "睇結果",
+    "finishBasicBtn": "睇結果",
+    "correctTitle": "答中啦！時間 +{add} 分鐘",
+    "wrongTitle": "唔緊要，一齊睇下點解！",
+    "correctAnswerLabel": "正確答案：",
+    "defaultFallbackExp": "答得好用心呀！記住今次嘅正確答案，下次一定更叻！",
+    "readExpBtn": "🔊 朗讀解說",
+    "minUnit": "分鐘"
   },
   "basicSummary": {
     "title": "基礎任務完成！",
     "scoreText": "你答中咗 {correct} / 4 題",
-    "floorApplied": "觸發「10 分鐘保底」，照樣有得玩！",
+    "floorApplied": "已啟動「10 分鐘保底」，照樣有得玩！",
     "totalMinutes": "已解鎖 {minutes} 分鐘遊戲時間",
     "startPlayBtn": "即刻開玩（{minutes} 分鐘）",
-    "tryBonusBtn": "挑戰追加任務（賺多最多 +20 分鐘 ＋ 神秘寶箱！）",
-    "bonusDesc": "追加挑戰包含 2 題進階題（每題 +10 分鐘）＋ 1 張現實行動卡開寶箱！"
+    "tryBonusBtn": "挑戰追加任務（賺多 +20 分鐘＋開寶箱）",
+    "bonusDesc": "包含 2 題進階題（每題 +10 分鐘）＋ 1 張現實行動卡開寶箱"
   },
   "actionCard": {
     "badge": "追加第 3 關・現實行動卡",
@@ -101,10 +108,13 @@
     "backHomeBtn": "交還手機（進入 30 分鐘冷卻）"
   },
   "parentGate": {
-    "title": "家長專區驗證（Parental Gate）",
+    "title": "家長專區驗證",
     "desc": "為防止小朋友誤改設定，請家長計出下面條數：",
     "placeholder": "輸入答案",
     "confirmBtn": "解鎖家長專區",
+    "actionTitle": "確認小朋友已完成任務",
+    "actionDesc": "請家長確認小朋友已完成行動卡，計出下面條數即可開寶箱：",
+    "actionConfirmBtn": "確認並開寶箱",
     "wrongAnswer": "答案唔啱呀，請家長再計一次～",
     "cancelBtn": "返回"
   },

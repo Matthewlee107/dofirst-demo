@@ -1,37 +1,80 @@
-/* 做完先玩 / DoFirst — 純網頁試玩引擎 v2.0（支援 5 大學科 × 8 學年 ＝ 800 題、100% 本地儲存） */
+/* 做完先玩 / DoFirst V2 — 小魔王一家五口系統 ＋ 答題回饋過場動畫 ＋ 5 項體驗修正 */
 (() => {
   const STORAGE_KEY = "dofirst_local_state_v2";
   const DAILY_QUOTA_MAX = 3;
-  const COOLDOWN_SECONDS = 30 * 60; // 30 minutes
+  const COOLDOWN_SECONDS = 30 * 60;
   const BASIC_FLOOR_MIN = 10;
   const BASIC_PER_CORRECT = 5;
   const BONUS_PER_CORRECT = 10;
+
   const CORE_SUBJECTS = ["math", "chinese", "english", "science", "humanities"];
   const L23_SUBJECTS = ["geography", "flags", "capitals", "logic", "iq", "daily_life"];
   const ALL_SUBJECTS = [...CORE_SUBJECTS, ...L23_SUBJECTS];
   const SUBJECT_EMOJI = {
-    math: "📐",
-    chinese: "📖",
-    english: "🔤",
-    science: "🔬",
-    humanities: "🌏",
-    geography: "🗺️",
-    flags: "🚩",
-    capitals: "🏛️",
-    logic: "🧩",
-    iq: "🧠",
-    daily_life: "🏠"
+    math: "📐", chinese: "📖", english: "🔤", science: "🔬", humanities: "🌏",
+    geography: "🗺️", flags: "🚩", capitals: "🏛️", logic: "🧩", iq: "🧠", daily_life: "🏠"
   };
 
   let DATA = null;
   let tickInterval = null;
   let toastTimer = null;
   let cachedVoices = [];
+  const PRELOADED_IMAGES = new Map();
 
-  let view = "home"; // home | quiz_basic | basic_summary | quiz_bonus | action_card | chest | play_timer | handback_proud
+  let view = "home";
   let session = null;
 
-  // ---------- Date Helpers ----------
+  // ---------- Image / SVG Preloader (Eliminates Q3 IQ blank load & page-switch white flash) ----------
+  function preloadImages(urls) {
+    urls.forEach(url => {
+      if (!url || PRELOADED_IMAGES.has(url)) return;
+      const img = new Image();
+      img.decoding = "sync";
+      img.src = url;
+      PRELOADED_IMAGES.set(url, img);
+    });
+  }
+
+  function preloadCoreAssets() {
+    const urls = [];
+    if (DATA.characters?.characters) {
+      Object.values(DATA.characters.characters).forEach(c => {
+        Object.values(c.expressions || {}).forEach(rel => urls.push(`../assets/${rel}`));
+      });
+    }
+    ["locked", "ready", "open_common", "open_delight", "open_legendary"].forEach(st => {
+      urls.push(`../assets/skins/teal_demon/chest/${st}.svg`);
+    });
+    preloadImages(urls);
+  }
+
+  function preloadSessionAssets(qs) {
+    const urls = qs.filter(q => q.visualAsset).map(q => `../assets/${q.visualAsset}`);
+    preloadImages(urls);
+  }
+
+  // ---------- Character Family System (100% driven by /assets/characters/characters.json) ----------
+  function getRoleIdForLevel(level) {
+    const map = DATA?.characters?.roleMapping || {};
+    return map[`level${level}`] || (level === 1 ? "sister" : level === 3 ? "brother" : "hero");
+  }
+
+  function getCharObj(roleId) {
+    return DATA?.characters?.characters?.[roleId] || null;
+  }
+
+  function getCharName(roleId) {
+    const c = getCharObj(roleId);
+    return c ? loc(c.displayName) : "";
+  }
+
+  function getCharImg(roleId, expressionSlot = "idle") {
+    const c = getCharObj(roleId);
+    const rel = c?.expressions?.[expressionSlot] || c?.expressions?.idle || "characters/hero/idle.svg";
+    return `../assets/${rel}`;
+  }
+
+  // ---------- Date & Age Helpers ----------
   function todayKey() {
     const d = new Date();
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -47,8 +90,6 @@
     const h = new Date().getHours();
     return h >= 21 || h < 7;
   }
-
-  // ---------- Age -> Grade & Level Auto Progression ----------
   function ageToGrade(age) {
     const map = { 3: "K1", 4: "K2", 5: "K3", 6: "P1", 7: "P2", 8: "P3", 9: "P4", 10: "P5" };
     return map[Math.min(10, Math.max(3, age))] || "P2";
@@ -58,7 +99,6 @@
     if (age <= 8) return 2;
     return 3;
   }
-
   function getAgeInfo(s) {
     const setDate = new Date(s.ageSetDate || todayKey());
     const now = new Date();
@@ -74,13 +114,13 @@
     };
   }
 
-  // ---------- Local Storage (Simulates future iOS SwiftData) ----------
+  // ---------- Local Storage ----------
   function defaultState() {
     return {
       lang: "zh-Hant",
       soundOn: true,
       voicePref: { "zh-Hant": "auto", en: "auto" },
-      baseAge: 7, // Default 7 yrs -> P2 (Level 2)
+      baseAge: 7,
       ageSetDate: todayKey(),
       simulatedYearsElapsed: 0,
       enabledSubjects: [...ALL_SUBJECTS],
@@ -121,64 +161,45 @@
 
   function rollOverCalendars(s) {
     const t = todayKey();
-    if (s.quotaDate !== t) {
-      s.quotaDate = t;
-      s.quotaLeft = DAILY_QUOTA_MAX;
-    }
-    if (s.delightDate !== t) {
-      s.delightDate = t;
-      s.delightCountToday = 0;
-    }
+    if (s.quotaDate !== t) { s.quotaDate = t; s.quotaLeft = DAILY_QUOTA_MAX; }
+    if (s.delightDate !== t) { s.delightDate = t; s.delightCountToday = 0; }
     const w = weekKey();
-    if (s.legendaryWeek !== w) {
-      s.legendaryWeek = w;
-      s.legendaryCountThisWeek = 0;
-    }
+    if (s.legendaryWeek !== w) { s.legendaryWeek = w; s.legendaryCountThisWeek = 0; }
     return s;
   }
 
   function saveState() {
     rollOverCalendars(state);
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch {
-      // ignore storage errors
-    }
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
   }
 
-  // ---------- Data Loader (Live HTTP fetch OR instant offline data_bundle.js) ----------
+  // ---------- Data Loader ----------
   async function loadAllData() {
     if (location.protocol !== "file:") {
       try {
-        const [zh, en, bankIndex, act, rew, skin] = await Promise.all([
+        const [zh, en, bankIndex, act, rew, skin, chars] = await Promise.all([
           fetch("../i18n/zh-Hant.json").then(r => r.json()),
           fetch("../i18n/en.json").then(r => r.json()),
           fetch("../data/questions/bank_index.json").then(r => r.json()),
           fetch("../data/questions/action_cards.json").then(r => r.json()),
           fetch("../data/questions/rewards_config.json").then(r => r.json()),
-          fetch("../assets/skin_manifest.json").then(r => r.json())
+          fetch("../assets/skin_manifest.json").then(r => r.json()),
+          fetch("../assets/characters/characters.json").then(r => r.json())
         ]);
         const banks = {};
         await Promise.all(bankIndex.banks.map(async b => {
           const obj = await fetch(`../data/questions/${b.file}`).then(r => r.json());
           banks[`${b.subject}_${b.grade}`] = obj;
         }));
-        return {
-          i18n: { "zh-Hant": zh, en },
-          bankIndex,
-          banks,
-          action_cards: act,
-          rewards: rew,
-          skinManifest: skin
-        };
+        return { i18n: { "zh-Hant": zh, en }, bankIndex, banks, action_cards: act, rewards: rew, skinManifest: skin, characters: chars };
       } catch (e) {
-        console.warn("Live fetch unavailable, falling back to bundled 800-question data.", e);
+        console.warn("Live fetch unavailable, using bundled v2 data.", e);
       }
     }
-    return window.DOFIRST_BUNDLE;
+    return window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2;
   }
 
-  // ---------- Smart Question Picker (Non-Repeating + Subject Balanced) ----------
+  // ---------- Question Picker ----------
   function shuffle(arr) {
     const copy = [...arr];
     for (let i = copy.length - 1; i > 0; i--) {
@@ -211,13 +232,11 @@
     const seenSet = new Set(state.seenQuestionIds);
     let fresh = pool.filter(q => !seenSet.has(q.id));
     if (fresh.length < count) {
-      // Reset seen history for this pool so questions stay endless
       const poolIds = new Set(pool.map(q => q.id));
       state.seenQuestionIds = state.seenQuestionIds.filter(id => !poolIds.has(id));
       fresh = pool;
     }
 
-    // Try to diversify subjects within one round when multiple subjects are enabled
     const bySubj = {};
     shuffle(fresh).forEach(q => {
       if (!bySubj[q.subject]) bySubj[q.subject] = [];
@@ -246,33 +265,25 @@
     return picked;
   }
 
-  // ---------- i18n & Assets Helpers ----------
+  // ---------- i18n & Assets ----------
   function t(path, vars = {}) {
     const dict = DATA.i18n[state.lang] || DATA.i18n["zh-Hant"];
     let val = path.split(".").reduce((acc, k) => (acc ? acc[k] : undefined), dict);
     if (typeof val !== "string") return path;
-    Object.keys(vars).forEach(k => {
-      val = val.replaceAll(`{${k}}`, vars[k]);
-    });
+    Object.keys(vars).forEach(k => { val = val.replaceAll(`{${k}}`, vars[k]); });
     return val;
   }
-
   function loc(obj) {
     if (!obj) return "";
     return obj[state.lang] || obj["zh-Hant"] || "";
   }
+  function fmtMinutes(m) {
+    return state.lang === "zh-Hant" ? `${m} 分鐘` : `${m} min`;
+  }
+  function assetChest(name) { return `../assets/skins/teal_demon/chest/${name}.svg`; }
+  function assetVisual(relPath) { return `../assets/${relPath}`; }
 
-  function assetChar(name) {
-    return `../assets/skins/teal_demon/character/${name}.svg`;
-  }
-  function assetChest(name) {
-    return `../assets/skins/teal_demon/chest/${name}.svg`;
-  }
-  function assetVisual(relPath) {
-    return `../assets/${relPath}`;
-  }
-
-  // ---------- Smart Web Speech API (Auto-Prioritizes Natural HK Cantonese & Neural Voices) ----------
+  // ---------- Smart Web Speech API ----------
   function refreshVoices() {
     if (!("speechSynthesis" in window)) return [];
     const list = window.speechSynthesis.getVoices() || [];
@@ -284,22 +295,14 @@
     const lang = (v.lang || "").toLowerCase().replace("_", "-");
     const name = (v.name || "").toLowerCase();
     let score = 0;
-
     if (locale === "zh-Hant") {
-      // Strongly prefer Hong Kong Cantonese (zh-HK / yue)
-      if (lang === "zh-hk" || lang.startsWith("yue") || name.includes("cantonese") || name.includes("hong kong") || name.includes("粵") || name.includes("香港")) {
-        score += 100;
-      } else if (lang === "zh-tw" || lang.includes("hant")) {
-        score += 30;
-      } else if (lang.startsWith("zh")) {
-        score += 10;
-      } else {
-        return -1;
-      }
-      // Huge bonus for Microsoft Edge Natural Cantonese & Apple Enhanced/Premium voices
-      if (name.includes("hiumaan")) score += 85; // 曉曼 (warm friendly HK Cantonese)
-      if (name.includes("hiugaai")) score += 80; // 曉佳 (bright HK Cantonese)
-      if (name.includes("wanlung")) score += 70; // 雲龍 (natural HK male)
+      if (lang === "zh-hk" || lang.startsWith("yue") || name.includes("cantonese") || name.includes("hong kong") || name.includes("粵") || name.includes("香港")) score += 100;
+      else if (lang === "zh-tw" || lang.includes("hant")) score += 30;
+      else if (lang.startsWith("zh")) score += 10;
+      else return -1;
+      if (name.includes("hiumaan")) score += 85;
+      if (name.includes("hiugaai")) score += 80;
+      if (name.includes("wanlung")) score += 70;
       if (name.includes("natural") || name.includes("neural") || name.includes("online")) score += 60;
       if (name.includes("premium")) score += 55;
       if (name.includes("enhanced")) score += 45;
@@ -320,8 +323,7 @@
   }
 
   function getCandidateVoices(locale) {
-    const all = refreshVoices();
-    return all
+    return refreshVoices()
       .map(v => ({ voice: v, score: scoreVoice(v, locale) }))
       .filter(x => x.score > 0)
       .sort((a, b) => b.score - a.score);
@@ -345,20 +347,13 @@
       const u = new SpeechSynthesisUtterance(text);
       const locale = overrideLang ? (overrideLang.startsWith("en") ? "en" : "zh-Hant") : state.lang;
       const chosen = pickBestVoice(locale);
-      if (chosen) {
-        u.voice = chosen;
-        u.lang = chosen.lang;
-      } else {
-        u.lang = overrideLang || DATA.i18n[state.lang]?.meta?.speechLang || "zh-HK";
-      }
-      // Keep Natural neural voices at crisp natural pitch; nudge legacy voices slightly warmer
+      if (chosen) { u.voice = chosen; u.lang = chosen.lang; }
+      else u.lang = overrideLang || DATA.i18n[state.lang]?.meta?.speechLang || "zh-HK";
       const isNeural = chosen && /natural|neural|online|premium|enhanced/i.test(chosen.name);
       u.rate = isNeural ? 0.98 : 0.94;
       u.pitch = isNeural ? 1.02 : 1.06;
       window.speechSynthesis.speak(u);
-    } catch {
-      // ignore
-    }
+    } catch {}
   }
 
   function showToast(msg) {
@@ -372,34 +367,29 @@
   function launchConfetti(count = 36) {
     const layer = document.getElementById("confettiLayer");
     layer.innerHTML = "";
-    const colors = ["#2EC4B6", "#F5B700", "#FB7185", "#6366F1", "#10B981", "#F97316"];
+    const colors = ["#10B981", "#F5B700", "#FB7185", "#6366F1", "#38BDF8", "#F97316"];
     for (let i = 0; i < count; i++) {
       const piece = document.createElement("div");
       piece.className = "confetti-piece";
       piece.style.left = `${Math.random() * 100}%`;
       piece.style.top = `${-10 - Math.random() * 40}px`;
       piece.style.background = colors[i % colors.length];
-      piece.style.animationDelay = `${Math.random() * 0.45}s`;
+      piece.style.animationDelay = `${Math.random() * 0.35}s`;
       layer.appendChild(piece);
     }
-    setTimeout(() => (layer.innerHTML = ""), 2200);
+    setTimeout(() => (layer.innerHTML = ""), 2000);
   }
 
-  // ---------- Status Checks ----------
   function isBedtimeActive() {
     if (!state.bedtimeEnabled) return false;
     if (state.bedtimeManualOverride !== null) return state.bedtimeManualOverride;
     return isRealBedtimeNow();
   }
-
   function getCooldownLeftSec() {
     return Math.max(0, Math.ceil((state.cooldownUntil - Date.now()) / 1000));
   }
-
   function fmtMMSS(totalSec) {
-    const m = Math.floor(totalSec / 60);
-    const s = totalSec % 60;
-    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    return `${String(Math.floor(totalSec / 60)).padStart(2, "0")}:${String(totalSec % 60).padStart(2, "0")}`;
   }
 
   // ---------- Core Flows ----------
@@ -409,6 +399,8 @@
     const info = getAgeInfo(state);
     const basicQuestions = drawQuestions(info.grade, info.level, "basic", 4);
     const bonusQuestions = drawQuestions(info.grade, info.level, "bonus", 2);
+    // Preload ALL 6 upcoming question SVGs right away to prevent Q3 IQ blank load or white flashes
+    preloadSessionAssets([...basicQuestions, ...bonusQuestions]);
 
     session = {
       level: info.level,
@@ -430,6 +422,7 @@
       warned5Min: false
     };
     view = "quiz_basic";
+    hideFeedbackOverlay();
     render();
     speak(loc(session.basicQuestions[0].speechText));
   }
@@ -439,6 +432,7 @@
       state.quotaLeft = Math.max(0, state.quotaLeft - 1);
       saveState();
       session = null;
+      hideFeedbackOverlay();
       view = "home";
       render();
       showToast(state.lang === "zh-Hant" ? "已放棄今輪任務並扣除 1 次次數" : "Round abandoned (-1 daily quest)");
@@ -461,11 +455,76 @@
       session.earnedMinutes += addMin;
       const speechKey = session.correctStreak >= 2 ? "quiz.correctSpeechStreak" : "quiz.correctSpeechFirst";
       speak(t(speechKey, { add: addMin }));
+      launchConfetti(26);
     } else {
       session.correctStreak = 0;
       speak(t("quiz.wrongFeedback"));
     }
+
+    // Highlight answer on quiz card behind, then immediately show animated character feedback interstitial!
     render();
+    showFeedbackOverlay(q, isCorrect, addMin, isBonus);
+  }
+
+  // ---------- Part 三: Answer Feedback Interstitial Transition ----------
+  function showFeedbackOverlay(q, isCorrect, addMin, isBonus) {
+    const overlay = document.getElementById("feedbackOverlay");
+    const list = isBonus ? session.bonusQuestions : session.basicQuestions;
+    const isLast = session.qIndex === list.length - 1;
+    const nextLabel = isLast ? t("quiz.seeResultBtn") : t("quiz.nextBtn");
+
+    // Current Level assigned character (Level 1 -> sister, Level 2 -> hero, Level 3 -> brother)
+    const roleId = getRoleIdForLevel(session.level);
+    const charName = getCharName(roleId);
+    const slot = isCorrect ? "correct_thumbsup" : "wrong_hug";
+    const imgSrc = getCharImg(roleId, slot);
+
+    const correctOptText = (loc(q.options) || [])[q.correctIndex] || "";
+    const rawExp = loc(q.explanation);
+    const explanationText = rawExp && rawExp.trim().length > 0 ? rawExp : t("quiz.defaultFallbackExp");
+
+    const sparklesHtml = isCorrect
+      ? `<span class="fb-sparkle s1">✨</span><span class="fb-sparkle s2">⭐</span><span class="fb-sparkle s3">👍</span>`
+      : `<span class="fb-sparkle s1">💛</span><span class="fb-sparkle s2">🤗</span>`;
+
+    overlay.innerHTML = `
+      <div class="feedback-sheet ${isCorrect ? "is-correct" : "is-wrong"}">
+        <div class="fb-char-stage">
+          ${sparklesHtml}
+          <img class="fb-char-img ${isCorrect ? "anim-correct" : "anim-wrong"}" src="${imgSrc}" width="168" height="168" decoding="sync" alt="${charName}" />
+        </div>
+        <span class="fb-role-pill ${isCorrect ? "ok" : "hug"}">${charName}</span>
+        <h3 class="fb-title ${isCorrect ? "ok" : "hug"}">
+          ${isCorrect ? t("quiz.correctTitle", { add: addMin }) : t("quiz.wrongTitle")}
+        </h3>
+        <div class="fb-exp-box">
+          <div class="fb-answer-chip">✓ ${t("quiz.correctAnswerLabel")}${correctOptText}</div>
+          <div>${explanationText}</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1.45fr;gap:8px">
+          <button class="btn btn-soft" id="btnReadFbExp" style="font-size:13px">${t("quiz.readExpBtn")}</button>
+          <button class="btn btn-primary" id="btnFbNext">${nextLabel} →</button>
+        </div>
+      </div>
+    `;
+    overlay.classList.remove("hidden");
+
+    document.getElementById("btnReadFbExp").onclick = () => {
+      if (!state.soundOn) { state.soundOn = true; saveState(); renderTopBar(); }
+      speak(explanationText);
+    };
+    document.getElementById("btnFbNext").onclick = () => {
+      hideFeedbackOverlay();
+      nextQuestion(isBonus);
+    };
+  }
+
+  function hideFeedbackOverlay() {
+    const overlay = document.getElementById("feedbackOverlay");
+    if (overlay) {
+      overlay.classList.add("hidden");
+      overlay.innerHTML = "";
+    }
   }
 
   function nextQuestion(isBonus) {
@@ -494,6 +553,7 @@
     session.qIndex = 0;
     session.answered = false;
     session.selectedIdx = null;
+    preloadSessionAssets(session.bonusQuestions);
     view = "quiz_bonus";
     render();
     speak(loc(session.bonusQuestions[0].speechText));
@@ -514,12 +574,7 @@
   // ---------- Mystery Chest Drop Engine ----------
   function prepareChest(isPityRedeem = false) {
     if (isPityRedeem) {
-      session = {
-        earnedMinutes: 0,
-        chestOpened: false,
-        chestResult: null,
-        isPityRedeemOnly: true
-      };
+      session = { earnedMinutes: 0, chestOpened: false, chestResult: null, isPityRedeemOnly: true };
     } else {
       session.chestOpened = false;
       session.chestResult = null;
@@ -545,17 +600,8 @@
       let wCommon = cfg.tiers.common.baseWeight;
       let wDelight = cfg.tiers.delight.baseWeight;
       let wLegendary = cfg.tiers.legendary.baseWeight;
-
-      if (state.legendaryCountThisWeek >= cfg.rules.legendaryWeeklyCap) {
-        wDelight += wLegendary;
-        wLegendary = 0;
-        capShifted = true;
-      }
-      if (state.delightCountToday >= cfg.rules.delightDailyCap) {
-        wCommon += wDelight;
-        wDelight = 0;
-      }
-
+      if (state.legendaryCountThisWeek >= cfg.rules.legendaryWeeklyCap) { wDelight += wLegendary; wLegendary = 0; capShifted = true; }
+      if (state.delightCountToday >= cfg.rules.delightDailyCap) { wCommon += wDelight; wDelight = 0; }
       const roll = Math.random() * 100;
       if (roll < wLegendary) tierKey = "legendary";
       else if (roll < wLegendary + wDelight) tierKey = "delight";
@@ -567,18 +613,10 @@
 
     if (tierKey === "legendary" && !pityTriggered) state.legendaryCountThisWeek++;
     if (tierKey === "delight") state.delightCountToday++;
+    if (reward.effect === "add_minutes") session.earnedMinutes += reward.value;
+    else if (reward.effect === "add_stars" || reward.effect === "cheer_and_star") state.stars = Math.min(10, state.stars + reward.value);
 
-    if (reward.effect === "add_minutes") {
-      session.earnedMinutes += reward.value;
-    } else if (reward.effect === "add_stars" || reward.effect === "cheer_and_star") {
-      state.stars = Math.min(10, state.stars + reward.value);
-    }
-
-    state.rewardLog.unshift({
-      date: todayKey(),
-      tier: tierKey,
-      title: reward.title
-    });
+    state.rewardLog.unshift({ date: todayKey(), tier: tierKey, title: reward.title });
     state.rewardLog = state.rewardLog.slice(0, 12);
     saveState();
 
@@ -614,27 +652,43 @@
     render();
   }
 
-  // ---------- Parental Gate & Parent Settings ----------
-  function openParentalGate(onUnlocked) {
+  // ---------- Context-Aware Parental Gate (Fix 3: Settings=Dad vs Action Card=Mom!) ----------
+  function openParentalGate(onUnlocked, mode = "settings") {
     const a = 4 + Math.floor(Math.random() * 6);
     const b = 3 + Math.floor(Math.random() * 7);
     const answer = a * b;
+    const isAction = mode === "action_confirm";
+    const title = isAction ? t("parentGate.actionTitle") : t("parentGate.title");
+    const desc = isAction ? t("parentGate.actionDesc") : t("parentGate.desc");
+    const btnText = isAction ? t("parentGate.actionConfirmBtn") : t("parentGate.confirmBtn");
+    const roleId = isAction ? "mom" : "dad";
+    const slot = isAction ? "approve" : "idle";
+
     const backdrop = document.getElementById("modalBackdrop");
     const card = document.getElementById("modalCard");
+    backdrop.classList.add("blur-bg");
+    card.className = "modal-card";
     card.innerHTML = `
-      <h3>🛡️ ${t("parentGate.title")}</h3>
-      <p style="margin:0 0 8px;font-size:13px;color:var(--muted)">${t("parentGate.desc")}</p>
-      <div class="gate-math">${a} × ${b} = ?</div>
-      <input type="number" inputmode="numeric" class="input-box" id="gateInput" placeholder="${t("parentGate.placeholder")}" />
-      <div id="gateErr" style="color:#BE123C;font-size:12px;font-weight:700;min-height:18px;margin-bottom:8px;text-align:center"></div>
-      <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:8px">
-        <button class="btn btn-soft" id="gateCancel">${t("parentGate.cancelBtn")}</button>
-        <button class="btn btn-primary" id="gateOk">${t("parentGate.confirmBtn")}</button>
+      <div class="modal-scroll">
+        <div class="modal-header-char">
+          <img src="${getCharImg(roleId, slot)}" alt="${getCharName(roleId)}" />
+          <div>
+            <h3>${isAction ? "✅" : "🛡️"} ${title}</h3>
+            <p>${desc}</p>
+          </div>
+        </div>
+        <div class="gate-math">${a} × ${b} = ?</div>
+        <input type="number" inputmode="numeric" class="input-box" id="gateInput" placeholder="${t("parentGate.placeholder")}" />
+        <div id="gateErr" style="color:#BE123C;font-size:12px;font-weight:700;min-height:18px;margin-bottom:8px;text-align:center"></div>
+        <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:8px">
+          <button class="btn btn-soft" id="gateCancel">${t("parentGate.cancelBtn")}</button>
+          <button class="btn ${isAction ? "btn-green" : "btn-primary"}" id="gateOk">${btnText}</button>
+        </div>
       </div>
     `;
     backdrop.classList.remove("hidden");
     const inp = document.getElementById("gateInput");
-    setTimeout(() => inp.focus(), 60);
+    setTimeout(() => inp.focus(), 40);
     document.getElementById("gateCancel").onclick = closeModal;
     const verify = () => {
       if (parseInt(inp.value, 10) === answer) {
@@ -655,6 +709,8 @@
     const info = getAgeInfo(state);
     const backdrop = document.getElementById("modalBackdrop");
     const card = document.getElementById("modalCard");
+    backdrop.classList.add("blur-bg");
+    card.className = "modal-card";
 
     const agesHtml = [3,4,5,6,7,8,9,10].map(age =>
       `<button class="age-btn ${state.baseAge === age ? "active" : ""}" data-age="${age}">${age}${state.lang === "zh-Hant" ? " 歲" : "y"} (${ageToGrade(age)})</button>`
@@ -666,12 +722,6 @@
       return `<button class="subj-chip ${active ? "active" : ""}" data-subj="${subj}">${SUBJECT_EMOJI[subj]} ${t(`subjects.${subj}`)}</button>`;
     }).join("");
 
-    const logsHtml = state.rewardLog.length === 0
-      ? `<div class="setting-hint">${t("parentSettings.rewardLogEmpty")}</div>`
-      : state.rewardLog.slice(0, 5).map(item =>
-          `<div class="reward-log-item"><span>${loc(item.title)}</span><span style="color:var(--muted)">${item.date}</span></div>`
-        ).join("");
-
     const voiceCandidates = getCandidateVoices(state.lang);
     const curVoiceUri = state.voicePref?.[state.lang] || "auto";
     const voiceSelectHtml = voiceCandidates.length === 0
@@ -680,86 +730,93 @@
           <option value="auto" ${curVoiceUri === "auto" ? "selected" : ""}>${t("parentSettings.voiceAuto")}</option>
           ${voiceCandidates.map(c => {
             const star = c.score >= 150 ? "⭐ " : "";
-            const label = `${star}${c.voice.name} (${c.voice.lang})`;
             const sel = curVoiceUri === c.voice.voiceURI ? "selected" : "";
-            return `<option value="${c.voice.voiceURI.replace(/"/g, "&quot;")}" ${sel}>${label}</option>`;
+            return `<option value="${c.voice.voiceURI.replace(/"/g, "&quot;")}" ${sel}>${star}${c.voice.name} (${c.voice.lang})</option>`;
           }).join("")}
         </select>`;
 
+    const logsHtml = state.rewardLog.length === 0
+      ? `<div class="setting-hint">${t("parentSettings.rewardLogEmpty")}</div>`
+      : state.rewardLog.slice(0, 5).map(item =>
+          `<div class="reward-log-item"><span>${loc(item.title)}</span><span style="color:var(--muted)">${item.date}</span></div>`
+        ).join("");
+
     card.innerHTML = `
-      <h3>⚙️ ${t("parentSettings.title")}</h3>
-
-      <div class="setting-group">
-        <div style="font-size:14px;font-weight:800">🎂 ${t("parentSettings.ageSetting")}</div>
-        <div class="age-grid">${agesHtml}</div>
-        <div class="setting-hint" style="color:#0F766E;font-weight:700;margin-top:8px">
-          ${t("parentSettings.ageStatusLabel", {
-            baseAge: info.baseAge,
-            years: info.elapsedYears,
-            effectiveAge: info.effectiveAge,
-            grade: info.grade,
-            level: info.level
-          })}
-        </div>
-        <div class="setting-hint">${t("parentSettings.ageAutoHint")}</div>
-        <button class="btn btn-soft" id="psSimYear" style="margin-top:8px">⏩ ${t("parentSettings.simulateYearBtn")}</button>
-      </div>
-
-      <div class="setting-group">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
-          <div style="font-size:14px;font-weight:800">📚 ${t("parentSettings.subjectSetting")}</div>
-          <div style="display:flex;gap:6px">
-            <button class="chip-btn" id="psSubjAll" style="padding:4px 10px;font-size:11px;color:#0F766E;border-color:#99F6E4;background:#F0FDFA">${t("parentSettings.subjectSelectAll")}</button>
-            <button class="chip-btn" id="psSubjNone" style="padding:4px 10px;font-size:11px;color:#BE123C;border-color:#FECDD3;background:#FFF1F2">${t("parentSettings.subjectClearAll")}</button>
+      <div class="modal-scroll">
+        <div class="modal-header-char">
+          <img src="${getCharImg("dad", "idle")}" alt="${getCharName("dad")}" />
+          <div>
+            <h3>⚙️ ${t("parentSettings.title")}</h3>
+            <p>${getCharName("dad")} · ${loc(getCharObj("dad")?.roleTitle)}</p>
           </div>
         </div>
-        <div class="subject-grid">${subjectsHtml}</div>
-        ${state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0 ? `<div class="setting-hint" style="color:#BE123C;font-weight:700">⚠️ ${t("parentSettings.subjectMinWarn")}</div>` : ""}
-      </div>
 
-      <div class="setting-group">
-        <div style="font-size:14px;font-weight:800">🎙️ ${t("parentSettings.voiceSetting")}</div>
-        ${voiceSelectHtml}
-        <button class="btn btn-soft" id="psTestVoice" style="margin-top:8px">${t("parentSettings.voiceTestBtn")}</button>
-        <div class="setting-hint">${t("parentSettings.voiceTip")}</div>
-      </div>
-
-      <div class="setting-group">
-        <div class="setting-row">
-          <span>🌙 ${t("parentSettings.bedtimeSetting")}</span>
-          <button class="toggle-switch ${isBedtimeActive() ? "on" : ""}" id="psToggleBedtime"></button>
+        <div class="setting-group">
+          <div style="font-size:14px;font-weight:800">🎂 ${t("parentSettings.ageSetting")}</div>
+          <div class="age-grid">${agesHtml}</div>
+          <div class="setting-hint" style="color:#047857;font-weight:700;margin-top:8px">
+            ${t("parentSettings.ageStatusLabel", { baseAge: info.baseAge, years: info.elapsedYears, effectiveAge: info.effectiveAge, grade: info.grade, level: info.level })}
+          </div>
+          <div class="setting-hint">${t("parentSettings.ageAutoHint")}</div>
+          <button class="btn btn-soft" id="psSimYear" style="margin-top:8px">⏩ ${t("parentSettings.simulateYearBtn")}</button>
         </div>
-      </div>
 
-      <div class="setting-group">
-        <div class="setting-row">
-          <span>🎉 ${t("parentSettings.weekendSetting")}</span>
-          <button class="toggle-switch ${state.weekendMode ? "on" : ""}" id="psToggleWeekend"></button>
+        <div class="setting-group">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+            <div style="font-size:14px;font-weight:800">📚 ${t("parentSettings.subjectSetting")}</div>
+            <div style="display:flex;gap:6px">
+              <button class="chip-btn" id="psSubjAll" style="padding:4px 10px;font-size:11px;color:#047857;border-color:#A7F3D0;background:#ECFDF5">${t("parentSettings.subjectSelectAll")}</button>
+              <button class="chip-btn" id="psSubjNone" style="padding:4px 10px;font-size:11px;color:#BE123C;border-color:#FECDD3;background:#FFF1F2">${t("parentSettings.subjectClearAll")}</button>
+            </div>
+          </div>
+          <div class="subject-grid">${subjectsHtml}</div>
+          ${state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0 ? `<div class="setting-hint" style="color:#BE123C;font-weight:700">⚠️ ${t("parentSettings.subjectMinWarn")}</div>` : ""}
         </div>
-      </div>
 
-      <div class="setting-group" style="font-size:13px">
-        <div style="display:flex;justify-content:space-between;margin-bottom:4px">
-          <span>👑 ${t("parentSettings.weeklyLegendaryStatus")}</span>
-          <strong>${state.legendaryCountThisWeek} / 1</strong>
+        <div class="setting-group">
+          <div style="font-size:14px;font-weight:800">🎙️ ${t("parentSettings.voiceSetting")}</div>
+          ${voiceSelectHtml}
+          <button class="btn btn-soft" id="psTestVoice" style="margin-top:8px">${t("parentSettings.voiceTestBtn")}</button>
+          <div class="setting-hint">${t("parentSettings.voiceTip")}</div>
         </div>
-        <div style="display:flex;justify-content:space-between">
-          <span>💝 ${t("parentSettings.dailyDelightStatus")}</span>
-          <strong>${state.delightCountToday} / 1</strong>
+
+        <div class="setting-group">
+          <div class="setting-row">
+            <span>🌙 ${t("parentSettings.bedtimeSetting")}</span>
+            <button class="toggle-switch ${isBedtimeActive() ? "on" : ""}" id="psToggleBedtime"></button>
+          </div>
         </div>
-      </div>
 
-      <div class="setting-group">
-        <div style="font-size:13px;font-weight:800;margin-bottom:4px">🎁 ${t("parentSettings.rewardLogTitle")}</div>
-        ${logsHtml}
-      </div>
+        <div class="setting-group">
+          <div class="setting-row">
+            <span>🎉 ${t("parentSettings.weekendSetting")}</span>
+            <button class="toggle-switch ${state.weekendMode ? "on" : ""}" id="psToggleWeekend"></button>
+          </div>
+        </div>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
-        <button class="btn btn-soft" id="psResetToday" style="font-size:12px">${t("parentSettings.resetTodayBtn")}</button>
-        <button class="btn btn-danger-outline" id="psResetAll" style="font-size:12px">${t("parentSettings.resetAllBtn")}</button>
-      </div>
+        <div class="setting-group" style="font-size:13px">
+          <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+            <span>👑 ${t("parentSettings.weeklyLegendaryStatus")}</span>
+            <strong>${state.legendaryCountThisWeek} / 1</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between">
+            <span>💝 ${t("parentSettings.dailyDelightStatus")}</span>
+            <strong>${state.delightCountToday} / 1</strong>
+          </div>
+        </div>
 
-      <button class="btn btn-primary" id="psClose">${t("parentSettings.closeBtn")}</button>
+        <div class="setting-group">
+          <div style="font-size:13px;font-weight:800;margin-bottom:4px">🎁 ${t("parentSettings.rewardLogTitle")}</div>
+          ${logsHtml}
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+          <button class="btn btn-soft" id="psResetToday" style="font-size:12px">${t("parentSettings.resetTodayBtn")}</button>
+          <button class="btn btn-danger-outline" id="psResetAll" style="font-size:12px">${t("parentSettings.resetAllBtn")}</button>
+        </div>
+
+        <button class="btn btn-primary" id="psClose">${t("parentSettings.closeBtn")}</button>
+      </div>
     `;
     backdrop.classList.remove("hidden");
 
@@ -770,11 +827,7 @@
         state.ageSetDate = todayKey();
         state.simulatedYearsElapsed = 0;
         saveState();
-        showToast(t("parentSettings.ageResetToast", {
-          age: newAge,
-          grade: ageToGrade(newAge),
-          level: ageToLevel(newAge)
-        }));
+        showToast(t("parentSettings.ageResetToast", { age: newAge, grade: ageToGrade(newAge), level: ageToLevel(newAge) }));
         openParentSettingsModal();
         render();
       };
@@ -786,22 +839,17 @@
       openParentSettingsModal();
       render();
     };
-
     document.getElementById("psSubjNone").onclick = () => {
       state.enabledSubjects = [];
       saveState();
       openParentSettingsModal();
       render();
     };
-
     card.querySelectorAll(".subj-chip").forEach(btn => {
       btn.onclick = () => {
         const s = btn.dataset.subj;
-        if (state.enabledSubjects.includes(s)) {
-          state.enabledSubjects = state.enabledSubjects.filter(x => x !== s);
-        } else {
-          state.enabledSubjects.push(s);
-        }
+        if (state.enabledSubjects.includes(s)) state.enabledSubjects = state.enabledSubjects.filter(x => x !== s);
+        else state.enabledSubjects.push(s);
         saveState();
         openParentSettingsModal();
         render();
@@ -820,11 +868,7 @@
     const voiceTestBtn = document.getElementById("psTestVoice");
     if (voiceTestBtn) {
       voiceTestBtn.onclick = () => {
-        if (!state.soundOn) {
-          state.soundOn = true;
-          saveState();
-          renderTopBar();
-        }
+        if (!state.soundOn) { state.soundOn = true; saveState(); renderTopBar(); }
         speak(t("parentSettings.voiceSample"));
       };
     }
@@ -833,33 +877,23 @@
       state.simulatedYearsElapsed = (state.simulatedYearsElapsed || 0) + 1;
       saveState();
       const updated = getAgeInfo(state);
-      showToast(t("parentSettings.ageStatusLabel", {
-        baseAge: updated.baseAge,
-        years: updated.elapsedYears,
-        effectiveAge: updated.effectiveAge,
-        grade: updated.grade,
-        level: updated.level
-      }));
+      showToast(t("parentSettings.ageStatusLabel", { baseAge: updated.baseAge, years: updated.elapsedYears, effectiveAge: updated.effectiveAge, grade: updated.grade, level: updated.level }));
       openParentSettingsModal();
       render();
     };
-
     document.getElementById("psToggleBedtime").onclick = () => {
-      const next = !isBedtimeActive();
       state.bedtimeEnabled = true;
-      state.bedtimeManualOverride = next;
+      state.bedtimeManualOverride = !isBedtimeActive();
       saveState();
       openParentSettingsModal();
       render();
     };
-
     document.getElementById("psToggleWeekend").onclick = () => {
       state.weekendMode = !state.weekendMode;
       saveState();
       openParentSettingsModal();
       render();
     };
-
     document.getElementById("psResetToday").onclick = () => {
       state.quotaLeft = DAILY_QUOTA_MAX;
       state.cooldownUntil = 0;
@@ -869,7 +903,6 @@
       openParentSettingsModal();
       render();
     };
-
     document.getElementById("psResetAll").onclick = () => {
       localStorage.removeItem(STORAGE_KEY);
       state = defaultState();
@@ -880,31 +913,13 @@
       render();
       showToast(state.lang === "zh-Hant" ? "已清空所有本地紀錄" : "All local data cleared");
     };
-
     document.getElementById("psClose").onclick = () => {
-      const validSelected = state.enabledSubjects.filter(s => allowedSubjs.includes(s));
-      if (validSelected.length === 0) {
+      if (state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0) {
         showToast(t("parentSettings.subjectMinWarn"));
         return;
       }
       closeModal();
     };
-  }
-
-  function openConfirmModal(title, message, onConfirm) {
-    const backdrop = document.getElementById("modalBackdrop");
-    const card = document.getElementById("modalCard");
-    card.innerHTML = `
-      <h3>${title}</h3>
-      <p style="font-size:14px;line-height:1.55;color:#475569;margin:0 0 14px">${message}</p>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-        <button class="btn btn-soft" id="cfCancel">${t("parentGate.cancelBtn")}</button>
-        <button class="btn btn-danger-outline" id="cfOk" style="background:#FFF1F2;font-weight:800">${title}</button>
-      </div>
-    `;
-    backdrop.classList.remove("hidden");
-    document.getElementById("cfCancel").onclick = closeModal;
-    document.getElementById("cfOk").onclick = () => { closeModal(); onConfirm(); };
   }
 
   function openPromptModal(promptText, speechText) {
@@ -913,11 +928,13 @@
     backdrop.classList.add("blur-bg");
     card.className = "modal-card hint-popup";
     card.innerHTML = `
-      <h3 style="margin:0;color:#0F766E">${t("quiz.promptModalTitle")}</h3>
-      <div class="hint-popup-text" style="font-size:16px;font-weight:700;color:#1E293B">${promptText}</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-        <button class="btn btn-soft" id="btnSpeakPromptModal" style="font-size:13px">🔊 ${t("quiz.readAloud")}</button>
-        <button class="btn btn-primary" id="btnClosePromptModal" style="font-size:14px">${t("quiz.hintCloseBtn")}</button>
+      <div class="modal-scroll">
+        <h3 style="margin:0;color:#047857">${t("quiz.promptModalTitle")}</h3>
+        <div class="hint-popup-text">${promptText}</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <button class="btn btn-soft" id="btnSpeakPromptModal" style="font-size:13px">🔊 ${t("quiz.readAloud")}</button>
+          <button class="btn btn-primary" id="btnClosePromptModal" style="font-size:14px">${t("quiz.hintCloseBtn")}</button>
+        </div>
       </div>
     `;
     backdrop.classList.remove("hidden");
@@ -929,23 +946,24 @@
     backdrop.onclick = e => { if (e.target === backdrop) closeModal(); };
   }
 
-  function openHintModal(explanationText) {
+  function openConfirmModal(title, message, onConfirm) {
     const backdrop = document.getElementById("modalBackdrop");
     const card = document.getElementById("modalCard");
     backdrop.classList.add("blur-bg");
-    card.className = "modal-card hint-popup";
+    card.className = "modal-card";
     card.innerHTML = `
-      <h3 style="margin:0;color:#B45309">${t("quiz.hintModalTitle")}</h3>
-      <div class="hint-popup-text">${explanationText}</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-        <button class="btn btn-soft" id="btnSpeakHint" style="font-size:13px">${t("quiz.hintReadBtn")}</button>
-        <button class="btn btn-primary" id="btnCloseHint" style="font-size:14px">${t("quiz.hintCloseBtn")}</button>
+      <div class="modal-scroll">
+        <h3 style="margin:0 0 8px">${title}</h3>
+        <p style="font-size:14px;line-height:1.55;color:#475569;margin:0 0 14px">${message}</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <button class="btn btn-soft" id="cfCancel">${t("parentGate.cancelBtn")}</button>
+          <button class="btn btn-danger-outline" id="cfOk" style="background:#FFF1F2;font-weight:800">${title}</button>
+        </div>
       </div>
     `;
     backdrop.classList.remove("hidden");
-    document.getElementById("btnSpeakHint").onclick = () => speak(explanationText);
-    document.getElementById("btnCloseHint").onclick = closeModal;
-    backdrop.onclick = e => { if (e.target === backdrop) closeModal(); };
+    document.getElementById("cfCancel").onclick = closeModal;
+    document.getElementById("cfOk").onclick = () => { closeModal(); onConfirm(); };
   }
 
   function closeModal() {
@@ -997,21 +1015,27 @@
     const info = getAgeInfo(state);
     const canStart = !bedtime && cooldownSec === 0 && state.quotaLeft > 0;
 
-    let charState = "idle";
+    // Home mascot = Hero (Emerald Green), Bedtime/Cooldown = Mom (Apricot)
+    let heroRoleId = "hero";
+    let heroSlot = "idle";
     let greeting = t("home.greetingIdle");
     if (bedtime) {
-      charState = "sleeping";
+      heroRoleId = "mom";
+      heroSlot = "bedtime";
       greeting = t("home.greetingBedtime");
       shell.classList.add("mode-sleep");
     } else if (cooldownSec > 0) {
-      charState = "sleeping";
+      heroRoleId = "mom";
+      heroSlot = "bedtime";
       greeting = t("home.greetingCooldown");
       shell.classList.add("mode-sleep");
     } else if (state.quotaLeft <= 0) {
-      charState = "proud";
+      heroRoleId = "hero";
+      heroSlot = "correct_thumbsup";
       greeting = t("home.greetingNoQuota");
     }
 
+    const levelRoleId = getRoleIdForLevel(info.level);
     const quotaDots = [0,1,2].map(i => `<div class="q-dot ${i < state.quotaLeft ? "active" : ""}"></div>`).join("");
     const starPct = Math.min(100, (state.stars / 10) * 100);
     const allowedNow = availableSubjectsForLevel(info.level);
@@ -1020,20 +1044,9 @@
 
     let lockBlock = "";
     if (bedtime) {
-      lockBlock = `
-        <div class="lock-card">
-          <div style="font-size:15px;font-weight:800;color:#4338CA">🌙 ${t("home.bedtimeNotice")}</div>
-          <div style="font-size:12px;color:#64748B;margin-top:6px">${state.lang === "zh-Hant" ? "（可用下方 Demo 工具列即時切換開關測試）" : "(Toggle anytime via the Demo bar below)"}</div>
-        </div>
-      `;
+      lockBlock = `<div class="lock-card"><div style="font-size:15px;font-weight:800;color:#4338CA">🌙 ${t("home.bedtimeNotice")}</div></div>`;
     } else if (cooldownSec > 0) {
-      lockBlock = `
-        <div class="lock-card">
-          <div style="font-size:13px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")}</div>
-          <div class="lock-time" id="cooldownClock">${fmtMMSS(cooldownSec)}</div>
-          <div style="font-size:12px;color:#64748B">${state.lang === "zh-Hant" ? "（按下方「跳過 30 分鐘冷卻」可即時測試下一輪）" : "(Use 'Skip 30m Cooldown' below to test right away)"}</div>
-        </div>
-      `;
+      lockBlock = `<div class="lock-card"><div style="font-size:13px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")}</div><div class="lock-time" id="cooldownClock">${fmtMMSS(cooldownSec)}</div></div>`;
     }
 
     const pityBtn = state.stars >= 10
@@ -1042,14 +1055,18 @@
 
     screen.innerHTML = `
       <div class="hero-box">
-        <img class="mascot-img" src="${assetChar(charState)}" alt="mascot" />
+        <img class="mascot-img" src="${getCharImg(heroRoleId, heroSlot)}" width="164" height="164" decoding="sync" alt="${getCharName(heroRoleId)}" />
+        <div class="mascot-role-tag">${getCharName(heroRoleId)}</div>
         <div class="speech-bubble">${greeting}</div>
       </div>
 
       <div class="level-pill">
-        <div>
-          <strong>${info.grade} · ${t(`levels.${info.level}`)}</strong>
-          <div style="font-size:11px;color:var(--muted);margin-top:2px">${activeSubjIcons} (${activeNow.length}/${allowedNow.length})</div>
+        <div class="level-buddy-left">
+          <img class="mini-avatar" src="${getCharImg(levelRoleId, "idle")}" alt="${getCharName(levelRoleId)}" />
+          <div>
+            <strong>${info.grade} · ${getCharName(levelRoleId)}</strong>
+            <div style="font-size:11px;color:var(--muted);margin-top:2px">${activeSubjIcons} (${activeNow.length}/${allowedNow.length})</div>
+          </div>
         </div>
         <span class="age-tag">${info.effectiveAge}${state.lang === "zh-Hant" ? " 歲" : "y"}${info.elapsedYears > 0 ? ` (+${info.elapsedYears})` : ""}</span>
       </div>
@@ -1081,6 +1098,56 @@
     if (redeemBtn) redeemBtn.onclick = () => prepareChest(true);
   }
 
+  // Convert Regional Indicator flag emoji (e.g. 🇨🇦 -> "ca") into real full-color SVG flags (fixes Windows "CA"/"US" text bug!)
+  const AVAILABLE_FLAG_CODES = new Set(["cn","jp","kr","gb","fr","it","de","ch","ca","us","au","nz","sg","th","my","vn","id","ph","in","es","pt","nl","be","br","ar","se","no","fi","dk","gr","at","pl","cz","ie","tr","eg","za","ke","ma","mx","cl","pe","co","ru","sa","ae","np","kh","la","mn"]);
+  function flagEmojiToCode(str) {
+    const cps = [...str].map(ch => ch.codePointAt(0));
+    if (cps.length === 2 && cps[0] >= 0x1F1E6 && cps[0] <= 0x1F1FF && cps[1] >= 0x1F1E6 && cps[1] <= 0x1F1FF) {
+      return String.fromCharCode(cps[0] - 0x1F1E6 + 97) + String.fromCharCode(cps[1] - 0x1F1E6 + 97);
+    }
+    return null;
+  }
+  function renderIconToken(tok) {
+    const code = flagEmojiToCode(tok);
+    if (code && AVAILABLE_FLAG_CODES.has(code)) {
+      return `<img class="inline-flag-svg" src="../assets/question-visuals/flags/${code}.svg" alt="${code.toUpperCase()}" />`;
+    }
+    return tok;
+  }
+
+  function buildRichVisualFallback(q) {
+    const raw = (q.visualEmoji || SUBJECT_EMOJI[q.subject] || "✨").trim();
+    const emojiRegex = /(?:[\u{1F1E6}-\u{1F1FF}]{2}|[0-9#*]\uFE0F?\u20E3|\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*)/gu;
+    const foundEmojis = raw.match(emojiRegex) || [];
+    const cueRaw = raw
+      .replace(emojiRegex, " ")
+      .replace(/[\uFE0F\u200D]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    const onlyOperators = cueRaw && !/[A-Za-z0-9\u4e00-\u9fff]/.test(cueRaw);
+    if (onlyOperators) {
+      const renderedInline = raw.replace(emojiRegex, m => renderIconToken(m));
+      return `
+        <div class="q-rich-card theme-${q.subject || "math"}">
+          <div class="q-rich-icons many" style="letter-spacing:2px">${renderedInline}</div>
+        </div>
+      `;
+    }
+    const iconHtml = foundEmojis.length > 0
+      ? foundEmojis.slice(0, 5).map(renderIconToken).join(" ")
+      : (SUBJECT_EMOJI[q.subject] || "✨");
+    // Keep cue concise & scannable (cleanly split by ｜ and trim verbose clutter)
+    const parts = cueRaw.split(/[｜|]+/).map(s => s.trim()).filter(Boolean).slice(0, 2);
+    const cueHtml = parts.map(p => p.length > 18 ? p.slice(0, 17) + "…" : p).join(`<span class="cue-sep">｜</span>`);
+    const manyCls = foundEmojis.length >= 4 ? " many" : "";
+    return `
+      <div class="q-rich-card theme-${q.subject || "math"}">
+        <div class="q-rich-icons${manyCls}">${iconHtml}</div>
+        ${cueHtml ? `<div class="q-rich-cue">${cueHtml}</div>` : ""}
+      </div>
+    `;
+  }
+
   function renderQuiz(screen, isBonus) {
     const list = isBonus ? session.bonusQuestions : session.basicQuestions;
     const q = list[session.qIndex];
@@ -1089,38 +1156,19 @@
       ? t("quiz.bonusHeader", { current: session.qIndex + 1 })
       : t("quiz.basicHeader", { current: session.qIndex + 1, total: list.length });
 
-    // 新版預覽：全 11 科統一套用 IQ 純語音出題＋超大精緻插畫卡片模式（唔顯示文字題目）
-    function buildRichVisualCard(q) {
-      if (q.visualAsset) {
-        return `<img class="q-visual iq-hero" src="${assetVisual(q.visualAsset)}" alt="question illustration" />`;
-      }
-      const raw = (q.visualEmoji || SUBJECT_EMOJI[q.subject] || "✨").trim();
-      const emojiRegex = /(?:[\u{1F1E6}-\u{1F1FF}]{2}|[0-9#*]\uFE0F?\u20E3|\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*)/gu;
-      const foundEmojis = raw.match(emojiRegex) || [];
-      const iconStr = foundEmojis.length > 0 ? foundEmojis.slice(0, 6).join(" ") : (SUBJECT_EMOJI[q.subject] || "✨");
-      const cueClean = raw
-        .replace(emojiRegex, " ")
-        .replace(/[\uFE0F\u200D]/g, "")
-        .replace(/[｜|]+/g, " · ")
-        .replace(/^[\s·]+|[\s·]+$/g, "")
-        .replace(/\s+/g, " ")
-        .trim();
-      const manyCls = foundEmojis.length >= 4 ? " many" : "";
-      return `
-        <div class="q-rich-card theme-${q.subject || "math"}">
-          <div class="q-rich-icons${manyCls}">${iconStr}</div>
-          ${cueClean ? `<div class="q-rich-cue">${cueClean}</div>` : ""}
-        </div>
-      `;
-    }
+    // Preload next question's asset proactively too
+    if (list[session.qIndex + 1]?.visualAsset) preloadSessionAssets([list[session.qIndex + 1]]);
 
-    const visualBlock = buildRichVisualCard(q);
+    const is3DPhoto = q.visualAsset && /\.(jpg|jpeg|png|webp)$/i.test(q.visualAsset);
+    const visualBlock = q.visualAsset
+      ? `<div class="q-visual-wrap" id="qVisualWrap"><img class="q-visual ${is3DPhoto ? "scene-3d" : "iq-hero"}" id="qVisualImg" src="${assetVisual(q.visualAsset)}" width="360" height="270" decoding="sync" loading="eager" alt="question illustration" /></div>`
+      : buildRichVisualFallback(q);
 
-    // Auto-select compact 2-col or 3-col grid when option labels are short
     const maxOptLen = Math.max(...opts.map(o => String(o).length));
+    // Unified 2x2 grid for ALL 4-option questions (regardless of text length!), 3-col for short 3-option K1-K3
     let gridCls = "options-grid";
-    if (opts.length === 3 && maxOptLen <= 6) gridCls += " compact-3col";
-    else if (opts.length === 4 && maxOptLen <= 12) gridCls += " compact-2col";
+    if (opts.length === 3 && maxOptLen <= 8) gridCls += " compact-3col";
+    if (maxOptLen >= 13) gridCls += " long-text";
 
     const optionsHtml = opts.map((label, idx) => {
       let cls = "opt-btn";
@@ -1131,29 +1179,12 @@
       return `<button class="${cls}" data-idx="${idx}" ${session.answered ? "disabled" : ""}>${label}</button>`;
     }).join("");
 
-    let feedbackHtml = "";
-    if (session.answered) {
-      const ok = session.selectedIdx === q.correctIndex;
-      const isLast = session.qIndex === list.length - 1;
-      const nextLabel = (!isBonus && isLast) ? t("quiz.finishBasicBtn") : t("quiz.nextBtn");
-      if (ok) {
-        feedbackHtml = `<button class="btn btn-primary" id="btnNextQ">${nextLabel} →</button>`;
-      } else {
-        feedbackHtml = `
-          <div class="post-answer-row">
-            <button class="btn btn-hint" id="btnShowHint">${t("quiz.hintBtn")}</button>
-            <button class="btn btn-primary" id="btnNextQ">${nextLabel} →</button>
-          </div>
-        `;
-      }
-    }
-
     const shortSubjName = t(`subjects.${q.subject}`).replace(/[（(]L2[–-]3[）)]/g, "").trim();
 
     screen.innerHTML = `
       <div class="quiz-top">
         <span class="progress-pill ${isBonus ? "bonus" : ""}">${header}</span>
-        <span class="earned-pill">⏱️ ${t("quiz.earnedMinutes", { minutes: session.earnedMinutes })}</span>
+        <span class="earned-pill">⏱️ ${fmtMinutes(session.earnedMinutes)}</span>
       </div>
 
       <div class="q-card">
@@ -1168,52 +1199,54 @@
         <div class="${gridCls}">${optionsHtml}</div>
       </div>
 
-      ${feedbackHtml}
-
       <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4px">
         <span style="font-size:11px;color:var(--muted)">${isBonus ? "" : t("quiz.floorHint")}</span>
         ${!isBonus ? `<button class="chip-btn" id="btnAbandon" style="color:#BE123C;border-color:#FDA4AF">${t("quiz.abandonBtn")}</button>` : ""}
       </div>
     `;
 
-    const replayIQBtn = document.getElementById("btnReplayIQ");
-    if (replayIQBtn) replayIQBtn.onclick = () => {
+    // Safe image error fallback so IQ / SVG cards NEVER render blank
+    const vImg = document.getElementById("qVisualImg");
+    if (vImg) {
+      vImg.onerror = () => {
+        const wrap = document.getElementById("qVisualWrap");
+        if (wrap) wrap.outerHTML = buildRichVisualFallback(q);
+      };
+    }
+
+    document.getElementById("btnReplayIQ").onclick = () => {
       if (!state.soundOn) { state.soundOn = true; saveState(); renderTopBar(); }
       speak(loc(q.speechText));
     };
-    const showPromptBtn = document.getElementById("btnShowPrompt");
-    if (showPromptBtn) showPromptBtn.onclick = () => openPromptModal(loc(q.prompt), loc(q.speechText));
-    const hintBtn = document.getElementById("btnShowHint");
-    if (hintBtn) hintBtn.onclick = () => openHintModal(loc(q.explanation));
+    document.getElementById("btnShowPrompt").onclick = () => openPromptModal(loc(q.prompt), loc(q.speechText));
     screen.querySelectorAll(".opt-btn").forEach(b => {
       b.onclick = () => answerQuestion(parseInt(b.dataset.idx, 10), isBonus);
     });
-    const nextBtn = document.getElementById("btnNextQ");
-    if (nextBtn) nextBtn.onclick = () => nextQuestion(isBonus);
     const abandonBtn = document.getElementById("btnAbandon");
     if (abandonBtn) abandonBtn.onclick = abandonCurrentRound;
   }
 
   function renderBasicSummary(screen) {
+    const levelRoleId = getRoleIdForLevel(session.level);
     const floorNotice = session.basicCorrect === 0
       ? `<div style="background:#FFFBEB;color:#B45309;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin-top:8px">💛 ${t("basicSummary.floorApplied")}</div>`
       : "";
 
     screen.innerHTML = `
       <div class="hero-box">
-        <img class="mascot-img" src="${assetChar("happy")}" alt="happy" />
-        <h2 style="margin:4px 0 6px;font-size:22px">${t("basicSummary.title")}</h2>
+        <img class="mascot-img" src="${getCharImg(levelRoleId, "correct_thumbsup")}" width="164" height="164" decoding="sync" alt="celebrate" />
+        <h2 style="margin:4px 0 6px;font-size:21px">${t("basicSummary.title")}</h2>
         <div style="font-size:15px;font-weight:700;color:var(--teal-dark)">${t("basicSummary.scoreText", { correct: session.basicCorrect })}</div>
         ${floorNotice}
       </div>
 
-      <div class="stat-card" style="text-align:center;border:2px solid #99F6E4;background:#F0FDFA">
-        <div style="font-size:13px;color:#0F766E;font-weight:700">${t("basicSummary.totalMinutes", { minutes: session.earnedMinutes })}</div>
-        <div style="font-size:40px;font-weight:900;color:#0F766E;margin-top:2px">${session.earnedMinutes} min</div>
+      <div class="stat-card" style="text-align:center;border:2px solid #A7F3D0;background:#ECFDF5">
+        <div style="font-size:13px;color:#047857;font-weight:700">${t("basicSummary.totalMinutes", { minutes: session.earnedMinutes })}</div>
+        <div style="font-size:38px;font-weight:900;color:#047857;margin-top:2px">${fmtMinutes(session.earnedMinutes)}</div>
       </div>
 
       <button class="btn btn-gold" id="btnGoBonus">🎁 ${t("basicSummary.tryBonusBtn")}</button>
-      <div style="font-size:12px;color:var(--muted);text-align:center;margin-top:-6px">${t("basicSummary.bonusDesc")}</div>
+      <div style="font-size:12px;color:var(--muted);text-align:center;margin-top:-6px;text-wrap:balance">${t("basicSummary.bonusDesc")}</div>
 
       <button class="btn btn-primary" id="btnPlayNow">🎮 ${t("basicSummary.startPlayBtn", { minutes: session.earnedMinutes })}</button>
     `;
@@ -1225,24 +1258,26 @@
   function renderActionCard(screen) {
     const card = session.actionCard;
     const cat = DATA.action_cards.categories[card.category];
+    // Sports / Bonus challenge led by Big Bro Demon!
+    const guideRole = card.category === "exercise" ? "brother" : "brother";
 
     screen.innerHTML = `
       <div class="quiz-top">
         <span class="progress-pill bonus">${t("actionCard.badge")}</span>
-        <span class="earned-pill">⏱️ ${session.earnedMinutes} min</span>
+        <span class="earned-pill">⏱️ ${fmtMinutes(session.earnedMinutes)}</span>
       </div>
 
       <div class="action-card-box">
         ${card.weekendOnly ? `<div class="weekend-tag">🎉 ${t("actionCard.weekendBadge")}</div>` : ""}
-        <div class="action-emoji">${cat.emoji}</div>
-        <div style="font-size:12px;font-weight:700;color:#B45309;margin-bottom:4px">${loc(cat)}</div>
+        <img src="${getCharImg(guideRole, "idle")}" width="110" height="110" decoding="sync" style="display:block;margin:0 auto 4px;object-fit:contain" alt="${getCharName(guideRole)}" />
+        <div style="font-size:12px;font-weight:800;color:#B45309;margin-bottom:4px">${cat.emoji} ${loc(cat)} · ${getCharName(guideRole)}</div>
         <div class="action-title">${loc(card.title)}</div>
         <div class="action-desc">${loc(card.instruction)}</div>
-        <button class="speak-btn" id="btnSpeakAct">🔊 ${t("quiz.readAloud")}</button>
+        <button class="meta-action-btn replay" id="btnSpeakAct">🔊 ${t("quiz.readAloud")}</button>
       </div>
 
       <div style="background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:16px;padding:12px;text-align:center">
-        <div style="font-size:13px;font-weight:700;color:#0369A1;margin-bottom:10px">👨‍👩‍👧 ${t("actionCard.parentPrompt")}</div>
+        <div style="font-size:13px;font-weight:700;color:#0369A1;margin-bottom:10px;text-wrap:balance">👨‍👩‍👧 ${t("actionCard.parentPrompt")}</div>
         <button class="btn btn-green" id="btnParentConfirmAct">✅ ${t("actionCard.parentConfirmBtn")}</button>
       </div>
 
@@ -1250,8 +1285,9 @@
     `;
 
     document.getElementById("btnSpeakAct").onclick = () => speak(loc(card.speechText));
+    // Fix 3: Pass mode "action_confirm" so Parental Gate shows "確認小朋友已完成任務" + "確認並開寶箱" + Mom!
     document.getElementById("btnParentConfirmAct").onclick = () => {
-      openParentalGate(() => prepareChest(false));
+      openParentalGate(() => prepareChest(false), "action_confirm");
     };
     document.getElementById("btnSkipAct").onclick = startPlayTimer;
   }
@@ -1262,7 +1298,7 @@
         <div class="chest-stage">
           ${session.isPityRedeemOnly ? `<div class="warn-banner" style="margin-bottom:12px">${t("chest.pityBanner")}</div>` : ""}
           <h2 style="margin:6px 0">${t("chest.readyTitle")}</h2>
-          <p style="font-size:14px;color:var(--muted);margin:0 0 14px">${t("chest.readyHint")}</p>
+          <p style="font-size:14px;color:var(--muted);margin:0 0 12px">${t("chest.readyHint")}</p>
           <img class="chest-img wobble" id="imgChestTap" src="${assetChest("ready")}" alt="ready chest" />
           <button class="btn btn-gold" id="btnOpenChest">✨ ${t("chest.tapToOpen")}</button>
           <p style="font-size:11px;color:var(--muted);margin-top:12px">${t("chest.ratesHint")}</p>
@@ -1290,15 +1326,9 @@
           <button class="btn btn-primary" id="btnCollectChest" style="margin-top:16px">🎉 ${btnText}</button>
         </div>
       `;
-
       document.getElementById("btnCollectChest").onclick = () => {
-        if (session.isPityRedeemOnly) {
-          session = null;
-          view = "home";
-          render();
-        } else {
-          startPlayTimer();
-        }
+        if (session.isPityRedeemOnly) { session = null; view = "home"; render(); }
+        else startPlayTimer();
       };
     }
   }
@@ -1308,45 +1338,73 @@
     const isOver = session.playRemainingSec <= 0;
     if (isWarn) shell.classList.add("mode-warn");
 
-    const charImg = isOver ? assetChar("sleeping") : (isWarn ? assetChar("gentle_warn") : assetChar("happy"));
+    const levelRoleId = getRoleIdForLevel(session.level);
 
     if (isOver) {
       screen.innerHTML = `
-        <div class="hero-box">
-          <img class="mascot-img" src="${charImg}" alt="time up" />
-          <h2 style="margin:6px 0">${t("playTimer.timeUpTitle")}</h2>
-          <p style="font-size:14px;color:var(--muted);line-height:1.55">${t("playTimer.timeUpDesc")}</p>
+        <div class="play-room-wrap">
+          <div class="hero-box" style="margin:auto 0">
+            <img class="mascot-img" src="${getCharImg("mom", "bedtime")}" alt="${getCharName("mom")}" />
+            <div class="mascot-role-tag">${getCharName("mom")}</div>
+            <h2 style="margin:4px 0 6px">${t("playTimer.timeUpTitle")}</h2>
+            <p style="font-size:14px;color:var(--muted);line-height:1.55">${t("playTimer.timeUpDesc")}</p>
+          </div>
+          <div class="play-bottom-dock">
+            <button class="btn btn-primary" id="btnFinishPlay">🌙 ${t("playTimer.backHomeBtn")}</button>
+          </div>
         </div>
-        <button class="btn btn-primary" id="btnFinishPlay">🌙 ${t("playTimer.backHomeBtn")}</button>
       `;
       document.getElementById("btnFinishPlay").onclick = finishPlayAndStartCooldown;
       return;
     }
 
+    const playingSceneSrc = getCharImg(levelRoleId, "playing_tv");
+    const dadWarnBadge = isWarn
+      ? `<img class="tv-dad-pop" src="${getCharImg("dad", "gentle_warn")}" alt="${getCharName("dad")}" />`
+      : "";
+
     screen.innerHTML = `
-      <div class="hero-box" style="padding-bottom:0">
-        <img class="mascot-img sm" src="${charImg}" alt="playing" />
+      <div class="play-room-wrap">
+        <div class="play-center-stage">
+          <!-- TV Displaying Live Remaining Playtime -->
+          <div class="tv-unit">
+            <div class="tv-bezel">
+              <div class="tv-screen ${isWarn ? "warn" : ""}">
+                <div class="tv-screen-label">🎮 ${t("playTimer.remainingLabel")}</div>
+                <div class="tv-digits" id="playClock">${fmtMMSS(session.playRemainingSec)}</div>
+              </div>
+              <div class="tv-led"></div>
+            </div>
+            <div class="tv-stand-neck"></div>
+            <div class="tv-console"></div>
+            ${dadWarnBadge}
+          </div>
+
+          <!-- Character Centered: Cross-legged 3/4 Back-View with PS5 Controller, Big White Oval Rug & Big Cola Cup -->
+          <div class="play-gamer-stage">
+            <img class="play-gamer-img" src="${playingSceneSrc}" decoding="sync" alt="${getCharName(levelRoleId)}" />
+          </div>
+        </div>
+
+        <!-- Stop Button Pinned at Very Bottom -->
+        <div class="play-bottom-dock">
+          ${isWarn ? `<div class="warn-banner">⏳ ${t("playTimer.gentleWarnBanner")}</div>` : ""}
+          <button class="btn ${isWarn ? "btn-gold" : "btn-green"}" id="btnReadyStop">
+            🌟 ${t("playTimer.readyToStopBtn")}
+          </button>
+        </div>
       </div>
-
-      <div class="timer-ring ${isWarn ? "warn" : ""}">
-        <div style="font-size:13px;font-weight:700;color:var(--muted)">🎮 ${t("playTimer.remainingLabel")}</div>
-        <div class="timer-digits" id="playClock">${fmtMMSS(session.playRemainingSec)}</div>
-      </div>
-
-      ${isWarn ? `<div class="warn-banner">⏳ ${t("playTimer.gentleWarnBanner")}</div>` : ""}
-
-      <button class="btn ${isWarn ? "btn-gold" : "btn-green"}" id="btnReadyStop">
-        🌟 ${t("playTimer.readyToStopBtn")}
-      </button>
     `;
 
     document.getElementById("btnReadyStop").onclick = triggerHandBackEarly;
   }
 
   function renderHandBackProud(screen) {
+    const levelRoleId = getRoleIdForLevel(session.level);
     screen.innerHTML = `
-      <div class="hero-box" style="margin-top:16px">
-        <img class="mascot-img" src="${assetChar("proud")}" alt="proud" />
+      <div class="hero-box" style="margin-top:12px">
+        <img class="mascot-img" src="${getCharImg(levelRoleId, "correct_thumbsup")}" alt="proud" />
+        <div class="mascot-role-tag">${getCharName(levelRoleId)}</div>
         <div class="speech-bubble" style="border-color:#FDE68A;background:#FFFBEB">
           ⭐ ${t("playTimer.handBackSuccess")}
         </div>
@@ -1360,7 +1418,7 @@
     document.getElementById("btnProudDone").onclick = finishPlayAndStartCooldown;
   }
 
-  // ---------- 1-Second Heartbeat ----------
+  // ---------- Heartbeat ----------
   function startTicker() {
     clearInterval(tickInterval);
     tickInterval = setInterval(() => {
@@ -1390,7 +1448,7 @@
     }, 1000);
   }
 
-  // ---------- Wire Global & Demo Controls ----------
+  // ---------- Controls ----------
   function bindStaticControls() {
     document.getElementById("btnLangToggle").onclick = () => {
       state.lang = state.lang === "zh-Hant" ? "en" : "zh-Hant";
@@ -1404,7 +1462,7 @@
       showToast(state.soundOn ? "🔊 語音朗讀已開啟" : "🔇 語音朗讀已靜音");
     };
     document.getElementById("btnParentZone").onclick = () => {
-      openParentalGate(openParentSettingsModal);
+      openParentalGate(openParentSettingsModal, "settings");
     };
 
     document.getElementById("demoBarToggle").onclick = () => {
@@ -1444,7 +1502,7 @@
       state.bedtimeManualOverride = !isBedtimeActive();
       saveState();
       if (view === "home") render();
-      showToast(isBedtimeActive() ? "🌙 睡前宵禁：已開啟" : "☀️ 睡前宵禁：已解除");
+      showToast(isBedtimeActive() ? "🌙 睡前宵禁：已開啟（魔王媽媽登場）" : "☀️ 睡前宵禁：已解除");
     };
     document.getElementById("dtAddStars").onclick = () => {
       state.stars = Math.min(10, state.stars + 3);
@@ -1457,18 +1515,13 @@
       saveState();
       const info = getAgeInfo(state);
       render();
-      showToast(t("parentSettings.ageStatusLabel", {
-        baseAge: info.baseAge,
-        years: info.elapsedYears,
-        effectiveAge: info.effectiveAge,
-        grade: info.grade,
-        level: info.level
-      }));
+      showToast(t("parentSettings.ageStatusLabel", { baseAge: info.baseAge, years: info.elapsedYears, effectiveAge: info.effectiveAge, grade: info.grade, level: info.level }));
     };
   }
 
   async function init() {
     DATA = await loadAllData();
+    preloadCoreAssets();
     if ("speechSynthesis" in window) {
       refreshVoices();
       window.speechSynthesis.onvoiceschanged = () => refreshVoices();

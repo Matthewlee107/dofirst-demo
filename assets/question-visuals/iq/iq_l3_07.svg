@@ -4,14 +4,12 @@
       <stop offset="0%" stop-color="#FFFBEB"/>
       <stop offset="100%" stop-color="#FFEDD5"/>
     </linearGradient>
-    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
-    </filter>
+    
   </defs>
   <rect width="360" height="240" rx="22" fill="url(#bg)"/>
   <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
   <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
-  <g filter="url(#sh)">  <g transform="translate(86,36)">
+  <g>  <g transform="translate(86,36)">
     <rect x="0" y="0" width="68" height="10" rx="5" fill="#92400E"/><rect x="0" y="112" width="68" height="10" rx="5" fill="#92400E"/>
     <path d="M8 10 H60 L40 61 L60 112 H8 L28 61 Z" fill="#FFFFFF" stroke="#B45309" stroke-width="3.5"/>
     <polygon points="16,106 52,106 34,76" fill="#F59E0B"/>

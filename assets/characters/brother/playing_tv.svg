@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="420" height="270">
+  <defs>
+    <radialGradient id="rugGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </radialGradient>
+    <linearGradient id="colaCup" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+    <linearGradient id="ps5White" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Large Cozy White Oval Rug beneath cross-legged character -->
+  <ellipse cx="210" cy="212" rx="188" ry="50" fill="#CBD5E1" opacity="0.45"/>
+  <ellipse cx="210" cy="206" rx="186" ry="48" fill="url(#rugGrad)" stroke="#CBD5E1" stroke-width="3"/>
+  <ellipse cx="210" cy="206" rx="164" ry="37" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="8,6"/>
+
+  <!-- Ground shadow under character & cola -->
+  <ellipse cx="192" cy="214" rx="82" ry="18" fill="#64748B" opacity="0.18"/>
+  <ellipse cx="326" cy="214" rx="30" ry="9" fill="#64748B" opacity="0.2"/>
+
+  <!-- Big Classic Red-and-White Cola Cup beside the rug (no text/logo, instantly recognizable) -->
+  <g transform="translate(296, 128)">
+    <!-- Bendy striped straw -->
+    <path d="M32 14 L38 -16 L54 -22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 14 L38 -16 L54 -22" fill="none" stroke="#EF4444" stroke-width="7" stroke-dasharray="5,5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cup body -->
+    <path d="M6 18 H54 L47 84 Q30 90 13 84 Z" fill="url(#colaCup)" stroke="#7F1D1D" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Iconic dynamic white wave ribbon (zero text, copyright-free) -->
+    <path d="M9 48 Q24 38 34 50 T51 44" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.92"/>
+    <path d="M10 58 Q26 50 37 59 T50 54" fill="none" stroke="#FEE2E2" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <!-- White cup lid -->
+    <rect x="2" y="10" width="56" height="12" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5"/>
+    <ellipse cx="30" cy="11" rx="22" ry="4" fill="#F1F5F9"/>
+  </g>
+
+  <!-- Character sitting cross-legged at a playful 3/4 back-view angle facing the TV (top-center) -->
+  <g transform="translate(4, 0)">
+    <!-- Cute fluffy tail sticking out happily at lower-left back -->
+    <g>
+      <path d="M138 192 C102 194, 82 172, 92 152 C102 138, 120 150, 114 166 C126 160, 138 168, 136 180 Z" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4.5" stroke-linejoin="round"/>
+      <circle cx="94" cy="154" r="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="3.5"/>
+    </g>
+
+    <!-- Cross-legged sitting legs (盤膝坐姿) -->
+    <path d="M130 184 C112 204, 134 226, 186 218 C200 216, 202 200, 186 192 Z" fill="#2A6FB0" stroke="#1E3A8A" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M250 184 C268 204, 246 226, 194 218 C180 216, 178 200, 194 192 Z" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Cute little feet tucked cross-legged -->
+    <ellipse cx="144" cy="212" rx="18" ry="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4" transform="rotate(14 144 212)"/>
+    <ellipse cx="238" cy="212" rx="18" ry="11" fill="#2A6FB0" stroke="#1E3A8A" stroke-width="4" transform="rotate(-14 238 212)"/>
+
+    <!-- Back torso angled slightly 3/4 toward TV -->
+    <path d="M138 124 Q192 110 246 124 L254 196 Q192 214 130 196 Z" fill="#FFFFFF" stroke="#C2410C" stroke-width="4.5" stroke-linejoin="round"/>
+    <text x="192" y="176" font-family="sans-serif" font-size="28" font-weight="900" fill="#EA580C" text-anchor="middle">10</text>
+
+    <!-- Left & Right Arms reaching forward-angled holding the PS5 DualSense Controller! -->
+    <path d="M140 132 C116 144, 124 176, 162 170" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M244 130 C272 138, 272 168, 234 166" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- PlayStation 5 DualSense-style Controller held happily in front-right (3/4 visible!) -->
+    <g transform="translate(204, 134) rotate(-14)">
+      <!-- Sleek white body & grips -->
+      <path d="M6 16 C4 6, 14 2, 24 4 L48 4 C58 2, 68 6, 66 16 L70 36 C71 44, 62 48, 56 42 L48 30 H24 L16 42 C10 48, 1 44, 2 36 Z" fill="url(#ps5White)" stroke="#334155" stroke-width="2.8" stroke-linejoin="round"/>
+      <!-- Black inner grip core & analog sticks -->
+      <path d="M17 22 H55 L52 30 H20 Z" fill="#1E293B"/>
+      <circle cx="24" cy="24" r="5" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+      <circle cx="48" cy="24" r="5" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+      <!-- Glowing PS5 blue LED touchpad strip -->
+      <rect x="26" y="7" width="20" height="10" rx="3" fill="#F8FAFC" stroke="#38BDF8" stroke-width="2"/>
+      <!-- Cute micro buttons -->
+      <circle cx="56" cy="13" r="2" fill="#38BDF8"/><circle cx="60" cy="16" r="2" fill="#FB7185"/>
+      <circle cx="15" cy="15" r="2.2" fill="#64748B"/>
+    </g>
+    <!-- Paws gripping controller -->
+    <circle cx="206" cy="164" r="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="3.5"/>
+    <circle cx="256" cy="152" r="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="3.5"/>
+
+    <!-- Back of Cute Fluffy Head (3/4 back-view, slight cheerful head tilt toward TV!) -->
+    <g transform="rotate(-4 192 86)">
+      <!-- Curved Striped Cream Horns -->
+      <path d="M150 48 C134 20, 154 8, 170 30 Z" fill="#FEF3C7" stroke="#92400E" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M234 48 C250 20, 230 8, 214 30 Z" fill="#FEF3C7" stroke="#92400E" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Floppy Side Ears -->
+      <ellipse cx="122" cy="76" rx="18" ry="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4" transform="rotate(-18 122 76)"/>
+      <ellipse cx="262" cy="76" rx="18" ry="11" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4" transform="rotate(18 262 76)"/>
+      <!-- Round Fluffy Head (seen from behind, showing cute happy cheek profile on right!) -->
+      <ellipse cx="192" cy="84" rx="64" ry="54" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4.5"/>
+      <!-- Fluffy tuft on top of head -->
+      <path d="M180 32 Q192 14 202 32 Q212 20 212 36" fill="#4A9BE0" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Slight 3/4 happy cheek & crescent eye peek on right edge so we feel the joy! -->
+      <path d="M230 78 Q240 69 248 78" fill="none" stroke="#1E293B" stroke-width="4.2" stroke-linecap="round"/>
+      <ellipse cx="240" cy="92" rx="10" ry="6" fill="#FDA4AF" opacity="0.8"/>
+      <path d="M132 66 Q192 52 252 66 L254 82 Q192 68 130 82 Z" fill="#F97316" stroke="#9A3412" stroke-width="3.5"/><path d="M132 74 Q192 60 252 74" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    </g>
+
+    <!-- Happy Music / Game Excitement Sparks above head -->
+    <text x="122" y="42" font-family="sans-serif" font-size="18" fill="#F59E0B">✨</text>
+    <text x="266" y="46" font-family="sans-serif" font-size="18" fill="#10B981">🎵</text>
+  </g>
+</svg>

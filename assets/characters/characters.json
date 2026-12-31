@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.1",
+  "skinId": "demon_family_storybook_v1",
+  "assetSpec": {
+    "canvasPx": 512,
+    "staticFormat": "Transparent PNG (512×512 高清去背原畫還原版)",
+    "animationFormat": "Lottie JSON (日後可同資料夾放同名 .json 升級)",
+    "howToReplace": "所有角色稱呼、負責 Level、毛色與各表情圖檔路徑集中管理於此；日後改名、換圖或推 V2 原創皮膚 DLC，只需更新對應圖檔或此 JSON，無需修改主程式！"
+  },
+  "roleMapping": {
+    "homeMascot": "hero",
+    "level1": "sister",
+    "level2": "hero",
+    "level3": "brother",
+    "bonusChallenge": "brother",
+    "sportsActionCard": "brother",
+    "parentZone": "dad",
+    "fiveMinWarning": "dad",
+    "bedtimeLock": "mom",
+    "prizeApproval": "mom"
+  },
+  "characters": {
+    "sister": {
+      "id": "sister",
+      "displayName": { "zh-Hant": "小魔王妹妹", "en": "Baby Demon Sister" },
+      "roleTitle": { "zh-Hant": "Level 1 學前小隊友（3–5 歲）", "en": "Level 1 Pre-K Buddy (Ages 3–5)" },
+      "assignedLevels": [1],
+      "furColor": "#F6A7B8",
+      "furDark": "#E17992",
+      "bellyColor": "#FCE7F3",
+      "outfitDesc": "粉紅毛毛＋短短毛茸茸尾巴＋珊瑚粉頭頂蝴蝶結＋黃色奶嘴＋牛油黃吊帶裙",
+      "expressions": {
+        "idle": "characters/sister/idle.png",
+        "correct_thumbsup": "characters/sister/correct_thumbsup.png",
+        "wrong_hug": "characters/sister/wrong_hug.png",
+        "playing_tv": "characters/sister/playing_tv.svg"
+      }
+    },
+    "hero": {
+      "id": "hero",
+      "displayName": { "zh-Hant": "小魔王主角", "en": "DoFirst Little Demon" },
+      "roleTitle": { "zh-Hant": "Level 2 初小隊友（6–8 歲）＋首頁門面", "en": "Level 2 Buddy (Ages 6–8) & Home Host" },
+      "assignedLevels": [2],
+      "furColor": "#3BB79C",
+      "furDark": "#248C76",
+      "bellyColor": "#CCFBF1",
+      "outfitDesc": "薄荷翡翠綠毛毛＋短短毛茸茸尾巴＋暖黃色「做完先玩!」T 恤＋金色剔號木寶箱",
+      "expressions": {
+        "idle": "characters/hero/idle.png",
+        "correct_thumbsup": "characters/hero/correct_thumbsup.png",
+        "wrong_hug": "characters/hero/wrong_hug.png",
+        "playing_tv": "characters/hero/playing_tv.svg"
+      }
+    },
+    "brother": {
+      "id": "brother",
+      "displayName": { "zh-Hant": "小魔王大哥", "en": "Big Bro Demon" },
+      "roleTitle": { "zh-Hant": "Level 3 高小隊長（9–10 歲）＋追加挑戰／運動卡", "en": "Level 3 Captain (Ages 9–10) & Bonus/Sports" },
+      "assignedLevels": [3],
+      "furColor": "#4A9BE0",
+      "furDark": "#2A6FB0",
+      "bellyColor": "#DBEAFE",
+      "outfitDesc": "天藍毛毛＋短短毛茸茸尾巴＋活潑雙虎牙＋橙白條紋運動頭帶＋白色籃球背心",
+      "expressions": {
+        "idle": "characters/brother/idle.png",
+        "correct_thumbsup": "characters/brother/correct_thumbsup.png",
+        "wrong_hug": "characters/brother/wrong_hug.png",
+        "playing_tv": "characters/brother/playing_tv.svg"
+      }
+    },
+    "dad": {
+      "id": "dad",
+      "displayName": { "zh-Hant": "魔王爸爸", "en": "Demon Dad" },
+      "roleTitle": { "zh-Hant": "家長後台守門員 ＋ 剩 5 分鐘溫柔收機提醒", "en": "Parent Zone & 5-Min Gentle Wrap-Up" },
+      "assignedLevels": [],
+      "furColor": "#2E8EA8",
+      "furDark": "#1F687D",
+      "bellyColor": "#E0F2FE",
+      "outfitDesc": "深海藍綠毛毛＋短短毛茸茸尾巴＋金色圓框眼鏡＋暖棕格仔西裝褸＋橙色煲呔",
+      "expressions": {
+        "idle": "characters/dad/idle.png",
+        "gentle_warn": "characters/dad/gentle_warn.png"
+      }
+    },
+    "mom": {
+      "id": "mom",
+      "displayName": { "zh-Hant": "魔王媽媽", "en": "Demon Mom" },
+      "roleTitle": { "zh-Hant": "21:00 宵禁熄燈 ＋ 行動卡與大獎批核", "en": "Bedtime Lock & Prize Approver" },
+      "assignedLevels": [],
+      "furColor": "#F06E63",
+      "furDark": "#C94D43",
+      "bellyColor": "#FFE4E6",
+      "outfitDesc": "珊瑚粉紅毛毛＋短短毛茸茸尾巴＋米黃碎花上衣＋薄荷綠大星星圍裙",
+      "expressions": {
+        "bedtime": "characters/mom/bedtime.png",
+        "approve": "characters/mom/approve.png"
+      }
+    }
+  }
+}

@@ -62,7 +62,14 @@
     "hintReadBtn": "🔊 Read Hint",
     "hintCloseBtn": "Got it!",
     "nextBtn": "Next Question",
-    "finishBasicBtn": "See My Playtime!"
+    "seeResultBtn": "See Results",
+    "finishBasicBtn": "See Results",
+    "correctTitle": "Correct! +{add} min",
+    "wrongTitle": "Nice try! Here's why:",
+    "correctAnswerLabel": "Correct Answer: ",
+    "defaultFallbackExp": "Great effort! Remember this answer and you'll nail it next time!",
+    "readExpBtn": "🔊 Read Explanation",
+    "minUnit": "min"
   },
   "basicSummary": {
     "title": "Basic Quest Complete!",
@@ -105,6 +112,9 @@
     "desc": "Ask a grown-up to solve this quick math check:",
     "placeholder": "Enter answer",
     "confirmBtn": "Unlock Parent Zone",
+    "actionTitle": "Confirm Task Completed",
+    "actionDesc": "Please confirm your child finished the action card and solve below to open the chest:",
+    "actionConfirmBtn": "Confirm & Open Chest",
     "wrongAnswer": "Not quite right — please let a parent try again!",
     "cancelBtn": "Cancel"
   },

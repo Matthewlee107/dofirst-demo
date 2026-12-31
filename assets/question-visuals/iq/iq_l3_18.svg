@@ -4,14 +4,12 @@
       <stop offset="0%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#DCFCE7"/>
     </linearGradient>
-    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
-    </filter>
+    
   </defs>
   <rect width="360" height="240" rx="22" fill="url(#bg)"/>
   <circle cx="320" cy="34" r="46" fill="#FFFFFF" opacity="0.22"/>
   <circle cx="40" cy="206" r="38" fill="#FFFFFF" opacity="0.18"/>
-  <g filter="url(#sh)">  <line x1="40" y1="154" x2="320" y2="154" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <g>  <line x1="40" y1="154" x2="320" y2="154" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
   <text x="66" y="142" font-family="sans-serif" font-size="34" text-anchor="middle">🚲</text>
   <text x="294" y="142" font-family="sans-serif" font-size="34" text-anchor="middle">🚲</text>
   <text x="66" y="178" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0369A1" text-anchor="middle">10 km/h →</text>

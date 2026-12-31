@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>做完先玩 / DoFirst — 手機試玩 Demo</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>做完先玩 / DoFirst — 親子鎖機與習慣養成試玩 Demo</title>
+  <link rel="stylesheet" href="style.css?v=2.2" />
 </head>
 <body>
   <div class="stage">
@@ -29,19 +29,22 @@
       <!-- Main Screen Container -->
       <main class="screen" id="screen"></main>
 
+      <!-- Answer Feedback Interstitial Layer -->
+      <div class="feedback-overlay hidden" id="feedbackOverlay"></div>
+
       <!-- Toast Banner -->
       <div class="toast" id="toast"></div>
 
       <!-- Confetti Layer -->
       <div class="confetti-layer" id="confettiLayer"></div>
 
-      <!-- Modal Layer (Parental Gate / Parent Settings / Confirm) -->
+      <!-- Modal Layer (Parental Gate / Parent Settings / Prompt / Confirm) -->
       <div class="modal-backdrop hidden" id="modalBackdrop">
         <div class="modal-card" id="modalCard"></div>
       </div>
     </div>
 
-    <!-- Demo Fast-Test Bar (Outside Main Kid View) -->
+    <!-- Demo Fast-Test Bar -->
     <section class="demo-bar" id="demoBar">
       <div class="demo-bar-head" id="demoBarToggle">
         <span id="demoBarTitle">🧪 Demo 測試快捷工具列</span>
@@ -58,7 +61,7 @@
     </section>
   </div>
 
-  <script src="data_bundle.js"></script>
-  <script src="app.js"></script>
+  <script src="data_bundle.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>
