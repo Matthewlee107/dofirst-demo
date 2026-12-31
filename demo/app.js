@@ -179,7 +179,7 @@
   }
 
   // ---------- Data Loader (Prefer cache-busted DOFIRST_BUNDLE for instant mobile load & zero stale JSON cache) ----------
-  const DATA_VERSION = "2.4";
+  const DATA_VERSION = "2.5";
   async function loadAllData() {
     if (window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2) {
       return window.DOFIRST_BUNDLE || window.DOFIRST_BUNDLE_V2;
@@ -1506,30 +1506,32 @@
           showToast("⚠️ 未載入 3D 圖庫，請下拉重新整理網頁再試！");
           return;
         }
-        const picked = shuffle(pool).slice(0, 4);
-        preloadSessionAssets(picked);
+        const shuffled = shuffle(pool);
+        const picked = shuffled.slice(0, 4);
+        const pickedBonus = shuffled.slice(4, 6);
+        preloadSessionAssets([...picked, ...pickedBonus]);
         const info = getAgeInfo(state);
         session = {
           grade: info.grade,
           level: info.level,
           basicQuestions: picked,
-          bonusQuestions: [],
+          bonusQuestions: pickedBonus,
           qIndex: 0,
           basicCorrect: 0,
           bonusCorrect: 0,
+          correctStreak: 0,
           earnedMinutes: BASIC_FLOOR_MIN,
-          streak: 0,
           answered: false,
-          selectedIdx: -1,
-          bonusStage: 0,
+          selectedIdx: null,
           actionCard: null,
           chestResult: null,
           chestOpened: false,
           playRemainingSec: 0,
           warned5Min: false
         };
-        view = "basic_quiz";
+        view = "quiz_basic";
         render();
+        if (picked[0]) speak(loc(picked[0].speechText));
         document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
         showToast(state.lang === "zh-Hant"
           ? `🖼️ 已從 ${pool.length} 張 3D 題庫隨機抽出 4 題！`
