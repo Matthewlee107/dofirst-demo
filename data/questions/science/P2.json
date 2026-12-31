@@ -582,7 +582,7 @@
                                               "zh-Hant":  "打風時陣風非常猛烈，會吹跌露台物件變高空擲物，物件亦可能撞碎玻璃，所以要收好並遠離窗邊！",
                                               "en":  "Strong typhoon gusts can knock flowerpots off balconies onto streets below or smash glass windows, so bringing items inside keeps everyone safe!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_typhoon_window.jpg"
                       },
                       {
                           "id":  "SCI-P2-15",

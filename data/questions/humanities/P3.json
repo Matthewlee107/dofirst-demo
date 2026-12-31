@@ -541,7 +541,7 @@
                                               "zh-Hant":  "「乾淨回收」好關鍵！如果一個膠樽仲有半樽甜飲品，倒出嚟會整污糟成箱廢紙同膠樽，全部都要送去堆填區，所以一定要「倒清、沖一沖、先回收」！",
                                               "en":  "Clean recycling matters! Leftover sugary drink spills onto paper and other bottles, ruining the whole batch so it ends up in landfills. Empty and rinse first!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_rinse_bottle_recycle.jpg"
                       },
                       {
                           "id":  "HUM-P3-14",
@@ -623,7 +623,7 @@
                                               "zh-Hant":  "公共圖書館係屬於社區每一個人嘅寶庫！保持安靜唔騷擾其他人、愛惜書本同準時歸還，就係最棒嘅小公民公德心。",
                                               "en":  "Public libraries belong to everyone in our community! Staying quiet, caring for shared books, and returning them on time helps every reader."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_library_quiet.jpg"
                       },
                       {
                           "id":  "HUM-P3-16",

@@ -1,4 +1,4 @@
-# 做完先玩 / DoFirst — 最值得改用「4:3 質感 3D 插畫卡」題目清單（共 62 題）
+# 做完先玩 / DoFirst — 4:3 質感 3D 插畫卡題目清單（共 197 題 · 地理＆首都＆日常生活三滿貫！）
 
 > **規格提醒**
 > - **比例與格式**：統一 `4:3`（建議 `1200 × 900` 或 `800 × 600` JPG，檔案大小約 80–150 KB，手機秒開）
@@ -95,6 +95,162 @@
 | `MATH-K1-03` | `math_5_hargow.jpg` | 港式茶樓 3D 圓形竹蒸籠，入面整齊擺住 5 粒晶瑩剔透飽滿蝦餃（確保數目精準係 5 粒！），旁邊放一雙竹筷子 | 無需文字 |
 | `MATH-K2-03` | `math_10_eggtarts.jpg` | 3D 烘焙金屬烤盤，整齊排兩行共 10 個金黃香脆澳門葡撻（上排 5 個、下排 5 個，確保數目精準！） | 無需文字 |
 | `MATH-P2-06` | `math_5x4_siumai.jpg` | 港式飲茶圓枱面上整齊排住 5 隻迷你竹蒸籠，每籠都清清楚楚裝住 4 粒黃皮蟹籽燒賣（共 20 粒） | 無需文字 |
+
+---
+
+## 第 4 批：世界地理滿貫補齊（38 題 · 令世界地理 50/50 全部 100% 3D 化！）
+
+| 題目 ID | 建議檔名 | 簡短 3D 場景描述 | 圖上需顯示嘅準確繁中文字 |
+| :--- | :--- | :--- | :--- |
+| `GEO-L2-01` | `asia_globe.jpg` | 3D 木底座地球儀聚焦亞洲（世界最大大洲） | 無需文字 |
+| `GEO-L2-04` | `mount_everest.jpg` | 雲海之上 8,848 米雪峰珠穆朗瑪峰 | 無需文字 |
+| `GEO-L2-07` | `sunrise_east_direction.jpg` | 小探險家面向海上日出（東方） | 無需文字 |
+| `GEO-L2-08` | `island_vs_peninsula.jpg` | 左右對比：四面環海島嶼 vs 三面環海半島 | 無需文字 |
+| `GEO-L2-10` | `oceania_kangaroo_koala.jpg` | 3D 地球儀聚焦大洋洲（袋鼠與樹熊） | 無需文字 |
+| `GEO-L2-11` | `indian_ocean_ship.jpg` | 3D 地球儀貨輪航行於印度洋 | 無需文字 |
+| `GEO-L2-12` | `greenland_ice_island.jpg` | 格陵蘭巨大冰原島嶼與海邊彩色小村 | 無需文字 |
+| `GEO-L2-13` | `madagascar_baobab.jpg` | 馬達加斯加猴麵包樹與環尾狐猴 | 無需文字 |
+| `GEO-L2-17` | `niagara_falls.jpg` | 北美洲尼亞加拉大瀑布觀光船與水霧 | 無需文字 |
+| `GEO-L2-18` | `grand_canyon.jpg` | 紅橙色條紋分層嘅科羅拉多大峽谷與河流 | 無需文字 |
+| `GEO-L2-19` | `gobi_desert_snow.jpg` | 冬天落雪嘅戈壁沙漠與雙峰駱駝 | 無需文字 |
+| `GEO-L2-20` | `hk_monsoon_seasons.jpg` | 港澳季候風對比：濕熱多雨夏天 vs 乾爽清涼冬天 | 無需文字 |
+| `GEO-L2-21` | `nile_river_oasis.jpg` | 沙漠中嘅綠色生命線尼羅河與金字塔 | 無需文字 |
+| `GEO-L2-24` | `amazon_river_delta.jpg` | 水量世界冠軍亞馬遜河廣闊河口與雨林 | 無需文字 |
+| `GEO-L2-25` | `andes_alpacas.jpg` | 安第斯雪山與穿著民族披風嘅秘魯羊駝 | 無需文字 |
+| `GEO-L3-01` | `pacific_ocean_flight.jpg` | 3D 地球儀飛機向東飛越太平洋前往美洲 | 無需文字 |
+| `GEO-L3-02` | `equator_summer_vs_winter.jpg` | 冬天雪景厚衫 vs 赤道附近全年炎熱椰林 | 無需文字 |
+| `GEO-L3-04` | `yellow_and_yangtze_rivers.jpg` | 3D 中國地形圖呈現北邊黃河與南邊長江 | 無需文字 |
+| `GEO-L3-05` | `ring_of_fire.jpg` | 3D 地球儀環太平洋火環帶發光火山群 | 無需文字 |
+| `GEO-L3-07` | `alps_scenic_train.jpg` | 阿爾卑斯雪山石橋上行駛嘅紅色觀光火車 | 無需文字 |
+| `GEO-L3-08` | `pearl_river_estuary.jpg` | 港珠澳大橋珠江口伶仃洋泥黃淡水與湛藍外海分界 | 無需文字 |
+| `GEO-L3-09` | `atlantic_ocean_flight.jpg` | 3D 地球儀飛機由歐洲向西飛越大西洋往美洲 | 無需文字 |
+| `GEO-L3-10` | `continental_divide.jpg` | 洛磯山脈分水嶺山脊將兩側河流分向兩大洋 | 無需文字 |
+| `GEO-L3-11` | `victoria_falls.jpg` | 非洲維多利亞大瀑布轟鳴水霧與彩虹 | 無需文字 |
+| `GEO-L3-12` | `atacama_desert.jpg` | 智利極度乾燥嘅阿塔卡馬紅岩沙漠 | 無需文字 |
+| `GEO-L3-13` | `latitude_lines_globe.jpg` | 3D 地球儀發光橫向緯線與赤道 0° | 無需文字 |
+| `GEO-L3-14` | `prime_meridian_globe.jpg` | 3D 地球儀發光直向格林威治 0° 本初子午線 | 無需文字 |
+| `GEO-L3-15` | `mediterranean_climate.jpg` | 陽光乾晴地中海沿岸白屋、葡萄園與橄欖樹 | 無需文字 |
+| `GEO-L3-16` | `temperate_four_seasons.jpg` | 溫帶春夏秋冬四季分明 3D 圓盤微縮景觀 | 無需文字 |
+| `GEO-L3-17` | `typhoon_landfall.jpg` | 颱風喺溫暖海面旋轉增強、登陸山脈後減弱 | 無需文字 |
+| `GEO-L3-18` | `malacca_strait.jpg` | 馬六甲海峽狹窄繁忙水道與穿梭貨櫃輪 | 無需文字 |
+| `GEO-L3-19` | `hoi_ha_wan_corals.jpg` | 香港西貢海下灣清澈陽光淺海石珊瑚剖面 | 無需文字 |
+| `GEO-L3-20` | `rainforest_canopy.jpg` | 熱帶雨林高處樹冠層（猴子、鸚鵡、樹懶）與陰暗林底 | 無需文字 |
+| `GEO-L3-21` | `suez_panama_canal.jpg` | 蘇伊士／巴拿馬運河水閘捷徑連接兩片大海 | 無需文字 |
+| `GEO-L3-22` | `world_time_zones_globe.jpg` | 3D 地球儀晝夜分界（西邊歐洲日間 vs 東邊亞洲夜晚） | 無需文字 |
+| `GEO-L3-23` | `international_date_line.jpg` | 飛機飛越太平洋國際換日線嘅時間魔法 | 無需文字 |
+| `GEO-L3-24` | `iceland_geothermal_bananas.jpg` | 冰島雪地火山地熱管道供暖嘅香蕉溫室 | 無需文字 |
+| `GEO-L3-25` | `london_vs_canada_winter.jpg` | 同緯度 51°N 對比：倫敦溫和微雨 vs 加拿大冰天雪地 | 無需文字 |
+
+---
+
+## 第 5 批：世界首都滿貫補齊（42 題 · 令世界首都 50/50 全部 100% 3D 化！）
+
+| 題目 ID | 建議檔名 | 簡短 3D 場景描述 | 圖上需顯示嘅準確繁中文字 |
+| :--- | :--- | :--- | :--- |
+| `CAP-L2-03` | `cap_seoul.jpg` | 韓國首爾景福宮、N首爾塔、韓服與石鍋拌飯 | 無需文字 |
+| `CAP-L2-06` | `cap_bangkok.jpg` | 泰國曼谷金色大皇宮、篤篤車與芒果糯米飯 | 無需文字 |
+| `CAP-L2-09` | `cap_jakarta.jpg` | 印尼雅加達國家紀念塔（Monas）、爪哇島建築與巴迪克 | 無需文字 |
+| `CAP-L2-10` | `cap_manila.jpg` | 菲律賓馬尼拉彩色吉普尼（Jeepney）、古城牆與馬尼拉灣日落 | 無需文字 |
+| `CAP-L2-11` | `cap_new_delhi.jpg` | 印度新德里印度門（India Gate）、彩色蓮花寺與三輪車 | 無需文字 |
+| `CAP-L2-12` | `cap_amsterdam.jpg` | 荷蘭阿姆斯特丹運河屋、單車、木風車與鬱金香 | 無需文字 |
+| `CAP-L2-13` | `cap_vienna.jpg` | 奧地利維也納金色音樂廳、小提琴音符、皇宮與馬車 | 無需文字 |
+| `CAP-L2-14` | `cap_copenhagen.jpg` | 丹麥哥本哈根新港彩色屋、美人魚雕像與安徒生童話書 | 無需文字 |
+| `CAP-L2-15` | `cap_moscow.jpg` | 俄羅斯莫斯科聖瓦西里洋蔥頭彩色大教堂與紅場雪景 | 無需文字 |
+| `CAP-L2-16` | `cap_mexico_city.jpg` | 墨西哥城彩色剪紙旗、大教堂、仙人掌與玉米薄餅塔可 | 無需文字 |
+| `CAP-L2-17` | `cap_kathmandu.jpg` | 尼泊爾加德滿都雪山谷地、佛眼佛塔與彩色祈禱旗 | 無需文字 |
+| `CAP-L2-18` | `cap_phnom_penh.jpg` | 柬埔寨金邊金頂王宮、湄公河遊船與蓮花池 | 無需文字 |
+| `CAP-L2-19` | `cap_reykjavik.jpg` | 冰島雷克雅未克哈爾格林姆教堂、極光與地熱溫泉 | 無需文字 |
+| `CAP-L2-20` | `cap_nairobi.jpg` | 肯尼亞內羅畢現代高樓天際線與長頸鹿、斑馬草原國家公園 | 無需文字 |
+| `CAP-L2-21` | `cap_washington_dc.jpg` | 美國華盛頓特區國會大廈、白宮、方尖碑與櫻花池 | 無需文字 |
+| `CAP-L2-22` | `cap_canberra.jpg` | 澳洲坎培拉國會大廈、伯利格里芬湖與飛翔彩色熱氣球 | 無需文字 |
+| `CAP-L2-23` | `cap_wellington.jpg` | 新西蘭威靈頓紅色登山纜車、海灣微風與奇異鳥 | 無需文字 |
+| `CAP-L2-24` | `cap_abu_dhabi.jpg` | 阿聯酋阿布扎比潔白謝赫扎耶德大清真寺與黃金沙漠棕櫚樹 | 無需文字 |
+| `CAP-L2-25` | `cap_ankara.jpg` | 土耳其安卡拉高原城堡、土耳其紅茶與可愛白色安哥拉貓 | 無需文字 |
+| `CAP-L3-02` | `cap_berlin.jpg` | 德國柏林勃蘭登堡門、電視塔與友善彩繪柏林熊 | 無需文字 |
+| `CAP-L3-03` | `cap_madrid.jpg` | 西班牙馬德里皇宮、太陽門廣場、油條熱朱古力與佛朗明哥 | 無需文字 |
+| `CAP-L3-04` | `cap_athens.jpg` | 希臘雅典衛城帕德嫩神廟與愛琴海藍白山丘 | 無需文字 |
+| `CAP-L3-06` | `cap_kuala_lumpur.jpg` | 馬來西亞吉隆坡雙子塔、黑風洞彩虹階梯與椰漿飯 | 無需文字 |
+| `CAP-L3-07` | `cap_hanoi.jpg` | 越南河內還劍湖紅色棲旭橋、奧黛、斗笠與牛肉河粉 | 無需文字 |
+| `CAP-L3-08` | `cap_bern.jpg` | 瑞士伯爾尼阿勒河拱橋、舊城鐘樓與可愛熊公園 | 無需文字 |
+| `CAP-L3-09` | `cap_brussels.jpg` | 比利時布魯塞爾大廣場、原子球塔、窩夫與薯條 | 無需文字 |
+| `CAP-L3-10` | `cap_stockholm.jpg` | 瑞典斯德哥爾摩十四座島嶼舊城彩色屋與維京木船 | 無需文字 |
+| `CAP-L3-11` | `cap_oslo.jpg` | 挪威奧斯陸雪白歌劇院、維京船與峽灣帆船 | 無需文字 |
+| `CAP-L3-12` | `cap_helsinki.jpg` | 芬蘭赫爾辛基純白大教堂、港口海鷗與波羅的海渡輪 | 無需文字 |
+| `CAP-L3-13` | `cap_dublin.jpg` | 愛爾蘭都柏林利菲河半便士橋、翠綠公園、四葉草與豎琴 | 無需文字 |
+| `CAP-L3-14` | `cap_warsaw.jpg` | 波蘭華沙彩色舊城廣場、蕭邦鋼琴長椅與華沙美人魚 | 無需文字 |
+| `CAP-L3-15` | `cap_prague.jpg` | 捷克布拉格天文鐘、查理大橋天鵝與城堡山 | 無需文字 |
+| `CAP-L3-16` | `cap_budapest.jpg` | 匈牙利布達佩斯國會大廈、多瑙河鏈子橋與露天溫泉浴場 | 無需文字 |
+| `CAP-L3-17` | `cap_buenos_aires.jpg` | 阿根廷布宜諾斯艾利斯博卡區彩色屋、探戈舞與街頭足球 | 無需文字 |
+| `CAP-L3-18` | `cap_lima.jpg` | 秘魯利馬海岸懸崖愛情公園、滑翔傘與檸汁醃魚生 | 無需文字 |
+| `CAP-L3-19` | `cap_riyadh.jpg` | 沙特阿拉伯利雅得王國中心大廈、沙漠綠洲與阿拉伯咖啡 | 無需文字 |
+| `CAP-L3-20` | `cap_ulaanbaatar.jpg` | 蒙古烏蘭巴托大草原白色蒙古包、駿馬駱駝與雪山寺院 | 無需文字 |
+| `CAP-L3-21` | `cap_ottawa.jpg` | 加拿大渥太華國會山莊、楓葉旗與冬季冰封里多運河溜冰 | 無需文字 |
+| `CAP-L3-22` | `cap_brasilia.jpg` | 巴西利亞飛機形狀現代規劃城市、大教堂與國會大廈 | 無需文字 |
+| `CAP-L3-23` | `cap_rabat.jpg` | 摩洛哥拉巴特藍白烏代亞堡、哈桑塔與薄荷茶 | 無需文字 |
+| `CAP-L3-24` | `cap_santiago.jpg` | 智利聖地牙哥安第斯雪山、聖克里斯托瓦爾纜車與餡餅 | 無需文字 |
+| `CAP-L3-25` | `cap_bogota.jpg` | 哥倫比亞波哥大蒙塞拉特山纜車、黃金博物館與咖啡 | 無需文字 |
+
+---
+
+## 第 6 批：日常生活百科滿貫（40 題 · 50/50 100% 3D 化！）＋ 順便配對人文／科學／數學（15 題）
+
+| 題目 ID | 建議檔名 | 簡短 3D 場景描述 | 圖上需顯示嘅準確繁中文字 |
+| :--- | :--- | :--- | :--- |
+| `DLF-L2-02` | `dlf_zebra_crossing.jpg` | 港澳斑馬線過馬路停步先望方向（綠巴士與紅的士靠左行） | 無需文字 |
+| `DLF-L2-04` | `dlf_double_decker_bus.jpg` | 雙層巴士剖面與車站安全坐好落車 | 無需文字 |
+| `DLF-L2-06` | `dlf_close_fridge.jpg` | 廚房攞完果汁即刻閂實雪櫃門防冷氣流失 | 無需文字 |
+| `DLF-L2-07` | `dlf_escalator_safety.jpg` | 商場扶手電梯拖實大人站於黃線內安全乘搭 | 無需文字 |
+| `DLF-L2-08` | `dlf_rain_umbrella.jpg` | 落大雨迫人街道小心收放與舉好雨遮顧及路人 | 無需文字 |
+| `DLF-L2-09` | `dlf_emergency_999.jpg` | 消防車、救護車、警車與緊急求助電話亭（港澳 999） | 無需文字 |
+| `DLF-L2-10` | `dlf_rice_cooker_steam.jpg` | 電飯煲排氣孔噴出高溫白煙，媽媽提醒遠離 | 無需文字 |
+| `DLF-L2-12` | `dlf_nonstick_spatula.jpg` | 易潔鑊煎蛋用木鏟／矽膠鏟，禁止用金屬刀叉刮花 | 無需文字 |
+| `DLF-L2-13` | `dlf_ac_25_fan.jpg` | 夏天冷氣設 25.5°C 配電風扇循環最環保慳電 | 無需文字 |
+| `DLF-L2-14` | `dlf_platform_yellow_line.jpg` | 港鐵／輕軌月台整齊排隊企喺黃色安全線後面等車 | 無需文字 |
+| `DLF-L2-15` | `dlf_priority_seat.jpg` | 車廂內主動將優先座讓俾拎柺杖嘅長者 | 無需文字 |
+| `DLF-L2-16` | `dlf_cycling_helmet.jpg` | 海濱單車徑戴妥頭盔安全踩單車並響鈴提醒 | 無需文字 |
+| `DLF-L2-18` | `dlf_handwashing_20s.jpg` | 洗手盆前用梘液起泡徹底搓手 20 秒（配沙漏計時） | 無需文字 |
+| `DLF-L2-19` | `dlf_heatstroke_water.jpg` | 烈日公園樹蔭下休息戴帽飲水防中暑 | 無需文字 |
+| `DLF-L2-20` | `dlf_schoolbag_posture.jpg` | 校門口雙肩正確孭好書包保護脊椎 | 無需文字 |
+| `DLF-L2-22` | `dlf_wash_fruit_skin.jpg` | 切鮮橙同水果前先用流動清水沖洗乾淨果皮 | 無需文字 |
+| `DLF-L2-23` | `dlf_elevator_stuck.jpg` | 困𨋢保持冷靜按緊急警鐘同對講機求助 | 無需文字 |
+| `DLF-L2-24` | `dlf_rinse_eye_water.jpg` | 洗頭水泡沫或沙粒入眼時用流動清水輕輕沖洗 | 無需文字 |
+| `DLF-L2-25` | `dlf_keep_receipt.jpg` | 檢查遙控車包裝並妥善收好購物收據作原廠保養 | 無需文字 |
+| `DLF-L3-02` | `dlf_sweater_handwash.jpg` | 檢查冷衫領口護理標籤「水盆手洗」與「不可熨燙」圖示 | 無需文字 |
+| `DLF-L3-03` | `dlf_mtr_emergency_button.jpg` | 港鐵車廂遇乘客不適暈倒，按車門旁紅色緊急通話掣通知車長 | 無需文字 |
+| `DLF-L3-05` | `dlf_octopus_tap_single.jpg` | 港鐵閘機單獨取出八達通／澳門通拍卡，切勿多張卡重疊 | 無需文字 |
+| `DLF-L3-06` | `dlf_hk_london_timezone.jpg` | 香港朝早 10:00 陽光普照 vs 倫敦凌晨 2:00 深夜時差視像 | 無需文字 |
+| `DLF-L3-07` | `dlf_wet_hands_plug.jpg` | 洗完手濕漉漉切勿掂電源插頭，先用乾毛巾抹乾雙手 | 無需文字 |
+| `DLF-L3-08` | `dlf_rinse_bottle_recycle.jpg` | 膠樽回收前先倒清沖洗晾乾再投入回收箱 | 無需文字 |
+| `DLF-L3-09` | `dlf_world_currencies.jpg` | 商店收銀台認識各地貨幣與找贖概念 | 無需文字 |
+| `DLF-L3-10` | `dlf_voltage_100v_220v.jpg` | 日本 100V 電器切勿直插港澳 220V 牆身插座（需專用變壓器） | 無需文字 |
+| `DLF-L3-12` | `dlf_baking_soda_vinegar.jpg` | 廚房用食用梳打粉同白醋／檸檬做天然環保清潔 | 無需文字 |
+| `DLF-L3-13` | `dlf_battery_recycling.jpg` | 屋苑將用完嘅廢電池投入專用綠色電池回收箱 | 無需文字 |
+| `DLF-L3-14` | `dlf_ferry_lifejacket.jpg` | 渡輪船艙內留意座位下橙色救生衣與綠色緊急逃生出口 | 無需文字 |
+| `DLF-L3-15` | `dlf_lightning_tree_danger.jpg` | 雷暴警告行雷閃電切勿企孤立大樹下避雨 | 無需文字 |
+| `DLF-L3-16` | `dlf_20_20_20_eyecare.jpg` | 書桌電腦螢幕「20-20-20」護眼法則定時望窗外遠景 | 無需文字 |
+| `DLF-L3-17` | `dlf_dental_floss.jpg` | 浴室洗臉盆前每晚臨瞓用牙線徹底清潔牙縫 | 無需文字 |
+| `DLF-L3-18` | `dlf_scam_popup_ad.jpg` | 電腦彈出免費中獎廣告警告，切勿輸入個人或信用卡資料 | 無需文字 |
+| `DLF-L3-19` | `dlf_strong_password.jpg` | 電腦設定混合大小寫字母、數字與符號嘅高強度安全密碼 | 無需文字 |
+| `DLF-L3-20` | `dlf_passport_6months.jpg` | 機場登機櫃位檢查護照有效期剩 2 個月（不足 6 個月警示） | 無需文字 |
+| `DLF-L3-21` | `dlf_burn_cool_water.jpg` | 手指輕微燙傷立即喺水龍頭下用流動冷水沖洗急救 | 無需文字 |
+| `DLF-L3-22` | `dlf_fake_parcel_sms.jpg` | 手機收到假快遞包裹補費詐騙短訊警示 | 無需文字 |
+| `DLF-L3-24` | `dlf_unit_price_compare.jpg` | 超市貨架比較不同容量包裝嘅每 100 克重量單價 | 無需文字 |
+| `DLF-L3-25` | `dlf_verify_website_url.jpg` | 電腦上網核對官方真偽網址域名（.gov 與安全盾）防釣魚 | 無需文字 |
+| `HUM-K1-04` | `dlf_playground_queue.jpg` | 遊樂場小朋友有秩序排隊輪流玩滑梯 | 無需文字 |
+| `HUM-K1-11` | `dlf_sneeze_tissue.jpg` | 打噴嚏用紙巾掩蓋口鼻並妥善棄置於垃圾桶 | 無需文字 |
+| `HUM-K1-12` | `dlf_window_ventilation.jpg` | 遠離打開嘅高處窗邊，由大人陪同安全睇窗外 | 無需文字 |
+| `HUM-K2-02` | `dlf_no_phone_crossing.jpg` | 斑馬線過馬路保持專注望清左右來車，切勿邊行邊睇手機 | 無需文字 |
+| `HUM-K3-03` | `dlf_library_quiet.jpg` | 公共圖書館保持安靜輕聲閱讀與愛護圖書 | 無需文字 |
+| `HUM-P2-10` | `dlf_balanced_meal.jpg` | 餐桌均衡飲食、適量進食唔浪費食物 | 無需文字 |
+| `HUM-P3-13` | `dlf_rinse_bottle_recycle.jpg` | 回收膠樽飲品前先沖洗乾淨再分類投放 | 無需文字 |
+| `HUM-P3-15` | `dlf_library_quiet.jpg` | 圖書館輕聲說話、不摺頁畫花書本並準時還書 | 無需文字 |
+| `HUM-P5-11` | `dlf_recycling_bins.jpg` | 社區四色分類回收箱（廢紙／鋁罐／膠樽／廚餘） | 無需文字 |
+| `SCI-K3-09` | `dlf_recycling_bins.jpg` | 三色回收箱：廢紙與紙皮盒放藍色回收箱 | 無需文字 |
+| `SCI-K3-10` | `dlf_recycling_bins.jpg` | 三色回收箱：乾淨塑膠水樽放啡色回收箱 | 無需文字 |
+| `SCI-K3-15` | `dlf_recycling_bins.jpg` | 三色回收箱：乾淨鋁罐放黃色回收箱 | 無需文字 |
+| `SCI-P2-14` | `dlf_typhoon_window.jpg` | 懸掛風球打風前關緊窗戶、遠離玻璃並準備電筒 | 無需文字 |
+| `SCI-P3-10` | `dlf_wet_hands_socket.jpg` | 洗完手雙手濕漉漉切勿觸碰牆身插座，先抹乾雙手 | 無需文字 |
+| `MATH-K1-13` | `dlf_help_laundry_socks.jpg` | 露台幫媽媽收衫並將相同款式嘅襪子配成一對 | 無需文字 |
 
 ---
 

@@ -164,7 +164,7 @@
                                               "zh-Hant":  "排隊輪流玩又安全又公平，唔推撞大家先至玩得開心！",
                                               "en":  "Waiting in line for your turn is safe and fair. No pushing means everyone has fun!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_playground_queue.jpg"
                       },
                       {
                           "id":  "HUM-K1-05",
@@ -437,7 +437,7 @@
                                               "zh-Hant":  "打噴嚏用紙巾或手肘遮住口鼻，再去洗手，就可以保護自己又保護同學仔啦！",
                                               "en":  "Covering sneezes with a tissue or your elbow—and washing hands after—keeps all your friends safe from germs!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_sneeze_tissue.jpg"
                       },
                       {
                           "id":  "HUM-K1-12",
@@ -476,7 +476,7 @@
                                               "zh-Hant":  "爬上窗邊好容易滑倒跌落街，十分危險！企喺地下隔住鎖好嘅窗花望就最安全啦。",
                                               "en":  "Climbing near windows is very dangerous! Standing safely on the floor behind a locked grille lets you watch birds safely."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_window_ventilation.jpg"
                       },
                       {
                           "id":  "HUM-K1-13",

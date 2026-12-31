@@ -1,4 +1,5 @@
 # 本地高解析原圖備份（嚴禁打包進入正式 App Bundle、Demo 或 GitHub Pages）
+assets/raw/
 assets/questions/raw/
 **/raw/
 

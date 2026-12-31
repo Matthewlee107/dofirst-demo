@@ -92,7 +92,7 @@
                                               "zh-Hant":  "因為香港同澳門汽車靠左行駛，最貼近你腳邊嗰條行車線嘅車係由「右邊」駛過嚟！所以口訣係「先望右、再望左、再望右」，確認安全先好行。",
                                               "en":  "Since cars in HK and Macau drive on the left, the closest lane of traffic comes from your RIGHT! Always look right, then left, then right again before crossing."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_zebra_crossing.jpg"
                       },
                       {
                           "id":  "DLF-L2-03",
@@ -176,7 +176,7 @@
                                               "zh-Hant":  "聽到下一站係自己目的地時，輕按一次落車鐘就夠，司機見到燈號就會準備靠站；記住要扶好扶手，等巴士完全停定先離開座位落車，唔好喺行車時行來行去！",
                                               "en":  "Pressing the stop bell once lets the driver know to pull over. Stay seated or hold the handrail tightly until the bus comes to a complete stop before getting off!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_double_decker_bus.jpg"
                       },
                       {
                           "id":  "DLF-L2-05",
@@ -261,7 +261,7 @@
                                               "zh-Hant":  "開住雪櫃門會令冷空氣流出、潮濕暖空氣湧入，雪櫃溫度升高會令食物容易變壞，而且壓縮機要更努力製冷，好嘥電！最好先諗好要攞咩先開門。",
                                               "en":  "Leaving the door open lets cold air escape and warm humid air rush in. That warms up the food so it spoils sooner and forces the fridge to waste extra electricity cooling back down!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_close_fridge.jpg"
                       },
                       {
                           "id":  "DLF-L2-07",
@@ -303,7 +303,7 @@
                                               "zh-Hant":  "機電工程署同港鐵都提醒大家：搭扶手電梯要「握扶手、企定定」，雙腳企喺黃線以內，唔好貼近側邊縫隙（尤其著軟膠涼鞋或波鞋帶鬆咗時），亦唔好喺上面奔跑或坐低！",
                                               "en":  "Hold the handrail, stand still inside the yellow boundary lines, and keep shoes away from the side gaps! Running or sitting on moving steps can easily cause falls or trapped shoes."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_escalator_safety.jpg"
                       },
                       {
                           "id":  "DLF-L2-08",
@@ -345,7 +345,7 @@
                                               "zh-Hant":  "雨遮尖端同遮骨好容易整親其他人嘅面同眼！喺人多地方要稍微舉高或避讓，入港鐵同商場前收好雨遮並套上雨遮袋，防止地下濕滑令人跣倒。",
                                               "en":  "Umbrella tips sit right at eye level for others! Raising or tilting your umbrella carefully in crowds prevents pokes, and folding or bagging it indoors stops slippery wet floors."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_rain_umbrella.jpg"
                       },
                       {
                           "id":  "DLF-L2-09",
@@ -387,7 +387,7 @@
                                               "zh-Hant":  "香港同澳門通用「999」報警、火警同救護車熱線；去中國內地旅行時就要記得報警係 110、火警係 119、急救係 120。記住千祈唔好亂打玩電話，免得佔用緊救命線路！",
                                               "en":  "Both Hong Kong and Macau use 999 for police, fire, and ambulance! When visiting Mainland China, remember 110 (police), 119 (fire), and 120 (ambulance). Never make prank calls that block real rescues."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_emergency_999.jpg"
                       },
                       {
                           "id":  "DLF-L2-10",
@@ -429,7 +429,7 @@
                                               "zh-Hant":  "電飯煲排氣孔係用嚟排出沸騰時嘅高溫水蒸氣，溫度接近 100°C！伸手或湊面埋去會瞬間燙傷；用布遮住更加會令蒸氣積聚、整壞電飯煲甚至造成危險。",
                                               "en":  "The steam vent safely lets near-100°C steam escape as rice boils. Putting hands or faces above it causes painful steam scalds, and blocking it traps pressure and damages the cooker!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_rice_cooker_steam.jpg"
                       },
                       {
                           "id":  "DLF-L2-11",
@@ -513,7 +513,7 @@
                                               "zh-Hant":  "易潔鑊表面有一層薄薄嘅防黏塗層，尖硬金屬鏟一刮就會花同甩落嚟，唔單止好快變「黐底鑊」，仲可能將脫落嘅塗層碎屑混入食物。木鏟或耐熱矽膠鏟就溫柔又安全！",
                                               "en":  "Non-stick pans have a thin protective coating. Sharp metal scrapes and ruins that layer so food sticks and flakes may mix into meals. Wood or heat-resistant silicone protects the pan!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_nonstick_spatula.jpg"
                       },
                       {
                           "id":  "DLF-L2-13",
@@ -555,7 +555,7 @@
                                               "zh-Hant":  "政府同機電署建議室內冷氣保持約 25.5°C，配合電風扇令空氣流通就會好涼爽！溫度每調高 1°C 大約可慳 3% 至 5% 電，仲避免室內外溫差太大搞到鼻敏感或着涼。",
                                               "en":  "Setting the AC around 25.5°C and using a fan keeps the room breezy while using far less electricity than 16°C—and avoids shocking your body with extreme indoor-outdoor temperature jumps!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_ac_25_fan.jpg"
                       },
                       {
                           "id":  "DLF-L2-14",
@@ -597,7 +597,7 @@
                                               "zh-Hant":  "列車進站時速度高、會帶動強風，如果無幕門更加有跌落路軌嘅危險；即使有幕門，企喺黃線後排隊先可以避免被車門夾到，又讓到落車乘客順利行出嚟！",
                                               "en":  "Incoming trains move fast and create strong air gusts; without screen doors there is a fall risk, and even with doors, standing behind the yellow line prevents door bumps and lets exiting riders step off smoothly!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_platform_yellow_line.jpg"
                       },
                       {
                           "id":  "DLF-L2-15",
@@ -639,7 +639,7 @@
                                               "zh-Hant":  "優先座係留畀長者、孕婦、傷健人士、手抱嬰兒嘅家長或身體唔舒服嘅人。平時無有需要人士企喺度時可以坐，但一見到佢哋上車，就要主動起身讓座，既安全又有禮貌！",
                                               "en":  "Priority seats support people who may lose balance easily—elderly riders, pregnant women, injured passengers, or parents carrying babies. Offering your seat promptly shows care and keeps them safe!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_priority_seat.jpg"
                       },
                       {
                           "id":  "DLF-L2-16",
@@ -681,7 +681,7 @@
                                               "zh-Hant":  "踩單車萬一跌倒，頭盔可以大大減低頭部受傷風險，仲要扣實下巴帶先有用！行單車徑要靠左行駛，遇見盲彎或想超越前面人士時輕響車鈴提醒，就唔會撞埋一齊。",
                                               "en":  "A buckled bicycle helmet protects your head and brain if you tumble! Keeping left on cycle tracks and ringing your bell before blind corners or passing keeps everyone safe."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_cycling_helmet.jpg"
                       },
                       {
                           "id":  "DLF-L2-17",
@@ -765,7 +765,7 @@
                                               "zh-Hant":  "衛生防護中心建議用梘液搓手最少「20 秒」（大概係心入面唱兩次《生日歌》嘅時間！），要洗齊手掌、手背、指隙、指背、大拇指、指尖同手腕，先沖水抹乾。",
                                               "en":  "Health experts recommend lathering with soap for at least 20 seconds—about as long as singing \u0027Happy Birthday\u0027 twice! Scrub palms, backs, between fingers, thumbs, fingertips, and wrists before rinsing."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_handwashing_20s.jpg"
                       },
                       {
                           "id":  "DLF-L2-19",
@@ -807,7 +807,7 @@
                                               "zh-Hant":  "港澳夏天又熱又潮濕，身體流汗散熱會流失大量水份，如果等到好口渴或者頭暈先飲水已經太遲！定時飲清水（含糖汽水反而無咁解渴）加埋喺樹蔭休息，就最健康精力充沛。",
                                               "en":  "In hot, humid HK and Macau weather, waiting until you feel dizzy means you\u0027re already dehydrated! Sipping plain water regularly (better than sugary soda) and resting in the shade prevents heat exhaustion."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_heatstroke_water.jpg"
                       },
                       {
                           "id":  "DLF-L2-20",
@@ -849,7 +849,7 @@
                                               "zh-Hant":  "單邊孭或者背帶太長都會令脊椎受力不均，容易膊頭痠痛同寒背！記住每晚執書包只帶需要嘅書、最重嘅書擺最貼背嗰格，再用「雙肩」平穩背起調校貼背。",
                                               "en":  "Wearing one strap or letting the bag hang low pulls your spine off-balance! Pack only what you need, put heavier books nearest your back, and wear both straps snugly."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_schoolbag_posture.jpg"
                       },
                       {
                           "id":  "DLF-L2-21",
@@ -933,7 +933,7 @@
                                               "zh-Hant":  "水果外皮喺運送同擺放時會沾上灰塵、細菌甚至農藥殘留。如果唔洗就直接切，刀鋒同手指就會將表面污糟嘢帶入裡面果肉，食落肚就容易病！連蘋果、提子、橙食前都要用流動水沖洗。",
                                               "en":  "Dirt, germs, and residue on the outside peel transfer straight onto the knife blade and your hands when slicing, and then onto the juicy part you eat! Always rinse fruits under running water first."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_wash_fruit_skin.jpg"
                       },
                       {
                           "id":  "DLF-L2-23",
@@ -975,7 +975,7 @@
                                               "zh-Hant":  "升降機廂有通風口，唔會缺氧！最危險係自己「夾硬撬門爬出𨋢槽」，因為架𨋢隨時會突然郁動或者下面係深不見底嘅井道！一定要冷靜留喺𨋢內，按警鐘或對講機等專業技工或消防員安全救出。",
                                               "en":  "Lift cabins have air vents so you won\u0027t run out of air! The biggest danger is forcing the doors open or climbing out—the lift could suddenly move or drop down the shaft. Stay inside, press the alarm/intercom, and wait for trained rescuers!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_elevator_stuck.jpg"
                       },
                       {
                           "id":  "DLF-L2-24",
@@ -1017,7 +1017,7 @@
                                               "zh-Hant":  "沙塵或硬微粒入眼時如果「捽眼」，就好似用砂紙磨花眼角膜一樣會刮傷眼睛！即刻用乾淨嘅清涼自來水（或無菌生理鹽水）由內眼角向外輕輕沖走異物／泡沫，如果仲紅痛就要搵大人帶去睇醫生。",
                                               "en":  "Rubbing an eye with grit inside scratches the delicate cornea like sandpaper! Gently flush the eye with clean cool running water or sterile saline from the inner corner outward, and have an adult check if pain lasts."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_rinse_eye_water.jpg"
                       },
                       {
                           "id":  "DLF-L2-25",
@@ -1059,7 +1059,7 @@
                                               "zh-Hant":  "無購物收據好難證明件貨幾時喺邊間舖頭買，店舖或維修中心就未必受理退換或保養！買玩具、波鞋、書包或電器後，記得將收據（或者用手機影低／保留電子收據）同保養卡收好呀！",
                                               "en":  "Without a receipt, shops and service centers cannot verify where or when the item was bought for an exchange or warranty repair! Keep paper receipts (or snap a clear photo / save the e-receipt) safely."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_keep_receipt.jpg"
                       },
                       {
                           "id":  "DLF-L3-01",
@@ -1143,7 +1143,7 @@
                                               "zh-Hant":  "水盆加一隻手係國際通用嘅「手洗 (Hand Wash)」標誌！羊毛冷衫或精緻校服放落洗衣機高速攪拌好容易縮水起毛球，學識睇洗水標籤就可以幫屋企人保護衣物啦！",
                                               "en":  "A wash tub with a hand inside is the universal \u0027Hand Wash Only\u0027 symbol! Putting delicate wool sweaters through a harsh machine cycle can shrink or stretch them out of shape."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_sweater_handwash.jpg"
                       },
                       {
                           "id":  "DLF-L3-03",
@@ -1185,7 +1185,7 @@
                                               "zh-Hant":  "如果喺隧道中間拉停架車，救護人員反而好難行入隧道救援！用「緊急通話器 (Emergency Intercom)」即時話畀車長知，列車去到下一個車站月台時，職員同救護員就可以第一時間上車幫手。",
                                               "en":  "Stopping a train inside a tunnel actually delays paramedics from reaching the patient! Using the emergency intercom alerts the train captain so station staff and medics can help immediately at the next platform."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_mtr_emergency_button.jpg"
                       },
                       {
                           "id":  "DLF-L3-04",
@@ -1269,7 +1269,7 @@
                                               "zh-Hant":  "如果銀包入面疊住幾張感應卡，讀卡器就會混淆而拍唔到；單獨平貼拍卡、聽到清脆「嘟」聲先鬆手，再睇實螢幕顯示嘅餘額，就唔怕去到閘機先發現餘額不足啦！",
                                               "en":  "Stacking multiple contactless cards together confuses the reader! Hold one card flat until you hear the beep, and glance at the screen balance so you always know when to top up."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_octopus_tap_single.jpg"
                       },
                       {
                           "id":  "DLF-L3-06",
@@ -1311,7 +1311,7 @@
                                               "zh-Hant":  "地球自轉令唔同經度有時差！倫敦慢 8 個鐘，上午 10:00 減 8 小時即係「凌晨 2:00」，嫲嫲正喺深睡中。等到香港下晝 5:00（倫敦朝早 9:00）先打就啱晒！",
                                               "en":  "10:00 AM minus 8 hours is 2:00 AM in the middle of the night! Waiting until 5:00 PM HK/Macau time (9:00 AM in London) lets you greet Grandma cheerfully while she\u0027s awake."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_hk_london_timezone.jpg"
                       },
                       {
                           "id":  "DLF-L3-07",
@@ -1353,7 +1353,7 @@
                                               "zh-Hant":  "平時水龍頭出嚟嘅水含有雜質同礦物質，係導電體；而且濕潤嘅皮膚電阻會變低。用濕手掂開關或插頭極易引致觸電！所以記住「先抹乾雙手，先好掂電器」。",
                                               "en":  "Ordinary tap water conducts electricity and wet skin lowers your body\u0027s resistance, making it far easier for dangerous electric current to pass through you. Always dry your hands completely first!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_wet_hands_plug.jpg"
                       },
                       {
                           "id":  "DLF-L3-08",
@@ -1395,7 +1395,7 @@
                                               "zh-Hant":  "如果未清走糖水或奶漬就掉入回收箱，唔單止會發霉引嚟曱甴螞蟻，仲會整污糟隔離本來乾淨嘅廢紙同膠樽，令成批回收物報銷！記得實踐「乾淨回收」：清空、沖淨、隔乾先回收。",
                                               "en":  "Leftover sugary drinks rot, attract insects, and spoil clean paper or plastics nearby, turning an entire bin of recyclables into landfill trash! Clean recycling means empty, rinse, and drain first."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_rinse_bottle_recycle.jpg"
                       },
                       {
                           "id":  "DLF-L3-09",
@@ -1437,7 +1437,7 @@
                                               "zh-Hant":  "唔同地方貨幣單位價值唔同！香港用港元 (HKD)、澳門用澳門元 (MOP，約 1 港元 ≈ 1.03 澳門元)、內地用人民幣 (RMB / CNY)、日本用日圓 (JPY)。特別留意內地同日本都常用「¥」，但 1 人民幣同 1 日圓差好遠，睇價錢一定要睇清貨幣單位同大概匯率！",
                                               "en":  "Different currencies have different values! HK uses HKD, Macau uses MOP (very close to HKD at ~1.03 MOP per HKD), Mainland uses RMB, and Japan uses JPY (where 100 JPY is roughly HK$5–6). Always check the currency code and rate, not just the digits!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_world_currencies.jpg"
                       },
                       {
                           "id":  "DLF-L3-10",
@@ -1479,7 +1479,7 @@
                                               "zh-Hant":  "普通「旅行轉插器」只改變插腳形狀，並唔會改變電壓！香港、澳門同內地係 220V，日本係 100V。手機充電器多數寫「100–240V」先可以全球通用；只寫「100V」嘅日本高功率電器直插 220V 隨時過熱燒機，一定要睇清電壓標籤先好用！",
                                               "en":  "A simple travel plug adapter only changes pin shape—it does NOT convert voltage! Phone chargers labeled \u0027100–240V\u0027 handle any country safely, whereas a \u0027100V Only\u0027 appliance plugged into 220V can overheat and burn out immediately."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_voltage_100v_220v.jpg"
                       },
                       {
                           "id":  "DLF-L3-11",
@@ -1563,7 +1563,7 @@
                                               "zh-Hant":  "梳打粉呈弱鹼性加上微細顆粒，可以分解油污同吸臭；白醋呈弱酸性，啱晒溶解電水煲或水龍頭嘅礦物質水垢！但千萬要記住：白醋絕對唔可以同漂白水混用，否則會釋出有毒氯氣！",
                                               "en":  "Baking soda is mildly alkaline and gently abrasive for grease and odors, while acidic white vinegar dissolves mineral limescale on kettles and taps. Crucial safety rule: NEVER mix vinegar with bleach, as it releases toxic chlorine gas!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_baking_soda_vinegar.jpg"
                       },
                       {
                           "id":  "DLF-L3-13",
@@ -1605,7 +1605,7 @@
                                               "zh-Hant":  "廢舊電池（尤其鈕扣電池同充電池）含有鉛、鎘、腐蝕性電解液等有害物質，滲入泥土同地下水會破壞生態；鋰電池喺垃圾車壓縮時更極易短路起火！應交去「綠在區區」或屋苑／澳門嘅電池回收箱。",
                                               "en":  "Used batteries contain harmful metals and chemicals that can leak into soil and water, and lithium batteries crushed in garbage trucks can catch fire! Drop them into dedicated battery recycling bins instead."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_battery_recycling.jpg"
                       },
                       {
                           "id":  "DLF-L3-14",
@@ -1647,7 +1647,7 @@
                                               "zh-Hant":  "上船坐定後習慣望一望「救生衣位置」（港澳渡輪多數放喺座位底下或頭頂架）同最近嘅「緊急出口」，留意廣播示範，並保持通道無行李阻塞，遇突發情況先可以冷靜迅速應變。",
                                               "en":  "Once seated on a ferry, note where the lifejackets are stored (usually under your seat or overhead) and spot the nearest exit! Keep aisles clear of bags and listen to the safety announcement."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_ferry_lifejacket.jpg"
                       },
                       {
                           "id":  "DLF-L3-15",
@@ -1689,7 +1689,7 @@
                                               "zh-Hant":  "閃電容易擊中周圍最高大孤立嘅物件（好似獨立大樹、電燈柱、涼亭頂或空曠地舉起嘅人／雨遮），電流仲會沿住濕樹身同濕地面散開傷人！行雷閃電時要遠離大樹、水面同金屬欄杆，盡快躲入有避雷設施嘅實心密閉建築物或硬頂汽車入面。",
                                               "en":  "Lightning strikes tall isolated objects first, and dangerous electric current spreads across wet bark and wet ground! Stay away from lone trees, water, and metal fences—seek shelter inside a solid enclosed building or hard-top car."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_lightning_tree_danger.jpg"
                       },
                       {
                           "id":  "DLF-L3-16",
@@ -1731,7 +1731,7 @@
                                               "zh-Hant":  "長時間望近距離會令眼球內嘅「睫狀肌」一直繃緊！實踐「20-20-20 法則」——每 20 分鐘抬頭望向窗外 20 呎（約 6 米）或更遠嘅綠色樹木或大廈 20 秒，就可以讓眼睛肌肉徹底放鬆，減低疲勞同近視加深風險。",
                                               "en":  "Staring close-up keeps your eye\u0027s focusing muscles locked tight! Every 20 minutes, look out at something at least 20 feet (~6 m) away for 20 seconds so your eye muscles relax and your eyes blink naturally."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_20_20_20_eyecare.jpg"
                       },
                       {
                           "id":  "DLF-L3-17",
@@ -1773,7 +1773,7 @@
                                               "zh-Hant":  "牙刷只能刷到牙齒表面，兩隻牙緊貼住嘅「牙鄰面（牙縫）」刷毛係刷唔到嘅！細菌同食物碎屑藏喺牙縫好易引起牙縫蛀牙同牙肉發炎流血，每晚輕輕用牙線貼住牙面上下刮淨就最妥當。",
                                               "en":  "Toothbrush bristles clean the visible surfaces, but can\u0027t squeeze into the tight contact spots between teeth! Daily gentle flossing removes plaque hiding between teeth, preventing interdental cavities and gum swelling."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_dental_floss.jpg"
                       },
                       {
                           "id":  "DLF-L3-18",
@@ -1815,7 +1815,7 @@
                                               "zh-Hant":  "「世上無免費午餐！」你無參加過抽獎點會突然中獎？騙徒用「免費大獎＋限時倒數」引誘小朋友交出地址同家長信用卡資料，一旦輸入就可能被盜刷大筆金錢！記住即刻熄咗佢，同爸媽講。",
                                               "en":  "You can\u0027t win a contest you never entered! Scammers use fake \u0027free prizes\u0027 and countdown timers to trick kids into leaking home addresses and credit cards. Close the pop-up immediately and tell an adult."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_scam_popup_ad.jpg"
                       },
                       {
                           "id":  "DLF-L3-19",
@@ -1857,7 +1857,7 @@
                                               "zh-Hant":  "「123456」或生日日期好快會被黑客程式幾秒內撞破！好密碼應該夠長（例如 10 至 12 個字元以上、用只有自己識記嘅句子加數字符號），唔同網站用唔同密碼，而且除咗父母外唔好話畀朋友或網友知。",
                                               "en":  "Simple passwords like \u0027123456\u0027 or birthdays get cracked in seconds! A strong password is long and unique (mixing letters, numbers, and symbols—never reused everywhere) and kept private from friends and strangers."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_strong_password.jpg"
                       },
                       {
                           "id":  "DLF-L3-20",
@@ -1899,7 +1899,7 @@
                                               "zh-Hant":  "好多熱門旅遊國家同地區都有「護照六個月有效期」規定（即係由回程或入境日起計仲要有效半年以上），所以出發前至少一兩個月就要檢查清楚護照有效期、是否需要簽證，而返內地就要帶齊有效「回鄉證」呀！",
                                               "en":  "Many countries enforce the \u00276-month passport validity rule\u0027, meaning your passport must remain valid for at least 6 months past travel/return! Always check passport expiry, visa rules, or Home Return Permit (回鄉證 for Mainland China) weeks before buying tickets."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_passport_6months.jpg"
                       },
                       {
                           "id":  "DLF-L3-21",
@@ -1941,7 +1941,7 @@
                                               "zh-Hant":  "千祈唔好信搽牙膏、豉油或牛油嘅偏方！佢哋會困住熱力令深層皮膚繼續受傷，甚至引起細菌感染；冰塊直接敷亦會凍傷皮膚。正確口訣係「沖」：用清涼流動自來水慢慢沖 10–20 分鐘降溫，再清潔包紮或求醫。",
                                               "en":  "Never put toothpaste, soy sauce, butter, or direct ice on a burn—they trap heat, worsen tissue injury, or risk infection! Cool the burn gently under running tap water for 10–20 minutes right away."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_burn_cool_water.jpg"
                       },
                       {
                           "id":  "DLF-L3-22",
@@ -1983,7 +1983,7 @@
                                               "zh-Hant":  "騙徒最愛用「2 小時內失效」製造緊張氣氛，再附上奇怪短網址呃你入假網站盜取信用卡同 OTP 驗證碼！遇到可疑短訊記住「唔撳連結、唔畀密碼／OTP」，同大人一齊上官方 App 或官網核實先至安全。",
                                               "en":  "Scammers create fake urgency (\u0027within 2 hours\u0027) and use sketchy short links to steal credit cards and OTP passwords! Never click suspicious links or share OTPs—always check directly through the official app or website with an adult."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_fake_parcel_sms.jpg"
                       },
                       {
                           "id":  "DLF-L3-23",
@@ -2067,7 +2067,7 @@
                                               "zh-Hant":  "精明購物要睇「單位價格」！A 牌子 200 克賣 $24，即係每 100 克 $24 ÷ 2 = $12；B 牌子 500 克賣 $50，每 100 克只需 $50 ÷ 5 = $10！只要屋企喺食用限期前食得晒、唔會造成浪費，買 B 牌子每 100 克慳足 $2！",
                                               "en":  "Smart shoppers compare unit price! Brand A is $24 ÷ 2 = $12 per 100g, while Brand B is $50 ÷ 5 = $10 per 100g. As long as your family finishes the 500g pack before expiry without waste, Brand B saves $2 per 100g!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_unit_price_compare.jpg"
                       },
                       {
                           "id":  "DLF-L3-25",
@@ -2109,7 +2109,7 @@
                                               "zh-Hant":  "「鎖頭 / https://」只代表你同個網站之間嘅連線有加密，唔容易被中途偷睇；但壞人設立嘅釣魚網站一樣可以有鎖頭！所以一定要望實成段「真實域名拼寫」（例如香港政府係 `.gov.hk`、澳門政府係 `.gov.mo`），唔好俾高仿假網址呃到！",
                                               "en":  "The padlock and \u0027https://\u0027 only mean your connection to that server is encrypted—even fake phishing websites can get a padlock! Always inspect the exact domain spelling (such as official \u0027.gov.hk\u0027 or \u0027.gov.mo\u0027 endings) before logging in."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_verify_website_url.jpg"
                       }
                   ]
 }

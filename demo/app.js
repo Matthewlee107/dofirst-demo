@@ -45,7 +45,12 @@
     ["locked", "ready", "open_common", "open_delight", "open_legendary"].forEach(st => {
       urls.push(`../assets/skins/teal_demon/chest/${st}.svg`);
     });
-    urls.push("assets/characters/play_sister.jpg", "assets/characters/play_hero.jpg");
+    urls.push(
+      "assets/family_hero_login.jpg",
+      "assets/characters/play_sister.jpg",
+      "assets/characters/play_hero.jpg",
+      "assets/characters/play_brother.jpg"
+    );
     preloadImages(urls);
   }
 
@@ -351,8 +356,8 @@
     return candidates[0].voice;
   }
 
-  function speak(text, overrideLang = null) {
-    if (!state.soundOn || !("speechSynthesis" in window) || !text) return;
+  function speak(text, overrideLang = null, opts = {}) {
+    if (!state.soundOn || !("speechSynthesis" in window) || !text) return null;
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
@@ -363,8 +368,71 @@
       const isNeural = chosen && /natural|neural|online|premium|enhanced/i.test(chosen.name);
       u.rate = isNeural ? 0.98 : 0.94;
       u.pitch = isNeural ? 1.02 : 1.06;
+      if (typeof opts.onStart === "function") u.onstart = opts.onStart;
+      if (typeof opts.onError === "function") u.onerror = opts.onError;
       window.speechSynthesis.speak(u);
-    } catch {}
+      return u;
+    } catch { return null; }
+  }
+
+  // ---------- Home Greeting Auto-Play + Gesture Fallback (Web Speech API -> Future SwiftUI AVSpeechSynthesizer) ----------
+  let lastHomeGreetingKey = "";
+  let lastHomeGreetingText = "";
+  let pendingGreetingGestureHandler = null;
+  let pendingGreetingTimer = null;
+
+  function clearPendingHomeGreeting() {
+    if (pendingGreetingTimer) {
+      clearTimeout(pendingGreetingTimer);
+      pendingGreetingTimer = null;
+    }
+    if (pendingGreetingGestureHandler) {
+      document.removeEventListener("pointerdown", pendingGreetingGestureHandler, true);
+      pendingGreetingGestureHandler = null;
+    }
+  }
+
+  function armHomeGreetingOnFirstTap(text) {
+    clearPendingHomeGreeting();
+    pendingGreetingGestureHandler = (ev) => {
+      clearPendingHomeGreeting();
+      if (view !== "home" || !state.soundOn) return;
+      const target = ev.target;
+      // Don't interrupt if user tapped Start (which speaks Q1) or Sound button (which replays/mutes itself)
+      if (target && target.closest && (target.closest("#btnStartTask") || target.closest("#btnSoundToggle"))) return;
+      speak(text);
+    };
+    document.addEventListener("pointerdown", pendingGreetingGestureHandler, true);
+  }
+
+  function triggerHomeGreeting(text, key, force = false) {
+    lastHomeGreetingText = text;
+    if (!state.soundOn || !text) return;
+    if (!force && lastHomeGreetingKey === key) return;
+    lastHomeGreetingKey = key;
+    clearPendingHomeGreeting();
+
+    let started = false;
+    const u = speak(text, null, {
+      onStart: () => {
+        started = true;
+        clearPendingHomeGreeting();
+      },
+      onError: () => {
+        if (!started && view === "home") armHomeGreetingOnFirstTap(text);
+      }
+    });
+    if (!u) {
+      armHomeGreetingOnFirstTap(text);
+      return;
+    }
+    // If browser blocks autoplay without firing onerror, arm first-tap fallback after 450ms
+    pendingGreetingTimer = setTimeout(() => {
+      pendingGreetingTimer = null;
+      if (!started && view === "home" && state.soundOn) {
+        armHomeGreetingOnFirstTap(text);
+      }
+    }, 450);
   }
 
   function showToast(msg) {
@@ -992,7 +1060,11 @@
     document.getElementById("appSub").textContent = t("app.subtitle");
     document.getElementById("btnLangToggle").textContent = t("app.switchLang");
     document.getElementById("lblParentBtn").textContent = t("home.parentZoneBtn");
-    document.getElementById("btnSoundToggle").textContent = state.soundOn ? "🔊" : "🔇";
+    const soundBtn = document.getElementById("btnSoundToggle");
+    soundBtn.textContent = state.soundOn ? "🔊" : "🔇";
+    soundBtn.title = view === "home"
+      ? (state.lang === "zh-Hant" ? "點一下重播歡迎語／朗讀中點一下靜音" : "Tap to replay greeting / tap while speaking to mute")
+      : (state.lang === "zh-Hant" ? "語音開關" : "Toggle Voice");
 
     document.getElementById("demoBarTitle").textContent = t("demoTools.barTitle");
     document.getElementById("dtSkipCooldown").textContent = `⏩ ${t("demoTools.fastForwardCooldown")}`;
@@ -1009,104 +1081,125 @@
     const shell = document.getElementById("phoneShell");
     const screen = document.getElementById("screen");
     shell.classList.remove("mode-warn", "mode-sleep");
+    screen.classList.remove("is-home");
 
     if (view === "home") renderHome(screen, shell);
-    else if (view === "quiz_basic") renderQuiz(screen, false);
-    else if (view === "basic_summary") renderBasicSummary(screen);
-    else if (view === "quiz_bonus") renderQuiz(screen, true);
-    else if (view === "action_card") renderActionCard(screen);
-    else if (view === "chest") renderChest(screen);
-    else if (view === "play_timer") renderPlayTimer(screen, shell);
-    else if (view === "handback_proud") renderHandBackProud(screen);
+    else {
+      clearPendingHomeGreeting();
+      lastHomeGreetingKey = "";
+      if (view === "quiz_basic") renderQuiz(screen, false);
+      else if (view === "basic_summary") renderBasicSummary(screen);
+      else if (view === "quiz_bonus") renderQuiz(screen, true);
+      else if (view === "action_card") renderActionCard(screen);
+      else if (view === "chest") renderChest(screen);
+      else if (view === "play_timer") renderPlayTimer(screen, shell);
+      else if (view === "handback_proud") renderHandBackProud(screen);
+    }
   }
 
   function renderHome(screen, shell) {
+    screen.classList.add("is-home");
     const bedtime = isBedtimeActive();
     const cooldownSec = getCooldownLeftSec();
-    const info = getAgeInfo(state);
     const canStart = !bedtime && cooldownSec === 0 && state.quotaLeft > 0;
 
-    // Home mascot = Hero (Emerald Green), Bedtime/Cooldown = Mom (Apricot)
-    let heroRoleId = "hero";
-    let heroSlot = "idle";
     let greeting = t("home.greetingIdle");
+    let greetMode = "idle";
     if (bedtime) {
-      heroRoleId = "mom";
-      heroSlot = "bedtime";
       greeting = t("home.greetingBedtime");
+      greetMode = "bedtime";
       shell.classList.add("mode-sleep");
     } else if (cooldownSec > 0) {
-      heroRoleId = "mom";
-      heroSlot = "bedtime";
       greeting = t("home.greetingCooldown");
+      greetMode = "cooldown";
       shell.classList.add("mode-sleep");
     } else if (state.quotaLeft <= 0) {
-      heroRoleId = "hero";
-      heroSlot = "correct_thumbsup";
       greeting = t("home.greetingNoQuota");
+      greetMode = "noquota";
     }
 
-    const levelRoleId = getRoleIdForLevel(info.level);
-    const quotaDots = [0,1,2].map(i => `<div class="q-dot ${i < state.quotaLeft ? "active" : ""}"></div>`).join("");
-    const starPct = Math.min(100, (state.stars / 10) * 100);
-    const allowedNow = availableSubjectsForLevel(info.level);
-    const activeNow = state.enabledSubjects.filter(s => allowedNow.includes(s));
-    const activeSubjIcons = activeNow.map(s => SUBJECT_EMOJI[s]).join(" ");
+    // Top-left: 3 lightning icons ONLY (no text / no "3/3")
+    const boltSvgs = [0, 1, 2].map(i => {
+      const active = i < state.quotaLeft;
+      return `
+        <span class="hud-bolt ${active ? "active" : "used"}" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path d="M13.2 2L4.5 13.2h6.1L9.6 22l9.9-12.1h-6.3L13.2 2z"
+              fill="${active ? "#FACC15" : "none"}"
+              stroke="${active ? "#D97706" : "#64748B"}"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"/>
+          </svg>
+        </span>`;
+    }).join("");
+
+    // Top-right: 10 stars in 2 rows x 5 cols ONLY (no text / no "7/10")
+    const starSvgs = Array.from({ length: 10 }, (_, i) => {
+      const filled = i < state.stars;
+      return `
+        <span class="hud-star ${filled ? "filled" : "empty"}" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18">
+            <path d="M12 2.4l2.85 5.77 6.37.93-4.61 4.49 1.09 6.35L12 16.95l-5.7 2.99 1.09-6.35-4.61-4.49 6.37-.93L12 2.4z"
+              fill="${filled ? "#FACC15" : "none"}"
+              stroke="${filled ? "#D97706" : "#94A3B8"}"
+              stroke-width="1.9"
+              stroke-linejoin="round"/>
+          </svg>
+        </span>`;
+    }).join("");
 
     let lockBlock = "";
     if (bedtime) {
-      lockBlock = `<div class="lock-card"><div style="font-size:15px;font-weight:800;color:#4338CA">🌙 ${t("home.bedtimeNotice")}</div></div>`;
+      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13.5px;font-weight:800;color:#4338CA">🌙 ${t("home.bedtimeNotice")}</div></div>`;
     } else if (cooldownSec > 0) {
-      lockBlock = `<div class="lock-card"><div style="font-size:13px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")}</div><div class="lock-time" id="cooldownClock">${fmtMMSS(cooldownSec)}</div></div>`;
+      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:12px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")} <span class="lock-time-inline" id="cooldownClock">${fmtMMSS(cooldownSec)}</span></div></div>`;
     }
 
     const pityBtn = state.stars >= 10
-      ? `<button class="btn btn-gold" id="btnRedeemStars">👑 ${t("home.redeemStarBtn")}</button>`
+      ? `<button class="btn btn-gold btn-capsule-pity" id="btnRedeemStars">👑 ${t("home.redeemStarBtn")}</button>`
       : "";
 
-    screen.innerHTML = `
-      <div class="hero-box">
-        <img class="mascot-img" src="${getCharImg(heroRoleId, heroSlot)}" width="164" height="164" decoding="sync" alt="${getCharName(heroRoleId)}" />
-        <div class="mascot-role-tag">${getCharName(heroRoleId)}</div>
-        <div class="speech-bubble">${greeting}</div>
-      </div>
+    const startLabel = state.lang === "zh-Hant" ? "開始" : "Start";
 
-      <div class="level-pill">
-        <div class="level-buddy-left">
-          <img class="mini-avatar" src="${getCharImg(levelRoleId, "idle")}" alt="${getCharName(levelRoleId)}" />
-          <div>
-            <strong>${info.grade} · ${getCharName(levelRoleId)}</strong>
-            <div style="font-size:11px;color:var(--muted);margin-top:2px">${activeSubjIcons} (${activeNow.length}/${allowedNow.length})</div>
+    // SwiftUI-ready VStack layout: HUD HStack -> Center scaledToFit Hero -> Capsule Start CTA
+    screen.innerHTML = `
+      <div class="home-stage">
+        <div class="home-hud-row">
+          <div class="hud-bolts" role="img" aria-label="${t("home.quotaLabel")}: ${state.quotaLeft}/${DAILY_QUOTA_MAX}">
+            ${boltSvgs}
+          </div>
+          <div class="hud-stars ${state.stars >= 10 ? "pity-ready" : ""}" id="hudStars" role="${state.stars >= 10 ? "button" : "img"}" aria-label="${t("home.starsLabel")}: ${state.stars}/10">
+            ${starSvgs}
           </div>
         </div>
-        <span class="age-tag">${info.effectiveAge}${state.lang === "zh-Hant" ? " 歲" : "y"}${info.elapsedYears > 0 ? ` (+${info.elapsedYears})` : ""}</span>
-      </div>
 
-      <div class="stats-row">
-        <div class="stat-card">
-          <div class="stat-label">⚡ ${t("home.quotaLabel")}</div>
-          <div class="stat-value">${state.quotaLeft} / ${DAILY_QUOTA_MAX}</div>
-          <div class="quota-dots">${quotaDots}</div>
+        <div class="home-hero-frame">
+          <img class="home-hero-img" src="assets/family_hero_login.jpg" decoding="sync" loading="eager" alt="DoFirst Family" />
         </div>
-        <div class="stat-card">
-          <div class="stat-label">⭐ ${t("home.starsLabel")}</div>
-          <div class="stat-value">${state.stars} / 10</div>
-          <div class="star-bar-track"><div class="star-bar-fill" style="width:${starPct}%"></div></div>
+
+        ${lockBlock}
+
+        <div class="home-cta-dock">
+          ${pityBtn}
+          <button class="btn btn-primary btn-capsule-start" id="btnStartTask" ${canStart ? "" : "disabled"}>
+            ${startLabel}
+          </button>
         </div>
       </div>
-
-      ${lockBlock}
-      ${pityBtn}
-
-      <button class="btn btn-primary" id="btnStartTask" ${canStart ? "" : "disabled"}>
-        🚀 ${t("home.startTaskBtn")}
-      </button>
     `;
 
     const startBtn = document.getElementById("btnStartTask");
     if (startBtn && canStart) startBtn.onclick = startBasicQuest;
     const redeemBtn = document.getElementById("btnRedeemStars");
     if (redeemBtn) redeemBtn.onclick = () => prepareChest(true);
+    const hudStars = document.getElementById("hudStars");
+    if (hudStars && state.stars >= 10) {
+      hudStars.onclick = () => prepareChest(true);
+    }
+
+    // Auto-speak welcome greeting via Web Speech API (with automatic first-tap fallback if browser blocks autoplay)
+    triggerHomeGreeting(greeting, `${state.lang}:${greetMode}`);
   }
 
   // Convert Regional Indicator flag emoji (e.g. 🇨🇦 -> "ca") into real full-color SVG flags (fixes Windows "CA"/"US" text bug!)
@@ -1118,12 +1211,19 @@
     }
     return null;
   }
-  function renderIconToken(tok) {
+  function renderIconToken(tok, inline = false) {
     const code = flagEmojiToCode(tok);
     if (code && AVAILABLE_FLAG_CODES.has(code)) {
-      return `<img class="inline-flag-svg" src="../assets/question-visuals/flags/${code}.svg" alt="${code.toUpperCase()}" />`;
+      return `<img class="inline-flag-svg${inline ? " sm" : ""}" src="../assets/question-visuals/flags/${code}.svg" alt="${code.toUpperCase()}" />`;
     }
-    return tok;
+    if (inline) {
+      return `<span class="q-inline-emoji" aria-hidden="true">${tok}</span>`;
+    }
+    return `<span class="q-emoji-glyph" aria-hidden="true">${tok}</span>`;
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   }
 
   function buildRichVisualFallback(q) {
@@ -1135,26 +1235,81 @@
       .replace(/[\uFE0F\u200D]/g, "")
       .replace(/\s+/g, " ")
       .trim();
+
+    // Case 1: Pure icons / operators only (e.g., 🍎🍎🍎 + 🍌🍌 or 🧊 + ☀️ ➡️ 💧)
     const onlyOperators = cueRaw && !/[A-Za-z0-9\u4e00-\u9fff]/.test(cueRaw);
-    if (onlyOperators) {
-      const renderedInline = raw.replace(emojiRegex, m => renderIconToken(m));
+    if (onlyOperators || !cueRaw) {
+      const tokens = [];
+      let lastIdx = 0;
+      for (const m of raw.matchAll(emojiRegex)) {
+        const before = raw.slice(lastIdx, m.index).trim();
+        if (before) tokens.push(`<span class="q-rich-op">${escapeHtml(before)}</span>`);
+        tokens.push(renderIconToken(m[0], false));
+        lastIdx = m.index + m[0].length;
+      }
+      const after = raw.slice(lastIdx).trim();
+      if (after) tokens.push(`<span class="q-rich-op">${escapeHtml(after)}</span>`);
+      const manyCls = foundEmojis.length >= 4 ? " many" : "";
       return `
         <div class="q-rich-card theme-${q.subject || "math"}">
-          <div class="q-rich-icons many" style="letter-spacing:2px">${renderedInline}</div>
+          <div class="q-rich-icons${manyCls}">${tokens.join("") || renderIconToken(SUBJECT_EMOJI[q.subject] || "✨", false)}</div>
         </div>
       `;
     }
-    const iconHtml = foundEmojis.length > 0
-      ? foundEmojis.slice(0, 5).map(renderIconToken).join(" ")
-      : (SUBJECT_EMOJI[q.subject] || "✨");
-    // Keep cue concise & scannable (cleanly split by ｜ and trim verbose clutter)
-    const parts = cueRaw.split(/[｜|]+/).map(s => s.trim()).filter(Boolean).slice(0, 2);
-    const cueHtml = parts.map(p => p.length > 18 ? p.slice(0, 17) + "…" : p).join(`<span class="cue-sep">｜</span>`);
-    const manyCls = foundEmojis.length >= 4 ? " many" : "";
+
+    // Detect if emojis are inline meaning-bearing symbols inside equations / grids / comparisons (LOG / MATH / SCI / DLF)
+    const hasInlineFormulaOrGrid =
+      (/(?:[＋+\-－×÷＝=＞＜]|第\d行|行\d|上排\[|①|②|③|：|→)/.test(raw) &&
+        (q.subject === "logic" || q.subject === "math" || q.subject === "science")) ||
+      /(?:🅰|🅱)/.test(raw);
+
+    // Deduplicate top hero icons cleanly so Layer 1 stays crisp & uncluttered
+    const uniqueIcons = [];
+    for (const em of foundEmojis) {
+      if (!uniqueIcons.includes(em)) uniqueIcons.push(em);
+      if (uniqueIcons.length >= 5) break;
+    }
+    const heroIcons = uniqueIcons.length > 0 ? uniqueIcons : [SUBJECT_EMOJI[q.subject] || "✨"];
+
+    let cueLines = [];
+    if (hasInlineFormulaOrGrid) {
+      // Preserve inline emojis inside each pipe-separated line so zero logic/math clues are ever lost!
+      const rawParts = raw.split(/[｜|]+/).map(s => s.trim()).filter(Boolean);
+      cueLines = rawParts.map(part => {
+        let html = "";
+        let last = 0;
+        for (const m of part.matchAll(emojiRegex)) {
+          html += escapeHtml(part.slice(last, m.index));
+          html += renderIconToken(m[0], true);
+          last = m.index + m[0].length;
+        }
+        html += escapeHtml(part.slice(last));
+        return html;
+      });
+    } else {
+      // Standard layered card: clean emojis on top, full untruncated natural-wrapping text below
+      const textParts = cueRaw.split(/[｜|]+/).map(s => s.trim()).filter(Boolean);
+      if (textParts.length >= 2 && cueRaw.length <= 22) {
+        cueLines = [textParts.map(escapeHtml).join(`<span class="cue-sep">｜</span>`)];
+      } else {
+        cueLines = textParts.map(escapeHtml);
+      }
+    }
+
+    const totalTextLen = cueRaw.length;
+    const isLong = totalTextLen > 24 || cueLines.length >= 3;
+    let cueSizeCls = "";
+    if (totalTextLen >= 44 || cueLines.length >= 3) cueSizeCls = " cue-lg";
+    else if (totalTextLen >= 22 || cueLines.length === 2) cueSizeCls = " cue-md";
+
+    const iconRowCls = isLong ? " compact" : (heroIcons.length >= 4 ? " many" : "");
+    const iconHtml = (isLong ? heroIcons.slice(0, 4) : heroIcons).map(em => renderIconToken(em, false)).join("");
+    const cueInnerHtml = cueLines.map(line => `<div class="cue-line">${line}</div>`).join("");
+
     return `
-      <div class="q-rich-card theme-${q.subject || "math"}">
-        <div class="q-rich-icons${manyCls}">${iconHtml}</div>
-        ${cueHtml ? `<div class="q-rich-cue">${cueHtml}</div>` : ""}
+      <div class="q-rich-card theme-${q.subject || "math"}${isLong ? " layered-long" : ""}">
+        <div class="q-rich-icons${iconRowCls}">${iconHtml}</div>
+        ${cueInnerHtml ? `<div class="q-rich-cue${cueSizeCls}">${cueInnerHtml}</div>` : ""}
       </div>
     `;
   }
@@ -1372,13 +1527,16 @@
       return;
     }
 
-    const isSisterScene = session.level === 1;
-    const playingSceneSrc = isSisterScene
-      ? "assets/characters/play_sister.jpg"
-      : "assets/characters/play_hero.jpg";
-    const screenModeCls = isSisterScene ? "mode-sister" : "mode-hero";
+    const playingSceneMap = {
+      1: { src: "assets/characters/play_sister.jpg", cls: "mode-sister" },
+      2: { src: "assets/characters/play_hero.jpg", cls: "mode-hero" },
+      3: { src: "assets/characters/play_brother.jpg", cls: "mode-brother" }
+    };
+    const activeScene = playingSceneMap[session.level] || playingSceneMap[2];
+    const playingSceneSrc = activeScene.src;
+    const screenModeCls = activeScene.cls;
     const dadWarnBadge = isWarn
-      ? `<img class="play-scene-dad" src="${getCharImg("dad", "gentle_warn")}" alt="${getCharName("dad")}" />`
+      ? `<img class="play-scene-dad ${session.level === 3 ? "pos-left" : ""}" src="${getCharImg("dad", "gentle_warn")}" alt="${getCharName("dad")}" />`
       : "";
     const miniLabel = state.lang === "zh-Hant" ? "剩餘時間" : "TIME LEFT";
 
@@ -1470,11 +1628,47 @@
       render();
     };
     document.getElementById("btnSoundToggle").onclick = () => {
+      if (view === "home") {
+        const isSpeakingNow = ("speechSynthesis" in window) && window.speechSynthesis.speaking;
+        if (!state.soundOn) {
+          state.soundOn = true;
+          saveState();
+          renderTopBar();
+          triggerHomeGreeting(lastHomeGreetingText || t("home.greetingIdle"), `${state.lang}:manual`, true);
+          showToast(state.lang === "zh-Hant" ? "🔊 已開啟並朗讀歡迎語" : "🔊 Voice on — playing greeting");
+        } else if (isSpeakingNow) {
+          window.speechSynthesis.cancel();
+          clearPendingHomeGreeting();
+          state.soundOn = false;
+          saveState();
+          renderTopBar();
+          showToast(state.lang === "zh-Hant" ? "🔇 語音朗讀已靜音" : "🔇 Voice muted");
+        } else {
+          triggerHomeGreeting(lastHomeGreetingText || t("home.greetingIdle"), `${state.lang}:replay`, true);
+          showToast(state.lang === "zh-Hant" ? "🔊 重播歡迎語中…" : "🔊 Replaying welcome greeting...");
+        }
+        return;
+      }
       state.soundOn = !state.soundOn;
+      if (!state.soundOn && ("speechSynthesis" in window)) window.speechSynthesis.cancel();
       saveState();
       renderTopBar();
       showToast(state.soundOn ? "🔊 語音朗讀已開啟" : "🔇 語音朗讀已靜音");
     };
+
+    const viewportBtn = document.getElementById("dtToggleViewport");
+    if (viewportBtn) {
+      viewportBtn.onclick = () => {
+        const stage = document.querySelector(".stage");
+        const isIpad = stage.classList.toggle("preview-ipad");
+        viewportBtn.textContent = isIpad
+          ? "📱 切換返 iPhone 直向 (390×844)"
+          : "📲 預覽 iPad 橫向 (1024×768)";
+        showToast(isIpad
+          ? "📲 已切換為 iPad 橫向預覽（1024×768 · scaledToFit）"
+          : "📱 已切換回 iPhone 直向預覽（390×844）");
+      };
+    }
     document.getElementById("btnParentZone").onclick = () => {
       openParentalGate(openParentSettingsModal, "settings");
     };
@@ -1484,6 +1678,52 @@
       body.classList.toggle("collapsed");
       document.getElementById("demoChevron").textContent = body.classList.contains("collapsed") ? "▸" : "▾";
     };
+
+    const demoLongBtn = document.getElementById("dtDemoLongCue");
+    if (demoLongBtn) {
+      demoLongBtn.onclick = () => {
+        hideFeedbackOverlay();
+        closeModal();
+        const sampleIds = ["GEO-L3-08", "LOG-L2-14", "CAP-L2-09", "DLF-L3-24"];
+        const found = [];
+        sampleIds.forEach(id => {
+          Object.values(DATA.banks || {}).forEach(bank => {
+            const match = (bank.questions || []).find(item => item.id === id);
+            if (match) {
+              found.push({
+                ...match,
+                subject: match.subject || bank.subject,
+                grade: match.grade || (bank.grade === "L2-L3" ? `L${match.level || 2}` : bank.grade)
+              });
+            }
+          });
+        });
+        if (found.length === 0) return;
+        preloadSessionAssets(found);
+        session = {
+          grade: "P4",
+          level: 3,
+          basicQuestions: found,
+          bonusQuestions: [],
+          qIndex: 0,
+          basicCorrect: 0,
+          bonusCorrect: 0,
+          correctStreak: 0,
+          earnedMinutes: BASIC_FLOOR_MIN,
+          answered: false,
+          selectedIdx: null,
+          actionCard: null,
+          chestResult: null,
+          chestOpened: false,
+          playRemainingSec: 0,
+          warned5Min: false
+        };
+        view = "quiz_basic";
+        render();
+        document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast("🔎 已載入 4 條原截斷長題（GEO-L3-08 / LOG / CAP / DLF）！");
+      };
+    }
 
     const demo3dBtn = document.getElementById("dtDemo3D");
     if (demo3dBtn) {
@@ -1546,9 +1786,9 @@
         hideFeedbackOverlay();
         closeModal();
         const useLv = nextPreviewLevel;
-        nextPreviewLevel = useLv === 1 ? 2 : 1;
+        nextPreviewLevel = useLv === 1 ? 2 : useLv === 2 ? 3 : 1;
         session = {
-          grade: useLv === 1 ? "K2" : "P2",
+          grade: useLv === 1 ? "K2" : useLv === 2 ? "P2" : "P5",
           level: useLv,
           basicQuestions: [],
           bonusQuestions: [],
@@ -1569,9 +1809,12 @@
         view = "play_timer";
         render();
         document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
-        showToast(useLv === 1
-          ? "🎮 預覽：小魔王妹妹（Level 1 · 平板倒數）— 再撳可切換主角！"
-          : "🎮 預覽：小魔王主角（Level 2–3 · 電視倒數）— 再撳可切換妹妹！");
+        const toastMap = {
+          1: "🎮 預覽：小魔王妹妹（Level 1 · 平板倒數）— 再撳切換 Level 2 主角！",
+          2: "🎮 預覽：小魔王主角（Level 2 · 電視倒數）— 再撳切換 Level 3 大哥！",
+          3: "🎮 預覽：小魔王大哥（Level 3 · 公園戶外倒數）— 再撳返回 Level 1！"
+        };
+        showToast(toastMap[useLv] || toastMap[2]);
       };
     }
 

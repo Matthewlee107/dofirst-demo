@@ -359,7 +359,7 @@
                                               "zh-Hant":  "記住三色回收口訣：「藍廢紙、黃鋁罐、啡膠樽」！紙皮同報紙放藍色箱就可以再造紙張。",
                                               "en":  "In Hong Kong and Macau, the blue bin is for paper, yellow is for metals, and brown is for plastics!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_recycling_bins.jpg"
                       },
                       {
                           "id":  "SCI-K3-10",
@@ -398,7 +398,7 @@
                                               "zh-Hant":  "塑膠樽乾淨回收要放「啡色」回收箱，等佢有機會循環再造成有用物品！",
                                               "en":  "Clean plastic bottles go into the brown recycling bin so they can be recycled instead of filling landfills!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_recycling_bins.jpg"
                       },
                       {
                           "id":  "SCI-K3-11",
@@ -593,7 +593,7 @@
                                               "zh-Hant":  "飲品鋁罐屬於金屬，要放入「黃色」鋁罐回收箱，唔好同膠樽或廢紙撈埋！",
                                               "en":  "Aluminum drink cans are metal, so they go into the yellow bin for recycling!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/dlf_recycling_bins.jpg"
                       },
                       {
                           "id":  "SCI-K3-16",

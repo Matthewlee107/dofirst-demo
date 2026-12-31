@@ -134,7 +134,7 @@
                                               "zh-Hant":  "韓國嘅首都係「首爾」，景福宮同南山首爾塔都喺呢個城市入面！",
                                               "en":  "Seoul is the capital of South Korea, home to Gyeongbokgung Palace and N Seoul Tower!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_seoul.jpg"
                       },
                       {
                           "id":  "CAP-L2-04",
@@ -260,7 +260,7 @@
                                               "zh-Hant":  "泰國嘅首都係「曼谷」，位於湄南河畔，既有大皇宮亦都有好熱鬧嘅水上市場同夜市！",
                                               "en":  "Bangkok is the capital of Thailand, known for its Grand Palace, bustling markets, and tuk-tuks along the Chao Phraya River!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_bangkok.jpg"
                       },
                       {
                           "id":  "CAP-L2-07",
@@ -386,7 +386,7 @@
                                               "zh-Hant":  "印尼嘅首都係「雅加達」！佢係東南亞人口最多嘅大城市之一，峇里島就係另外一個渡假海島。",
                                               "en":  "Jakarta is the capital of Indonesia! It is a bustling city on Java, while Bali is a separate resort island."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_jakarta.jpg"
                       },
                       {
                           "id":  "CAP-L2-10",
@@ -428,7 +428,7 @@
                                               "zh-Hant":  "菲律賓嘅首都係「馬尼拉」！馬尼拉灣嘅日落好靚，街頭亦充滿色彩鮮艷嘅吉普尼小巴。",
                                               "en":  "Manila is the capital of the Philippines, famous for Manila Bay sunsets, Rizal Park, and colorful jeepneys!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_manila.jpg"
                       },
                       {
                           "id":  "CAP-L2-11",
@@ -470,7 +470,7 @@
                                               "zh-Hant":  "印度嘅首都係「新德里」！好出名嘅白色泰姬陵就喺鄰近嘅阿格拉，而孟買就係電影寶萊塢所在地。",
                                               "en":  "New Delhi is the capital of India! While the Taj Mahal is in nearby Agra and Mumbai is known for Bollywood, New Delhi is the capital."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_new_delhi.jpg"
                       },
                       {
                           "id":  "CAP-L2-12",
@@ -512,7 +512,7 @@
                                               "zh-Hant":  "荷蘭嘅首都係「阿姆斯特丹」！全城有過百條運河同過千座橋，小朋友同大人都鍾意踩單車代步。",
                                               "en":  "Amsterdam is the capital of the Netherlands! It has over a hundred canals and more bicycles than people."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_amsterdam.jpg"
                       },
                       {
                           "id":  "CAP-L2-13",
@@ -554,7 +554,7 @@
                                               "zh-Hant":  "奧地利嘅首都係「維也納」！美泉宮同每年舉行新年音樂會嘅金色大廳都喺維也納。",
                                               "en":  "Vienna is the capital of Austria, famous for Schönbrunn Palace, classical music concerts, and Viennese apple strudel!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_vienna.jpg"
                       },
                       {
                           "id":  "CAP-L2-14",
@@ -596,7 +596,7 @@
                                               "zh-Hant":  "丹麥嘅首都係「哥本哈根」！小美人魚銅像、新港彩色屋同百年趣伏里公園都喺呢座海港城市。",
                                               "en":  "Copenhagen is the capital of Denmark, where you can visit the Little Mermaid statue, Nyhavn harbor, and Tivoli Gardens!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_copenhagen.jpg"
                       },
                       {
                           "id":  "CAP-L2-15",
@@ -638,7 +638,7 @@
                                               "zh-Hant":  "俄羅斯嘅首都係「莫斯科」！紅場旁邊嘅聖瓦西里大教堂有好靚嘅七彩洋蔥形屋頂。",
                                               "en":  "Moscow is the capital of Russia, famous for Red Square, the Kremlin, and colorful St. Basil\u0027s Cathedral!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_moscow.jpg"
                       },
                       {
                           "id":  "CAP-L2-16",
@@ -680,7 +680,7 @@
                                               "zh-Hant":  "墨西哥嘅首都就係「墨西哥城」！好多首都都會同國家個名好似或者加個「城」字，好易記。",
                                               "en":  "Mexico City is the capital of Mexico! Just like Guatemala City or Panama City, its name includes the country\u0027s name."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_mexico_city.jpg"
                       },
                       {
                           "id":  "CAP-L2-17",
@@ -722,7 +722,7 @@
                                               "zh-Hant":  "尼泊爾嘅首都係「加德滿都」！佢四周被雪山環抱，係去珠穆朗瑪峰地區嘅重要門戶。",
                                               "en":  "Kathmandu is the capital of Nepal, surrounded by the Himalayan mountains and filled with historic squares and temples!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_kathmandu.jpg"
                       },
                       {
                           "id":  "CAP-L2-18",
@@ -764,7 +764,7 @@
                                               "zh-Hant":  "柬埔寨嘅首都係「金邊」！河畔嘅大王宮金光閃閃，而世界奇蹟吳哥窟就位於西北方嘅暹粒。",
                                               "en":  "Phnom Penh is the capital of Cambodia, set along the Mekong River, whereas Angkor Wat is located in Siem Reap!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_phnom_penh.jpg"
                       },
                       {
                           "id":  "CAP-L2-19",
@@ -806,7 +806,7 @@
                                               "zh-Hant":  "冰島嘅首都係「雷克雅未克」，意思係「冒煙嘅海灣」，因為古代維京人見到海邊溫泉冒出白煙而改呢個名！",
                                               "en":  "Reykjavik is the capital of Iceland! Its name means \u0027Smoky Bay,\u0027 named by early settlers who saw steam rising from hot springs."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_reykjavik.jpg"
                       },
                       {
                           "id":  "CAP-L2-20",
@@ -848,7 +848,7 @@
                                               "zh-Hant":  "肯亞嘅首都係「內羅畢」！佢係世界上極少數喺首都邊界入面就有大型野生動物國家公園嘅城市。",
                                               "en":  "Nairobi is the capital of Kenya! It is famous for Nairobi National Park, where wild animals roam right next to the city."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_nairobi.jpg"
                       },
                       {
                           "id":  "CAP-L2-21",
@@ -890,7 +890,7 @@
                                               "zh-Hant":  "紐約係美國人口最多嘅城市，但真正嘅首都係「華盛頓特區」，白宮同林肯紀念堂都喺嗰度！",
                                               "en":  "New York City is the largest US city, but Washington, D.C. is the capital where the White House and Lincoln Memorial are located!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_washington_dc.jpg"
                       },
                       {
                           "id":  "CAP-L2-22",
@@ -932,7 +932,7 @@
                                               "zh-Hant":  "係「坎培拉」！當年悉尼同墨爾本都好想做首都，最後大家決定喺佢哋中間起咗坎培拉做首都！",
                                               "en":  "Canberra! Because both Sydney and Melbourne wanted to be the capital, Australia built Canberra right between them as a fair compromise!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_canberra.jpg"
                       },
                       {
                           "id":  "CAP-L2-23",
@@ -974,7 +974,7 @@
                                               "zh-Hant":  "係「威靈頓」！佢仲係世界位置最南嘅國家首都，因為海峽海風好強，成日被叫做「風之城」。",
                                               "en":  "Wellington! It is the world\u0027s southernmost capital of a country and sits right on a breezy harbor at the southern tip of the North Island."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_wellington.jpg"
                       },
                       {
                           "id":  "CAP-L2-24",
@@ -1016,7 +1016,7 @@
                                               "zh-Hant":  "係「阿布扎比」！杜拜係阿聯酋最熱鬧嘅商業旅遊城市之一，而阿布扎比先至係聯邦政府所在嘅首都。",
                                               "en":  "Abu Dhabi! While Dubai is famous for skyscrapers and shopping, Abu Dhabi is the capital of the United Arab Emirates."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_abu_dhabi.jpg"
                       },
                       {
                           "id":  "CAP-L2-25",
@@ -1058,7 +1058,7 @@
                                               "zh-Hant":  "土耳其嘅首都係「安卡拉」！「安哥拉兔」同「安哥拉山羊」個名都係源自呢個地方舊時嘅稱呼。",
                                               "en":  "Ankara is the capital of Turkey! Istanbul is the largest historic city, while Ankara in central Turkey is the nation\u0027s capital."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_ankara.jpg"
                       },
                       {
                           "id":  "CAP-L3-01",
@@ -1142,7 +1142,7 @@
                                               "zh-Hant":  "德國嘅首都係「柏林」！布蘭登堡門係柏林最出名嘅地標，見證咗德國走向統一嘅歷史。",
                                               "en":  "Berlin is the capital of Germany! The Brandenburg Gate stands in the heart of Berlin as a famous symbol of peace and unity."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_berlin.jpg"
                       },
                       {
                           "id":  "CAP-L3-03",
@@ -1184,7 +1184,7 @@
                                               "zh-Hant":  "西班牙嘅首都係「馬德里」，位於西班牙正中心，王宮同著名藝術館都喺嗰度！",
                                               "en":  "Madrid is the capital of Spain, located right in the center of the country and home to its Royal Palace and world-class museums!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_madrid.jpg"
                       },
                       {
                           "id":  "CAP-L3-04",
@@ -1226,7 +1226,7 @@
                                               "zh-Hant":  "希臘嘅首都係「雅典」！每次奧運聖火傳遞都同希臘有深厚淵源，雅典亦係現代奧運喺 1896 年重開嘅起點。",
                                               "en":  "Athens is the capital of Greece! It hosted the first modern Olympic Games in 1896 and preserves the ancient Acropolis."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_athens.jpg"
                       },
                       {
                           "id":  "CAP-L3-05",
@@ -1310,7 +1310,7 @@
                                               "zh-Hant":  "馬來西亞嘅首都係「吉隆坡」！標誌性嘅雙峰塔就企喺市中心，係世界著名嘅高樓地標。",
                                               "en":  "Kuala Lumpur is the capital of Malaysia, famous for its glittering Petronas Twin Towers and multicultural street food!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_kuala_lumpur.jpg"
                       },
                       {
                           "id":  "CAP-L3-07",
@@ -1352,7 +1352,7 @@
                                               "zh-Hant":  "越南嘅首都係北部嘅「河內」！胡志明市雖然係最大商業城市，但歷史悠久嘅河內先係政治同文化首都。",
                                               "en":  "Hanoi, in northern Vietnam, is the capital! While Ho Chi Minh City is the largest commercial city, historic Hanoi is the capital."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_hanoi.jpg"
                       },
                       {
                           "id":  "CAP-L3-08",
@@ -1394,7 +1394,7 @@
                                               "zh-Hant":  "係「伯爾尼」（Bern）！個名仲同德文嘅「熊」讀音相似，所以城入面到處都有可愛嘅熊雕塑同熊公園。",
                                               "en":  "Bern! Its name sounds like the German word for bear, and the medieval old town is filled with bear fountains and the famous Bear Park!"
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_bern.jpg"
                       },
                       {
                           "id":  "CAP-L3-09",
@@ -1436,7 +1436,7 @@
                                               "zh-Hant":  "比利時嘅首都係「布魯塞爾」！好多國際漫畫博物館同《丁丁歷險記》壁畫亦都喺布魯塞爾街頭搵到。",
                                               "en":  "Brussels is the capital of Belgium! It is known for its Grand Place, Belgian waffles, comic-strip murals, and European institutions."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_brussels.jpg"
                       },
                       {
                           "id":  "CAP-L3-10",
@@ -1478,7 +1478,7 @@
                                               "zh-Hant":  "瑞典嘅首都係「斯德哥爾摩」！老城區色彩繽紛，仲有保存咗十七世紀整艘古木戰艦嘅瓦薩沉船博物館。",
                                               "en":  "Stockholm is the capital of Sweden! Its historic Old Town sits on islands connected by bridges and hosts the annual Nobel festivities."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_stockholm.jpg"
                       },
                       {
                           "id":  "CAP-L3-11",
@@ -1520,7 +1520,7 @@
                                               "zh-Hant":  "挪威嘅首都係「奧斯陸」！每年諾貝爾和平獎亦係特別喺奧斯陸頒發（其餘諾貝爾獎則喺斯德哥爾摩頒發）。",
                                               "en":  "Oslo is the capital of Norway! It sits at the head of the Oslofjord and is also where the Nobel Peace Prize is awarded each year."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_oslo.jpg"
                       },
                       {
                           "id":  "CAP-L3-12",
@@ -1562,7 +1562,7 @@
                                               "zh-Hant":  "芬蘭嘅首都係「赫爾辛基」！從赫爾辛基市集廣場搭短程渡輪，好快就可以去到世界遺產「芬蘭堡」小島。",
                                               "en":  "Helsinki is the capital of Finland! Just a short ferry ride from its market square lies the historic sea fortress of Suomenlinna."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_helsinki.jpg"
                       },
                       {
                           "id":  "CAP-L3-13",
@@ -1604,7 +1604,7 @@
                                               "zh-Hant":  "愛爾蘭嘅首都係「都柏林」！利菲河穿過市中心，聖三一學院圖書館仲保存住過千年歷史嘅《凱爾經》手抄本。",
                                               "en":  "Dublin is the capital of Ireland! The River Liffey runs through the city, and Trinity College preserves the ancient Book of Kells."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_dublin.jpg"
                       },
                       {
                           "id":  "CAP-L3-14",
@@ -1646,7 +1646,7 @@
                                               "zh-Hant":  "波蘭嘅首都係「華沙」！華沙嘅市徽正正係手持劍與盾嘅「華沙美人魚」，代表保護城市嘅勇氣。",
                                               "en":  "Warsaw is the capital of Poland! Its historic Old Town is a UNESCO World Heritage site celebrated for its remarkable post-war restoration."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_warsaw.jpg"
                       },
                       {
                           "id":  "CAP-L3-15",
@@ -1688,7 +1688,7 @@
                                               "zh-Hant":  "捷克嘅首都係「布拉格」！佢嘅歷史中心保存咗中世紀街道同城堡，係歐洲最受歡迎嘅文化古城之一。",
                                               "en":  "Prague is the capital of Czechia! Visitors gather below its 1410 Astronomical Clock every hour to watch the wooden figures chime."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_prague.jpg"
                       },
                       {
                           "id":  "CAP-L3-16",
@@ -1730,7 +1730,7 @@
                                               "zh-Hant":  "係「布達佩斯」！1873 年布達、老布達同佩斯正式合併，成為今日多瑙河畔華麗嘅匈牙利首都。",
                                               "en":  "Budapest! Buda and Pest officially united in 1873, creating one grand capital city famous for its riverfront Parliament and thermal baths."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_budapest.jpg"
                       },
                       {
                           "id":  "CAP-L3-17",
@@ -1772,7 +1772,7 @@
                                               "zh-Hant":  "阿根廷嘅首都係「布宜諾斯艾利斯」！呢度仲有由舊劇院改建而成、世界聞名嘅雅典人書店。",
                                               "en":  "Buenos Aires is the capital of Argentina! It is famous for tango, wide avenues, football culture, and grand bookstores."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_buenos_aires.jpg"
                       },
                       {
                           "id":  "CAP-L3-18",
@@ -1814,7 +1814,7 @@
                                               "zh-Hant":  "秘魯嘅首都係「利馬」！佢坐落喺太平洋岸邊，武器廣場同殖民時期陽台建築保存得好完整。",
                                               "en":  "Lima is the capital of Peru! Located along the Pacific coast, it is celebrated for its historic center and world-famous cuisine."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_lima.jpg"
                       },
                       {
                           "id":  "CAP-L3-19",
@@ -1856,7 +1856,7 @@
                                               "zh-Hant":  "沙特阿拉伯嘅首都係「利雅得」！紅海海港大城吉達雖然好出名，但位於內陸高原綠洲嘅利雅得先係首都。",
                                               "en":  "Riyadh is the capital of Saudi Arabia! While Jeddah is a major Red Sea port, inland Riyadh is the nation\u0027s capital."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_riyadh.jpg"
                       },
                       {
                           "id":  "CAP-L3-20",
@@ -1898,7 +1898,7 @@
                                               "zh-Hant":  "蒙古嘅首都係「烏蘭巴托」！因為遠離海洋又處於高海拔，佢經常被稱為世界上冬天最寒冷嘅首都之一。",
                                               "en":  "Ulaanbaatar is the capital of Mongolia! High on the Mongolian plateau far from any ocean, it is one of the coldest capitals in winter."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_ulaanbaatar.jpg"
                       },
                       {
                           "id":  "CAP-L3-21",
@@ -1940,7 +1940,7 @@
                                               "zh-Hant":  "加拿大嘅首都係「渥太華」！當年挑選首都時，特登揀咗位置喺講英文同講法文地區之間嘅渥太華。",
                                               "en":  "Ottawa is the capital of Canada! It was chosen partly because it sits right along the border between Canada\u0027s English- and French-speaking regions."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_ottawa.jpg"
                       },
                       {
                           "id":  "CAP-L3-22",
@@ -1982,7 +1982,7 @@
                                               "zh-Hant":  "係「巴西利亞」！巴西以前嘅首都在里約熱內盧，為咗帶動內陸地區發展，先專登搬去新設計嘅巴西利亞。",
                                               "en":  "Brasília! Rio de Janeiro used to be Brazil\u0027s capital, until Brazil built Brasília in the country\u0027s interior to help develop the inland regions."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_brasilia.jpg"
                       },
                       {
                           "id":  "CAP-L3-23",
@@ -2024,7 +2024,7 @@
                                               "zh-Hant":  "摩洛哥嘅首都係「拉巴特」！拉巴特既有大西洋海風同整潔花園大道，亦保留咗迷人嘅藍白古城堡。",
                                               "en":  "Rabat is the capital of Morocco! While Casablanca is the commercial hub, coastal Rabat is the political capital with rich heritage."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_rabat.jpg"
                       },
                       {
                           "id":  "CAP-L3-24",
@@ -2066,7 +2066,7 @@
                                               "zh-Hant":  "智利嘅首都係「聖地牙哥」！搭纜車上聖克里斯托瓦爾山，可以同時睇到高樓大廈同壯觀雪山同框。",
                                               "en":  "Santiago is the capital of Chile! From San Cristóbal Hill, you can enjoy a panoramic view of the city with the snowy Andes behind it."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_santiago.jpg"
                       },
                       {
                           "id":  "CAP-L3-25",
@@ -2108,7 +2108,7 @@
                                               "zh-Hant":  "哥倫比亞嘅首都係「波哥大」！雖然哥倫比亞靠近赤道，但因為波哥大喺高海拔高原上，全年天氣都清涼舒適。",
                                               "en":  "Bogotá is the capital of Colombia! Even though Colombia is near the equator, Bogotá\u0027s high elevation keeps its weather cool and spring-like."
                                           },
-                          "visualImage":  ""
+                          "visualImage":  "assets/questions/cap_bogota.jpg"
                       }
                   ]
 }
