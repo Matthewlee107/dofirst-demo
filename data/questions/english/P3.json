@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "english",
-  "subjectName": {
-    "zh-Hant": "英文",
-    "en": "English"
-  },
-  "grade": "P3",
-  "level": 2,
-  "age": 8,
-  "curriculumScope": "香港 EDB《小學英國語文課程指引》（KS1 小三）＆澳門 DSEDJ《小學英文基本學力要求》（P3 過去經歷、比較與社區指示）",
-  "questions": [
-    {
-      "id": "ENG-P3-01",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（在日記中講述過去發生的週末活動）",
-      "thinkingSkill": "用過去式自然記錄週末去動物園的經歷",
-      "visualEmoji": "🐼🦒📔",
-      "prompt": {
-        "zh-Hant": "你喺英文日記寫返尋日同家人去香港公園或者動物園玩。邊句寫啱尋日發生嘅事？",
-        "en": "You are writing a diary about going to the zoo yesterday with your family. Which sentence is right?"
-      },
-      "speechText": {
-        "zh-Hant": "你喺英文日記寫返尋日同家人去動物園玩。邊句寫啱尋日發生嘅事？",
-        "en": "You are writing a diary about going to the zoo yesterday with your family. Which sentence is right?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Yesterday I go to the zoo.",
-          "Yesterday I went to the zoo.",
-          "Yesterday I am going to the zoo.",
-          "Yesterday I goes to the zoo."
-        ],
-        "en": [
-          "Yesterday I go to the zoo.",
-          "Yesterday I went to the zoo.",
-          "Yesterday I am going to the zoo.",
-          "Yesterday I goes to the zoo."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "尋日（Yesterday）已經過去咗，go 要變成 went：Yesterday I went to the zoo。",
-        "en": "Since it happened yesterday, 'go' changes to 'went': Yesterday I went to the zoo."
-      }
-    },
-    {
-      "id": "ENG-P3-02",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（分享上週家庭聚會）",
-      "thinkingSkill": "選擇正確的過去式動詞描述飲茶經歷",
-      "visualEmoji": "🥟🫖👨👩👧",
-      "prompt": {
-        "zh-Hant": "上個星期日你同公公婆婆去酒樓飲茶，食咗好多蝦餃燒賣！點樣同老師分享？",
-        "en": "Last Sunday you had dim sum with your grandparents and ate lots of har gow! How do you tell your teacher?"
-      },
-      "speechText": {
-        "zh-Hant": "上個星期日你同公公婆婆去酒樓飲茶，食咗好多蝦餃燒賣！點樣同老師分享？",
-        "en": "Last Sunday you had dim sum with your grandparents and ate lots of har gow! How do you tell your teacher?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Last Sunday we eat dim sum.",
-          "Last Sunday we eating dim sum.",
-          "Last Sunday we eats dim sum.",
-          "Last Sunday we ate dim sum."
-        ],
-        "en": [
-          "Last Sunday we eat dim sum.",
-          "Last Sunday we eating dim sum.",
-          "Last Sunday we eats dim sum.",
-          "Last Sunday we ate dim sum."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "講上個星期日食過嘅嘢，eat 嘅過去式係 ate：Last Sunday we ate dim sum。",
-        "en": "For something you ate last Sunday, we use the past form 'ate'."
-      }
-    },
-    {
-      "id": "ENG-P3-03",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（詢問別人的週末生活）",
-      "thinkingSkill": "在日常對話中詢問過去發生的事",
-      "visualEmoji": "💬📅🎒",
-      "prompt": {
-        "zh-Hant": "星期一返到學校，你想問好朋友尋日做咗啲咩好玩嘅事，點問最自然？",
-        "en": "Back at school on Monday, you want to ask your best friend what fun things they did yesterday. How do you ask?"
-      },
-      "speechText": {
-        "zh-Hant": "星期一返到學校，你想問好朋友尋日做咗啲咩好玩嘅事，點問最自然？",
-        "en": "Back at school on Monday, you want to ask your best friend what fun things they did yesterday. How do you ask?"
-      },
-      "options": {
-        "zh-Hant": [
-          "What did you do yesterday?",
-          "What do you did yesterday?",
-          "What are you doing yesterday?",
-          "What did you does yesterday?"
-        ],
-        "en": [
-          "What did you do yesterday?",
-          "What do you did yesterday?",
-          "What are you doing yesterday?",
-          "What did you does yesterday?"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "問過去嘅事用 did 幫手，後面動詞用原本嘅 do，即係 What did you do yesterday?",
-        "en": "To ask about yesterday, we use 'did' plus the base verb 'do': What did you do yesterday?"
-      }
-    },
-    {
-      "id": "ENG-P3-04",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（在生活場景比較事物大小）",
-      "thinkingSkill": "觀察交通工具體積並作比較",
-      "visualEmoji": "🚌🚕📏",
-      "prompt": {
-        "zh-Hant": "喺馬路上見到一架雙層巴士同一架的士，雙層巴士大架好多！邊句講啱佢哋嘅比較？",
-        "en": "You see a double-decker bus and a taxi on the road. The bus has much more space! Which sentence compares them?"
-      },
-      "speechText": {
-        "zh-Hant": "喺馬路上見到一架雙層巴士同一架的士，雙層巴士大架好多！邊句講啱佢哋嘅比較？",
-        "en": "You see a double-decker bus and a taxi on the road. Which sentence compares them?"
-      },
-      "options": {
-        "zh-Hant": [
-          "The bus is big than the taxi.",
-          "The bus is biggest than the taxi.",
-          "The bus is bigger than the taxi.",
-          "The taxi is bigger than the bus."
-        ],
-        "en": [
-          "The bus is big than the taxi.",
-          "The bus is biggest than the taxi.",
-          "The bus is bigger than the taxi.",
-          "The taxi is bigger than the bus."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "兩樣嘢比較「大啲」要用 bigger than，巴士大過的士，所以係 The bus is bigger than the taxi。",
-        "en": "When comparing two vehicles, we say 'bigger than': The bus is bigger than the taxi."
-      }
-    },
-    {
-      "id": "ENG-P3-05",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（比較交通工具速度）",
-      "thinkingSkill": "連結香港／澳門生活常識比較移動速度",
-      "visualEmoji": "🚄🚲💨",
-      "prompt": {
-        "zh-Hant": "如果搭港鐵或者輕鐵去探朋友，一定比踏單車快好多！邊句英文啱？",
-        "en": "Going by train is much quicker than riding a bicycle! Which sentence says that?"
-      },
-      "speechText": {
-        "zh-Hant": "搭火車或者港鐵比踏單車快好多！邊句英文講得啱？",
-        "en": "Going by train is much quicker than riding a bicycle! Which sentence says that?"
-      },
-      "options": {
-        "zh-Hant": [
-          "A train is faster than a bicycle.",
-          "A bicycle is faster than a train.",
-          "A train is fast than a bicycle.",
-          "A train is more fast than a bicycle."
-        ],
-        "en": [
-          "A train is faster than a bicycle.",
-          "A bicycle is faster than a train.",
-          "A train is fast than a bicycle.",
-          "A train is more fast than a bicycle."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「快啲」係 faster，比單車快啲就係 A train is faster than a bicycle！",
-        "en": "'Faster than' compares speed between two things, and a train is faster than a bicycle."
-      }
-    },
-    {
-      "id": "ENG-P3-06",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（比較身高或建築物高度）",
-      "thinkingSkill": "透過日常觀察比較人物高度",
-      "visualEmoji": "🦒🌳📏",
-      "prompt": {
-        "zh-Hant": "你企喺 130 cm，哥哥有 155 cm。如果你想話「哥哥比我高」，邊句啱？",
-        "en": "You are 130 cm tall and your brother is 155 cm tall. How do you say your brother has more height?"
-      },
-      "speechText": {
-        "zh-Hant": "你有一百三十厘米高，哥哥有一百五十五厘米高。如果你想話哥哥比我高，邊句啱？",
-        "en": "You are 130 cm tall and your brother is 155 cm tall. How do you say your brother has more height?"
-      },
-      "options": {
-        "zh-Hant": [
-          "My brother is tall than me.",
-          "I am taller than my brother.",
-          "My brother is taller than me.",
-          "My brother is more tall than me."
-        ],
-        "en": [
-          "My brother is tall than me.",
-          "I am taller than my brother.",
-          "My brother is taller than me.",
-          "My brother is more tall than me."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "比較身高「高啲」係 taller than，哥哥高過你，所以係 My brother is taller than me。",
-        "en": "We say 'taller than' when comparing how tall two people are."
-      }
-    },
-    {
-      "id": "ENG-P3-07",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（在街上問路與聽懂方向指示）",
-      "thinkingSkill": "理解「向左轉」的實地指示",
-      "visualEmoji": "⬅️🚶‍♂️🏥",
-      "prompt": {
-        "zh-Hant": "有位遊客問路去醫院，你想同佢講「行到街口轉左」，英文應該點講？",
-        "en": "A visitor asks the way to the clinic. You want to tell them to turn to the left side at the corner. What do you say?"
-      },
-      "speechText": {
-        "zh-Hant": "有位遊客問路去診所，你想同佢講行到街口轉左，英文應該點講？",
-        "en": "A visitor asks the way to the clinic. You want to tell them to go to the left at the corner. What do you say?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Turn right at the corner.",
-          "Turn left at the corner.",
-          "Go down at the corner.",
-          "Stop on the corner."
-        ],
-        "en": [
-          "Turn right at the corner.",
-          "Turn left at the corner.",
-          "Go down at the corner.",
-          "Stop on the corner."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「轉左」係 Turn left，見到箭咀指去左邊就啱啦！",
-        "en": "'Turn left' tells someone to turn to the left side at the street corner."
-      }
-    },
-    {
-      "id": "ENG-P3-08",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（給遊客指路：一直向前行）",
-      "thinkingSkill": "準確運用「直行」指示方向",
-      "visualEmoji": "⬆️🛣️🚇",
-      "prompt": {
-        "zh-Hant": "有人問港鐵站點去，其實只要沿住呢條街「一直向前行」就會見到。點用英文講？",
-        "en": "Someone asks how to reach the MTR station. They just need to walk straight ahead along this road. How do you say it?"
-      },
-      "speechText": {
-        "zh-Hant": "有人問港鐵站點去，其實只要沿住呢條街一直向前行就會見到。點用英文講？",
-        "en": "Someone asks how to reach the MTR station. They just need to walk straight ahead along this road. How do you say it?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Turn back along this road.",
-          "Walk left along this road.",
-          "Jump up along this road.",
-          "Go straight ahead along this road."
-        ],
-        "en": [
-          "Turn back along this road.",
-          "Walk left along this road.",
-          "Jump up along this road.",
-          "Go straight ahead along this road."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「一直向前行」英文係 Go straight ahead，問路指路超有用！",
-        "en": "'Go straight ahead' means keep walking forward without turning."
-      }
-    },
-    {
-      "id": "ENG-P3-09",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（有禮貌地向陌生人問路）",
-      "thinkingSkill": "運用禮貌開頭語向社區人士求助",
-      "visualEmoji": "🙋‍♀️🗺️🏛️",
-      "prompt": {
-        "zh-Hant": "你同爸爸去澳門大三巴牌坊唔識路，想行埋去問警察叔叔，邊句開頭最有禮貌？",
-        "en": "You and Dad are looking for the Ruins of St. Paul's in Macau. How do you politely ask a police officer for help?"
-      },
-      "speechText": {
-        "zh-Hant": "你同爸爸去澳門大三巴牌坊唔識路，想行埋去問警察叔叔，邊句開頭最有禮貌？",
-        "en": "You and Dad are looking for the Ruins of St. Paul's in Macau. How do you politely ask a police officer for help?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Hey! Tell me where it is!",
-          "Excuse me, how do I get to the Ruins of St. Paul's?",
-          "You must take me to the Ruins of St. Paul's.",
-          "Why don't you know the Ruins of St. Paul's?"
-        ],
-        "en": [
-          "Hey! Tell me where it is!",
-          "Excuse me, how do I get to the Ruins of St. Paul's?",
-          "You must take me to the Ruins of St. Paul's.",
-          "Why don't you know the Ruins of St. Paul's?"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "問路講 'Excuse me, how do I get to...?'（唔該，請問點去……？），有禮貌又清晰！",
-        "en": "Starting with 'Excuse me, how do I get to...?' is polite and easy to understand."
-      }
-    },
-    {
-      "id": "ENG-P3-10",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（表達日常健康衛生習慣）",
-      "thinkingSkill": "把個人衛生習慣與頻率配對",
-      "visualEmoji": "🪥🦷✨",
-      "prompt": {
-        "zh-Hant": "牙醫話想牙齒健康，每日朝早同夜晚都要刷牙。英文點講「一日刷兩次牙」？",
-        "en": "The dentist says brushing every morning and every night keeps teeth healthy. How do you say that habit?"
-      },
-      "speechText": {
-        "zh-Hant": "牙醫話想牙齒健康，每日朝早同夜晚都要刷牙。英文點講一日刷兩次牙？",
-        "en": "The dentist says brushing every morning and every night keeps teeth healthy. How do you say that habit?"
-      },
-      "options": {
-        "zh-Hant": [
-          "I brush my teeth twice a day.",
-          "I brush my teeth twice a year.",
-          "I never brush my teeth.",
-          "I brush my teeth once a week."
-        ],
-        "en": [
-          "I brush my teeth twice a day.",
-          "I brush my teeth twice a year.",
-          "I never brush my teeth.",
-          "I brush my teeth once a week."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "朝早一次、夜晚一次，即係一日兩次：twice a day！",
-        "en": "Morning plus night is two times each day, which we call 'twice a day'."
-      }
-    },
-    {
-      "id": "ENG-P3-11",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（建立健康飲食與生活習慣）",
-      "thinkingSkill": "在生活對話中辨識有益健康的習慣",
-      "visualEmoji": "🥦🍎💧",
-      "prompt": {
-        "zh-Hant": "老師叫大家分享點樣保持身體健康（stay healthy），邊個習慣最啱？",
-        "en": "Your teacher asks how to stay healthy every day. Which habit helps you stay healthy?"
-      },
-      "speechText": {
-        "zh-Hant": "老師叫大家分享點樣保持身體健康，邊個習慣最啱？",
-        "en": "Your teacher asks how to stay healthy every day. Which habit helps you stay healthy?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Eat ten ice creams every night.",
-          "Go to bed at midnight.",
-          "Play tablet games for five hours.",
-          "Eat fresh fruit and vegetables every day."
-        ],
-        "en": [
-          "Eat ten ice creams every night.",
-          "Go to bed at midnight.",
-          "Play tablet games for five hours.",
-          "Eat fresh fruit and vegetables every day."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "每日食新鮮生果同蔬菜（fresh fruit and vegetables）先至令身體健康又有活力！",
-        "en": "Eating fresh fruit and vegetables every day gives our body vitamins and keeps us healthy."
-      }
-    },
-    {
-      "id": "ENG-P3-12",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（介紹個人興趣與課餘活動）",
-      "thinkingSkill": "用自然英文表達自己喜歡的運動興趣",
-      "visualEmoji": "🏸🏃‍♂️😊",
-      "prompt": {
-        "zh-Hant": "你最鍾意放學去體育館打羽毛球。用英文介紹自己嘅興趣時，邊句最自然？",
-        "en": "Your favourite hobby is playing badminton at the sports centre after school. Which sentence sounds natural?"
-      },
-      "speechText": {
-        "zh-Hant": "你最鍾意放學去體育館打羽毛球。用英文介紹自己嘅興趣時，邊句最自然？",
-        "en": "Your favourite hobby is playing badminton at the sports centre after school. Which sentence sounds natural?"
-      },
-      "options": {
-        "zh-Hant": [
-          "I like play badminton.",
-          "I am play badminton in my free time.",
-          "I like playing badminton in my free time.",
-          "My hobby is eat badminton."
-        ],
-        "en": [
-          "I like play badminton.",
-          "I am play badminton in my free time.",
-          "I like playing badminton in my free time.",
-          "My hobby is eat badminton."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "講鍾意做某種興趣，'I like + 動詞ing' 最自然：I like playing badminton in my free time.",
-        "en": "We say 'I like playing badminton' to talk about a hobby we enjoy."
-      }
-    },
-    {
-      "id": "ENG-P3-13",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（用過去式講述天氣變化）",
-      "thinkingSkill": "回顧昨天天氣並運用正確的過去式句子",
-      "visualEmoji": "🌧️☔🧥",
-      "prompt": {
-        "zh-Hant": "尋日成日落大雨，你同媽媽要帶遮出街。邊句正確形容尋日落雨？",
-        "en": "It rained heavily yesterday and you had to carry umbrellas. Which sentence describes yesterday's weather?"
-      },
-      "speechText": {
-        "zh-Hant": "尋日成日落大雨，你同媽媽要帶遮出街。邊句正確形容尋日落雨？",
-        "en": "It rained heavily yesterday and you had to carry umbrellas. Which sentence describes yesterday's weather?"
-      },
-      "options": {
-        "zh-Hant": [
-          "It is rainy yesterday.",
-          "It rains yesterday.",
-          "It was rainy yesterday.",
-          "It will rainy yesterday."
-        ],
-        "en": [
-          "It is rainy yesterday.",
-          "It rains yesterday.",
-          "It was rainy yesterday.",
-          "It will rainy yesterday."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "形容尋日（yesterday）嘅天氣情況，is 要變成 was，即係 It was rainy yesterday。",
-        "en": "Because it was yesterday, 'is' becomes 'was': It was rainy yesterday."
-      }
-    },
-    {
-      "id": "ENG-P3-14",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（社區設施與清潔習慣）",
-      "thinkingSkill": "在日常衛生情境中選擇正確的時間先後關係",
-      "visualEmoji": "🧼🤲🍱",
-      "prompt": {
-        "zh-Hant": "喺快餐店食漢堡包同薯條之前，媽媽一定會提醒你做邊件事？",
-        "en": "At a restaurant, what should you always do right before eating your lunch?"
-      },
-      "speechText": {
-        "zh-Hant": "喺餐廳食午飯之前，媽媽一定會提醒你做邊件事？",
-        "en": "At a restaurant, what should you always do right before eating your lunch?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Wash my hands after sleeping.",
-          "Wash my hands before eating.",
-          "Throw my shoes away.",
-          "Run around the tables."
-        ],
-        "en": [
-          "Wash my hands after sleeping.",
-          "Wash my hands before eating.",
-          "Throw my shoes away.",
-          "Run around the tables."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "食飯前一定要先洗手（Wash my hands before eating），先至乾淨又健康！",
-        "en": "Washing your hands before eating washes away germs and keeps you healthy."
-      }
-    },
-    {
-      "id": "ENG-P3-15",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（比較物品價格高低）",
-      "thinkingSkill": "在商店比較價錢並作出精明消費判斷",
-      "visualEmoji": "🧃💵🍎",
-      "prompt": {
-        "zh-Hant": "一支橙汁賣 $12，一盒蘋果汁賣 $8。邊句講啱價錢嘅比較？",
-        "en": "A bottle of orange juice costs $12, and a carton of apple juice costs $8. Which sentence is true?"
-      },
-      "speechText": {
-        "zh-Hant": "一支橙汁賣十二蚊，一盒蘋果汁賣八蚊。邊句講啱價錢嘅比較？",
-        "en": "A bottle of orange juice costs 12 dollars, and a carton of apple juice costs 8 dollars. Which sentence is true?"
-      },
-      "options": {
-        "zh-Hant": [
-          "The apple juice is cheaper than the orange juice.",
-          "The apple juice is more expensive than the orange juice.",
-          "The orange juice is cheaper than the apple juice.",
-          "Both drinks cost the same."
-        ],
-        "en": [
-          "The apple juice is cheaper than the orange juice.",
-          "The apple juice is more expensive than the orange juice.",
-          "The orange juice is cheaper than the apple juice.",
-          "Both drinks cost the same."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "蘋果汁 $8 比橙汁 $12 平啲，英文「平啲」係 cheaper than！",
-        "en": "$8 is less than $12, so the apple juice is cheaper than the orange juice."
-      }
-    },
-    {
-      "id": "ENG-P3-16",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（辨識交通及社區安全指示）",
-      "thinkingSkill": "在港鐵月台情境理解安全提示",
-      "visualEmoji": "🚇💛👟",
-      "prompt": {
-        "zh-Hant": "喺港鐵月台等車時，廣播經常講：'Please stand behind the yellow line.' 呢句提醒乘客點做？",
-        "en": "At the MTR platform, you hear: 'Please stand behind the yellow line.' What should passengers do?"
-      },
-      "speechText": {
-        "zh-Hant": "喺港鐵月台等車時，廣播經常講：Please stand behind the yellow line. 呢句提醒乘客點做？",
-        "en": "At the MTR platform, you hear: Please stand behind the yellow line. What should passengers do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Sit on the yellow line.",
-          "Walk in front of the yellow line.",
-          "Jump over the yellow line.",
-          "Wait safely behind the yellow line."
-        ],
-        "en": [
-          "Sit on the yellow line.",
-          "Walk in front of the yellow line.",
-          "Jump over the yellow line.",
-          "Wait safely behind the yellow line."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "'Behind' 係喺後面，企喺黃線後面等車先至安全！",
-        "en": "'Behind' means at the back of the line, keeping passengers safe from the train."
-      }
-    },
-    {
-      "id": "ENG-P3-17",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（閱讀活動入場門票）",
-      "thinkingSkill": "從入場券中讀取座位及時間資訊",
-      "visualEmoji": "🎟️🐬🌊",
-      "prompt": {
-        "zh-Hant": "睇入場券：'Ocean Show Ticket | Date: 22 June (Sun) | Show Time: 2:30 p.m. | Gate: B | Seat: Row 5, No. 12 | Note: Doors open 15 minutes early.' 幾點可以開始入場？",
-        "en": "Read the ticket: 'Ocean Show Ticket | Date: 22 June (Sun) | Show Time: 2:30 p.m. | Gate: B | Seat: Row 5, No. 12 | Note: Doors open 15 minutes early.' When do the doors open?"
-      },
-      "speechText": {
-        "zh-Hant": "睇門票資料：Ocean Show 海洋表演，日期六月二十二日星期日，表演時間下午兩點半，B 閘口，第五行十二號座。備註寫住開場前十五分鐘開門。幾點可以開始入場？",
-        "en": "Read the ticket: Ocean Show, Date 22 June Sunday, Show Time 2:30 p.m., Gate B, Seat Row 5 Number 12. Note: Doors open 15 minutes early. When do the doors open?"
-      },
-      "options": {
-        "zh-Hant": [
-          "At 2:00 p.m.",
-          "At 2:15 p.m.",
-          "At 2:30 p.m.",
-          "At 2:45 p.m."
-        ],
-        "en": [
-          "At 2:00 p.m.",
-          "At 2:15 p.m.",
-          "At 2:30 p.m.",
-          "At 2:45 p.m."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "表演喺 2:30 p.m. 開始，早 15 分鐘開門即係 2:15 p.m. 就可以入場坐好啦！",
-        "en": "The show starts at 2:30 p.m., and 15 minutes earlier is 2:15 p.m."
-      }
-    },
-    {
-      "id": "ENG-P3-18",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（閱讀學校通告並理解細節）",
-      "thinkingSkill": "閱讀學校旅行通告並推斷需準備的物品",
-      "visualEmoji": "📜🏞️🚌",
-      "prompt": {
-        "zh-Hant": "學校通告寫住：'School Picnic — Friday, 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money.' 邊樣嘢唔可以帶？",
-        "en": "Read the school notice: 'School Picnic — Friday, 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money.' What must students NOT bring?"
-      },
-      "speechText": {
-        "zh-Hant": "學校旅行通告寫住：十月十八日星期五去旅行，朝早八點十五分喺課室集合，著運動服同運動鞋，帶午飯、水同帽。千祈唔好帶錢。邊樣嘢唔可以帶？",
-        "en": "Read the school notice: School Picnic on Friday 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money. What must students not bring?"
-      },
-      "options": {
-        "zh-Hant": [
-          "A bottle of water.",
-          "A sun cap.",
-          "Lunch.",
-          "Money."
-        ],
-        "en": [
-          "A bottle of water.",
-          "A sun cap.",
-          "Lunch.",
-          "Money."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "通告最後一句寫明 'Do NOT bring money.'，所以旅行當日唔使亦唔可以帶錢。",
-        "en": "The notice clearly states 'Do NOT bring money.', while water, a cap, and lunch should be brought."
-      }
-    },
-    {
-      "id": "ENG-P3-19",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（綜合方向與地圖閱讀）",
-      "thinkingSkill": "依序讀懂兩步指路提示找出目的地",
-      "visualEmoji": "🗺️➡️🥐📚",
-      "prompt": {
-        "zh-Hant": "媽媽寫咗張紙仔教你行去補習社：'Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library.' 你應該喺邊度轉右？",
-        "en": "Mum writes directions: 'Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library.' Where do you turn right?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽寫咗張紙仔教你行去學習中心：一直行過餅店，喺郵局轉右，學習中心就喺圖書館隔離。你應該喺邊度轉右？",
-        "en": "Mum writes directions: Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library. Where do you turn right?"
-      },
-      "options": {
-        "zh-Hant": [
-          "At the post office.",
-          "At the bakery.",
-          "At the library.",
-          "Inside the learning centre."
-        ],
-        "en": [
-          "At the post office.",
-          "At the bakery.",
-          "At the library.",
-          "Inside the learning centre."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "紙仔寫咗 'Turn right at the post office'，經過餅店之後，到郵局先轉右！",
-        "en": "The note says 'Turn right at the post office' after walking past the bakery."
-      }
-    },
-    {
-      "id": "ENG-P3-20",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P3（閱讀短篇日記並整合過去事件）",
-      "thinkingSkill": "從周末日記中核對人物動作與先後次序",
-      "visualEmoji": "⛴️🏝️🍦",
-      "prompt": {
-        "zh-Hant": "睇小樂嘅日記：'Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early.' 佢哋去長洲做咗咩先？",
-        "en": "Read Lok's diary: 'Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early.' What did they do first on the island?"
-      },
-      "speechText": {
-        "zh-Hant": "睇小樂嘅日記：上星期六我同爸爸搭船去長洲。首先我哋租單車喺海邊踩，然後食咗大大粒魚蛋！下午開始落雨，所以我哋提早返屋企。佢哋上到長洲之後做咗咩先？",
-        "en": "Read Lok's diary: Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early. What did they do first on the island?"
-      },
-      "options": {
-        "zh-Hant": [
-          "They ate huge fish balls.",
-          "They went home early.",
-          "They rented bicycles and rode by the sea.",
-          "They swam in the rain."
-        ],
-        "en": [
-          "They ate huge fish balls.",
-          "They went home early.",
-          "They rented bicycles and rode by the sea.",
-          "They swam in the rain."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "日記用咗 'First'（首先）講明佢哋先租單車喺海邊踩，然後（Then）先去食大魚蛋！",
-        "en": "The word 'First' shows they rented bicycles and rode by the sea before eating fish balls."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "english",
+    "subjectName":  {
+                        "zh-Hant":  "英文",
+                        "en":  "English"
+                    },
+    "grade":  "P3",
+    "level":  2,
+    "age":  8,
+    "curriculumScope":  "香港 EDB《小學英國語文課程指引》（KS1 小三）＆澳門 DSEDJ《小學英文基本學力要求》（P3 過去經歷、比較與社區指示）",
+    "questions":  [
+                      {
+                          "id":  "ENG-P3-01",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（在日記中講述過去發生的週末活動）",
+                          "thinkingSkill":  "用過去式自然記錄週末去動物園的經歷",
+                          "visualEmoji":  "🐼🦒📔",
+                          "prompt":  {
+                                         "zh-Hant":  "你喺英文日記寫返尋日同家人去香港公園或者動物園玩。邊句寫啱尋日發生嘅事？",
+                                         "en":  "You are writing a diary about going to the zoo yesterday with your family. Which sentence is right?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你喺英文日記寫返尋日同家人去動物園玩。邊句寫啱尋日發生嘅事？",
+                                             "en":  "You are writing a diary about going to the zoo yesterday with your family. Which sentence is right?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Yesterday I go to the zoo.",
+                                                          "Yesterday I went to the zoo.",
+                                                          "Yesterday I am going to the zoo.",
+                                                          "Yesterday I goes to the zoo."
+                                                      ],
+                                          "en":  [
+                                                     "Yesterday I go to the zoo.",
+                                                     "Yesterday I went to the zoo.",
+                                                     "Yesterday I am going to the zoo.",
+                                                     "Yesterday I goes to the zoo."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "尋日（Yesterday）已經過去咗，go 要變成 went：Yesterday I went to the zoo。",
+                                              "en":  "Since it happened yesterday, \u0027go\u0027 changes to \u0027went\u0027: Yesterday I went to the zoo."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-02",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（分享上週家庭聚會）",
+                          "thinkingSkill":  "選擇正確的過去式動詞描述飲茶經歷",
+                          "visualEmoji":  "🥟🫖👨👩👧",
+                          "prompt":  {
+                                         "zh-Hant":  "上個星期日你同公公婆婆去酒樓飲茶，食咗好多蝦餃燒賣！點樣同老師分享？",
+                                         "en":  "Last Sunday you had dim sum with your grandparents and ate lots of har gow! How do you tell your teacher?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "上個星期日你同公公婆婆去酒樓飲茶，食咗好多蝦餃燒賣！點樣同老師分享？",
+                                             "en":  "Last Sunday you had dim sum with your grandparents and ate lots of har gow! How do you tell your teacher?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Last Sunday we eat dim sum.",
+                                                          "Last Sunday we eating dim sum.",
+                                                          "Last Sunday we eats dim sum.",
+                                                          "Last Sunday we ate dim sum."
+                                                      ],
+                                          "en":  [
+                                                     "Last Sunday we eat dim sum.",
+                                                     "Last Sunday we eating dim sum.",
+                                                     "Last Sunday we eats dim sum.",
+                                                     "Last Sunday we ate dim sum."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "講上個星期日食過嘅嘢，eat 嘅過去式係 ate：Last Sunday we ate dim sum。",
+                                              "en":  "For something you ate last Sunday, we use the past form \u0027ate\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-03",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（詢問別人的週末生活）",
+                          "thinkingSkill":  "在日常對話中詢問過去發生的事",
+                          "visualEmoji":  "💬📅🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "星期一返到學校，你想問好朋友尋日做咗啲咩好玩嘅事，點問最自然？",
+                                         "en":  "Back at school on Monday, you want to ask your best friend what fun things they did yesterday. How do you ask?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期一返到學校，你想問好朋友尋日做咗啲咩好玩嘅事，點問最自然？",
+                                             "en":  "Back at school on Monday, you want to ask your best friend what fun things they did yesterday. How do you ask?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "What did you do yesterday?",
+                                                          "What do you did yesterday?",
+                                                          "What are you doing yesterday?",
+                                                          "What did you does yesterday?"
+                                                      ],
+                                          "en":  [
+                                                     "What did you do yesterday?",
+                                                     "What do you did yesterday?",
+                                                     "What are you doing yesterday?",
+                                                     "What did you does yesterday?"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "問過去嘅事用 did 幫手，後面動詞用原本嘅 do，即係 What did you do yesterday?",
+                                              "en":  "To ask about yesterday, we use \u0027did\u0027 plus the base verb \u0027do\u0027: What did you do yesterday?"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-04",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（在生活場景比較事物大小）",
+                          "thinkingSkill":  "觀察交通工具體積並作比較",
+                          "visualEmoji":  "🚌🚕📏",
+                          "prompt":  {
+                                         "zh-Hant":  "喺馬路上見到一架雙層巴士同一架的士，雙層巴士大架好多！邊句講啱佢哋嘅比較？",
+                                         "en":  "You see a double-decker bus and a taxi on the road. The bus has much more space! Which sentence compares them?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺馬路上見到一架雙層巴士同一架的士，雙層巴士大架好多！邊句講啱佢哋嘅比較？",
+                                             "en":  "You see a double-decker bus and a taxi on the road. Which sentence compares them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "The bus is big than the taxi.",
+                                                          "The bus is biggest than the taxi.",
+                                                          "The bus is bigger than the taxi.",
+                                                          "The taxi is bigger than the bus."
+                                                      ],
+                                          "en":  [
+                                                     "The bus is big than the taxi.",
+                                                     "The bus is biggest than the taxi.",
+                                                     "The bus is bigger than the taxi.",
+                                                     "The taxi is bigger than the bus."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "兩樣嘢比較「大啲」要用 bigger than，巴士大過的士，所以係 The bus is bigger than the taxi。",
+                                              "en":  "When comparing two vehicles, we say \u0027bigger than\u0027: The bus is bigger than the taxi."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-05",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（比較交通工具速度）",
+                          "thinkingSkill":  "連結香港／澳門生活常識比較移動速度",
+                          "visualEmoji":  "🚄🚲💨",
+                          "prompt":  {
+                                         "zh-Hant":  "如果搭港鐵或者輕鐵去探朋友，一定比踏單車快好多！邊句英文啱？",
+                                         "en":  "Going by train is much quicker than riding a bicycle! Which sentence says that?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "搭火車或者港鐵比踏單車快好多！邊句英文講得啱？",
+                                             "en":  "Going by train is much quicker than riding a bicycle! Which sentence says that?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A train is faster than a bicycle.",
+                                                          "A bicycle is faster than a train.",
+                                                          "A train is fast than a bicycle.",
+                                                          "A train is more fast than a bicycle."
+                                                      ],
+                                          "en":  [
+                                                     "A train is faster than a bicycle.",
+                                                     "A bicycle is faster than a train.",
+                                                     "A train is fast than a bicycle.",
+                                                     "A train is more fast than a bicycle."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「快啲」係 faster，比單車快啲就係 A train is faster than a bicycle！",
+                                              "en":  "\u0027Faster than\u0027 compares speed between two things, and a train is faster than a bicycle."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-06",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（比較身高或建築物高度）",
+                          "thinkingSkill":  "透過日常觀察比較人物高度",
+                          "visualEmoji":  "🦒🌳📏",
+                          "prompt":  {
+                                         "zh-Hant":  "你企喺 130 cm，哥哥有 155 cm。如果你想話「哥哥比我高」，邊句啱？",
+                                         "en":  "You are 130 cm tall and your brother is 155 cm tall. How do you say your brother has more height?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你有一百三十厘米高，哥哥有一百五十五厘米高。如果你想話哥哥比我高，邊句啱？",
+                                             "en":  "You are 130 cm tall and your brother is 155 cm tall. How do you say your brother has more height?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "My brother is tall than me.",
+                                                          "I am taller than my brother.",
+                                                          "My brother is taller than me.",
+                                                          "My brother is more tall than me."
+                                                      ],
+                                          "en":  [
+                                                     "My brother is tall than me.",
+                                                     "I am taller than my brother.",
+                                                     "My brother is taller than me.",
+                                                     "My brother is more tall than me."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "比較身高「高啲」係 taller than，哥哥高過你，所以係 My brother is taller than me。",
+                                              "en":  "We say \u0027taller than\u0027 when comparing how tall two people are."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-07",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（在街上問路與聽懂方向指示）",
+                          "thinkingSkill":  "理解「向左轉」的實地指示",
+                          "visualEmoji":  "⬅️🚶‍♂️🏥",
+                          "prompt":  {
+                                         "zh-Hant":  "有位遊客問路去醫院，你想同佢講「行到街口轉左」，英文應該點講？",
+                                         "en":  "A visitor asks the way to the clinic. You want to tell them to turn to the left side at the corner. What do you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "有位遊客問路去診所，你想同佢講行到街口轉左，英文應該點講？",
+                                             "en":  "A visitor asks the way to the clinic. You want to tell them to go to the left at the corner. What do you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Turn right at the corner.",
+                                                          "Turn left at the corner.",
+                                                          "Go down at the corner.",
+                                                          "Stop on the corner."
+                                                      ],
+                                          "en":  [
+                                                     "Turn right at the corner.",
+                                                     "Turn left at the corner.",
+                                                     "Go down at the corner.",
+                                                     "Stop on the corner."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「轉左」係 Turn left，見到箭咀指去左邊就啱啦！",
+                                              "en":  "\u0027Turn left\u0027 tells someone to turn to the left side at the street corner."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-08",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（給遊客指路：一直向前行）",
+                          "thinkingSkill":  "準確運用「直行」指示方向",
+                          "visualEmoji":  "⬆️🛣️🚇",
+                          "prompt":  {
+                                         "zh-Hant":  "有人問港鐵站點去，其實只要沿住呢條街「一直向前行」就會見到。點用英文講？",
+                                         "en":  "Someone asks how to reach the MTR station. They just need to walk straight ahead along this road. How do you say it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "有人問港鐵站點去，其實只要沿住呢條街一直向前行就會見到。點用英文講？",
+                                             "en":  "Someone asks how to reach the MTR station. They just need to walk straight ahead along this road. How do you say it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Turn back along this road.",
+                                                          "Walk left along this road.",
+                                                          "Jump up along this road.",
+                                                          "Go straight ahead along this road."
+                                                      ],
+                                          "en":  [
+                                                     "Turn back along this road.",
+                                                     "Walk left along this road.",
+                                                     "Jump up along this road.",
+                                                     "Go straight ahead along this road."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「一直向前行」英文係 Go straight ahead，問路指路超有用！",
+                                              "en":  "\u0027Go straight ahead\u0027 means keep walking forward without turning."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-09",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（有禮貌地向陌生人問路）",
+                          "thinkingSkill":  "運用禮貌開頭語向社區人士求助",
+                          "visualEmoji":  "🙋‍♀️🗺️🏛️",
+                          "prompt":  {
+                                         "zh-Hant":  "你同爸爸去澳門大三巴牌坊唔識路，想行埋去問警察叔叔，邊句開頭最有禮貌？",
+                                         "en":  "You and Dad are looking for the Ruins of St. Paul\u0027s in Macau. How do you politely ask a police officer for help?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你同爸爸去澳門大三巴牌坊唔識路，想行埋去問警察叔叔，邊句開頭最有禮貌？",
+                                             "en":  "You and Dad are looking for the Ruins of St. Paul\u0027s in Macau. How do you politely ask a police officer for help?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Hey! Tell me where it is!",
+                                                          "Excuse me, how do I get to the Ruins of St. Paul\u0027s?",
+                                                          "You must take me to the Ruins of St. Paul\u0027s.",
+                                                          "Why don\u0027t you know the Ruins of St. Paul\u0027s?"
+                                                      ],
+                                          "en":  [
+                                                     "Hey! Tell me where it is!",
+                                                     "Excuse me, how do I get to the Ruins of St. Paul\u0027s?",
+                                                     "You must take me to the Ruins of St. Paul\u0027s.",
+                                                     "Why don\u0027t you know the Ruins of St. Paul\u0027s?"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "問路講 \u0027Excuse me, how do I get to...?\u0027（唔該，請問點去……？），有禮貌又清晰！",
+                                              "en":  "Starting with \u0027Excuse me, how do I get to...?\u0027 is polite and easy to understand."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-10",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（表達日常健康衛生習慣）",
+                          "thinkingSkill":  "把個人衛生習慣與頻率配對",
+                          "visualEmoji":  "🪥🦷✨",
+                          "prompt":  {
+                                         "zh-Hant":  "牙醫話想牙齒健康，每日朝早同夜晚都要刷牙。英文點講「一日刷兩次牙」？",
+                                         "en":  "The dentist says brushing every morning and every night keeps teeth healthy. How do you say that habit?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "牙醫話想牙齒健康，每日朝早同夜晚都要刷牙。英文點講一日刷兩次牙？",
+                                             "en":  "The dentist says brushing every morning and every night keeps teeth healthy. How do you say that habit?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "I brush my teeth twice a day.",
+                                                          "I brush my teeth twice a year.",
+                                                          "I never brush my teeth.",
+                                                          "I brush my teeth once a week."
+                                                      ],
+                                          "en":  [
+                                                     "I brush my teeth twice a day.",
+                                                     "I brush my teeth twice a year.",
+                                                     "I never brush my teeth.",
+                                                     "I brush my teeth once a week."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "朝早一次、夜晚一次，即係一日兩次：twice a day！",
+                                              "en":  "Morning plus night is two times each day, which we call \u0027twice a day\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-11",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（建立健康飲食與生活習慣）",
+                          "thinkingSkill":  "在生活對話中辨識有益健康的習慣",
+                          "visualEmoji":  "🥦🍎💧",
+                          "prompt":  {
+                                         "zh-Hant":  "老師叫大家分享點樣保持身體健康（stay healthy），邊個習慣最啱？",
+                                         "en":  "Your teacher asks how to stay healthy every day. Which habit helps you stay healthy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "老師叫大家分享點樣保持身體健康，邊個習慣最啱？",
+                                             "en":  "Your teacher asks how to stay healthy every day. Which habit helps you stay healthy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Eat ten ice creams every night.",
+                                                          "Go to bed at midnight.",
+                                                          "Play tablet games for five hours.",
+                                                          "Eat fresh fruit and vegetables every day."
+                                                      ],
+                                          "en":  [
+                                                     "Eat ten ice creams every night.",
+                                                     "Go to bed at midnight.",
+                                                     "Play tablet games for five hours.",
+                                                     "Eat fresh fruit and vegetables every day."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "每日食新鮮生果同蔬菜（fresh fruit and vegetables）先至令身體健康又有活力！",
+                                              "en":  "Eating fresh fruit and vegetables every day gives our body vitamins and keeps us healthy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-12",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（介紹個人興趣與課餘活動）",
+                          "thinkingSkill":  "用自然英文表達自己喜歡的運動興趣",
+                          "visualEmoji":  "🏸🏃‍♂️😊",
+                          "prompt":  {
+                                         "zh-Hant":  "你最鍾意放學去體育館打羽毛球。用英文介紹自己嘅興趣時，邊句最自然？",
+                                         "en":  "Your favourite hobby is playing badminton at the sports centre after school. Which sentence sounds natural?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你最鍾意放學去體育館打羽毛球。用英文介紹自己嘅興趣時，邊句最自然？",
+                                             "en":  "Your favourite hobby is playing badminton at the sports centre after school. Which sentence sounds natural?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "I like play badminton.",
+                                                          "I am play badminton in my free time.",
+                                                          "I like playing badminton in my free time.",
+                                                          "My hobby is eat badminton."
+                                                      ],
+                                          "en":  [
+                                                     "I like play badminton.",
+                                                     "I am play badminton in my free time.",
+                                                     "I like playing badminton in my free time.",
+                                                     "My hobby is eat badminton."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "講鍾意做某種興趣，\u0027I like + 動詞ing\u0027 最自然：I like playing badminton in my free time.",
+                                              "en":  "We say \u0027I like playing badminton\u0027 to talk about a hobby we enjoy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-13",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（用過去式講述天氣變化）",
+                          "thinkingSkill":  "回顧昨天天氣並運用正確的過去式句子",
+                          "visualEmoji":  "🌧️☔🧥",
+                          "prompt":  {
+                                         "zh-Hant":  "尋日成日落大雨，你同媽媽要帶遮出街。邊句正確形容尋日落雨？",
+                                         "en":  "It rained heavily yesterday and you had to carry umbrellas. Which sentence describes yesterday\u0027s weather?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "尋日成日落大雨，你同媽媽要帶遮出街。邊句正確形容尋日落雨？",
+                                             "en":  "It rained heavily yesterday and you had to carry umbrellas. Which sentence describes yesterday\u0027s weather?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "It is rainy yesterday.",
+                                                          "It rains yesterday.",
+                                                          "It was rainy yesterday.",
+                                                          "It will rainy yesterday."
+                                                      ],
+                                          "en":  [
+                                                     "It is rainy yesterday.",
+                                                     "It rains yesterday.",
+                                                     "It was rainy yesterday.",
+                                                     "It will rainy yesterday."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "形容尋日（yesterday）嘅天氣情況，is 要變成 was，即係 It was rainy yesterday。",
+                                              "en":  "Because it was yesterday, \u0027is\u0027 becomes \u0027was\u0027: It was rainy yesterday."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-14",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（社區設施與清潔習慣）",
+                          "thinkingSkill":  "在日常衛生情境中選擇正確的時間先後關係",
+                          "visualEmoji":  "🧼🤲🍱",
+                          "prompt":  {
+                                         "zh-Hant":  "喺快餐店食漢堡包同薯條之前，媽媽一定會提醒你做邊件事？",
+                                         "en":  "At a restaurant, what should you always do right before eating your lunch?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺餐廳食午飯之前，媽媽一定會提醒你做邊件事？",
+                                             "en":  "At a restaurant, what should you always do right before eating your lunch?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Wash my hands after sleeping.",
+                                                          "Wash my hands before eating.",
+                                                          "Throw my shoes away.",
+                                                          "Run around the tables."
+                                                      ],
+                                          "en":  [
+                                                     "Wash my hands after sleeping.",
+                                                     "Wash my hands before eating.",
+                                                     "Throw my shoes away.",
+                                                     "Run around the tables."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "食飯前一定要先洗手（Wash my hands before eating），先至乾淨又健康！",
+                                              "en":  "Washing your hands before eating washes away germs and keeps you healthy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-15",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（比較物品價格高低）",
+                          "thinkingSkill":  "在商店比較價錢並作出精明消費判斷",
+                          "visualEmoji":  "🧃💵🍎",
+                          "prompt":  {
+                                         "zh-Hant":  "一支橙汁賣 $12，一盒蘋果汁賣 $8。邊句講啱價錢嘅比較？",
+                                         "en":  "A bottle of orange juice costs $12, and a carton of apple juice costs $8. Which sentence is true?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "一支橙汁賣十二蚊，一盒蘋果汁賣八蚊。邊句講啱價錢嘅比較？",
+                                             "en":  "A bottle of orange juice costs 12 dollars, and a carton of apple juice costs 8 dollars. Which sentence is true?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "The apple juice is cheaper than the orange juice.",
+                                                          "The apple juice is more expensive than the orange juice.",
+                                                          "The orange juice is cheaper than the apple juice.",
+                                                          "Both drinks cost the same."
+                                                      ],
+                                          "en":  [
+                                                     "The apple juice is cheaper than the orange juice.",
+                                                     "The apple juice is more expensive than the orange juice.",
+                                                     "The orange juice is cheaper than the apple juice.",
+                                                     "Both drinks cost the same."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "蘋果汁 $8 比橙汁 $12 平啲，英文「平啲」係 cheaper than！",
+                                              "en":  "$8 is less than $12, so the apple juice is cheaper than the orange juice."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-16",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（辨識交通及社區安全指示）",
+                          "thinkingSkill":  "在港鐵月台情境理解安全提示",
+                          "visualEmoji":  "🚇💛👟",
+                          "prompt":  {
+                                         "zh-Hant":  "喺港鐵月台等車時，廣播經常講：\u0027Please stand behind the yellow line.\u0027 呢句提醒乘客點做？",
+                                         "en":  "At the MTR platform, you hear: \u0027Please stand behind the yellow line.\u0027 What should passengers do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺港鐵月台等車時，廣播經常講：Please stand behind the yellow line. 呢句提醒乘客點做？",
+                                             "en":  "At the MTR platform, you hear: Please stand behind the yellow line. What should passengers do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Sit on the yellow line.",
+                                                          "Walk in front of the yellow line.",
+                                                          "Jump over the yellow line.",
+                                                          "Wait safely behind the yellow line."
+                                                      ],
+                                          "en":  [
+                                                     "Sit on the yellow line.",
+                                                     "Walk in front of the yellow line.",
+                                                     "Jump over the yellow line.",
+                                                     "Wait safely behind the yellow line."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "\u0027Behind\u0027 係喺後面，企喺黃線後面等車先至安全！",
+                                              "en":  "\u0027Behind\u0027 means at the back of the line, keeping passengers safe from the train."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-17",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（閱讀活動入場門票）",
+                          "thinkingSkill":  "從入場券中讀取座位及時間資訊",
+                          "visualEmoji":  "🎟️🐬🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "睇入場券：\u0027Ocean Show Ticket | Date: 22 June (Sun) | Show Time: 2:30 p.m. | Gate: B | Seat: Row 5, No. 12 | Note: Doors open 15 minutes early.\u0027 幾點可以開始入場？",
+                                         "en":  "Read the ticket: \u0027Ocean Show Ticket | Date: 22 June (Sun) | Show Time: 2:30 p.m. | Gate: B | Seat: Row 5, No. 12 | Note: Doors open 15 minutes early.\u0027 When do the doors open?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇門票資料：Ocean Show 海洋表演，日期六月二十二日星期日，表演時間下午兩點半，B 閘口，第五行十二號座。備註寫住開場前十五分鐘開門。幾點可以開始入場？",
+                                             "en":  "Read the ticket: Ocean Show, Date 22 June Sunday, Show Time 2:30 p.m., Gate B, Seat Row 5 Number 12. Note: Doors open 15 minutes early. When do the doors open?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "At 2:00 p.m.",
+                                                          "At 2:15 p.m.",
+                                                          "At 2:30 p.m.",
+                                                          "At 2:45 p.m."
+                                                      ],
+                                          "en":  [
+                                                     "At 2:00 p.m.",
+                                                     "At 2:15 p.m.",
+                                                     "At 2:30 p.m.",
+                                                     "At 2:45 p.m."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "表演喺 2:30 p.m. 開始，早 15 分鐘開門即係 2:15 p.m. 就可以入場坐好啦！",
+                                              "en":  "The show starts at 2:30 p.m., and 15 minutes earlier is 2:15 p.m."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-18",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（閱讀學校通告並理解細節）",
+                          "thinkingSkill":  "閱讀學校旅行通告並推斷需準備的物品",
+                          "visualEmoji":  "📜🏞️🚌",
+                          "prompt":  {
+                                         "zh-Hant":  "學校通告寫住：\u0027School Picnic — Friday, 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money.\u0027 邊樣嘢唔可以帶？",
+                                         "en":  "Read the school notice: \u0027School Picnic — Friday, 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money.\u0027 What must students NOT bring?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校旅行通告寫住：十月十八日星期五去旅行，朝早八點十五分喺課室集合，著運動服同運動鞋，帶午飯、水同帽。千祈唔好帶錢。邊樣嘢唔可以帶？",
+                                             "en":  "Read the school notice: School Picnic on Friday 18 Oct. Meet in the classroom at 8:15 a.m. Wear your PE uniform and sports shoes. Bring lunch, water, and a cap. Do NOT bring money. What must students not bring?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A bottle of water.",
+                                                          "A sun cap.",
+                                                          "Lunch.",
+                                                          "Money."
+                                                      ],
+                                          "en":  [
+                                                     "A bottle of water.",
+                                                     "A sun cap.",
+                                                     "Lunch.",
+                                                     "Money."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "通告最後一句寫明 \u0027Do NOT bring money.\u0027，所以旅行當日唔使亦唔可以帶錢。",
+                                              "en":  "The notice clearly states \u0027Do NOT bring money.\u0027, while water, a cap, and lunch should be brought."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-19",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（綜合方向與地圖閱讀）",
+                          "thinkingSkill":  "依序讀懂兩步指路提示找出目的地",
+                          "visualEmoji":  "🗺️➡️🥐📚",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽寫咗張紙仔教你行去補習社：\u0027Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library.\u0027 你應該喺邊度轉右？",
+                                         "en":  "Mum writes directions: \u0027Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library.\u0027 Where do you turn right?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽寫咗張紙仔教你行去學習中心：一直行過餅店，喺郵局轉右，學習中心就喺圖書館隔離。你應該喺邊度轉右？",
+                                             "en":  "Mum writes directions: Walk straight past the bakery. Turn right at the post office. The learning centre is next to the library. Where do you turn right?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "At the post office.",
+                                                          "At the bakery.",
+                                                          "At the library.",
+                                                          "Inside the learning centre."
+                                                      ],
+                                          "en":  [
+                                                     "At the post office.",
+                                                     "At the bakery.",
+                                                     "At the library.",
+                                                     "Inside the learning centre."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "紙仔寫咗 \u0027Turn right at the post office\u0027，經過餅店之後，到郵局先轉右！",
+                                              "en":  "The note says \u0027Turn right at the post office\u0027 after walking past the bakery."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P3-20",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P3（閱讀短篇日記並整合過去事件）",
+                          "thinkingSkill":  "從周末日記中核對人物動作與先後次序",
+                          "visualEmoji":  "⛴️🏝️🍦",
+                          "prompt":  {
+                                         "zh-Hant":  "睇小樂嘅日記：\u0027Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early.\u0027 佢哋去長洲做咗咩先？",
+                                         "en":  "Read Lok\u0027s diary: \u0027Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early.\u0027 What did they do first on the island?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇小樂嘅日記：上星期六我同爸爸搭船去長洲。首先我哋租單車喺海邊踩，然後食咗大大粒魚蛋！下午開始落雨，所以我哋提早返屋企。佢哋上到長洲之後做咗咩先？",
+                                             "en":  "Read Lok\u0027s diary: Last Saturday, I took a ferry to Cheung Chau with Dad. First, we rented bicycles and rode by the sea. Then we ate huge fish balls! In the afternoon, it started to rain, so we went home early. What did they do first on the island?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "They ate huge fish balls.",
+                                                          "They went home early.",
+                                                          "They rented bicycles and rode by the sea.",
+                                                          "They swam in the rain."
+                                                      ],
+                                          "en":  [
+                                                     "They ate huge fish balls.",
+                                                     "They went home early.",
+                                                     "They rented bicycles and rode by the sea.",
+                                                     "They swam in the rain."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "日記用咗 \u0027First\u0027（首先）講明佢哋先租單車喺海邊踩，然後（Then）先去食大魚蛋！",
+                                              "en":  "The word \u0027First\u0027 shows they rented bicycles and rode by the sea before eating fish balls."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

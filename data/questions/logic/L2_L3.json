@@ -49,7 +49,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐條線索排除：小貓已經係第 3 名；剩低小狗同小魔王爭第 1、2 名，既然小狗唔係第 1，咁第 1 名一定係小魔王！",
                                               "en":  "Cat is 3rd, leaving Dog and Little Demon for 1st and 2nd. Since Dog is not 1st, Little Demon must be 1st!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-02",
@@ -90,7 +91,8 @@
                           "explanation":  {
                                               "zh-Hant":  "雙層巴士、港鐵列車同天星小輪都係「交通工具」，可以載人去唔同地方；只有「菠蘿包」係茶餐廳食物，所以佢唔同類！",
                                               "en":  "The bus, MTR train, and ferry are all vehicles that carry people. Only the pineapple bun is food, so it is the odd one out!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-03",
@@ -131,7 +133,8 @@
                           "explanation":  {
                                               "zh-Hant":  "睇第 3 橫排：已經有 🔺 同 🔴，只係欠咗 ⭐！而且睇最右邊嗰一直排，上面係 🔺 同 🔴，一樣係欠咗 ⭐，所以答案係黃色星星！",
                                               "en":  "Look at the bottom row: it already has 🔺 and 🔴, so only ⭐ is missing! The right column also has 🔺 and 🔴, confirming ⭐ goes there."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-04",
@@ -172,7 +175,8 @@
                           "explanation":  {
                                               "zh-Hant":  "由高到矮排一排：樂樂比明仔高，明仔又比心怡高，所以順序係「樂樂 ＞ 明仔 ＞ 心怡」。排最尾、最矮嘅就係心怡！",
                                               "en":  "From tallest to shortest: Lok Lok is taller than Ming, and Ming is taller than Sum Yee. So the order is Lok Lok, Ming, then Sum Yee — Sum Yee is the shortest!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-05",
@@ -213,7 +217,8 @@
                           "explanation":  {
                                               "zh-Hant":  "有長耳朵嘅一定係 🐰 白兔，所以琪琪＝白兔！剩低 🐢 烏龜同 🐠 金魚。阿文唔揀游水嘅金魚，所以阿文＝🐢 烏龜；最後子軒就一定係 🐠 金魚！",
                                               "en":  "Long ears belong to the Rabbit, so Kei Kei has the Rabbit. That leaves the Turtle and Goldfish. Since Man does not want a swimming pet, Man has the Turtle, leaving the Goldfish for Tsz Hin!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-06",
@@ -254,7 +259,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐步行：由左下角 🚩 向上行 2 格去到左上角 🌳；再向右行 2 格經過 🎠 去到右上角 🍦；最後向下行 1 格，啱啱停喺「🎈 氣球攤檔」！",
                                               "en":  "Step by step: Up 2 from 🚩 reaches 🌳 (top-left). Right 2 passes 🎠 to reach 🍦 (top-right). Down 1 lands right on the Balloon Stall 🎈!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-07",
@@ -295,7 +301,8 @@
                           "explanation":  {
                                               "zh-Hant":  "尋日係星期三，代表今日係星期四；聽日係星期五；後日（再過兩日）就係「星期六」啦！",
                                               "en":  "If yesterday was Wednesday, today is Thursday. Tomorrow is Friday, so the day after tomorrow is Saturday!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-08",
@@ -336,7 +343,8 @@
                           "explanation":  {
                                               "zh-Hant":  "每次向前跳都係加 3（3＋3＝6、6＋3＝9、9＋3＝12），所以 12＋3＝15，而且 15＋3 正好等於 18，完全吻合！",
                                               "en":  "Each hop adds 3 (3+3=6, 6+3=9, 9+3=12). So 12 + 3 = 15, and 15 + 3 = 18 fits perfectly!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-09",
@@ -377,7 +385,8 @@
                           "explanation":  {
                                               "zh-Hant":  "由重到輕排：西瓜 ＞ 菠蘿 ＞ 芒果 ＞ 蘋果。排第一重係西瓜，排「第二重」就係菠蘿 🍍！",
                                               "en":  "From heaviest to lightest: Watermelon \u003e Pineapple \u003e Mango \u003e Apple. Watermelon is 1st, so Pineapple 🍍 is the second heaviest!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-10",
@@ -419,7 +428,8 @@
                                               "zh-Hant":  "對稱即係左右照鏡！靠近摺線嘅 🔴 打開後依然靠近摺線，而靠外側嘅 🌟 就會去到最右邊，成排係「🌟 🔴 ｜ 🔴 🌟」，所以右半邊由左到右係「🔴 紅圓形，再 🌟 星星」！",
                                               "en":  "Mirror symmetry flips left and right! The 🔴 next to the fold stays next to the fold on the right, and the outer 🌟 mirrors to the outer right edge: 🌟 🔴 | 🔴 🌟. So the right side reads 🔴 then 🌟!"
                                           },
-                          "visualAsset":  "question-visuals/logic_symmetry_l2.svg"
+                          "visualAsset":  "question-visuals/logic_symmetry_l2.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-11",
@@ -460,7 +470,8 @@
                           "explanation":  {
                                               "zh-Hant":  "分開兩條規律睇：① 圖案係「🔵、🔺、🔵、🔺」梅花間竹，下一個係 🔵；② 數字每次加 2（1、3、5、7），7＋2＝9。合埋就係「🔵 9」！",
                                               "en":  "Check two rules: (1) Shapes alternate 🔵, 🔺, 🔵, 🔺, so next is 🔵; (2) Numbers add 2 each time (1, 3, 5, 7), so 7 + 2 = 9. Together that makes 🔵 9!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-12",
@@ -501,7 +512,8 @@
                           "explanation":  {
                                               "zh-Hant":  "子軒係家欣嘅親細佬，所以志偉亦係子軒嘅爸爸；而樂天係志偉嘅爸爸，即係爸爸嘅爸爸——所以子軒要叫樂天做「爺爺」！",
                                               "en":  "Since Tsz Hin is Ka Yan\u0027s brother, Chi Wai is also Tsz Hin\u0027s dad. Lok Tin is Chi Wai\u0027s dad, so he is Tsz Hin\u0027s father\u0027s father — his Grandfather!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-13",
@@ -542,7 +554,8 @@
                           "explanation":  {
                                               "zh-Hant":  "浩然排第 4，剩低第 1、2、3 位。詩雅喺俊熙前面且中間隔 1 人，只可以企第 1 位（詩雅）同第 3 位（俊熙）！咁中間夾住嘅第 2 位就一定係「凱琳」啦！",
                                               "en":  "Ho Yin is 4th, leaving spots 1, 2, 3. With 1 person between them, Sze Nga must be 1st and Chun Hei 3rd! That leaves spot 2 right in the middle for Hoi Lam!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-14",
@@ -583,7 +596,8 @@
                           "explanation":  {
                                               "zh-Hant":  "先逐個搵出數值：🍎＝4（因為 4＋4＝8）；代入第②條，4＋🍌＝11，所以 🍌＝7；再代入第③條，7－🍇＝2，所以 🍇＝5。最後 🍎＋🍇＝4＋5＝9！",
                                               "en":  "Find each fruit: 🍎 = 4 (4+4=8). Then 4 + 🍌 = 11 means 🍌 = 7. Next 7 − 🍇 = 2 means 🍇 = 5. Finally 🍎 + 🍇 = 4 + 5 = 9!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-15",
@@ -624,7 +638,8 @@
                           "explanation":  {
                                               "zh-Hant":  "如果先向左行會撞正「🚧 維修中」；所以應該「先向上行 1 格」去到診所 🏥，再「向左行 1 格」就安全到達學校 🏫！",
                                               "en":  "Going Left first hits the Roadwork 🚧! Instead, go Up 1 square to the Clinic 🏥, then Left 1 square to reach the School 🏫 safely!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-16",
@@ -665,7 +680,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「魔術→布偶劇」要連住 2 個鐘，只可以係 (2:00, 3:00) 或者 (3:00, 4:00)。如果揀 (3:00, 4:00)，合唱團就會被迫喺 2:00，違反線索②！所以只可以係 2:00 魔術、3:00 布偶劇、4:00 合唱團，布偶劇喺 3:00 開始！",
                                               "en":  "Magic then Puppet need two back-to-back hours: either (2:00, 3:00) or (3:00, 4:00). If (3:00, 4:00), Choir would be at 2:00, breaking Clue 2! So Magic is 2:00, Puppet Show is 3:00, and Choir is 4:00."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-17",
@@ -706,7 +722,8 @@
                           "explanation":  {
                                               "zh-Hant":  "假設敏儀整跌，咁「唔係敏儀整跌」嘅俊傑就會講大話，變咗兩個人講大話（唔啱規則）！所以敏儀同俊傑都講緊真話——「真係唔係敏儀」，咁唯一講相反大話嘅就係「樂兒」，整跌花盆嘅亦係樂兒！",
                                               "en":  "If Man Yee did it, both Man Yee and Chun Kit would be lying, breaking the rule! So Man Yee and Chun Kit are telling the truth — Man Yee did NOT do it. That means Lok Yee is the one lying, so Lok Yee knocked it over!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-18",
@@ -747,7 +764,8 @@
                           "explanation":  {
                                               "zh-Hant":  "第 3 排全部都係 🔺 三角形；而且每向右行一格（或者向下一排）都多 1 個，由 3 個變 4 個，所以下一格就係 5 個三角形「🔺🔺🔺🔺🔺」！",
                                               "en":  "Row 3 uses triangles 🔺, and each step to the right (or down) adds 1 more! Going from 3 to 4, the next box has 5 triangles: 🔺🔺🔺🔺🔺!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-19",
@@ -788,7 +806,8 @@
                           "explanation":  {
                                               "zh-Hant":  "打羽毛球嘅 7 位同學入面，有 3 位係「兩樣都鍾意」（喺重疊部分），所以減走呢 3 位，淨返 7－3＝4 位同學係「只鍾意打羽毛球」！",
                                               "en":  "Out of the 7 students in the Badminton circle, 3 are in the middle overlap (they like both). Subtracting those 3 leaves 7 − 3 = 4 students who like ONLY Badminton!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-20",
@@ -829,7 +848,8 @@
                           "explanation":  {
                                               "zh-Hant":  "115 厘米未超過 120 厘米，所以唔可以玩海盜船；但佢戴住「全日通手帶」，符合碰碰車條件，可以免費玩碰碰車！",
                                               "en":  "115 cm is not over 120 cm, so Lok cannot ride the Pirate Ship. However, wearing the Day-Pass Wristband means he CAN ride Bumper Cars for free!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-21",
@@ -870,7 +890,8 @@
                           "explanation":  {
                                               "zh-Hant":  "因為「如果落雨就一定要着雨靴」，而小奇今朝冇着雨靴（佢着咗波鞋），所以一定冇落雨；天氣得兩款，咁今日就肯定係晴天！",
                                               "en":  "Since rainy weather means he MUST wear rain boots, wearing sneakers proves it is NOT raining. Because there are only two weather types, it must be sunny!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-22",
@@ -911,7 +932,8 @@
                           "explanation":  {
                                               "zh-Hant":  "🐼 坐上面，正對面即係「下」面，所以 🐰 坐下面！剩低「左」同「右」兩個位。🦊 唔坐左面，就一定要坐「右」面；最後「左」面嗰個位一定係 🐻 小熊坐！",
                                               "en":  "Panda is at the Top, so Rabbit across from Panda is at the Bottom. That leaves Left and Right. Fox is not on the Left, so Fox takes the Right seat — leaving the Left seat for Bear 🐻!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-23",
@@ -952,7 +974,8 @@
                           "explanation":  {
                                               "zh-Hant":  "分兩邊推算：往左邊，4號直接咬住 1號（↻），所以 4號係「逆時針 ↺」；往右邊，2號咬住 1號變「逆時針 ↺」，3號再咬住 2號又轉返「順時針 ↻」！",
                                               "en":  "Trace both branches from Gear 1 (↻): on the left, Gear 4 touches Gear 1 directly so Gear 4 turns Counter-clockwise ↺; on the right, Gear 2 turns ↺ and passes it to Gear 3, which turns Clockwise ↻!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-24",
@@ -993,7 +1016,8 @@
                           "explanation":  {
                                               "zh-Hant":  "先把 1 架飛機全部換成私家車：1✈️ ＝ 1🚂＋1🚗 ＝ 2🚗＋1🚗 ＝ 3🚗。既然 1 架飛機等於 3 架車，咁 2 架飛機就等於 3＋3＝6 架私家車！",
                                               "en":  "Convert 1 plane into cars first: 1 plane = 1 train + 1 car = 2 cars + 1 car = 3 cars. Since 1 plane equals 3 cars, 2 planes equal 3 + 3 = 6 toy cars!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L2-25",
@@ -1034,7 +1058,8 @@
                           "explanation":  {
                                               "zh-Hant":  "希彤坐 1 號位，剩低 2、3、4 號。「晴晴＋朗朗」連坐只可以揀 (2, 3) 或者 (3, 4)。如果坐 (3, 4)，樂軒就要坐 2 號位，違反線索③！所以只可以係「晴晴 2 號、朗朗 3 號、樂軒 4 號」，3 號位係朗朗！",
                                               "en":  "Hei Tung takes seat 1, leaving 2, 3, 4. Ching and Long side-by-side must take (2, 3) or (3, 4). Taking (3, 4) forces Lok Hin into seat 2, breaking Clue 3! So Ching is 2, Long is 3, and Lok Hin is 4 — Long is in seat 3!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-01",
@@ -1075,7 +1100,8 @@
                           "explanation":  {
                                               "zh-Hant":  "每一個數字都係前一個數字嘅兩倍（2×2=4、4×2=8、8×2=16），所以 16 × 2 = 32，成功解鎖！",
                                               "en":  "Each number doubles the previous one (2→4→8→16), so 16 × 2 = 32 unlocks the chest!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-02",
@@ -1116,7 +1142,8 @@
                           "explanation":  {
                                               "zh-Hant":  "每個數都係前面兩個數相加：1＋2＝3、2＋3＝5、3＋5＝8、5＋8＝13，所以下一個數係 8＋13＝21！",
                                               "en":  "Each number is the sum of the two before it: 1+2=3, 2+3=5, 3+5=8, 5+8=13. So the next number is 8 + 13 = 21!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-03",
@@ -1157,7 +1184,8 @@
                           "explanation":  {
                                               "zh-Hant":  "俊傑係第 1，剩低第 2、3、4 位。「思敏＋柏豪」要連住企，只可以企 (2,3) 或者 (3,4)。如果企 (2,3)，凱晴就要企第 4，違反線索②！所以「思敏＋柏豪」只可以企 (3,4)，咁第 2 位就一定係凱晴！",
                                               "en":  "Chun Kit is 1st, leaving spots 2, 3, 4. Since Sze Man \u0026 Pak Ho stand together, they take (2,3) or (3,4). If they took (2,3), Hoi Ching would be 4th — breaking Clue 2! So they must be (3,4), making Hoi Ching 2nd!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-04",
@@ -1198,7 +1226,8 @@
                           "explanation":  {
                                               "zh-Hant":  "把兩個班嘅人數加埋：9＋10＝19 人次，但實際得 15 位同學！多出嚟嘅 19－15＝4，正正就係因為有 4 位同學兩邊都報咗、被計咗兩次！",
                                               "en":  "Adding both clubs gives 9 + 10 = 19 sign-ups, which is 4 more than the 15 students! Those extra 4 count the students who are in BOTH clubs."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-05",
@@ -1239,7 +1268,8 @@
                           "explanation":  {
                                               "zh-Hant":  "妹妹同小表弟講一模一樣嘅說話（「係哥哥食嘅」）。既然只得 1 個人可以講大話，佢兩個冇可能一齊講大話，即係佢哋兩個都講真話！所以偷食布甸兼講大話嘅就係「哥哥」！",
                                               "en":  "Sister and Cousin say the exact same thing (\u0027Brother ate it\u0027). Since ONLY ONE person can lie, they cannot both be lying — so both are telling the truth! That means Brother ate it and is the liar."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-06",
@@ -1280,7 +1310,8 @@
                           "explanation":  {
                                               "zh-Hant":  "由第①條知 🍩＝6（6＋6＝12）；代入第②條，6＋🧁＝10，所以 🧁＝4；最後代入第③條，4 × 🍪＝20，推出 🍪＝5！",
                                               "en":  "From (1), 🍩 = 6 since 6+6=12. From (2), 6 + 🧁 = 10 so 🧁 = 4. Finally from (3), 4 × 🍪 = 20 means 🍪 = 5!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-07",
@@ -1321,7 +1352,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐個推算方向：A 順時針 ↻ → B 相反變逆時針 ↺ → C 又相反變順時針 ↻ → D 再相反變「逆時針方向 ↺」！",
                                               "en":  "Trace each gear: A is Clockwise ↻, so B turns Counter-clockwise ↺, C turns Clockwise ↻, and D turns Counter-clockwise ↺!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-08",
@@ -1362,7 +1394,8 @@
                           "explanation":  {
                                               "zh-Hant":  "10:00–11:00 必須用來上只開一班嘅游泳班；畫畫班唔可以撞時間，所以只能揀「11:00–12:00」；最後 12:00–13:00 剛好喺畫畫班之後去超市！",
                                               "en":  "10:00–11:00 must be Swim class since it only has one slot. To avoid overlapping, Art must take 11:00–12:00, leaving 12:00–13:00 after Art for shopping!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-09",
@@ -1403,7 +1436,8 @@
                           "explanation":  {
                                               "zh-Hant":  "第 3 行全部用 ⭐ 星星；而箭咀每向右行一格就順時針轉 90°：由「⬇️ 向下」轉去「⬅️ 向左」，再順時針轉 90° 就變成「⬆️ 向上」！直行向下望一樣啱，所以答案係「⬆️ ⭐」！",
                                               "en":  "Row 3 uses stars ⭐. Rotating 90° clockwise each step goes ⬇️ → ⬅️ → ⬆️! The right column (⬇️ → ⬅️ → ⬆️) also matches, so the answer is ⬆️ ⭐!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-10",
@@ -1444,7 +1478,8 @@
                           "explanation":  {
                                               "zh-Hant":  "睇吓每次增加嘅數值：2＋3＝5、5＋4＝9、9＋5＝14、14＋6＝20（每次多加 1！）。所以下一步要加 7：20＋7＝27！",
                                               "en":  "Look at the differences: +3 (2→5), +4 (5→9), +5 (9→14), +6 (14→20). Each jump increases by 1, so the next jump is +7: 20 + 7 = 27!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-11",
@@ -1485,7 +1520,8 @@
                           "explanation":  {
                                               "zh-Hant":  "把線索①同②合埋睇：A＋D＝B＋C，但係 B＋D＞A＋C，即係用 D 換走 C 會變重好多——所以「D＞C」，而且為咗令 A＋D＝B＋C 保持平衡，「B 一定要大過 A」！再睇線索③「A＞C」，為咗令 A＋D＝B＋C 平衡，「B 亦一定要大過 D」！既然 B＞A、B＞D、又大過 C，最重一定係「方塊 B」！",
                                               "en":  "Compare (1) and (2): A+D = B+C, while B+D \u003e A+C, so D must be heavier than C (D \u003e C), which forces B \u003e A to keep (1) balanced! Also from (3) A \u003e C, keeping (1) balanced forces B \u003e D! Since B is heavier than A, D, and C, Cube B is definitely the heaviest!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-12",
@@ -1526,7 +1562,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐步追蹤朝向：① 面向「上」行 2 格去到左上角 🌳；② 向右轉 90° 後面向「右」；③ 行 2 格去到右上角 🏥；④ 再向右轉 90° 後面向「下」；⑤ 行 1 格就停喺中排右邊嘅「📮 郵局」！",
                                               "en":  "Trace facing direction: (1) Facing UP, forward 2 reaches top-left 🌳; (2) Turn right → facing RIGHT; (3) Forward 2 reaches top-right 🏥; (4) Turn right → facing DOWN; (5) Forward 1 lands on the Post Office 📮!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-13",
@@ -1567,7 +1604,8 @@
                           "explanation":  {
                                               "zh-Hant":  "平面鏡會令左右對調：正上方 12 點喺中軸線上，依然指正上方；右上方（12 點右邊 2 格）嘅 2 點位置，照鏡後會對稱去到正上方左邊 2 格——即係「10 點」位置！所以鏡入面睇落似「10:00」！",
                                               "en":  "A mirror flips left and right across the vertical 12–6 line: the minute hand at 12 stays straight up, while the hour hand 2 steps right of 12 flips to 2 steps left of 12 — which is 10! So it looks like 10:00!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-14",
@@ -1608,7 +1646,8 @@
                           "explanation":  {
                                               "zh-Hant":  "家欣係樂軒嘅媽媽，而浩文係家欣嘅親細佬。媽媽嘅兄弟，喺粵語同中華文化入面要稱為「舅父」！",
                                               "en":  "Ka Yan is Lok Hin\u0027s mother, and Ho Man is Ka Yan\u0027s younger brother. Your mother\u0027s brother is your maternal uncle (舅父)!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-15",
@@ -1649,7 +1688,8 @@
                           "explanation":  {
                                               "zh-Hant":  "規則話「紅雨或黑雨就一定要停課」；既然今日「冇停課（照常上課）」，就絕對唔可能發出過紅色或者黑色暴雨警告！好天、黃雨或者搭校巴都有可能係真。",
                                               "en":  "Since a Red or Black signal forces classes to suspend, normal classes prove NO Red or Black signal was issued! Sunny weather, a Yellow signal, or taking the bus could all still be true."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-16",
@@ -1690,7 +1730,8 @@
                           "explanation":  {
                                               "zh-Hant":  "11:00 係試咪高峰；線索③話擺獎品喺佢之後，所以 12:00 係擺獎品。剩低 9:00 同 10:00 俾搬枱凳同掛彩旗，跟線索①搬枱凳先、掛彩旗後，所以 9:00 搬枱凳、10:00 就係「掛彩旗」！",
                                               "en":  "Test mic is 11:00, so Arrange prizes (after it) must be 12:00. That leaves 9:00 and 10:00 for tables and banners. Since banners come after tables, 9:00 is tables and 10:00 is Hang banners!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-17",
@@ -1731,7 +1772,8 @@
                           "explanation":  {
                                               "zh-Hant":  "要還原密碼就要倒轉向前推 1 個字母：C 前面係 B、P 前面係 O、L 前面係 K，所以「CPPL」還原返就係「BOOK」（B→C, O→P, O→P, K→L）！",
                                               "en":  "To decode, shift each letter 1 step BACKWARD: C←B, P←O, P←O, L←K. That reveals \u0027BOOK\u0027 (B→C, O→P, O→P, K→L)!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-18",
@@ -1772,7 +1814,8 @@
                           "explanation":  {
                                               "zh-Hant":  "俊朗（「係柏軒」）同柏軒（「俊朗講大話」）互相矛盾，所以佢兩個之中必有 1 人講真話、1 人講大話！既然成組只有 1 句真話，咁其餘兩個人（凱晴、思敏）一定都係講大話！既然思敏講嘅「唔係我交去嘅」係大話，即係交去校務處嘅就係「思敏」！",
                                               "en":  "Chun Long (\u0027Pak Hin did it\u0027) and Pak Hin (\u0027Chun Long is lying\u0027) contradict each other, so the single truth MUST be one of those two! That means Hoi Ching and Sze Man are BOTH lying. Since Sze Man\u0027s \u0027I didn\u0027t do it\u0027 is a lie, Sze Man is the one who turned in the card!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-19",
@@ -1813,7 +1856,8 @@
                           "explanation":  {
                                               "zh-Hant":  "先計至少搭其中一種嘅人數：12＋10－4＝18 位（減去重複計咗兩次嘅 4 位）。再用全班 24 位減去 18 位：24－18＝6 位同學兩樣都唔搭！",
                                               "en":  "First count students taking at least one: 12 + 10 − 4 = 18 (subtracting the 4 counted twice). Then subtract from the whole class: 24 − 18 = 6 students take neither!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-20",
@@ -1854,7 +1898,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐步追蹤方向：A 順時針 ↻ → B（同向）順時針 ↻ → C（交叉皮帶反向）逆時針 ↺ → D（齒輪咬合反向）轉返「順時針方向 ↻」！",
                                               "en":  "Trace step by step: A is Clockwise ↻ → B (same) is Clockwise ↻ → C (opposite) is Counter-clockwise ↺ → D (opposite) turns back to Clockwise ↻!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-21",
@@ -1895,7 +1940,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「而且」代表兩個條件都要合格，「或者」代表運動鞋／涼鞋二選一就得！只有阿嵐帶齊藍色會員證（A 合格），又著咗涼鞋（B 合格），所以只有阿嵐入到！",
                                               "en":  "\u0027BOTH\u0027 means A and B must both be true, and \u0027OR\u0027 means either sneakers or sandals counts! Only Alan has the Blue Card AND wears sandals."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-22",
@@ -1936,7 +1982,8 @@
                           "explanation":  {
                                               "zh-Hant":  "先排位置：1 號藍、4 號綠，黃色唔係 2 號，所以 2 號紅、3 號黃。再搵皇冠：排除 1 號藍同 2 號紅（線索③），又排除最右邊嘅 4 號綠（線索④），最後就只剩低「3 號黃色盒」啦！",
                                               "en":  "First find positions: 1=Blue, 4=Green. Since Yellow is not 2nd, 2=Red and 3=Yellow. Now rule out Blue and Red (Clue 3), and rule out the rightmost Green box (Clue 4). Only the Yellow box remains!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-23",
@@ -1977,7 +2024,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐個安排：子軒＝1 號；思敏同子軒同排隔 1 人，所以思敏＝3 號；柏豪對面＝6 號；凱晴喺下排柏豪隔離＝5 號，俊傑對面＝2 號！最後只剩 4 號位（1 號子軒正對面）俾「樂怡」坐！",
                                               "en":  "Step by step: Tsz Hin = 1; Sze Man in top row with 1 person between = 3; Pak Ho across = 6; Hoi Ching next to Pak Ho = 5; Chun Kit across = 2! That leaves seat 4 (directly across from Tsz Hin at 1) for Lok Yee!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-24",
@@ -2018,7 +2066,8 @@
                           "explanation":  {
                                               "zh-Hant":  "逐個試邊個係第 1 名（講真話）：① 若阿明第 1（真話「嘉怡第 3」），即阿歷第 2，但咁會令嘉怡講嘅「阿歷第 2」變咗真話（違反規則！）；② 若嘉怡第 1（真話「阿歷第 2」），即阿明第 3，但會令阿歷講嘅「阿明第 3」變真話（又違規！）；③ 若阿歷第 1（真話「阿明第 3」），咁嘉怡第 2！檢查第 2、3 名係咪都講大話：嘉怡話阿歷第 2（假）、阿明話嘉怡第 3（假），完全符合！",
                                               "en":  "Test each possible 1st place: If Ben were 1st (Chloe 3rd, Alex 2nd), Chloe\u0027s statement \u0027Alex is 2nd\u0027 would become true — breaking the rule! If Chloe were 1st (Alex 2nd, Ben 3rd), Alex\u0027s \u0027Ben is 3rd\u0027 would become true — breaking the rule! Only Alex 1st → Chloe 2nd → Ben 3rd makes Alex tell the truth while both Chloe and Ben lie!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "LOG-L3-25",
@@ -2059,7 +2108,8 @@
                           "explanation":  {
                                               "zh-Hant":  "先搵 X 同 Y：X 係雙數且細過 Y、X＋Y＝11，只得兩組可能：(X=2, Y=9) 或 (X=4, Y=7)。① 若係 2 同 9，Z＝9－4＝5，但 2×5＝10 唔大過 11（排除！）；② 若係 4 同 7，Z＝7－4＝3，三個數 4、7、3 唔重複，而且 4×3＝12 大過 11，完全吻合！密碼係「473」！",
                                               "en":  "From Clue 1 (X even, X \u003c Y, X+Y=11), only (X=2, Y=9) or (X=4, Y=7) work. If (2, 9), Z = 9−4 = 5, but 2×5 = 10 is NOT greater than 11. If (4, 7), Z = 7−4 = 3, giving three distinct digits 4, 7, 3 with 4×3 = 12 \u003e 11! The PIN is 473!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       }
                   ]
 }

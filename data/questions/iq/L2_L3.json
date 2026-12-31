@@ -50,7 +50,8 @@
                                               "zh-Hant":  "哈哈，中計未呢？兩邊都講明係「1 公斤」，所以重量完全一樣！羽毛只係睇落一大袋佔地方啲，並唔代表輕啲㗎！",
                                               "en":  "Aha! Both are 1 kilogram, so they weigh the exact same! Feathers just take up a bigger bag, not less weight!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_01.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_01.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-02",
@@ -92,7 +93,8 @@
                                               "zh-Hant":  "你取代咗原本第 2 名嘅位置，成為新嘅第 2 名！原本第 1 名嘅同學仲喺你前面未過到呀！",
                                               "en":  "You take the 2nd place spot from the runner you passed—the 1st place runner is still ahead of you!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_02.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_02.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-03",
@@ -134,7 +136,8 @@
                                               "zh-Hant":  "吹熄咗嗰 3 支蠟燭因為冇繼續燒，所以一直完整留喺枱面！反而仲著緊嗰 4 支慢慢燒完就唔見咗喇！",
                                               "en":  "The 3 candles that blew out stopped burning, so they stayed intact on the table! The other 4 kept burning until they melted away!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_03.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_03.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-04",
@@ -176,7 +179,8 @@
                                               "zh-Hant":  "哈哈！一開頭已經話「你正喺度揸巴士」，所以司機就係你呀！乘客上上落落啲數字全部都係用嚟考吓你有冇留心聽題目㗎！",
                                               "en":  "Haha! The puzzle started with \u0027Imagine YOU are driving the bus\u0027—so you are the driver! All those passenger numbers were just a fun distraction!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_04.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_04.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-05",
@@ -218,7 +222,8 @@
                                               "zh-Hant":  "好聰明呀！前 3 位朋友每人用手攞 1 個蘋果，第 4 位朋友直接連埋個野餐籃一齊接走，咁佢就有自己嗰個蘋果，而籃入面亦真係仲有個蘋果！",
                                               "en":  "Clever! The first 3 friends each take 1 apple, and the 4th friend takes the whole basket with the 4th apple still sitting inside it!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_05.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_05.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-06",
@@ -260,7 +265,8 @@
                                               "zh-Hant":  "光線直線向前照，你嘅身體喺前面擋住咗太陽光，所以影子一定會跌喺你身後面！",
                                               "en":  "Sunlight travels in straight lines from the front, and your body blocks it—so your shadow always stretches out behind you!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_06.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_06.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-07",
@@ -302,7 +308,8 @@
                                               "zh-Hant":  "鏡子會將「左右」對調，但「上下」唔會變！分針指上仍然係 12；鏡入面指「右」嘅時針，真實其實係指「左」，即係 9 點正！",
                                               "en":  "Mirrors flip left and right, not up and down! Up stays at 12, and pointing right in the mirror means it really points left—so it is 9 o\u0027clock!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_07.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_07.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-08",
@@ -344,7 +351,8 @@
                                               "zh-Hant":  "逐級換上去：1 個蘋果換 3 粒士多啤梨，咁 2 個蘋果就換到 3 + 3 = 6 粒士多啤梨！所以 1 個菠蘿等於 6 粒士多啤梨！",
                                               "en":  "Swap step by step: 1 apple equals 3 strawberries, so 2 apples equal 3 plus 3, which is 6 strawberries! One pineapple equals 6 strawberries!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_08.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_08.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-09",
@@ -386,7 +394,8 @@
                                               "zh-Hant":  "記住呀，兩個人相差嘅歲數永遠唔會變！你 4 歲、細佬 2 歲，即係細佬永遠細你 2 歲；你 10 歲時，細佬就係 10 − 2 = 8 歲，唔係永遠得你一半㗎！",
                                               "en":  "Remember, the age difference between siblings NEVER changes! He is always 2 years younger than you, so when you are 10, he is 10 − 2 = 8 years old!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_09.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_09.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-10",
@@ -428,7 +437,8 @@
                                               "zh-Hant":  "仲唔俾我陰到你!2 月有 28 日，而有 30 日或 31 日嘅月份當然亦都有第 1 至第 28 日！所以一年 12 個月，每個月都最少有 28 日㗎！",
                                               "en":  "Gotcha! February has 28 days, and every 30-day or 31-day month ALSO has days 1 through 28! So all 12 months have at least 28 days!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_10.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_10.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-11",
@@ -470,7 +480,8 @@
                                               "zh-Hant":  "4 隻蛋喺同一個鍋入面「一齊同時」受熱，唔使排隊逐隻烚！所以同烚 1 隻一樣，只需 5 分鐘就熟晒啦！",
                                               "en":  "All 4 eggs cook side by side AT THE SAME TIME in the big pot—they don\u0027t wait in line! So it still takes just 5 minutes!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_11.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_11.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-12",
@@ -512,7 +523,8 @@
                                               "zh-Hant":  "一齊數一數：1 樓去 2 樓（10 秒）、2 樓去 3 樓（10 秒）、3 樓去 4 樓（10 秒），一共只係行咗 3 段樓梯，所以係 30 秒，唔好乘以 4 呀！",
                                               "en":  "Count the flights: 1/F to 2/F (10s), 2/F to 3/F (10s), 3/F to 4/F (10s). That is only 3 flights of stairs, so 30 seconds—not 40!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_12.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_12.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-13",
@@ -554,7 +566,8 @@
                                               "zh-Hant":  "哈哈！題目一早講咗係「單層平房」，得一層又邊會有樓梯行上去二樓呢？",
                                               "en":  "Haha! It is a 1-story house—there is no second floor, so there are NO stairs at all!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_13.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_13.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-14",
@@ -596,7 +609,8 @@
                                               "zh-Hant":  "差啲畀風向考起呢！港鐵係「電力列車」，並唔似古時候嘅蒸汽火車咁燒煤，所以根本唔會噴煙㗎！",
                                               "en":  "Don\u0027t let the wind fool you! An electric train runs on electricity, not burning coal—so it produces NO smoke at all!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_14.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_14.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-15",
@@ -638,7 +652,8 @@
                                               "zh-Hant":  "A 同 B 一樣重，證明兩個都係正常波！咁唯一仲未上秤、留喺枱面嘅 C 號波，就百分之百係重啲嗰粒啦！",
                                               "en":  "Since A and B balance equally, both must be normal! That means Ball C sitting on the table MUST be the heavy one!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_15.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_15.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-16",
@@ -680,7 +695,8 @@
                                               "zh-Hant":  "一齊數規律：第 1 下（單數）著、第 2 下（雙數）熄、第 3 下著、第 4 下熄、第 5 下（單數）就係著住（ON）啦！",
                                               "en":  "Follow the odd-even pattern: Pull 1 = ON, Pull 2 = OFF, Pull 3 = ON, Pull 4 = OFF, Pull 5 (odd!) = ON!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_16.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_16.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-17",
@@ -722,7 +738,8 @@
                                               "zh-Hant":  "先用 3 支砌第 1 個三角形，再將第 2 個三角形黐住佢其中一條邊（慳咗 1 支！），只須加多 2 支就變成菱形入面有 2 個三角形！3 + 2 = 5 支搞掂！",
                                               "en":  "Build the 1st triangle with 3 sticks, then attach the 2nd triangle to one of its sides using only 2 more sticks! Sharing the middle edge makes 2 triangles from just 5 sticks!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_17.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_17.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-18",
@@ -764,7 +781,8 @@
                                               "zh-Hant":  "原來「爸爸」同時有兩個身份：佢既係仔仔嘅「爸爸」（同爺爺夾埋＝兩位爸爸），亦都係爺爺嘅「仔仔」（同小孫仔夾埋＝兩位仔仔）！所以三代同堂只係 3 個人，一人一條啱啱好 3 條魚！",
                                               "en":  "The Father has two roles at once: he is a father to the Son (making 2 fathers with Grandfather) AND a son to the Grandfather (making 2 sons with the boy)! So there are only 3 people total!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_18.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_18.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-19",
@@ -806,7 +824,8 @@
                                               "zh-Hant":  "題目問「你有幾多粒」，唔係問「碗入面剩低幾多粒」呀！你親手攞走咗 2 粒，所以你手上就有 2 粒啦！",
                                               "en":  "Read the question closely—it asks how many YOU have, not how many are left in the bowl! You took 2 strawberries, so you have 2!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_19.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_19.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-20",
@@ -848,7 +867,8 @@
                                               "zh-Hant":  "底層有 2 × 2 = 4 粒，頂層原本亦有 4 粒，合共 8 粒！拎走頂角 1 粒之後，仲剩低 8 − 1 = 7 粒積木！",
                                               "en":  "The bottom layer has 2 × 2 = 4 cubes, and the top layer had 4 too, making 8 cubes in total! Removing 1 leaves 8 − 1 = 7 cubes!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_20.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_20.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-21",
@@ -890,7 +910,8 @@
                                               "zh-Hant":  "對摺第一次變成 2 層，對摺第二次就疊成 4 層！喺中間一嘢打穿晒 4 層紙，打開就會見到整整齊齊 4 個圓窿！",
                                               "en":  "The first fold makes 2 layers, and the second fold doubles it to 4 layers! Punching once through all 4 layers leaves 4 neat holes when unfolded!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_21.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_21.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-22",
@@ -932,7 +953,8 @@
                                               "zh-Hant":  "最頂嘅「上面」同貼住枱面嘅「下面」正正係相對嘅兩面！既然上面係 2，7 減 2 就等於 5！前面係「1」只係考吓你有冇捉錯重點呀！",
                                               "en":  "Top and bottom are opposite faces! Since 2 is on top, 7 minus 2 equals 5 at the bottom. The \u00271 facing you\u0027 was just extra info!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_22.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_22.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-23",
@@ -974,7 +996,8 @@
                                               "zh-Hant":  "好聰明嘅減法魔法！5 升水倒滿 3 升水桶之後，5 − 3 = 2，留喺 5 升水桶入面嘅水就啱啱好係 2 升啦！",
                                               "en":  "Smart subtraction magic! Pouring from a full 5L bucket to fill a 3L bucket leaves 5 − 3 = 2 liters right inside the 5L bucket!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_23.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_23.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-24",
@@ -1016,7 +1039,8 @@
                                               "zh-Hant":  "有條理咁數就唔會亂：A 同 B、C、D 擊掌（3 次）；B 已經同 A 擊過，只須再同 C、D 擊（2 次）；C 再同 D 擊（1 次）。合共 3 + 2 + 1 = 6 次！",
                                               "en":  "Count neatly without repeats: A high-fives B, C, D (3); B still needs C, D (2); C still needs D (1). Total = 3 + 2 + 1 = 6 high-fives!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_24.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_24.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L2-25",
@@ -1058,7 +1082,8 @@
                                               "zh-Hant":  "逐步過河：① 兩個小朋友一齊過去（第 1 轉）；② 其中 1 個小朋友撐返嚟（第 2 轉）；③ 爸爸自己過去（第 3 轉）；④ 留喺對岸嘅第 2 個小朋友撐返嚟接同伴（第 4 轉）；⑤ 兩個小朋友再一齊過去（第 5 轉）！一共只需 5 轉！",
                                               "en":  "Step by step: (1) Both kids cross; (2) Kid 1 rows back; (3) Dad crosses alone; (4) Kid 2 rows back from the far bank; (5) Both kids cross together! Only 5 trips!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l2_25.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l2_25.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-01",
@@ -1100,7 +1125,8 @@
                                               "zh-Hant":  "切 1 刀變 2 段、切 2 刀變 3 段、切 3 刀就已經有 4 段喇！所以只需要鋸 3 刀：3 × 3 = 9 分鐘，唔係乘以 4 呀！",
                                               "en":  "One cut makes 2 pieces, two cuts make 3 pieces, and just 3 cuts give 4 pieces! So it only takes 3 cuts × 3 minutes = 9 minutes!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_01.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_01.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-02",
@@ -1142,7 +1168,8 @@
                                               "zh-Hant":  "前 7 日每晝夜淨升 1 米，第 7 晚結束時到達 7 米高；到第 8 日日間再一口氣爬 3 米，7 + 3 = 10 米，已經成功爬出井口，夜晚就唔會再滑返落去啦！",
                                               "en":  "After 7 full days and nights, the snail is at 7 meters. On Day 8 daytime, it climbs 3 more meters (7 + 3 = 10 m) and climbs right out before nightfall!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_02.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_02.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-03",
@@ -1184,7 +1211,8 @@
                                               "zh-Hant":  "千萬唔好將 20 除以 2 呀！既然每日面積變兩倍，咁第 20 日係全滿，佢嘅前一日——第 19 日——就一定係啱啱好一半滿（一半 × 2 = 全滿）！",
                                               "en":  "Don\u0027t divide 20 by 2! Since the lily pads double every day, if the pond is full on Day 20, the very day before—Day 19—must have been half full!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_03.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_03.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-04",
@@ -1226,7 +1254,8 @@
                                               "zh-Hant":  "諗吓最唔好彩嘅情況：第 1 隻摸到紅色，第 2 隻偏偏摸到藍色（1紅1藍未成對）。咁第 3 隻無論摸到紅定藍，都一定會同前面其中一隻配成一對！所以 3 隻就搞掂！",
                                               "en":  "Think of the unluckiest grab: 1st sock is red, 2nd sock is blue. Then the 3rd sock MUST be either red or blue—making a matching pair for sure!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_04.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_04.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-05",
@@ -1268,7 +1297,8 @@
                                               "zh-Hant":  "一齊用「X 光透視眼」逐層數：第 3 層有 1 粒；第 2 層有露面嘅 2 粒＋隱藏 1 粒 = 3 粒；第 1 層有露面嘅 3 粒＋隱藏 3 粒 = 6 粒。全部加埋 1 + 3 + 6 = 10 粒！",
                                               "en":  "Use X-ray vision layer by layer: Floor 3 has 1 cube; Floor 2 has 2 visible + 1 hidden = 3 cubes; Floor 1 has 3 visible + 3 hidden = 6 cubes. Total = 1 + 3 + 6 = 10 cubes!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_05.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_05.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-06",
@@ -1310,7 +1340,8 @@
                                               "zh-Hant":  "一步步倒數返去：後日係星期日，咁聽日就係星期六，今日係星期五，所以琴日就係星期四！",
                                               "en":  "Step backward one day at a time: Day after tomorrow is Sunday, so tomorrow is Saturday, today is Friday, and yesterday was Thursday!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_06.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_06.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-07",
@@ -1352,7 +1383,8 @@
                                               "zh-Hant":  "同時開始漏，當 3 分鐘沙漏漏完嗰一秒，5 分鐘沙漏入面剛好淨低 5 − 3 = 2 分鐘嘅沙！即刻開始泡茶，等埋剩低嗰啲沙漏完就啱啱好 2 分鐘！",
                                               "en":  "Flip both at the same time! The instant the 3-minute timer runs out, the 5-minute timer has exactly 5 − 3 = 2 minutes of sand left!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_07.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_07.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-08",
@@ -1394,7 +1426,8 @@
                                               "zh-Hant":  "關鍵喺「混合」盒！因為全部標籤都錯，貼住「混合」嗰盒一定唔係混合（即係全曲奇或者全糖果）。如果摸到曲奇，佢就係「全曲奇」；而貼住「糖果」嗰盒又唔可以係糖果，咁就一定係「混合」，最後一盒就係「糖果」喇！",
                                               "en":  "Pick from \u0027Mixed\u0027! Since every label is wrong, \u0027Mixed\u0027 cannot be mixed—so whatever 1 snack you pull out tells you its true label (e.g., all Cookies). Then \u0027Candies\u0027 can\u0027t be Candies or Cookies, so it must be Mixed, leaving the last box as Candies!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_08.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_08.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-09",
@@ -1436,7 +1469,8 @@
                                               "zh-Hant":  "時間其實係花喺「兩下之間嘅間隔」！敲 4 下有 3 個間隔，所以每個間隔係 6 ÷ 3 = 2 秒。敲 7 下就有 6 個間隔，6 × 2 = 12 秒！",
                                               "en":  "Time is spent in the GAPS between chimes! 4 chimes have 3 gaps (6 ÷ 3 = 2 seconds per gap). 7 chimes have 6 gaps, so 6 × 2 = 12 seconds!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_09.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_09.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-10",
@@ -1478,7 +1512,8 @@
                                               "zh-Hant":  "鏡面會將鐘面沿 12 同 6 呢條垂直線左右對稱翻轉，所以「鏡中時間＋真實時間」永遠等於 12 點正！12:00 減去 10:20 ＝ 1 點 40 分（分針喺 8、時針喺 1 同 2 之間）！",
                                               "en":  "A mirror flips the clock across the 12–6 line, so Mirror Time + Real Time always equals 12:00! Subtracting 10:20 from 12:00 gives 1:40!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_10.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_10.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-11",
@@ -1520,7 +1555,8 @@
                                               "zh-Hant":  "3 到 6 本來係 3 大格（90 度），但到 3 點半時，時針已經由 3 行近咗 6 半格（30 ÷ 2 = 15 度）！所以夾角得返 30 + 30 + 15 = 75 度，比直角細少少呀！",
                                               "en":  "From 4 to 6 is 2 spaces (60°), plus half a space from 3.5 to 4 (15°) = 75 degrees! Because the hour hand moves closer to 6, it is smaller than a 90° angle!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_11.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_11.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-12",
@@ -1562,7 +1598,8 @@
                                               "zh-Hant":  "年齡差永遠係 32 − 8 = 24 歲！當媽媽係你 3 倍時，媽媽比你多出嘅「2 份歲數」就等於 24 歲，即係當時你係 24 ÷ 2 = 12 歲（媽媽 36 歲，真係 3 倍！）。由 8 歲到 12 歲，就係 4 年後啦！",
                                               "en":  "The 24-year difference never changes! When Mom is 3× your age, the gap equals 2× your age, so you must be 24 ÷ 2 = 12 (and Mom is 36 = 3 × 12). From age 8 to 12 is 4 years!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_12.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_12.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-13",
@@ -1604,7 +1641,8 @@
                                               "zh-Hant":  "超快思考法：每場比賽都會淘汰走 1 位選手！16 個人當中要選出 1 位冠軍，就即係有 15 個人一定要被淘汰——所以剛剛好打 15 場（8 + 4 + 2 + 1 = 15）！",
                                               "en":  "Genius shortcut: every match knocks out exactly 1 player! Out of 16 players, 15 must be knocked out to leave 1 champion—so it takes exactly 15 matches (8 + 4 + 2 + 1 = 15)!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_13.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_13.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-14",
@@ -1646,7 +1684,8 @@
                                               "zh-Hant":  "奇偶數小魔法：單數＋單數＝雙數，雙數再＋單數＝單數！所以無論點樣揀 3 個單數，加埋永遠都係「單數」，絕對冇可能砌出雙數 10 㗎！",
                                               "en":  "Odd-even magic: Odd + Odd = Even, and Even + Odd = Odd! No matter which 3 odd numbers you pick, their sum is ALWAYS odd—it can never equal 10!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_14.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_14.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-15",
@@ -1688,7 +1727,8 @@
                                               "zh-Hant":  "先計一邊：40 ÷ 10 = 4 段間隔，因為頭尾都種，所以每邊有 4 + 1 = 5 棵樹（喺 0、10、20、30、40 米）。左右兩邊加埋：5 × 2 = 10 棵！",
                                               "en":  "Count one side first: 40 ÷ 10 = 4 gaps, and with trees at both ends that is 4 + 1 = 5 trees per side (at 0, 10, 20, 30, 40 m). Both sides together = 5 × 2 = 10 trees!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_15.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_15.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-16",
@@ -1730,7 +1770,8 @@
                                               "zh-Hant":  "以 2 號做底摺上去：1 號企起喺後面、3 號企起喺前面、5 同 6 企喺左右兩邊，4 號就蓋喺最頂（2 號對面）！所以企喺前面嘅「3 號」正正對住後面嘅「1 號」！",
                                               "en":  "With 2 on the bottom, 1 folds up at the back and 3 folds up at the front (while 5 and 6 are left/right, and 4 folds over to the top)! So 3 is directly opposite 1!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_16.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_16.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-17",
@@ -1772,7 +1813,8 @@
                                               "zh-Hant":  "兩組視圖鎖定晒 4 個位置：正面右邊只高 1 層，所以前右、後右都只係 1 粒；側面睇前排亦只高 1 層，所以前左都係 1 粒；得返「後左」要撐起左邊同後排嘅 2 層！2 + 1 + 1 + 1 = 5 粒！",
                                               "en":  "Both views lock every spot! Right column max is 1 (Front-Right = 1, Back-Right = 1), and Front row max is 1 (Front-Left = 1), leaving Back-Left to be 2 tall! Total = 2 + 1 + 1 + 1 = 5 cubes!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_17.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_17.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-18",
@@ -1814,7 +1856,8 @@
                                               "zh-Hant":  "千祈唔好逐轉加呀！佢哋兩人每小時合計拉近 10 + 10 = 20 公里，所以剛好 1 個鐘頭後就會相遇。喺呢 1 個鐘頭入面，無人機一直以時速 30 公里不停飛，所以總距離就係 30 × 1 = 30 公里！",
                                               "en":  "Don\u0027t calculate every zigzag! Together they close 10 + 10 = 20 km per hour, so they meet in 1 hour. During that 1 hour, the drone flies nonstop at 30 km/h—so it travels 30 km!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_18.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_18.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-19",
@@ -1856,7 +1899,8 @@
                                               "zh-Hant":  "砝碼唔一定要放晒同一邊！將 2 克砝碼同茶葉放埋喺左盤，右盤放 5 克砝碼，加茶葉直到天平平衡嗰刻，茶葉＋2 克＝5 克，咁茶葉就剛好等於 5 − 2 = 3 克啦！",
                                               "en":  "Weights don\u0027t all have to sit on the same pan! Putting the 2g weight WITH the tea against the 5g weight means Tea + 2g = 5g when balanced—so the tea is exactly 3 grams!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_19.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_19.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-20",
@@ -1898,7 +1942,8 @@
                                               "zh-Hant":  "跳出平面，向天空發展！先用 3 支喺枱面砌成底面三角形，再將另外 3 支由三個角向上斜靠埋一齊掂住頂點，就變成立體「正四面體（三角錐體）」：1 個底面＋3 個側面＝整整 4 個等邊三角形！",
                                               "en":  "Think in 3D! Use 3 sticks for a flat triangle base on the table, then stand the other 3 sticks up from the three corners to meet at a peak! That pyramid has 1 base + 3 sides = 4 equal triangles!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_20.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_20.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-21",
@@ -1940,7 +1985,8 @@
                                               "zh-Hant":  "先帶鴨仔過河！因為剩低小狗同粟米喺岸邊，小狗唔會食粟米，兩樣都好安全！如果先帶狗，鴨會食粟米；先帶粟米，狗又會咬鴨呀！",
                                               "en":  "Take the duck first! Leaving the dog and corn together is completely safe because dogs don\u0027t eat corn. Any other first trip leaves trouble behind!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_21.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_21.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-22",
@@ -1982,7 +2028,8 @@
                                               "zh-Hant":  "神級三分法！第 1 次將 9 個金幣分成 3 組（每組 3 個），放其中兩組上天平：邊邊輕就喺邊組；如果平衡，假金幣就喺未上秤嗰組！第 2 次將鎖定嗰 3 個金幣攞 2 個上天平，一樣邊邊輕就係假，平衡就係未上秤嗰個！只需 2 次就一定搵到！",
                                               "en":  "Genius split-by-3 trick! Weighing 1: split 9 coins into three groups of 3 and weigh two groups—the lighter side (or the 3rd group if balanced) holds the fake! Weighing 2: weigh 2 of those 3 coins—the lighter one (or the leftover one if balanced) is the fake! Only 2 weighings!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_22.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_22.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-23",
@@ -2024,7 +2071,8 @@
                                               "zh-Hant":  "太妙啦！3 升壺已經裝住 2 升水，即係仲差 1 升就滿！所以將 5 升壺裝滿水之後倒去補滿 3 升壺，只會倒出 1 升，5 − 1 = 4 升就整整齊齊留喺 5 升壺入面！",
                                               "en":  "Brilliant! Since the 3L jug already has 2L, it only has 1L of empty room left! Fill the 5L jug and top off the 3L jug (1L pours out), leaving 5 − 1 = 4 liters in the 5L jug!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_23.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_23.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-24",
@@ -2066,7 +2114,8 @@
                                               "zh-Hant":  "試吓喺腦海剝走最外層嘅紅色外殼（前後左右上下各剝走 1 層），3 × 3 × 3 嘅最正中心其實只藏住 1 × 1 × 1 ＝ 1 粒完全掂唔到空氣同油漆嘅核心木塊！",
                                               "en":  "Peel off the outer painted shell (front, back, left, right, top, bottom): deep inside a 3×3×3 cube, there is a 1×1×1 core—just 1 hidden cube completely untouched by paint!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_24.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_24.svg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "IQ-L3-25",
@@ -2108,7 +2157,8 @@
                                               "zh-Hant":  "唔好只用 200 米除以 50 呀！當車頭去到隧道出口（行咗 200 米）時，成架 100 米長嘅列車仲未出晒，車頭要再向前行多「一個車身」即 100 米，車尾先至完全離開！總距離係 200 + 100 = 300 米，300 ÷ 50 = 6 秒！",
                                               "en":  "Don\u0027t just divide 200 by 50! When the nose reaches the exit (200 m), the 100 m train is still inside—the nose must travel another 100 m for the tail to clear! Total distance = 200 + 100 = 300 m, so 300 ÷ 50 = 6 seconds!"
                                           },
-                          "visualAsset":  "question-visuals/iq/iq_l3_25.svg"
+                          "visualAsset":  "question-visuals/iq/iq_l3_25.svg",
+                          "visualImage":  ""
                       }
                   ]
 }

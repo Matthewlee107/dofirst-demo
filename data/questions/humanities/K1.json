@@ -1,774 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "humanities",
-  "subjectName": {
-    "zh-Hant": "人文與生活",
-    "en": "Humanities & Life"
-  },
-  "grade": "K1",
-  "level": 1,
-  "age": 3,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（個人與群體・健康生活與品德）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與體育／品德與公民）",
-  "questions": [
-    {
-      "id": "HUM-K1-01",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒個人衛生習慣 / MO DSEDJ 幼兒健康生活（飯前洗手）",
-      "thinkingSkill": "日常衛生因果思考（明白雙手細菌與飲食安全）",
-      "visualEmoji": "🛝🖐️➡️🧼💧➡️🍪",
-      "prompt": {
-        "zh-Hant": "啱啱喺公園玩完滑梯，媽媽攞出香噴噴嘅茶點餅乾。食之前第一步要做咩呀？",
-        "en": "You just finished playing on the slide at the park, and Mom takes out yummy snack biscuits. What should you do first before eating?"
-      },
-      "speechText": {
-        "zh-Hant": "啱啱喺公園玩完滑梯，媽媽攞出香噴噴嘅茶點餅乾。食之前第一步要做咩呀？",
-        "en": "You just finished playing on the slide at the park, and Mom takes out snack biscuits. What should you do first before eating?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻用隻手拎餅乾食",
-          "用番梘同清水洗乾淨雙手先",
-          "將餅乾抹落條褲度"
-        ],
-        "en": [
-          "Grab a biscuit and eat right away",
-          "Wash hands clean with soap and water first",
-          "Wipe the biscuit on your pants"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "玩完滑梯隻手會沾到好多看不見嘅細菌，用番梘同清水洗乾淨雙手先食茶點，肚仔先唔會痛㗎！",
-        "en": "Hands pick up tiny germs on the slide! Washing with soap and water first keeps your tummy healthy."
-      }
-    },
-    {
-      "id": "HUM-K1-02",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒自理與衛生 / MO DSEDJ 幼兒健康生活（如廁後洗手）",
-      "thinkingSkill": "自理程序意識（建立良好衛生流程）",
-      "visualEmoji": "🚽🧻➡️🚰🧼🙌",
-      "prompt": {
-        "zh-Hant": "喺幼稚園去完廁所沖完水之後，仲要記得做邊一件事先可以返課室呀？",
-        "en": "After using the toilet and flushing at kindergarten, what must you remember to do before going back to class?"
-      },
-      "speechText": {
-        "zh-Hant": "喺幼稚園去完廁所沖完水之後，仲要記得做邊一件事先可以返課室呀？",
-        "en": "After using the toilet and flushing at kindergarten, what must you remember to do before returning to class?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻跑返去搵玩具",
-          "喺廁所入面大叫",
-          "洗乾淨雙手再抹乾"
-        ],
-        "en": [
-          "Run straight back to find toys",
-          "Shout loudly inside the washroom",
-          "Wash your hands clean and dry them"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "去完廁所一定要洗乾淨雙手同抹乾，咁樣先至乾淨衛生，又唔會整濕地下！",
-        "en": "Always wash and dry your hands after using the toilet so you stay clean and keep the floor dry!"
-      }
-    },
-    {
-      "id": "HUM-K1-03",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒個人衛生 / MO DSEDJ 口腔保健習慣",
-      "thinkingSkill": "健康生活習慣判斷（保護牙齒）",
-      "visualEmoji": "🌙🛏️🪥🦷✨",
-      "prompt": {
-        "zh-Hant": "夜晚食完晚飯同飲完奶準備瞓覺啦，點樣先可以保護牙齒唔會蛀牙？",
-        "en": "At night after dinner and milk, it is almost bedtime. How can you protect your teeth from cavities?"
-      },
-      "speechText": {
-        "zh-Hant": "夜晚食完晚飯同飲完奶準備瞓覺啦，點樣先可以保護牙齒唔會蛀牙？",
-        "en": "At night after dinner and milk, it is almost bedtime. How can you keep your teeth safe from cavities?"
-      },
-      "options": {
-        "zh-Hant": [
-          "朝早同夜晚瞓前都用牙刷刷牙",
-          "再食多一粒糖先瞓覺",
-          "唔刷牙直接上床瞓"
-        ],
-        "en": [
-          "Brush your teeth morning and before bedtime",
-          "Eat one more candy before sleeping",
-          "Go straight to bed without brushing"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "早晚刷牙可以刷走留喺牙齒上面嘅食物碎碎，牙齒就會白雪雪又健康啦！",
-        "en": "Brushing in the morning and before bed sweeps away tiny food bits so your teeth stay bright and strong!"
-      }
-    },
-    {
-      "id": "HUM-K1-04",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒群性發展（排隊輪候）/ MO DSEDJ 基本禮貌與秩序",
-      "thinkingSkill": "群體秩序與輪候耐性（理解排隊公平性）",
-      "visualEmoji": "🛝👧👦👦",
-      "prompt": {
-        "zh-Hant": "喺樓下遊樂場大家都好想玩滑梯，前面已經有兩個小朋友等緊，你應該點做？",
-        "en": "At the playground, everyone wants to go down the slide, and two children are already waiting in front. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "喺樓下遊樂場大家都好想玩滑梯，前面已經有兩個小朋友等緊，你應該點做？",
-        "en": "At the playground, two children are already waiting for the slide. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "推開前面嘅小朋友爬上去",
-          "企喺後面乖乖排隊輪流玩",
-          "坐喺滑梯口唔俾人玩"
-        ],
-        "en": [
-          "Push past the children in front to climb up",
-          "Stand behind them and wait your turn in line",
-          "Sit at the bottom and block everyone"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "排隊輪流玩又安全又公平，唔推撞大家先至玩得開心！",
-        "en": "Waiting in line for your turn is safe and fair. No pushing means everyone has fun!"
-      }
-    },
-    {
-      "id": "HUM-K1-05",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒品德與禮貌 / MO DSEDJ 禮貌用語表達",
-      "thinkingSkill": "社交互動禮儀（表達感謝與尊重）",
-      "visualEmoji": "👵🥖➡️👧😊",
-      "prompt": {
-        "zh-Hant": "喺麵包舖買完蛋撻，婆婆微笑住幫你拎住袋麵包遞過嚟，你應該講咩？",
-        "en": "At the bakery, Grandma smiles and hands you the bag of bread and egg tarts. What should you say?"
-      },
-      "speechText": {
-        "zh-Hant": "喺麵包舖買完蛋撻，婆婆微笑住幫你拎住袋麵包遞過嚟，你應該講咩？",
-        "en": "At the bakery, Grandma smiles and hands you the bag of bread and egg tarts. What should you say?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔出聲搶過嚟就走",
-          "「好難食呀！」",
-          "「唔該晒婆婆／多謝婆婆！」"
-        ],
-        "en": [
-          "Grab it silently and run off",
-          "\"Yucky!\"",
-          "\"Thank you, Grandma!\""
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "人哋幫我哋或者送嘢俾我哋時，講聲「唔該」或「多謝」，大家都感受到愛同開心！",
-        "en": "Saying \"Thank you\" when someone helps or gives you something spreads warmth and happiness!"
-      }
-    },
-    {
-      "id": "HUM-K1-06",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒社交禮儀 / MO DSEDJ 友善請求表達",
-      "thinkingSkill": "禮貌請求溝通（用「唔該／請」代替搶奪）",
-      "visualEmoji": "🖍️👧🙋‍♂️😊",
-      "prompt": {
-        "zh-Hant": "畫畫堂你想用同學仔面前支紅色蠟筆，用邊句說話問先至有禮貌？",
-        "en": "During art time, you want to use the red crayon in front of your classmate. How do you ask politely?"
-      },
-      "speechText": {
-        "zh-Hant": "畫畫堂你想用同學仔面前支紅色蠟筆，用邊句說話問先至有禮貌？",
-        "en": "During art time, you want to use the red crayon in front of your classmate. How do you ask politely?"
-      },
-      "options": {
-        "zh-Hant": [
-          "「唔該，可以借紅色蠟筆俾我嗎？」",
-          "唔問就伸手搶走支筆",
-          "「快啲俾我，我要用！」"
-        ],
-        "en": [
-          "\"Please, may I borrow the red crayon?\"",
-          "Grab the crayon without asking",
-          "\"Give it to me right now!\""
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "用「唔該」或者「請」溫柔咁問人借，同學仔一定好樂意同你分享㗎！",
-        "en": "Asking gently with \"Please\" makes your classmate happy to share with you!"
-      }
-    },
-    {
-      "id": "HUM-K1-07",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家居安全意識 / MO DSEDJ 自我保護（遠離熱源）",
-      "thinkingSkill": "危險辨識與避險（識別燙傷風險）",
-      "visualEmoji": "🫖💨🔥✋⚠️",
-      "prompt": {
-        "zh-Hant": "屋企枱面個電熱水壺啱啱煲滾水，仲噴緊白煙，你可以點做？",
-        "en": "The electric kettle on the table at home just boiled water and is blowing hot steam. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企枱面個電熱水壺啱啱煲滾水，仲噴緊白煙，你可以點做？",
-        "en": "The electric kettle on the table just boiled water and has hot steam coming out. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "伸隻手去摸下個水壺暖唔暖",
-          "行遠啲唔好掂，等爸爸媽媽處理",
-          "扯住條電線拉落嚟睇"
-        ],
-        "en": [
-          "Touch the kettle to see if it is warm",
-          "Stay away, do not touch it, and let Mom or Dad handle it",
-          "Pull the power cord down to look inside"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "剛煲滾嘅熱水壺好燙手，唔好掂水壺同電線，行遠少少先唔會燙傷自己！",
-        "en": "A freshly boiled kettle is super hot! Staying away from the kettle and cord keeps you safe from burns."
-      }
-    },
-    {
-      "id": "HUM-K1-08",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家居安全 / MO DSEDJ 預防觸電安全常識",
-      "thinkingSkill": "安全守則判斷（明白電源插座危險）",
-      "visualEmoji": "🔌⚡🚫👆",
-      "prompt": {
-        "zh-Hant": "見到大廳牆邊有個電插座，好似有三隻小眼睛咁，下面邊樣做法先安全？",
-        "en": "You see an electrical wall socket in the living room. Which choice is safe?"
-      },
-      "speechText": {
-        "zh-Hant": "見到大廳牆邊有個電插座，好似有三隻小眼睛咁，下面邊樣做法先安全？",
-        "en": "You see an electrical wall socket in the living room. Which choice is safe?"
-      },
-      "options": {
-        "zh-Hant": [
-          "用手指篤入個窿度玩",
-          "用玩具鎖匙插落去試下",
-          "絕對唔好掂插座，行開去玩積木"
-        ],
-        "en": [
-          "Poke your fingers into the holes",
-          "Push a toy key inside to test it",
-          "Never touch the socket and go play with blocks instead"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "電插座入面有好危險嘅電，無論手指定玩具都唔可以伸入去，記住「唔好玩電掣」呀！",
-        "en": "Wall sockets carry strong electricity that can hurt you. Never put fingers or toys near them!"
-      }
-    },
-    {
-      "id": "HUM-K1-09",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒社交與分享 / MO DSEDJ 同伴友善相處",
-      "thinkingSkill": "同理心與分享行為（與朋友共享玩具）",
-      "visualEmoji": "🧱🧱👧👦😊",
-      "prompt": {
-        "zh-Hant": "表弟嚟你屋企玩，望住你面前一大盒彩色積木好想一齊砌，你點做最好？",
-        "en": "Your little cousin visits your home and looks eagerly at your big box of colorful blocks. What is the best thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "表弟嚟你屋企玩，望住你面前一大盒彩色積木好想一齊砌，你點做最好？",
-        "en": "Your little cousin visits your home and wants to build with your big box of colorful blocks. What is the best thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "分啲積木俾表弟，話：「我哋一齊砌城堡啦！」",
-          "攬實成盒積木唔俾佢掂",
-          "收埋啲積木叫佢返屋企"
-        ],
-        "en": [
-          "Share some blocks and say, \"Let's build a castle together!\"",
-          "Hug the whole box tightly and say no",
-          "Hide the blocks and tell him to go home"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "玩具一齊分享、一齊砌城堡，快樂會變雙倍，表弟亦都會覺得你係好哥哥／好姐姐！",
-        "en": "Sharing toys and building together doubles the fun, and makes your cousin feel so welcome!"
-      }
-    },
-    {
-      "id": "HUM-K1-10",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家庭與關愛 / MO DSEDJ 認識家人付出與感恩",
-      "thinkingSkill": "情感連結與感恩表達（感受家人照顧之愛）",
-      "visualEmoji": "🌧️👨☂️👦❤️",
-      "prompt": {
-        "zh-Hant": "放學落大雨，爸爸擔住遮過嚟接你，仲特登將把遮遮住你多啲，自己膊頭濕晒。點樣回應爸爸最好？",
-        "en": "It is pouring after school. Dad holds the umbrella mostly over you so you stay dry, even though his shoulder gets wet. How can you show your love back?"
-      },
-      "speechText": {
-        "zh-Hant": "放學落大雨，爸爸擔住遮過嚟接你，仲特登將把遮遮住你多啲，自己膊頭濕晒。點樣回應爸爸最好？",
-        "en": "It is pouring after school. Dad tilts the umbrella to keep you dry while his own shoulder gets wet. How can you show your love back?"
-      },
-      "options": {
-        "zh-Hant": [
-          "嫌棄爸爸行得太慢",
-          "攬住爸爸講「多謝爸爸」，返屋企遞張紙巾俾佢抹乾",
-          "踩水氹整濕爸爸條褲"
-        ],
-        "en": [
-          "Complain that Dad walks too slowly",
-          "Hug Dad, say \"Thank you, Dad!\", and hand him a tissue at home",
-          "Splash in puddles onto Dad's pants"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "爸爸咁錫你、遮住你唔好淋濕，講聲多謝同遞張紙巾俾佢，爸爸個心一定甜到漏！",
-        "en": "Dad takes great care of you! Saying thank you and giving him a tissue shows how much you love him too."
-      }
-    },
-    {
-      "id": "HUM-K1-11",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒健康習慣 / MO DSEDJ 預防傳染病禮儀",
-      "thinkingSkill": "公共衛生關懷（打噴嚏遮口鼻保護他人）",
-      "visualEmoji": "🤧🧻➡️🗑️🧼",
-      "prompt": {
-        "zh-Hant": "喺課室入面個鼻哥突然痕痕哋想打噴嚏，點做先可以唔好噴到隔離同學？",
-        "en": "In the classroom, your nose tickles and you feel a sneeze coming. What should you do so germs don't spray on your friends?"
-      },
-      "speechText": {
-        "zh-Hant": "喺課室入面個鼻哥突然痕痕哋想打噴嚏，點做先可以唔好噴到隔離同學？",
-        "en": "In the classroom, your nose tickles and you are about to sneeze. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "對住同學塊面打噴嚏",
-          "忍住唔用紙巾直接用手抹鼻水",
-          "用紙巾或者手肘內側遮住口鼻，用完紙巾掉入垃圾桶"
-        ],
-        "en": [
-          "Sneeze straight toward your classmate's face",
-          "Wipe your nose on your bare hand",
-          "Cover your mouth and nose with a tissue or elbow, then bin the tissue"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "打噴嚏用紙巾或手肘遮住口鼻，再去洗手，就可以保護自己又保護同學仔啦！",
-        "en": "Covering sneezes with a tissue or your elbow—and washing hands after—keeps all your friends safe from germs!"
-      }
-    },
-    {
-      "id": "HUM-K1-12",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家居安全 / MO DSEDJ 居住安全常識",
-      "thinkingSkill": "環境安全判斷（認識高處墜落風險）",
-      "visualEmoji": "🪟🛋️🚫🧗‍♂️",
-      "prompt": {
-        "zh-Hant": "望見窗出面有隻好得意嘅小雀仔飛過，你想睇得清楚啲，點樣做先安全？",
-        "en": "You spot a cute little bird flying outside the window and want a closer look. What is the safe thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "望見窗出面有隻好得意嘅小雀仔飛過，你想睇得清楚啲，點樣做先安全？",
-        "en": "You spot a cute little bird outside the window and want a closer look. What is safe to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "企喺地下透過鎖好嘅窗花望，唔好爬上梳化或窗台",
-          "搬張櫈仔企上去伸個頭出窗外",
-          "打開窗花撐高身望落樓下"
-        ],
-        "en": [
-          "Stand on the floor and look through the locked window grille without climbing",
-          "Climb onto a stool and lean your head outside",
-          "Open the window grille and stretch out"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "爬上窗邊好容易滑倒跌落街，十分危險！企喺地下隔住鎖好嘅窗花望就最安全啦。",
-        "en": "Climbing near windows is very dangerous! Standing safely on the floor behind a locked grille lets you watch birds safely."
-      }
-    },
-    {
-      "id": "HUM-K1-13",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒社交情緒與認錯 / MO DSEDJ 友善相處",
-      "thinkingSkill": "主動修補關係（不小心撞到人時道歉）",
-      "visualEmoji": "🏃‍♂️💥👧➡️🙏💬",
-      "prompt": {
-        "zh-Hant": "行路唔小心撞跌咗同學手上面本圖書，你應該即刻講啲咩同做啲咩？",
-        "en": "You accidentally bump into your classmate and knock her picture book to the floor. What should you do right away?"
-      },
-      "speechText": {
-        "zh-Hant": "行路唔小心撞跌咗同學手上面本圖書，你應該即刻講啲咩同做啲咩？",
-        "en": "You accidentally bump into your classmate and knock her book down. What should you say and do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻走開扮唔關自己事",
-          "講「對唔住」，仲幫同學執番本書仔",
-          "笑佢拎唔穩本書"
-        ],
-        "en": [
-          "Walk away quickly and pretend nothing happened",
-          "Say \"I'm sorry\" and help pick up her book",
-          "Laugh because she dropped it"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "唔小心整跌人哋嘅嘢時，講聲「對唔住」再幫手執番，係有禮貌又有愛心嘅好寶寶！",
-        "en": "Saying \"I'm sorry\" and helping pick up the book shows kindness and good manners!"
-      }
-    },
-    {
-      "id": "HUM-K1-14",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒食育與自理 / MO DSEDJ 生活自理能力",
-      "thinkingSkill": "生活責任感（自己玩具自己執）",
-      "visualEmoji": "🧸🚗🧩➡️🧺✨",
-      "prompt": {
-        "zh-Hant": "玩完小車仔同毛公仔，媽媽話要準備開飯啦！地下啲玩具應該點處理？",
-        "en": "You finished playing with your toy cars and plushies, and Mom says dinner is almost ready! What should you do with the toys on the floor?"
-      },
-      "speechText": {
-        "zh-Hant": "玩完小車仔同毛公仔，媽媽話要準備開飯啦！地下啲玩具應該點處理？",
-        "en": "You finished playing with your toy cars and plushies, and dinner is ready! What should you do with the toys?"
-      },
-      "options": {
-        "zh-Hant": [
-          "擺喺地下等屋企人踩到跌親",
-          "踢埋去梳化底唔見就算",
-          "將玩具逐件放番入玩具箱執整齊"
-        ],
-        "en": [
-          "Leave them on the floor where someone might trip",
-          "Kick them under the sofa out of sight",
-          "Put each toy neatly back into the toy box"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "玩完自己執好玩具放返原位，間屋企整齊又唔會絆倒屋企人！",
-        "en": "Putting toys back in the box keeps the home tidy and prevents anyone from tripping!"
-      }
-    },
-    {
-      "id": "HUM-K1-15",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒安全教育 / MO DSEDJ 誤食風險辨識",
-      "thinkingSkill": "安全辨識能力（區分食物與危險物品）",
-      "visualEmoji": "💊🔴🍬❓🚫",
-      "prompt": {
-        "zh-Hant": "喺枱面見到一粒色彩繽紛、好似糖果咁嘅藥丸，下面邊樣做法先啱？",
-        "en": "You see a colorful pill on the table that looks just like a candy. What is the right thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "喺枱面見到一粒色彩繽紛、好似糖果咁嘅藥丸，下面邊樣做法先啱？",
-        "en": "You see a colorful pill on the table that looks like candy. What is the right thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔好放入口，問清楚爸爸媽媽係咩先",
-          "當成糖果擺入口咬",
-          "俾屋企隻小狗食"
-        ],
-        "en": [
-          "Do not put it in your mouth; ask Mom or Dad what it is first",
-          "Pop it in your mouth like candy",
-          "Feed it to the family pet"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "好多藥丸同清潔劑都好似糖果或果汁咁七彩，亂放入口會令肚仔好唔舒服，一定要問大人先呀！",
-        "en": "Pills can look just like candy, and eating them by mistake is dangerous. Always ask a grown-up first!"
-      }
-    },
-    {
-      "id": "HUM-K1-16",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒群性與關愛 / MO DSEDJ 溫柔對待家人與弱小",
-      "thinkingSkill": "同理心與溫柔行為（學習照顧細小生命）",
-      "visualEmoji": "👶💤🤫❤️",
-      "prompt": {
-        "zh-Hant": "屋企個小寶寶弟弟啱啱瞓着覺，你想同佢表示好錫佢，點做最岩？",
-        "en": "Your baby brother just fell asleep at home. How can you show gentle love for him?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企個小寶寶弟弟啱啱瞓着覺，你想同佢表示好錫佢，點做最啱？",
-        "en": "Your baby brother just fell asleep at home. How can you show gentle love for him?"
-      },
-      "options": {
-        "zh-Hant": [
-          "喺佢耳邊敲鑼打鼓嘈醒佢",
-          "講嘢同玩玩具細聲啲，唔好嘈醒弟弟",
-          "用力拍醒弟弟同自己玩"
-        ],
-        "en": [
-          "Bang drums next to his ear",
-          "Speak and play quietly so baby brother can rest",
-          "Tap him hard to wake him up"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "細聲啲唔好嘈醒瞓緊覺嘅弟弟，就係愛護家人、做個好哥哥／好姐姐嘅表現啦！",
-        "en": "Keeping quiet while baby brother sleeps is a wonderful way to show gentle care and love!"
-      }
-    },
-    {
-      "id": "HUM-K1-17",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒個人與群體（綜合應用）/ MO DSEDJ 幼兒生活禮儀與安全",
-      "thinkingSkill": "K1 學年綜合應用：結合衛生習慣與排隊禮儀",
-      "visualEmoji": "🏫🍎🚰👦👧",
-      "prompt": {
-        "zh-Hant": "【挑戰題】幼稚園茶點時間，大家要排隊去洗手間洗手，但係得兩個水龍頭，你又好肚餓想快啲食蘋果，點做最啱？",
-        "en": "[Challenge] It's snack time at kindergarten! Everyone lines up to wash hands, there are only two taps, and you are hungry for your apple. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！幼稚園茶點時間，大家要排隊去洗手間洗手，但係得兩個水龍頭，你又好肚餓想快啲食蘋果，點做最啱？",
-        "en": "Challenge! At snack time, everyone lines up at two taps to wash hands, and you are hungry for your apple. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔洗手直接返位咬蘋果",
-          "推開前面同學搶先洗手",
-          "耐心地排隊輪候，用番梘洗完手抹乾先返位食蘋果"
-        ],
-        "en": [
-          "Skip washing and go straight back to eat the apple",
-          "Push past the classmate in front to wash first",
-          "Wait patiently in line, wash with soap and dry hands, then eat"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "又講衛生又有禮貌！就算肚餓都要排隊洗乾淨雙手先食嘢，呢個先至係健康又乖巧嘅 K1 小朋友！",
-        "en": "Even when hungry, waiting patiently in line to wash your hands first keeps everyone safe, fair, and healthy!"
-      }
-    },
-    {
-      "id": "HUM-K1-18",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家居安全與助人 / MO DSEDJ 安全意識綜合應用",
-      "thinkingSkill": "K1 學年綜合應用：家居濕滑危險辨識與適當求助",
-      "visualEmoji": "🥛💧🧦⚠️➡️👩",
-      "prompt": {
-        "zh-Hant": "【挑戰題】屋企客廳地下唔小心倒瀉咗一杯水，妹妹仲着住襪仔行緊過嚟，你第一步應該點做？",
-        "en": "[Challenge] A cup of water spilled on the living room floor, and your little sister is walking toward it in socks. What should you do right away?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！屋企客廳地下唔小心倒瀉咗一杯水，妹妹仲着住襪仔行緊過嚟，你第一步應該點做？",
-        "en": "Challenge! Water spilled on the living room floor, and your little sister is walking toward it in socks. What should you do right away?"
-      },
-      "options": {
-        "zh-Hant": [
-          "大聲提醒妹妹「地下濕滑唔好行過嚟」，再叫大人拎毛巾抹乾",
-          "企喺度笑妹妹差啲滑倒",
-          "自己踩落水氹玩滑水"
-        ],
-        "en": [
-          "Call out \"Watch out, the floor is wet!\" to stop her, and ask a grown-up for a towel",
-          "Stand and laugh if she slips",
-          "Step into the puddle to slide on purpose"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "着住襪仔踩到水好易滑倒跌親！即刻提醒妹妹停低，再搵大人抹乾地下，好保護家人又安全！",
-        "en": "Walking on water in socks is super slippery! Warning your sister to stop and asking an adult to wipe it keeps everyone safe."
-      }
-    },
-    {
-      "id": "HUM-K1-19",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒群性與情緒關懷 / MO DSEDJ 分享與同理心應用",
-      "thinkingSkill": "K1 學年綜合應用：看見朋友難過時的分享與安慰",
-      "visualEmoji": "🧸😢➡️👦🍪🤗",
-      "prompt": {
-        "zh-Hant": "【挑戰題】同學仔小明唔記得帶心愛嘅小熊公仔返「玩具分享日」，坐喺角落地喊緊，你可以點幫佢開心返？",
-        "en": "[Challenge] Your classmate Ming forgot to bring his favorite teddy bear for Toy Sharing Day and is crying in the corner. How can you cheer him up?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！同學仔小明唔記得帶心愛嘅小熊公仔返玩具分享日，坐喺角落喊緊，你可以點幫佢開心返？",
-        "en": "Challenge! Your classmate Ming forgot his teddy bear on Toy Sharing Day and is crying. How can you help him feel better?"
-      },
-      "options": {
-        "zh-Hant": [
-          "笑佢無記性冇帶玩具",
-          "行埋去輕輕安慰佢，仲邀請佢一齊玩自己帶嚟嘅玩具",
-          "走開自己一個人收埋玩具玩"
-        ],
-        "en": [
-          "Tease him for forgetting his toy",
-          "Walk over to comfort him gently and invite him to play with your toy together",
-          "Walk away and hide your toy to play alone"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "見到朋友唔開心，行過去安慰佢同分享自己嘅玩具，小明就唔會孤單，仲會感受到滿滿嘅友愛！",
-        "en": "Comforting a sad friend and sharing your toy helps Ming feel included and loved!"
-      }
-    },
-    {
-      "id": "HUM-K1-20",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家庭感恩與禮貌 / MO DSEDJ 感恩與生活自理",
-      "thinkingSkill": "K1 學年綜合應用：結合餐桌禮儀與對長輩的感恩",
-      "visualEmoji": "👵🍲🍚👦🙏",
-      "prompt": {
-        "zh-Hant": "【挑戰題】嫲嫲喺廚房煮咗好耐先整好你最鍾意食嘅蒸蛋同魚仔。開飯時點做最令嫲嫲開心？",
-        "en": "[Challenge] Grandma spent a long time in the kitchen cooking your favorite steamed egg and fish. At dinner time, what makes Grandma happiest?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！嫲嫲喺廚房煮咗好耐先整好你最鍾意食嘅蒸蛋同魚仔。開飯時點做最令嫲嫲開心？",
-        "en": "Challenge! Grandma worked hard cooking your favorite steamed egg and fish. What makes Grandma happiest at dinner?"
-      },
-      "options": {
-        "zh-Hant": [
-          "未洗好手又唔等嫲嫲坐低就自己抓嚟食",
-          "食兩啖就話要睇電視唔食飯",
-          "洗好手等嫲嫲坐低，講聲「多謝嫲嫲，大家食飯」，自己乖乖坐好食晒"
-        ],
-        "en": [
-          "Grab the food with unwashed hands before Grandma sits down",
-          "Take two bites and run off to watch TV",
-          "Wash hands, wait for Grandma to sit, say \"Thank you Grandma!\", and eat nicely"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "洗乾淨手、等長輩一齊開飯、講多謝又乖乖食晒飯菜，係最有禮貌又孝順嘅好孩子表現！",
-        "en": "Washing hands, waiting for elders, saying thank you, and eating nicely shows true gratitude and wonderful manners!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "humanities",
+    "subjectName":  {
+                        "zh-Hant":  "人文與生活",
+                        "en":  "Humanities \u0026 Life"
+                    },
+    "grade":  "K1",
+    "level":  1,
+    "age":  3,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》（個人與群體・健康生活與品德）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與體育／品德與公民）",
+    "questions":  [
+                      {
+                          "id":  "HUM-K1-01",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒個人衛生習慣 / MO DSEDJ 幼兒健康生活（飯前洗手）",
+                          "thinkingSkill":  "日常衛生因果思考（明白雙手細菌與飲食安全）",
+                          "visualEmoji":  "🛝🖐️➡️🧼💧➡️🍪",
+                          "prompt":  {
+                                         "zh-Hant":  "啱啱喺公園玩完滑梯，媽媽攞出香噴噴嘅茶點餅乾。食之前第一步要做咩呀？",
+                                         "en":  "You just finished playing on the slide at the park, and Mom takes out yummy snack biscuits. What should you do first before eating?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "啱啱喺公園玩完滑梯，媽媽攞出香噴噴嘅茶點餅乾。食之前第一步要做咩呀？",
+                                             "en":  "You just finished playing on the slide at the park, and Mom takes out snack biscuits. What should you do first before eating?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻用隻手拎餅乾食",
+                                                          "用番梘同清水洗乾淨雙手先",
+                                                          "將餅乾抹落條褲度"
+                                                      ],
+                                          "en":  [
+                                                     "Grab a biscuit and eat right away",
+                                                     "Wash hands clean with soap and water first",
+                                                     "Wipe the biscuit on your pants"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "玩完滑梯隻手會沾到好多看不見嘅細菌，用番梘同清水洗乾淨雙手先食茶點，肚仔先唔會痛㗎！",
+                                              "en":  "Hands pick up tiny germs on the slide! Washing with soap and water first keeps your tummy healthy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-02",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒自理與衛生 / MO DSEDJ 幼兒健康生活（如廁後洗手）",
+                          "thinkingSkill":  "自理程序意識（建立良好衛生流程）",
+                          "visualEmoji":  "🚽🧻➡️🚰🧼🙌",
+                          "prompt":  {
+                                         "zh-Hant":  "喺幼稚園去完廁所沖完水之後，仲要記得做邊一件事先可以返課室呀？",
+                                         "en":  "After using the toilet and flushing at kindergarten, what must you remember to do before going back to class?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺幼稚園去完廁所沖完水之後，仲要記得做邊一件事先可以返課室呀？",
+                                             "en":  "After using the toilet and flushing at kindergarten, what must you remember to do before returning to class?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻跑返去搵玩具",
+                                                          "喺廁所入面大叫",
+                                                          "洗乾淨雙手再抹乾"
+                                                      ],
+                                          "en":  [
+                                                     "Run straight back to find toys",
+                                                     "Shout loudly inside the washroom",
+                                                     "Wash your hands clean and dry them"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "去完廁所一定要洗乾淨雙手同抹乾，咁樣先至乾淨衛生，又唔會整濕地下！",
+                                              "en":  "Always wash and dry your hands after using the toilet so you stay clean and keep the floor dry!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-03",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒個人衛生 / MO DSEDJ 口腔保健習慣",
+                          "thinkingSkill":  "健康生活習慣判斷（保護牙齒）",
+                          "visualEmoji":  "🌙🛏️🪥🦷✨",
+                          "prompt":  {
+                                         "zh-Hant":  "夜晚食完晚飯同飲完奶準備瞓覺啦，點樣先可以保護牙齒唔會蛀牙？",
+                                         "en":  "At night after dinner and milk, it is almost bedtime. How can you protect your teeth from cavities?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "夜晚食完晚飯同飲完奶準備瞓覺啦，點樣先可以保護牙齒唔會蛀牙？",
+                                             "en":  "At night after dinner and milk, it is almost bedtime. How can you keep your teeth safe from cavities?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "朝早同夜晚瞓前都用牙刷刷牙",
+                                                          "再食多一粒糖先瞓覺",
+                                                          "唔刷牙直接上床瞓"
+                                                      ],
+                                          "en":  [
+                                                     "Brush your teeth morning and before bedtime",
+                                                     "Eat one more candy before sleeping",
+                                                     "Go straight to bed without brushing"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "早晚刷牙可以刷走留喺牙齒上面嘅食物碎碎，牙齒就會白雪雪又健康啦！",
+                                              "en":  "Brushing in the morning and before bed sweeps away tiny food bits so your teeth stay bright and strong!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-04",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒群性發展（排隊輪候）/ MO DSEDJ 基本禮貌與秩序",
+                          "thinkingSkill":  "群體秩序與輪候耐性（理解排隊公平性）",
+                          "visualEmoji":  "🛝👧👦👦",
+                          "prompt":  {
+                                         "zh-Hant":  "喺樓下遊樂場大家都好想玩滑梯，前面已經有兩個小朋友等緊，你應該點做？",
+                                         "en":  "At the playground, everyone wants to go down the slide, and two children are already waiting in front. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺樓下遊樂場大家都好想玩滑梯，前面已經有兩個小朋友等緊，你應該點做？",
+                                             "en":  "At the playground, two children are already waiting for the slide. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "推開前面嘅小朋友爬上去",
+                                                          "企喺後面乖乖排隊輪流玩",
+                                                          "坐喺滑梯口唔俾人玩"
+                                                      ],
+                                          "en":  [
+                                                     "Push past the children in front to climb up",
+                                                     "Stand behind them and wait your turn in line",
+                                                     "Sit at the bottom and block everyone"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "排隊輪流玩又安全又公平，唔推撞大家先至玩得開心！",
+                                              "en":  "Waiting in line for your turn is safe and fair. No pushing means everyone has fun!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-05",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒品德與禮貌 / MO DSEDJ 禮貌用語表達",
+                          "thinkingSkill":  "社交互動禮儀（表達感謝與尊重）",
+                          "visualEmoji":  "👵🥖➡️👧😊",
+                          "prompt":  {
+                                         "zh-Hant":  "喺麵包舖買完蛋撻，婆婆微笑住幫你拎住袋麵包遞過嚟，你應該講咩？",
+                                         "en":  "At the bakery, Grandma smiles and hands you the bag of bread and egg tarts. What should you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺麵包舖買完蛋撻，婆婆微笑住幫你拎住袋麵包遞過嚟，你應該講咩？",
+                                             "en":  "At the bakery, Grandma smiles and hands you the bag of bread and egg tarts. What should you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔出聲搶過嚟就走",
+                                                          "「好難食呀！」",
+                                                          "「唔該晒婆婆／多謝婆婆！」"
+                                                      ],
+                                          "en":  [
+                                                     "Grab it silently and run off",
+                                                     "\"Yucky!\"",
+                                                     "\"Thank you, Grandma!\""
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "人哋幫我哋或者送嘢俾我哋時，講聲「唔該」或「多謝」，大家都感受到愛同開心！",
+                                              "en":  "Saying \"Thank you\" when someone helps or gives you something spreads warmth and happiness!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-06",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒社交禮儀 / MO DSEDJ 友善請求表達",
+                          "thinkingSkill":  "禮貌請求溝通（用「唔該／請」代替搶奪）",
+                          "visualEmoji":  "🖍️👧🙋‍♂️😊",
+                          "prompt":  {
+                                         "zh-Hant":  "畫畫堂你想用同學仔面前支紅色蠟筆，用邊句說話問先至有禮貌？",
+                                         "en":  "During art time, you want to use the red crayon in front of your classmate. How do you ask politely?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "畫畫堂你想用同學仔面前支紅色蠟筆，用邊句說話問先至有禮貌？",
+                                             "en":  "During art time, you want to use the red crayon in front of your classmate. How do you ask politely?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "「唔該，可以借紅色蠟筆俾我嗎？」",
+                                                          "唔問就伸手搶走支筆",
+                                                          "「快啲俾我，我要用！」"
+                                                      ],
+                                          "en":  [
+                                                     "\"Please, may I borrow the red crayon?\"",
+                                                     "Grab the crayon without asking",
+                                                     "\"Give it to me right now!\""
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "用「唔該」或者「請」溫柔咁問人借，同學仔一定好樂意同你分享㗎！",
+                                              "en":  "Asking gently with \"Please\" makes your classmate happy to share with you!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-07",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家居安全意識 / MO DSEDJ 自我保護（遠離熱源）",
+                          "thinkingSkill":  "危險辨識與避險（識別燙傷風險）",
+                          "visualEmoji":  "🫖💨🔥✋⚠️",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企枱面個電熱水壺啱啱煲滾水，仲噴緊白煙，你可以點做？",
+                                         "en":  "The electric kettle on the table at home just boiled water and is blowing hot steam. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企枱面個電熱水壺啱啱煲滾水，仲噴緊白煙，你可以點做？",
+                                             "en":  "The electric kettle on the table just boiled water and has hot steam coming out. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "伸隻手去摸下個水壺暖唔暖",
+                                                          "行遠啲唔好掂，等爸爸媽媽處理",
+                                                          "扯住條電線拉落嚟睇"
+                                                      ],
+                                          "en":  [
+                                                     "Touch the kettle to see if it is warm",
+                                                     "Stay away, do not touch it, and let Mom or Dad handle it",
+                                                     "Pull the power cord down to look inside"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "剛煲滾嘅熱水壺好燙手，唔好掂水壺同電線，行遠少少先唔會燙傷自己！",
+                                              "en":  "A freshly boiled kettle is super hot! Staying away from the kettle and cord keeps you safe from burns."
+                                          },
+                          "visualImage":  "assets/questions/hot_kettle_steam.jpg"
+                      },
+                      {
+                          "id":  "HUM-K1-08",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家居安全 / MO DSEDJ 預防觸電安全常識",
+                          "thinkingSkill":  "安全守則判斷（明白電源插座危險）",
+                          "visualEmoji":  "🔌⚡🚫👆",
+                          "prompt":  {
+                                         "zh-Hant":  "見到大廳牆邊有個電插座，好似有三隻小眼睛咁，下面邊樣做法先安全？",
+                                         "en":  "You see an electrical wall socket in the living room. Which choice is safe?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "見到大廳牆邊有個電插座，好似有三隻小眼睛咁，下面邊樣做法先安全？",
+                                             "en":  "You see an electrical wall socket in the living room. Which choice is safe?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "用手指篤入個窿度玩",
+                                                          "用玩具鎖匙插落去試下",
+                                                          "絕對唔好掂插座，行開去玩積木"
+                                                      ],
+                                          "en":  [
+                                                     "Poke your fingers into the holes",
+                                                     "Push a toy key inside to test it",
+                                                     "Never touch the socket and go play with blocks instead"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "電插座入面有好危險嘅電，無論手指定玩具都唔可以伸入去，記住「唔好玩電掣」呀！",
+                                              "en":  "Wall sockets carry strong electricity that can hurt you. Never put fingers or toys near them!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-09",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒社交與分享 / MO DSEDJ 同伴友善相處",
+                          "thinkingSkill":  "同理心與分享行為（與朋友共享玩具）",
+                          "visualEmoji":  "🧱🧱👧👦😊",
+                          "prompt":  {
+                                         "zh-Hant":  "表弟嚟你屋企玩，望住你面前一大盒彩色積木好想一齊砌，你點做最好？",
+                                         "en":  "Your little cousin visits your home and looks eagerly at your big box of colorful blocks. What is the best thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "表弟嚟你屋企玩，望住你面前一大盒彩色積木好想一齊砌，你點做最好？",
+                                             "en":  "Your little cousin visits your home and wants to build with your big box of colorful blocks. What is the best thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "分啲積木俾表弟，話：「我哋一齊砌城堡啦！」",
+                                                          "攬實成盒積木唔俾佢掂",
+                                                          "收埋啲積木叫佢返屋企"
+                                                      ],
+                                          "en":  [
+                                                     "Share some blocks and say, \"Let\u0027s build a castle together!\"",
+                                                     "Hug the whole box tightly and say no",
+                                                     "Hide the blocks and tell him to go home"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "玩具一齊分享、一齊砌城堡，快樂會變雙倍，表弟亦都會覺得你係好哥哥／好姐姐！",
+                                              "en":  "Sharing toys and building together doubles the fun, and makes your cousin feel so welcome!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-10",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家庭與關愛 / MO DSEDJ 認識家人付出與感恩",
+                          "thinkingSkill":  "情感連結與感恩表達（感受家人照顧之愛）",
+                          "visualEmoji":  "🌧️👨☂️👦❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "放學落大雨，爸爸擔住遮過嚟接你，仲特登將把遮遮住你多啲，自己膊頭濕晒。點樣回應爸爸最好？",
+                                         "en":  "It is pouring after school. Dad holds the umbrella mostly over you so you stay dry, even though his shoulder gets wet. How can you show your love back?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學落大雨，爸爸擔住遮過嚟接你，仲特登將把遮遮住你多啲，自己膊頭濕晒。點樣回應爸爸最好？",
+                                             "en":  "It is pouring after school. Dad tilts the umbrella to keep you dry while his own shoulder gets wet. How can you show your love back?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "嫌棄爸爸行得太慢",
+                                                          "攬住爸爸講「多謝爸爸」，返屋企遞張紙巾俾佢抹乾",
+                                                          "踩水氹整濕爸爸條褲"
+                                                      ],
+                                          "en":  [
+                                                     "Complain that Dad walks too slowly",
+                                                     "Hug Dad, say \"Thank you, Dad!\", and hand him a tissue at home",
+                                                     "Splash in puddles onto Dad\u0027s pants"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "爸爸咁錫你、遮住你唔好淋濕，講聲多謝同遞張紙巾俾佢，爸爸個心一定甜到漏！",
+                                              "en":  "Dad takes great care of you! Saying thank you and giving him a tissue shows how much you love him too."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-11",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒健康習慣 / MO DSEDJ 預防傳染病禮儀",
+                          "thinkingSkill":  "公共衛生關懷（打噴嚏遮口鼻保護他人）",
+                          "visualEmoji":  "🤧🧻➡️🗑️🧼",
+                          "prompt":  {
+                                         "zh-Hant":  "喺課室入面個鼻哥突然痕痕哋想打噴嚏，點做先可以唔好噴到隔離同學？",
+                                         "en":  "In the classroom, your nose tickles and you feel a sneeze coming. What should you do so germs don\u0027t spray on your friends?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺課室入面個鼻哥突然痕痕哋想打噴嚏，點做先可以唔好噴到隔離同學？",
+                                             "en":  "In the classroom, your nose tickles and you are about to sneeze. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "對住同學塊面打噴嚏",
+                                                          "忍住唔用紙巾直接用手抹鼻水",
+                                                          "用紙巾或者手肘內側遮住口鼻，用完紙巾掉入垃圾桶"
+                                                      ],
+                                          "en":  [
+                                                     "Sneeze straight toward your classmate\u0027s face",
+                                                     "Wipe your nose on your bare hand",
+                                                     "Cover your mouth and nose with a tissue or elbow, then bin the tissue"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "打噴嚏用紙巾或手肘遮住口鼻，再去洗手，就可以保護自己又保護同學仔啦！",
+                                              "en":  "Covering sneezes with a tissue or your elbow—and washing hands after—keeps all your friends safe from germs!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-12",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家居安全 / MO DSEDJ 居住安全常識",
+                          "thinkingSkill":  "環境安全判斷（認識高處墜落風險）",
+                          "visualEmoji":  "🪟🛋️🚫🧗‍♂️",
+                          "prompt":  {
+                                         "zh-Hant":  "望見窗出面有隻好得意嘅小雀仔飛過，你想睇得清楚啲，點樣做先安全？",
+                                         "en":  "You spot a cute little bird flying outside the window and want a closer look. What is the safe thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "望見窗出面有隻好得意嘅小雀仔飛過，你想睇得清楚啲，點樣做先安全？",
+                                             "en":  "You spot a cute little bird outside the window and want a closer look. What is safe to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "企喺地下透過鎖好嘅窗花望，唔好爬上梳化或窗台",
+                                                          "搬張櫈仔企上去伸個頭出窗外",
+                                                          "打開窗花撐高身望落樓下"
+                                                      ],
+                                          "en":  [
+                                                     "Stand on the floor and look through the locked window grille without climbing",
+                                                     "Climb onto a stool and lean your head outside",
+                                                     "Open the window grille and stretch out"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "爬上窗邊好容易滑倒跌落街，十分危險！企喺地下隔住鎖好嘅窗花望就最安全啦。",
+                                              "en":  "Climbing near windows is very dangerous! Standing safely on the floor behind a locked grille lets you watch birds safely."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-13",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒社交情緒與認錯 / MO DSEDJ 友善相處",
+                          "thinkingSkill":  "主動修補關係（不小心撞到人時道歉）",
+                          "visualEmoji":  "🏃‍♂️💥👧➡️🙏💬",
+                          "prompt":  {
+                                         "zh-Hant":  "行路唔小心撞跌咗同學手上面本圖書，你應該即刻講啲咩同做啲咩？",
+                                         "en":  "You accidentally bump into your classmate and knock her picture book to the floor. What should you do right away?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "行路唔小心撞跌咗同學手上面本圖書，你應該即刻講啲咩同做啲咩？",
+                                             "en":  "You accidentally bump into your classmate and knock her book down. What should you say and do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻走開扮唔關自己事",
+                                                          "講「對唔住」，仲幫同學執番本書仔",
+                                                          "笑佢拎唔穩本書"
+                                                      ],
+                                          "en":  [
+                                                     "Walk away quickly and pretend nothing happened",
+                                                     "Say \"I\u0027m sorry\" and help pick up her book",
+                                                     "Laugh because she dropped it"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "唔小心整跌人哋嘅嘢時，講聲「對唔住」再幫手執番，係有禮貌又有愛心嘅好寶寶！",
+                                              "en":  "Saying \"I\u0027m sorry\" and helping pick up the book shows kindness and good manners!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-14",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒食育與自理 / MO DSEDJ 生活自理能力",
+                          "thinkingSkill":  "生活責任感（自己玩具自己執）",
+                          "visualEmoji":  "🧸🚗🧩➡️🧺✨",
+                          "prompt":  {
+                                         "zh-Hant":  "玩完小車仔同毛公仔，媽媽話要準備開飯啦！地下啲玩具應該點處理？",
+                                         "en":  "You finished playing with your toy cars and plushies, and Mom says dinner is almost ready! What should you do with the toys on the floor?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "玩完小車仔同毛公仔，媽媽話要準備開飯啦！地下啲玩具應該點處理？",
+                                             "en":  "You finished playing with your toy cars and plushies, and dinner is ready! What should you do with the toys?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "擺喺地下等屋企人踩到跌親",
+                                                          "踢埋去梳化底唔見就算",
+                                                          "將玩具逐件放番入玩具箱執整齊"
+                                                      ],
+                                          "en":  [
+                                                     "Leave them on the floor where someone might trip",
+                                                     "Kick them under the sofa out of sight",
+                                                     "Put each toy neatly back into the toy box"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "玩完自己執好玩具放返原位，間屋企整齊又唔會絆倒屋企人！",
+                                              "en":  "Putting toys back in the box keeps the home tidy and prevents anyone from tripping!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-15",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒安全教育 / MO DSEDJ 誤食風險辨識",
+                          "thinkingSkill":  "安全辨識能力（區分食物與危險物品）",
+                          "visualEmoji":  "💊🔴🍬❓🚫",
+                          "prompt":  {
+                                         "zh-Hant":  "喺枱面見到一粒色彩繽紛、好似糖果咁嘅藥丸，下面邊樣做法先啱？",
+                                         "en":  "You see a colorful pill on the table that looks just like a candy. What is the right thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺枱面見到一粒色彩繽紛、好似糖果咁嘅藥丸，下面邊樣做法先啱？",
+                                             "en":  "You see a colorful pill on the table that looks like candy. What is the right thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔好放入口，問清楚爸爸媽媽係咩先",
+                                                          "當成糖果擺入口咬",
+                                                          "俾屋企隻小狗食"
+                                                      ],
+                                          "en":  [
+                                                     "Do not put it in your mouth; ask Mom or Dad what it is first",
+                                                     "Pop it in your mouth like candy",
+                                                     "Feed it to the family pet"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "好多藥丸同清潔劑都好似糖果或果汁咁七彩，亂放入口會令肚仔好唔舒服，一定要問大人先呀！",
+                                              "en":  "Pills can look just like candy, and eating them by mistake is dangerous. Always ask a grown-up first!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-16",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒群性與關愛 / MO DSEDJ 溫柔對待家人與弱小",
+                          "thinkingSkill":  "同理心與溫柔行為（學習照顧細小生命）",
+                          "visualEmoji":  "👶💤🤫❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企個小寶寶弟弟啱啱瞓着覺，你想同佢表示好錫佢，點做最岩？",
+                                         "en":  "Your baby brother just fell asleep at home. How can you show gentle love for him?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企個小寶寶弟弟啱啱瞓着覺，你想同佢表示好錫佢，點做最啱？",
+                                             "en":  "Your baby brother just fell asleep at home. How can you show gentle love for him?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "喺佢耳邊敲鑼打鼓嘈醒佢",
+                                                          "講嘢同玩玩具細聲啲，唔好嘈醒弟弟",
+                                                          "用力拍醒弟弟同自己玩"
+                                                      ],
+                                          "en":  [
+                                                     "Bang drums next to his ear",
+                                                     "Speak and play quietly so baby brother can rest",
+                                                     "Tap him hard to wake him up"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "細聲啲唔好嘈醒瞓緊覺嘅弟弟，就係愛護家人、做個好哥哥／好姐姐嘅表現啦！",
+                                              "en":  "Keeping quiet while baby brother sleeps is a wonderful way to show gentle care and love!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-17",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒個人與群體（綜合應用）/ MO DSEDJ 幼兒生活禮儀與安全",
+                          "thinkingSkill":  "K1 學年綜合應用：結合衛生習慣與排隊禮儀",
+                          "visualEmoji":  "🏫🍎🚰👦👧",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】幼稚園茶點時間，大家要排隊去洗手間洗手，但係得兩個水龍頭，你又好肚餓想快啲食蘋果，點做最啱？",
+                                         "en":  "[Challenge] It\u0027s snack time at kindergarten! Everyone lines up to wash hands, there are only two taps, and you are hungry for your apple. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！幼稚園茶點時間，大家要排隊去洗手間洗手，但係得兩個水龍頭，你又好肚餓想快啲食蘋果，點做最啱？",
+                                             "en":  "Challenge! At snack time, everyone lines up at two taps to wash hands, and you are hungry for your apple. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔洗手直接返位咬蘋果",
+                                                          "推開前面同學搶先洗手",
+                                                          "耐心地排隊輪候，用番梘洗完手抹乾先返位食蘋果"
+                                                      ],
+                                          "en":  [
+                                                     "Skip washing and go straight back to eat the apple",
+                                                     "Push past the classmate in front to wash first",
+                                                     "Wait patiently in line, wash with soap and dry hands, then eat"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "又講衛生又有禮貌！就算肚餓都要排隊洗乾淨雙手先食嘢，呢個先至係健康又乖巧嘅 K1 小朋友！",
+                                              "en":  "Even when hungry, waiting patiently in line to wash your hands first keeps everyone safe, fair, and healthy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-18",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家居安全與助人 / MO DSEDJ 安全意識綜合應用",
+                          "thinkingSkill":  "K1 學年綜合應用：家居濕滑危險辨識與適當求助",
+                          "visualEmoji":  "🥛💧🧦⚠️➡️👩",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】屋企客廳地下唔小心倒瀉咗一杯水，妹妹仲着住襪仔行緊過嚟，你第一步應該點做？",
+                                         "en":  "[Challenge] A cup of water spilled on the living room floor, and your little sister is walking toward it in socks. What should you do right away?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！屋企客廳地下唔小心倒瀉咗一杯水，妹妹仲着住襪仔行緊過嚟，你第一步應該點做？",
+                                             "en":  "Challenge! Water spilled on the living room floor, and your little sister is walking toward it in socks. What should you do right away?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "大聲提醒妹妹「地下濕滑唔好行過嚟」，再叫大人拎毛巾抹乾",
+                                                          "企喺度笑妹妹差啲滑倒",
+                                                          "自己踩落水氹玩滑水"
+                                                      ],
+                                          "en":  [
+                                                     "Call out \"Watch out, the floor is wet!\" to stop her, and ask a grown-up for a towel",
+                                                     "Stand and laugh if she slips",
+                                                     "Step into the puddle to slide on purpose"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "着住襪仔踩到水好易滑倒跌親！即刻提醒妹妹停低，再搵大人抹乾地下，好保護家人又安全！",
+                                              "en":  "Walking on water in socks is super slippery! Warning your sister to stop and asking an adult to wipe it keeps everyone safe."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-19",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒群性與情緒關懷 / MO DSEDJ 分享與同理心應用",
+                          "thinkingSkill":  "K1 學年綜合應用：看見朋友難過時的分享與安慰",
+                          "visualEmoji":  "🧸😢➡️👦🍪🤗",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】同學仔小明唔記得帶心愛嘅小熊公仔返「玩具分享日」，坐喺角落地喊緊，你可以點幫佢開心返？",
+                                         "en":  "[Challenge] Your classmate Ming forgot to bring his favorite teddy bear for Toy Sharing Day and is crying in the corner. How can you cheer him up?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！同學仔小明唔記得帶心愛嘅小熊公仔返玩具分享日，坐喺角落喊緊，你可以點幫佢開心返？",
+                                             "en":  "Challenge! Your classmate Ming forgot his teddy bear on Toy Sharing Day and is crying. How can you help him feel better?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "笑佢無記性冇帶玩具",
+                                                          "行埋去輕輕安慰佢，仲邀請佢一齊玩自己帶嚟嘅玩具",
+                                                          "走開自己一個人收埋玩具玩"
+                                                      ],
+                                          "en":  [
+                                                     "Tease him for forgetting his toy",
+                                                     "Walk over to comfort him gently and invite him to play with your toy together",
+                                                     "Walk away and hide your toy to play alone"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "見到朋友唔開心，行過去安慰佢同分享自己嘅玩具，小明就唔會孤單，仲會感受到滿滿嘅友愛！",
+                                              "en":  "Comforting a sad friend and sharing your toy helps Ming feel included and loved!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K1-20",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家庭感恩與禮貌 / MO DSEDJ 感恩與生活自理",
+                          "thinkingSkill":  "K1 學年綜合應用：結合餐桌禮儀與對長輩的感恩",
+                          "visualEmoji":  "👵🍲🍚👦🙏",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】嫲嫲喺廚房煮咗好耐先整好你最鍾意食嘅蒸蛋同魚仔。開飯時點做最令嫲嫲開心？",
+                                         "en":  "[Challenge] Grandma spent a long time in the kitchen cooking your favorite steamed egg and fish. At dinner time, what makes Grandma happiest?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！嫲嫲喺廚房煮咗好耐先整好你最鍾意食嘅蒸蛋同魚仔。開飯時點做最令嫲嫲開心？",
+                                             "en":  "Challenge! Grandma worked hard cooking your favorite steamed egg and fish. What makes Grandma happiest at dinner?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "未洗好手又唔等嫲嫲坐低就自己抓嚟食",
+                                                          "食兩啖就話要睇電視唔食飯",
+                                                          "洗好手等嫲嫲坐低，講聲「多謝嫲嫲，大家食飯」，自己乖乖坐好食晒"
+                                                      ],
+                                          "en":  [
+                                                     "Grab the food with unwashed hands before Grandma sits down",
+                                                     "Take two bites and run off to watch TV",
+                                                     "Wash hands, wait for Grandma to sit, say \"Thank you Grandma!\", and eat nicely"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "洗乾淨手、等長輩一齊開飯、講多謝又乖乖食晒飯菜，係最有禮貌又孝順嘅好孩子表現！",
+                                              "en":  "Washing hands, waiting for elders, saying thank you, and eating nicely shows true gratitude and wonderful manners!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

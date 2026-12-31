@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "english",
-  "subjectName": {
-    "zh-Hant": "英文",
-    "en": "English"
-  },
-  "grade": "P4",
-  "level": 3,
-  "age": 9,
-  "curriculumScope": "香港 EDB《小學英國語文課程指引》（KS2 小四）＆澳門 DSEDJ《小學英文基本學力要求》（P4 計劃表達、飲食購物量詞與建議）",
-  "questions": [
-    {
-      "id": "ENG-P4-01",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（表達未來假期計劃）",
-      "thinkingSkill": "用自然計劃語氣表達即將出發的家庭旅遊",
-      "visualEmoji": "⛴️🇲🇴🥧",
-      "prompt": {
-        "zh-Hant": "下個星期係復活節長假期，你同屋企人已經買好船飛打算去澳門玩。邊句講法最自然？",
-        "en": "Easter holiday is next week and your family already plans to visit Macau. Which sentence expresses your plan naturally?"
-      },
-      "speechText": {
-        "zh-Hant": "下個星期係復活節長假期，你同屋企人已經買好船飛打算去澳門玩。邊句講法最自然？",
-        "en": "Easter holiday is next week and your family already plans to visit Macau. Which sentence expresses your plan naturally?"
-      },
-      "options": {
-        "zh-Hant": [
-          "We went to visit Macau next week.",
-          "We are visit Macau next week.",
-          "We are going to visit Macau next week.",
-          "We going to visiting Macau next week."
-        ],
-        "en": [
-          "We went to visit Macau next week.",
-          "We are visit Macau next week.",
-          "We are going to visit Macau next week.",
-          "We going to visiting Macau next week."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "講已經計劃好將會做嘅事，用 'be going to + 原本動詞'：We are going to visit Macau next week。",
-        "en": "We use 'are going to + verb' to talk about plans we have already decided for the future."
-      }
-    },
-    {
-      "id": "ENG-P4-02",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（詢問朋友的假期計劃）",
-      "thinkingSkill": "在日常對話中詢問他人的打算",
-      "visualEmoji": "☀️🎒💬",
-      "prompt": {
-        "zh-Hant": "就快放暑假，你想問同學「你暑假打算做啲咩？」，邊句英文啱？",
-        "en": "Summer holiday is coming! How do you ask your classmate about their summer plans?"
-      },
-      "speechText": {
-        "zh-Hant": "就快放暑假，你想問同學你暑假打算做啲咩，邊句英文啱？",
-        "en": "Summer holiday is coming! How do you ask your classmate about their summer plans?"
-      },
-      "options": {
-        "zh-Hant": [
-          "What are you going to do this summer?",
-          "What did you going to do this summer?",
-          "What do you doing this summer?",
-          "What are you went to do this summer?"
-        ],
-        "en": [
-          "What are you going to do this summer?",
-          "What did you going to do this summer?",
-          "What do you doing this summer?",
-          "What are you went to do this summer?"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "問別人計劃做咩，要用 What are you going to do...? 最自然！",
-        "en": "Asking 'What are you going to do this summer?' is the natural way to ask about future plans."
-      }
-    },
-    {
-      "id": "ENG-P4-03",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（超市購物清單量詞配對）",
-      "thinkingSkill": "在超級市場情境選擇正確的麵包量詞",
-      "visualEmoji": "🍞🛒🥖",
-      "prompt": {
-        "zh-Hant": "媽媽叫你去超市買「一條麵包」返屋企整三文治。購物清單應該寫咩？",
-        "en": "Mum asks you to buy one whole bread item from the supermarket for sandwiches. What should be on the shopping list?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽叫你去超市買一條麵包返屋企整三文治。購物清單應該寫咩？",
-        "en": "Mum asks you to buy one whole bread item from the supermarket for sandwiches. What should be on the shopping list?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a cup of bread",
-          "a bottle of bread",
-          "a bowl of bread",
-          "a loaf of bread"
-        ],
-        "en": [
-          "a cup of bread",
-          "a bottle of bread",
-          "a bowl of bread",
-          "a loaf of bread"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「一條麵包」英文係 a loaf of bread，一塊切片麵包先係 a slice of bread！",
-        "en": "A whole bread from the bakery or supermarket is called 'a loaf of bread'."
-      }
-    },
-    {
-      "id": "ENG-P4-04",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（描述液體食材分量）",
-      "thinkingSkill": "在煮食情境辨識不可數名詞的配搭",
-      "visualEmoji": "🥛🥣🥞",
-      "prompt": {
-        "zh-Hant": "你幫爸爸整班戟早餐，食譜寫住要落「一啲牛奶」。邊個寫法啱？",
-        "en": "You are helping Dad make pancakes for breakfast, and the recipe needs milk. Which phrase is correct?"
-      },
-      "speechText": {
-        "zh-Hant": "你幫爸爸整班戟早餐，食譜寫住要落一啲牛奶。邊個寫法啱？",
-        "en": "You are helping Dad make pancakes for breakfast, and the recipe needs milk. Which phrase is correct?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a few milk",
-          "some milk",
-          "many milks",
-          "three milk"
-        ],
-        "en": [
-          "a few milk",
-          "some milk",
-          "many milks",
-          "three milk"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "牛奶係液體，唔可以一粒粒咁數，所以唔用 a few / many，而係用 some milk（一啲牛奶）！",
-        "en": "Milk is a liquid we cannot count one by one, so we say 'some milk'."
-      }
-    },
-    {
-      "id": "ENG-P4-05",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（數算水果數量並配對量詞）",
-      "thinkingSkill": "在水果攤情境分辨可數與少量表達",
-      "visualEmoji": "🍏🍎🍎",
-      "prompt": {
-        "zh-Hant": "果籃入面仲淨低兩三個蘋果，想講「有幾個蘋果」，應該點講？",
-        "en": "There are three apples left in the fruit basket. How do you say there is a small number of apples?"
-      },
-      "speechText": {
-        "zh-Hant": "果籃入面仲淨低兩三個蘋果，想講有幾個蘋果，應該點講？",
-        "en": "There are three apples left in the fruit basket. How do you say there is a small number of apples?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a little apples",
-          "much apples",
-          "a loaf of apples",
-          "a few apples"
-        ],
-        "en": [
-          "a little apples",
-          "much apples",
-          "a loaf of apples",
-          "a few apples"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "蘋果可以一個個數，淨低幾個就用 a few apples（有幾個蘋果）！",
-        "en": "Because apples can be counted one by one, a small number of them is 'a few apples'."
-      }
-    },
-    {
-      "id": "ENG-P4-06",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（超市包裝飲品表達）",
-      "thinkingSkill": "為常見超級市場貨品配對包裝名稱",
-      "visualEmoji": "🧃🍊❄️",
-      "prompt": {
-        "zh-Hant": "喺便利店雪櫃攞咗「一盒紙包橙汁」，呢件貨品英文點講最貼切？",
-        "en": "You pick up a paper box of orange juice from the convenience store fridge. What is it called?"
-      },
-      "speechText": {
-        "zh-Hant": "喺便利店雪櫃攞咗一盒紙包橙汁，呢件貨品英文點講最貼切？",
-        "en": "You pick up a paper box of orange juice from the convenience store fridge. What is it called?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a carton of orange juice",
-          "a bar of orange juice",
-          "a bunch of orange juice",
-          "a slice of orange juice"
-        ],
-        "en": [
-          "a carton of orange juice",
-          "a bar of orange juice",
-          "a bunch of orange juice",
-          "a slice of orange juice"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "紙盒裝嘅飲品（例如牛奶、果汁），英文叫 a carton of...，所以係 a carton of orange juice！",
-        "en": "Drinks in paper boxes like milk or juice are called 'a carton of orange juice'."
-      }
-    },
-    {
-      "id": "ENG-P4-07",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（向朋友提出健康建議）",
-      "thinkingSkill": "因應天氣與運動情境給予貼心建議",
-      "visualEmoji": "🥵💧🏃‍♂️",
-      "prompt": {
-        "zh-Hant": "體育堂跑完步，好朋友話好熱又口渴。你想勸佢飲多啲水，點講最關心佢？",
-        "en": "After running in PE class, your friend feels hot and thirsty. How do you give helpful advice?"
-      },
-      "speechText": {
-        "zh-Hant": "體育堂跑完步，好朋友話好熱又口渴。你想勸佢飲多啲水，點講最關心佢？",
-        "en": "After running in PE class, your friend feels hot and thirsty. How do you give helpful advice?"
-      },
-      "options": {
-        "zh-Hant": [
-          "You shouldn't drink any water.",
-          "You should drink more water.",
-          "You mustn't rest now.",
-          "You should eat more chips."
-        ],
-        "en": [
-          "You shouldn't drink any water.",
-          "You should drink more water.",
-          "You mustn't rest now.",
-          "You should eat more chips."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "畀正面建議用 'You should...'（你應該……），天氣熱運動完講 You should drink more water 非常暖心！",
-        "en": "We use 'You should...' to give good advice, like 'You should drink more water'."
-      }
-    },
-    {
-      "id": "ENG-P4-08",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（提醒他人避免不良習慣）",
-      "thinkingSkill": "針對身體不適情景作出合理勸告",
-      "visualEmoji": "🍬🦷😣",
-      "prompt": {
-        "zh-Hant": "細佬成日蛀牙牙痛，但佢仲想食成包糖。你做哥哥／家姐會點勸佢？",
-        "en": "Your little brother has a toothache, yet he still wants a whole bag of sweets. What advice should you give?"
-      },
-      "speechText": {
-        "zh-Hant": "細佬成日蛀牙牙痛，但佢仲想食成包糖。你做哥哥或者家姐會點勸佢？",
-        "en": "Your little brother has a toothache, yet he still wants a whole bag of sweets. What advice should you give?"
-      },
-      "options": {
-        "zh-Hant": [
-          "You should eat more sweets.",
-          "You shouldn't brush your teeth.",
-          "You shouldn't eat too many sweets.",
-          "You should drink sweet soda."
-        ],
-        "en": [
-          "You should eat more sweets.",
-          "You shouldn't brush your teeth.",
-          "You shouldn't eat too many sweets.",
-          "You should drink sweet soda."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "勸人唔好做唔健康嘅事，用 'You shouldn't...'（你唔應該……），加上糖果可數，配 too many sweets！",
-        "en": "We say 'You shouldn't eat too many sweets' to warn someone gently against an unhealthy habit."
-      }
-    },
-    {
-      "id": "ENG-P4-09",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（在烹飪課詢問材料份量）",
-      "thinkingSkill": "區分液體或粉狀食材與可數食材的提問方式",
-      "visualEmoji": "🍯🥄🥣",
-      "prompt": {
-        "zh-Hant": "家政堂整曲奇餅，你想問老師落幾多糖，邊句問法啱？",
-        "en": "In cooking class, you are making cookies and want to ask the teacher about the amount of sugar needed. Which question is right?"
-      },
-      "speechText": {
-        "zh-Hant": "整曲奇餅嗰陣，你想問老師要落幾多糖，邊句問法啱？",
-        "en": "In cooking class, you are making cookies and want to ask the teacher about the amount of sugar needed. Which question is right?"
-      },
-      "options": {
-        "zh-Hant": [
-          "How much sugar do we need?",
-          "How many sugar do we need?",
-          "How long sugar do we need?",
-          "How often sugar do we need?"
-        ],
-        "en": [
-          "How much sugar do we need?",
-          "How many sugar do we need?",
-          "How long sugar do we need?",
-          "How often sugar do we need?"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "砂糖（sugar）太細粒唔會一粒粒數，問幾多份量要用 How much sugar...?",
-        "en": "Sugar cannot be counted grain by grain easily, so we ask 'How much sugar do we need?'."
-      }
-    },
-    {
-      "id": "ENG-P4-10",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（在茶點準備中點算數量）",
-      "thinkingSkill": "用正確疑問詞詢問可數食物的數量",
-      "visualEmoji": "🥚🍳🍰",
-      "prompt": {
-        "zh-Hant": "媽媽想焗蛋糕，叫你睇下雪櫃有幾多隻雞蛋。你要問佢需要幾多隻，點問？",
-        "en": "Mum wants to bake a cake and asks you to check the fridge. How do you ask the number of eggs needed?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽想焗蛋糕，你要問佢需要幾多隻雞蛋，點問先啱？",
-        "en": "Mum wants to bake a cake. How do you ask the number of eggs needed?"
-      },
-      "options": {
-        "zh-Hant": [
-          "How much eggs do we need?",
-          "How old eggs do we need?",
-          "How tall eggs do we need?",
-          "How many eggs do we need?"
-        ],
-        "en": [
-          "How much eggs do we need?",
-          "How old eggs do we need?",
-          "How tall eggs do we need?",
-          "How many eggs do we need?"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "雞蛋可以一隻隻數，問數量要用 How many eggs do we need?",
-        "en": "Eggs can be counted one by one, so we ask 'How many eggs do we need?'."
-      }
-    },
-    {
-      "id": "ENG-P4-11",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（在超市找尋調味品）",
-      "thinkingSkill": "辨識少許液體或粉末的英文表達",
-      "visualEmoji": "🍜🧂🫗",
-      "prompt": {
-        "zh-Hant": "煮公仔麵湯底時覺得唔夠味，爸爸叫你加「少少鹽」落去。英文點講「少少鹽」？",
-        "en": "When making noodle soup, Dad asks you to add a small amount of salt. How do you say it?"
-      },
-      "speechText": {
-        "zh-Hant": "煮湯麵覺得唔夠味，爸爸叫你加少少鹽落去。英文點講少少鹽？",
-        "en": "When making noodle soup, Dad asks you to add a small amount of salt. How do you say it?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a few salt",
-          "two salts",
-          "a little salt",
-          "many salt"
-        ],
-        "en": [
-          "a few salt",
-          "two salts",
-          "a little salt",
-          "many salt"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "鹽（salt）唔係一件件數，講「少少、一點點」要用 a little salt！",
-        "en": "For uncountable ingredients like salt, 'a small amount' is 'a little salt'."
-      }
-    },
-    {
-      "id": "ENG-P4-12",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（根據天氣預報計劃週末）",
-      "thinkingSkill": "依照天文台天氣預報作出靈活安排",
-      "visualEmoji": "⛈️📺🏠",
-      "prompt": {
-        "zh-Hant": "天氣報告話聽日會掛黃色暴雨警告，所以你打算留喺屋企睇書，唔去行山。點講？",
-        "en": "The weather forecast says there will be heavy rain tomorrow, so you plan to stay home and read instead of hiking. Which sentence fits?"
-      },
-      "speechText": {
-        "zh-Hant": "天氣報告話聽日會落暴雨，所以你打算留喺屋企睇書，唔去行山。邊句啱？",
-        "en": "The weather forecast says there will be heavy rain tomorrow, so you plan to stay home and read instead of hiking. Which sentence fits?"
-      },
-      "options": {
-        "zh-Hant": [
-          "I am going to hiking tomorrow.",
-          "I am going to stay home and read tomorrow.",
-          "I stayed home tomorrow.",
-          "I am not go home tomorrow."
-        ],
-        "en": [
-          "I am going to hiking tomorrow.",
-          "I am going to stay home and read tomorrow.",
-          "I stayed home tomorrow.",
-          "I am not go home tomorrow."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "講聽日嘅打算，用 'I am going to + 動詞原形'：I am going to stay home and read tomorrow。",
-        "en": "'I am going to stay home and read tomorrow' clearly states your plan for tomorrow."
-      }
-    },
-    {
-      "id": "ENG-P4-13",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（在圖書館遵守公德）",
-      "thinkingSkill": "根據公共場所環境給予恰當行為提示",
-      "visualEmoji": "🤫📚🏛️",
-      "prompt": {
-        "zh-Hant": "你同同學喺中央圖書館自修室温書，同學講嘢越嚟越大聲。你可以點溫馨提醒佢？",
-        "en": "Your classmate starts talking loudly inside the public library. How do you remind them politely?"
-      },
-      "speechText": {
-        "zh-Hant": "你同同學喺圖書館温書，同學講嘢越嚟越大聲。你可以點溫馨提醒佢？",
-        "en": "Your classmate starts talking loudly inside the public library. How do you remind them politely?"
-      },
-      "options": {
-        "zh-Hant": [
-          "We should sing loudly here.",
-          "We shouldn't read books here.",
-          "We should shout to our friends.",
-          "We should speak quietly in the library."
-        ],
-        "en": [
-          "We should sing loudly here.",
-          "We shouldn't read books here.",
-          "We should shout to our friends.",
-          "We should speak quietly in the library."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "喺圖書館保持安靜先唔會騷擾人，所以用 We should speak quietly in the library 提醒最合適。",
-        "en": "'We should speak quietly in the library' is a kind reminder to respect other readers."
-      }
-    },
-    {
-      "id": "ENG-P4-14",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（在零食店買朱古力）",
-      "thinkingSkill": "運用正確英語量詞描述包裝零食",
-      "visualEmoji": "🍫🛍️😊",
-      "prompt": {
-        "zh-Hant": "去超級市場想買「一排朱古力」同朋友分享，英文叫咩？",
-        "en": "At the supermarket, you want to buy one block of chocolate to share with friends. What do you call it?"
-      },
-      "speechText": {
-        "zh-Hant": "去超級市場想買一排朱古力同朋友分享，英文叫咩？",
-        "en": "At the supermarket, you want to buy one block of chocolate to share with friends. What do you call it?"
-      },
-      "options": {
-        "zh-Hant": [
-          "a bar of chocolate",
-          "a cup of chocolate",
-          "a bottle of chocolate",
-          "a loaf of chocolate"
-        ],
-        "en": [
-          "a bar of chocolate",
-          "a cup of chocolate",
-          "a bottle of chocolate",
-          "a loaf of chocolate"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "長條塊狀嘅朱古力或者番梘，英文都叫 a bar of...，所以係 a bar of chocolate！",
-        "en": "Solid rectangular chocolate comes in 'a bar of chocolate'."
-      }
-    },
-    {
-      "id": "ENG-P4-15",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（節日慶祝計劃對話）",
-      "thinkingSkill": "分享中秋節或新年等本地節慶活動安排",
-      "visualEmoji": "🏮🌕🥮",
-      "prompt": {
-        "zh-Hant": "中秋節就快到，妹妹問你當晚會做啲咩，你想答「我打算同爺爺喺公園玩燈籠」，邊句啱？",
-        "en": "Mid-Autumn Festival is coming! Your sister asks what your plan is for that night. How do you say you plan to play with lanterns in the park with Grandpa?"
-      },
-      "speechText": {
-        "zh-Hant": "中秋節就快到，妹妹問你當晚會做啲咩，你想答我打算同爺爺喺公園玩燈籠，邊句啱？",
-        "en": "Mid-Autumn Festival is coming! Your sister asks what your plan is for that night. How do you tell her?"
-      },
-      "options": {
-        "zh-Hant": [
-          "I am going to played with lanterns in the park.",
-          "I am going to play with lanterns in the park with Grandpa.",
-          "I going to play with lanterns in the park.",
-          "I did play with lanterns next week."
-        ],
-        "en": [
-          "I am going to played with lanterns in the park.",
-          "I am going to play with lanterns in the park with Grandpa.",
-          "I going to play with lanterns in the park.",
-          "I did play with lanterns next week."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "'am going to' 後面一定要跟原本嘅動詞 play，唔好加 -ed，所以係 I am going to play with lanterns...",
-        "en": "After 'am going to', we use the base verb 'play': I am going to play with lanterns in the park with Grandpa."
-      }
-    },
-    {
-      "id": "ENG-P4-16",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（環保與節約資源建議）",
-      "thinkingSkill": "在學校與家庭生活實踐環保行動",
-      "visualEmoji": "💡🔌🌍",
-      "prompt": {
-        "zh-Hant": "見到課室無人但冷氣同燈仲開住，老師話要保護地球，我哋應該點做？",
-        "en": "The classroom is empty, but the lights and air-con are still on. What should we do to save energy?"
-      },
-      "speechText": {
-        "zh-Hant": "見到課室無人但冷氣同燈仲開住，我哋應該點做先環保？",
-        "en": "The classroom is empty, but the lights and air-con are still on. What should we do to save energy?"
-      },
-      "options": {
-        "zh-Hant": [
-          "We should leave them on all night.",
-          "We shouldn't care about electricity.",
-          "We should turn off the lights before leaving.",
-          "We should open all windows with the air-con on."
-        ],
-        "en": [
-          "We should leave them on all night.",
-          "We shouldn't care about electricity.",
-          "We should turn off the lights before leaving.",
-          "We should open all windows with the air-con on."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "離開課室前熄燈同關冷氣（turn off the lights），就係最實際嘅環保行動！",
-        "en": "Turning off the lights before leaving saves electricity and protects our Earth."
-      }
-    },
-    {
-      "id": "ENG-P4-17",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（閱讀戲院守則與推論）",
-      "thinkingSkill": "理解戲院規則文字並判斷恰當行為",
-      "visualEmoji": "🎬🍿📵",
-      "prompt": {
-        "zh-Hant": "睇戲院入場守則：'Cinema Rules: 1. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome.' 入戲院帶邊樣嘢係可以嘅？",
-        "en": "Read the Cinema Rules: '1. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome.' What is allowed inside?"
-      },
-      "speechText": {
-        "zh-Hant": "睇戲院守則：第一，關掉電話或轉靜音；第二，唔好用閃光燈影相；第三，唔好將腳踩喺前面張凳；第四，唔准帶外來熱食，但歡迎帶喺小賣部買嘅爆谷同樽裝水。入戲院可以帶邊樣嘢？",
-        "en": "Read the Cinema Rules: 1. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome. What is allowed inside?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Popcorn bought at the cinema snack bar.",
-          "Hot curry fish balls from a street stall.",
-          "Taking photos of the movie with flash.",
-          "Making loud phone calls during the film."
-        ],
-        "en": [
-          "Popcorn bought at the cinema snack bar.",
-          "Hot curry fish balls from a street stall.",
-          "Taking photos of the movie with flash.",
-          "Making loud phone calls during the film."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "守則第四條寫明唔准帶外來熱食，但小賣部買嘅爆谷同樽裝水（popcorn and bottled water from our snack bar）係歡迎帶入去嘅！",
-        "en": "Rule 4 says popcorn and bottled water from the cinema snack bar are welcome, whereas outside hot food is not allowed."
-      }
-    },
-    {
-      "id": "ENG-P4-18",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（閱讀圖書館借閱規則並推論）",
-      "thinkingSkill": "根據圖書館借閱限制進行實際計算與推論",
-      "visualEmoji": "📚💳🗓️",
-      "prompt": {
-        "zh-Hant": "圖書館告示：'Library Card Guide: Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of $1 per book per day applies for late returns.' 樂樂依家手上已經借咗 6 本書未還，佢今日最多仲可以借幾多本書返屋企？",
-        "en": "Read the Library Card Guide: 'Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of $1 per book per day applies for late returns.' Lok already has 6 library books at home. How many more books can he borrow today?"
-      },
-      "speechText": {
-        "zh-Hant": "睇圖書館指南：學生每次最多可以借八本書，借期十四日。雜誌只可以喺館內閱讀。遲還每本書每日罰款一元。樂樂屋企已經有六本書未還，佢今日最多仲可以借幾多本書？",
-        "en": "Read the Library Card Guide: Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of 1 dollar per book per day applies for late returns. Lok already has 6 library books at home. How many more books can he borrow today?"
-      },
-      "options": {
-        "zh-Hant": [
-          "8 more books.",
-          "6 more books.",
-          "2 more books.",
-          "4 more books, plus 2 magazines."
-        ],
-        "en": [
-          "8 more books.",
-          "6 more books.",
-          "2 more books.",
-          "4 more books, plus 2 magazines."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "同一時間最多借 8 本（up to 8 books at a time），屋企已經有 6 本，8 減 6 即係今日最多只可以再借 2 本書（雜誌亦唔可以借走）。",
-        "en": "The limit is 8 books at a time. Since he already has 6 books, he can only borrow 2 more books (and magazines cannot be taken home)."
-      }
-    },
-    {
-      "id": "ENG-P4-19",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（閱讀郊野公園告示與安全推理）",
-      "thinkingSkill": "讀懂郊野公園告示並推斷原因與正確做法",
-      "visualEmoji": "🐒⛰️🥪",
-      "prompt": {
-        "zh-Hant": "行山見到告示牌：'Country Park Notice: Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers.' 點解唔可以拎住膠袋周圍行？",
-        "en": "Read the Country Park Notice: 'Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers.' Why should hikers hide plastic bags?"
-      },
-      "speechText": {
-        "zh-Hant": "郊野公園告示寫住：呢區有野生馬騮，請將所有食物同膠袋收入背囊。千祈唔好餵馬騮，食人類食物會令佢哋唔舒服，而且佢哋可能會搶行山人士嘅袋。點解要收好膠袋？",
-        "en": "Read the Country Park Notice: Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers. Why should hikers hide plastic bags?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Because monkeys want to recycle plastic bags.",
-          "Because plastic bags are too heavy to carry.",
-          "Because hikers should give all backpacks to monkeys.",
-          "Because monkeys may think there is food inside and grab the bags."
-        ],
-        "en": [
-          "Because monkeys want to recycle plastic bags.",
-          "Because plastic bags are too heavy to carry.",
-          "Because hikers should give all backpacks to monkeys.",
-          "Because monkeys may think there is food inside and grab the bags."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "野生馬騮習慣咗見到膠袋就以為入面有嘢食，會衝埋嚟搶（grab bags），所以收好食物同膠袋入背囊最安全，亦保護馬騮健康！",
-        "en": "The notice warns that monkeys may grab bags from hikers, as they associate plastic bags with food."
-      }
-    },
-    {
-      "id": "ENG-P4-20",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB KS2 / MO DSEDJ P4（綜合閱讀食譜清單與購物計劃）",
-      "thinkingSkill": "比較食譜所需材料與雪櫃現有食材，推算要買的物品",
-      "visualEmoji": "🧁📝🛒",
-      "prompt": {
-        "zh-Hant": "睇心怡嘅便條：'Cake Plan: I need 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries. Oh, I don't have any butter!' 心怡去超市要買咩？",
-        "en": "Read Sum Yee's note: 'Cake Plan: I need 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries. Oh, I don't have any butter!' What does she need to buy?"
-      },
-      "speechText": {
-        "zh-Hant": "睇心怡嘅便條：整蛋糕需要四隻蛋、一盒奶、一磚牛油同六粒士多啤梨。雪櫃依家有兩隻蛋、一盒奶同六粒士多啤梨，但係完全冇牛油。心怡去超市要買啲咩？",
-        "en": "Read Sum Yee's note: Cake Plan needs 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries, and no butter. What does she need to buy?"
-      },
-      "options": {
-        "zh-Hant": [
-          "4 eggs and 1 carton of milk.",
-          "2 more eggs and a bar of butter.",
-          "6 strawberries and a bar of butter.",
-          "Only a carton of milk."
-        ],
-        "en": [
-          "4 eggs and 1 carton of milk.",
-          "2 more eggs and a bar of butter.",
-          "6 strawberries and a bar of butter.",
-          "Only a carton of milk."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "牛奶同士多啤梨已經夠晒，雞蛋要 4 隻但得 2 隻（仲欠 2 隻），另外完全冇牛油，所以要買 2 more eggs and a bar of butter！",
-        "en": "She already has enough milk and strawberries, needs 2 more eggs (4 minus 2), and needs a bar of butter."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "english",
+    "subjectName":  {
+                        "zh-Hant":  "英文",
+                        "en":  "English"
+                    },
+    "grade":  "P4",
+    "level":  3,
+    "age":  9,
+    "curriculumScope":  "香港 EDB《小學英國語文課程指引》（KS2 小四）＆澳門 DSEDJ《小學英文基本學力要求》（P4 計劃表達、飲食購物量詞與建議）",
+    "questions":  [
+                      {
+                          "id":  "ENG-P4-01",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（表達未來假期計劃）",
+                          "thinkingSkill":  "用自然計劃語氣表達即將出發的家庭旅遊",
+                          "visualEmoji":  "⛴️🇲🇴🥧",
+                          "prompt":  {
+                                         "zh-Hant":  "下個星期係復活節長假期，你同屋企人已經買好船飛打算去澳門玩。邊句講法最自然？",
+                                         "en":  "Easter holiday is next week and your family already plans to visit Macau. Which sentence expresses your plan naturally?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "下個星期係復活節長假期，你同屋企人已經買好船飛打算去澳門玩。邊句講法最自然？",
+                                             "en":  "Easter holiday is next week and your family already plans to visit Macau. Which sentence expresses your plan naturally?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "We went to visit Macau next week.",
+                                                          "We are visit Macau next week.",
+                                                          "We are going to visit Macau next week.",
+                                                          "We going to visiting Macau next week."
+                                                      ],
+                                          "en":  [
+                                                     "We went to visit Macau next week.",
+                                                     "We are visit Macau next week.",
+                                                     "We are going to visit Macau next week.",
+                                                     "We going to visiting Macau next week."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "講已經計劃好將會做嘅事，用 \u0027be going to + 原本動詞\u0027：We are going to visit Macau next week。",
+                                              "en":  "We use \u0027are going to + verb\u0027 to talk about plans we have already decided for the future."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-02",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（詢問朋友的假期計劃）",
+                          "thinkingSkill":  "在日常對話中詢問他人的打算",
+                          "visualEmoji":  "☀️🎒💬",
+                          "prompt":  {
+                                         "zh-Hant":  "就快放暑假，你想問同學「你暑假打算做啲咩？」，邊句英文啱？",
+                                         "en":  "Summer holiday is coming! How do you ask your classmate about their summer plans?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "就快放暑假，你想問同學你暑假打算做啲咩，邊句英文啱？",
+                                             "en":  "Summer holiday is coming! How do you ask your classmate about their summer plans?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "What are you going to do this summer?",
+                                                          "What did you going to do this summer?",
+                                                          "What do you doing this summer?",
+                                                          "What are you went to do this summer?"
+                                                      ],
+                                          "en":  [
+                                                     "What are you going to do this summer?",
+                                                     "What did you going to do this summer?",
+                                                     "What do you doing this summer?",
+                                                     "What are you went to do this summer?"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "問別人計劃做咩，要用 What are you going to do...? 最自然！",
+                                              "en":  "Asking \u0027What are you going to do this summer?\u0027 is the natural way to ask about future plans."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-03",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（超市購物清單量詞配對）",
+                          "thinkingSkill":  "在超級市場情境選擇正確的麵包量詞",
+                          "visualEmoji":  "🍞🛒🥖",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽叫你去超市買「一條麵包」返屋企整三文治。購物清單應該寫咩？",
+                                         "en":  "Mum asks you to buy one whole bread item from the supermarket for sandwiches. What should be on the shopping list?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽叫你去超市買一條麵包返屋企整三文治。購物清單應該寫咩？",
+                                             "en":  "Mum asks you to buy one whole bread item from the supermarket for sandwiches. What should be on the shopping list?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a cup of bread",
+                                                          "a bottle of bread",
+                                                          "a bowl of bread",
+                                                          "a loaf of bread"
+                                                      ],
+                                          "en":  [
+                                                     "a cup of bread",
+                                                     "a bottle of bread",
+                                                     "a bowl of bread",
+                                                     "a loaf of bread"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「一條麵包」英文係 a loaf of bread，一塊切片麵包先係 a slice of bread！",
+                                              "en":  "A whole bread from the bakery or supermarket is called \u0027a loaf of bread\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-04",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（描述液體食材分量）",
+                          "thinkingSkill":  "在煮食情境辨識不可數名詞的配搭",
+                          "visualEmoji":  "🥛🥣🥞",
+                          "prompt":  {
+                                         "zh-Hant":  "你幫爸爸整班戟早餐，食譜寫住要落「一啲牛奶」。邊個寫法啱？",
+                                         "en":  "You are helping Dad make pancakes for breakfast, and the recipe needs milk. Which phrase is correct?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你幫爸爸整班戟早餐，食譜寫住要落一啲牛奶。邊個寫法啱？",
+                                             "en":  "You are helping Dad make pancakes for breakfast, and the recipe needs milk. Which phrase is correct?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a few milk",
+                                                          "some milk",
+                                                          "many milks",
+                                                          "three milk"
+                                                      ],
+                                          "en":  [
+                                                     "a few milk",
+                                                     "some milk",
+                                                     "many milks",
+                                                     "three milk"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "牛奶係液體，唔可以一粒粒咁數，所以唔用 a few / many，而係用 some milk（一啲牛奶）！",
+                                              "en":  "Milk is a liquid we cannot count one by one, so we say \u0027some milk\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-05",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（數算水果數量並配對量詞）",
+                          "thinkingSkill":  "在水果攤情境分辨可數與少量表達",
+                          "visualEmoji":  "🍏🍎🍎",
+                          "prompt":  {
+                                         "zh-Hant":  "果籃入面仲淨低兩三個蘋果，想講「有幾個蘋果」，應該點講？",
+                                         "en":  "There are three apples left in the fruit basket. How do you say there is a small number of apples?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "果籃入面仲淨低兩三個蘋果，想講有幾個蘋果，應該點講？",
+                                             "en":  "There are three apples left in the fruit basket. How do you say there is a small number of apples?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a little apples",
+                                                          "much apples",
+                                                          "a loaf of apples",
+                                                          "a few apples"
+                                                      ],
+                                          "en":  [
+                                                     "a little apples",
+                                                     "much apples",
+                                                     "a loaf of apples",
+                                                     "a few apples"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "蘋果可以一個個數，淨低幾個就用 a few apples（有幾個蘋果）！",
+                                              "en":  "Because apples can be counted one by one, a small number of them is \u0027a few apples\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-06",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（超市包裝飲品表達）",
+                          "thinkingSkill":  "為常見超級市場貨品配對包裝名稱",
+                          "visualEmoji":  "🧃🍊❄️",
+                          "prompt":  {
+                                         "zh-Hant":  "喺便利店雪櫃攞咗「一盒紙包橙汁」，呢件貨品英文點講最貼切？",
+                                         "en":  "You pick up a paper box of orange juice from the convenience store fridge. What is it called?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺便利店雪櫃攞咗一盒紙包橙汁，呢件貨品英文點講最貼切？",
+                                             "en":  "You pick up a paper box of orange juice from the convenience store fridge. What is it called?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a carton of orange juice",
+                                                          "a bar of orange juice",
+                                                          "a bunch of orange juice",
+                                                          "a slice of orange juice"
+                                                      ],
+                                          "en":  [
+                                                     "a carton of orange juice",
+                                                     "a bar of orange juice",
+                                                     "a bunch of orange juice",
+                                                     "a slice of orange juice"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "紙盒裝嘅飲品（例如牛奶、果汁），英文叫 a carton of...，所以係 a carton of orange juice！",
+                                              "en":  "Drinks in paper boxes like milk or juice are called \u0027a carton of orange juice\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-07",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（向朋友提出健康建議）",
+                          "thinkingSkill":  "因應天氣與運動情境給予貼心建議",
+                          "visualEmoji":  "🥵💧🏃‍♂️",
+                          "prompt":  {
+                                         "zh-Hant":  "體育堂跑完步，好朋友話好熱又口渴。你想勸佢飲多啲水，點講最關心佢？",
+                                         "en":  "After running in PE class, your friend feels hot and thirsty. How do you give helpful advice?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "體育堂跑完步，好朋友話好熱又口渴。你想勸佢飲多啲水，點講最關心佢？",
+                                             "en":  "After running in PE class, your friend feels hot and thirsty. How do you give helpful advice?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "You shouldn\u0027t drink any water.",
+                                                          "You should drink more water.",
+                                                          "You mustn\u0027t rest now.",
+                                                          "You should eat more chips."
+                                                      ],
+                                          "en":  [
+                                                     "You shouldn\u0027t drink any water.",
+                                                     "You should drink more water.",
+                                                     "You mustn\u0027t rest now.",
+                                                     "You should eat more chips."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "畀正面建議用 \u0027You should...\u0027（你應該……），天氣熱運動完講 You should drink more water 非常暖心！",
+                                              "en":  "We use \u0027You should...\u0027 to give good advice, like \u0027You should drink more water\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-08",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（提醒他人避免不良習慣）",
+                          "thinkingSkill":  "針對身體不適情景作出合理勸告",
+                          "visualEmoji":  "🍬🦷😣",
+                          "prompt":  {
+                                         "zh-Hant":  "細佬成日蛀牙牙痛，但佢仲想食成包糖。你做哥哥／家姐會點勸佢？",
+                                         "en":  "Your little brother has a toothache, yet he still wants a whole bag of sweets. What advice should you give?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "細佬成日蛀牙牙痛，但佢仲想食成包糖。你做哥哥或者家姐會點勸佢？",
+                                             "en":  "Your little brother has a toothache, yet he still wants a whole bag of sweets. What advice should you give?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "You should eat more sweets.",
+                                                          "You shouldn\u0027t brush your teeth.",
+                                                          "You shouldn\u0027t eat too many sweets.",
+                                                          "You should drink sweet soda."
+                                                      ],
+                                          "en":  [
+                                                     "You should eat more sweets.",
+                                                     "You shouldn\u0027t brush your teeth.",
+                                                     "You shouldn\u0027t eat too many sweets.",
+                                                     "You should drink sweet soda."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "勸人唔好做唔健康嘅事，用 \u0027You shouldn\u0027t...\u0027（你唔應該……），加上糖果可數，配 too many sweets！",
+                                              "en":  "We say \u0027You shouldn\u0027t eat too many sweets\u0027 to warn someone gently against an unhealthy habit."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-09",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（在烹飪課詢問材料份量）",
+                          "thinkingSkill":  "區分液體或粉狀食材與可數食材的提問方式",
+                          "visualEmoji":  "🍯🥄🥣",
+                          "prompt":  {
+                                         "zh-Hant":  "家政堂整曲奇餅，你想問老師落幾多糖，邊句問法啱？",
+                                         "en":  "In cooking class, you are making cookies and want to ask the teacher about the amount of sugar needed. Which question is right?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "整曲奇餅嗰陣，你想問老師要落幾多糖，邊句問法啱？",
+                                             "en":  "In cooking class, you are making cookies and want to ask the teacher about the amount of sugar needed. Which question is right?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "How much sugar do we need?",
+                                                          "How many sugar do we need?",
+                                                          "How long sugar do we need?",
+                                                          "How often sugar do we need?"
+                                                      ],
+                                          "en":  [
+                                                     "How much sugar do we need?",
+                                                     "How many sugar do we need?",
+                                                     "How long sugar do we need?",
+                                                     "How often sugar do we need?"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "砂糖（sugar）太細粒唔會一粒粒數，問幾多份量要用 How much sugar...?",
+                                              "en":  "Sugar cannot be counted grain by grain easily, so we ask \u0027How much sugar do we need?\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-10",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（在茶點準備中點算數量）",
+                          "thinkingSkill":  "用正確疑問詞詢問可數食物的數量",
+                          "visualEmoji":  "🥚🍳🍰",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽想焗蛋糕，叫你睇下雪櫃有幾多隻雞蛋。你要問佢需要幾多隻，點問？",
+                                         "en":  "Mum wants to bake a cake and asks you to check the fridge. How do you ask the number of eggs needed?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽想焗蛋糕，你要問佢需要幾多隻雞蛋，點問先啱？",
+                                             "en":  "Mum wants to bake a cake. How do you ask the number of eggs needed?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "How much eggs do we need?",
+                                                          "How old eggs do we need?",
+                                                          "How tall eggs do we need?",
+                                                          "How many eggs do we need?"
+                                                      ],
+                                          "en":  [
+                                                     "How much eggs do we need?",
+                                                     "How old eggs do we need?",
+                                                     "How tall eggs do we need?",
+                                                     "How many eggs do we need?"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "雞蛋可以一隻隻數，問數量要用 How many eggs do we need?",
+                                              "en":  "Eggs can be counted one by one, so we ask \u0027How many eggs do we need?\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-11",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（在超市找尋調味品）",
+                          "thinkingSkill":  "辨識少許液體或粉末的英文表達",
+                          "visualEmoji":  "🍜🧂🫗",
+                          "prompt":  {
+                                         "zh-Hant":  "煮公仔麵湯底時覺得唔夠味，爸爸叫你加「少少鹽」落去。英文點講「少少鹽」？",
+                                         "en":  "When making noodle soup, Dad asks you to add a small amount of salt. How do you say it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "煮湯麵覺得唔夠味，爸爸叫你加少少鹽落去。英文點講少少鹽？",
+                                             "en":  "When making noodle soup, Dad asks you to add a small amount of salt. How do you say it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a few salt",
+                                                          "two salts",
+                                                          "a little salt",
+                                                          "many salt"
+                                                      ],
+                                          "en":  [
+                                                     "a few salt",
+                                                     "two salts",
+                                                     "a little salt",
+                                                     "many salt"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "鹽（salt）唔係一件件數，講「少少、一點點」要用 a little salt！",
+                                              "en":  "For uncountable ingredients like salt, \u0027a small amount\u0027 is \u0027a little salt\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-12",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（根據天氣預報計劃週末）",
+                          "thinkingSkill":  "依照天文台天氣預報作出靈活安排",
+                          "visualEmoji":  "⛈️📺🏠",
+                          "prompt":  {
+                                         "zh-Hant":  "天氣報告話聽日會掛黃色暴雨警告，所以你打算留喺屋企睇書，唔去行山。點講？",
+                                         "en":  "The weather forecast says there will be heavy rain tomorrow, so you plan to stay home and read instead of hiking. Which sentence fits?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "天氣報告話聽日會落暴雨，所以你打算留喺屋企睇書，唔去行山。邊句啱？",
+                                             "en":  "The weather forecast says there will be heavy rain tomorrow, so you plan to stay home and read instead of hiking. Which sentence fits?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "I am going to hiking tomorrow.",
+                                                          "I am going to stay home and read tomorrow.",
+                                                          "I stayed home tomorrow.",
+                                                          "I am not go home tomorrow."
+                                                      ],
+                                          "en":  [
+                                                     "I am going to hiking tomorrow.",
+                                                     "I am going to stay home and read tomorrow.",
+                                                     "I stayed home tomorrow.",
+                                                     "I am not go home tomorrow."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "講聽日嘅打算，用 \u0027I am going to + 動詞原形\u0027：I am going to stay home and read tomorrow。",
+                                              "en":  "\u0027I am going to stay home and read tomorrow\u0027 clearly states your plan for tomorrow."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-13",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（在圖書館遵守公德）",
+                          "thinkingSkill":  "根據公共場所環境給予恰當行為提示",
+                          "visualEmoji":  "🤫📚🏛️",
+                          "prompt":  {
+                                         "zh-Hant":  "你同同學喺中央圖書館自修室温書，同學講嘢越嚟越大聲。你可以點溫馨提醒佢？",
+                                         "en":  "Your classmate starts talking loudly inside the public library. How do you remind them politely?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你同同學喺圖書館温書，同學講嘢越嚟越大聲。你可以點溫馨提醒佢？",
+                                             "en":  "Your classmate starts talking loudly inside the public library. How do you remind them politely?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "We should sing loudly here.",
+                                                          "We shouldn\u0027t read books here.",
+                                                          "We should shout to our friends.",
+                                                          "We should speak quietly in the library."
+                                                      ],
+                                          "en":  [
+                                                     "We should sing loudly here.",
+                                                     "We shouldn\u0027t read books here.",
+                                                     "We should shout to our friends.",
+                                                     "We should speak quietly in the library."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "喺圖書館保持安靜先唔會騷擾人，所以用 We should speak quietly in the library 提醒最合適。",
+                                              "en":  "\u0027We should speak quietly in the library\u0027 is a kind reminder to respect other readers."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-14",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（在零食店買朱古力）",
+                          "thinkingSkill":  "運用正確英語量詞描述包裝零食",
+                          "visualEmoji":  "🍫🛍️😊",
+                          "prompt":  {
+                                         "zh-Hant":  "去超級市場想買「一排朱古力」同朋友分享，英文叫咩？",
+                                         "en":  "At the supermarket, you want to buy one block of chocolate to share with friends. What do you call it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去超級市場想買一排朱古力同朋友分享，英文叫咩？",
+                                             "en":  "At the supermarket, you want to buy one block of chocolate to share with friends. What do you call it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "a bar of chocolate",
+                                                          "a cup of chocolate",
+                                                          "a bottle of chocolate",
+                                                          "a loaf of chocolate"
+                                                      ],
+                                          "en":  [
+                                                     "a bar of chocolate",
+                                                     "a cup of chocolate",
+                                                     "a bottle of chocolate",
+                                                     "a loaf of chocolate"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "長條塊狀嘅朱古力或者番梘，英文都叫 a bar of...，所以係 a bar of chocolate！",
+                                              "en":  "Solid rectangular chocolate comes in \u0027a bar of chocolate\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-15",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（節日慶祝計劃對話）",
+                          "thinkingSkill":  "分享中秋節或新年等本地節慶活動安排",
+                          "visualEmoji":  "🏮🌕🥮",
+                          "prompt":  {
+                                         "zh-Hant":  "中秋節就快到，妹妹問你當晚會做啲咩，你想答「我打算同爺爺喺公園玩燈籠」，邊句啱？",
+                                         "en":  "Mid-Autumn Festival is coming! Your sister asks what your plan is for that night. How do you say you plan to play with lanterns in the park with Grandpa?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "中秋節就快到，妹妹問你當晚會做啲咩，你想答我打算同爺爺喺公園玩燈籠，邊句啱？",
+                                             "en":  "Mid-Autumn Festival is coming! Your sister asks what your plan is for that night. How do you tell her?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "I am going to played with lanterns in the park.",
+                                                          "I am going to play with lanterns in the park with Grandpa.",
+                                                          "I going to play with lanterns in the park.",
+                                                          "I did play with lanterns next week."
+                                                      ],
+                                          "en":  [
+                                                     "I am going to played with lanterns in the park.",
+                                                     "I am going to play with lanterns in the park with Grandpa.",
+                                                     "I going to play with lanterns in the park.",
+                                                     "I did play with lanterns next week."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "\u0027am going to\u0027 後面一定要跟原本嘅動詞 play，唔好加 -ed，所以係 I am going to play with lanterns...",
+                                              "en":  "After \u0027am going to\u0027, we use the base verb \u0027play\u0027: I am going to play with lanterns in the park with Grandpa."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-16",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（環保與節約資源建議）",
+                          "thinkingSkill":  "在學校與家庭生活實踐環保行動",
+                          "visualEmoji":  "💡🔌🌍",
+                          "prompt":  {
+                                         "zh-Hant":  "見到課室無人但冷氣同燈仲開住，老師話要保護地球，我哋應該點做？",
+                                         "en":  "The classroom is empty, but the lights and air-con are still on. What should we do to save energy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "見到課室無人但冷氣同燈仲開住，我哋應該點做先環保？",
+                                             "en":  "The classroom is empty, but the lights and air-con are still on. What should we do to save energy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "We should leave them on all night.",
+                                                          "We shouldn\u0027t care about electricity.",
+                                                          "We should turn off the lights before leaving.",
+                                                          "We should open all windows with the air-con on."
+                                                      ],
+                                          "en":  [
+                                                     "We should leave them on all night.",
+                                                     "We shouldn\u0027t care about electricity.",
+                                                     "We should turn off the lights before leaving.",
+                                                     "We should open all windows with the air-con on."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "離開課室前熄燈同關冷氣（turn off the lights），就係最實際嘅環保行動！",
+                                              "en":  "Turning off the lights before leaving saves electricity and protects our Earth."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-17",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（閱讀戲院守則與推論）",
+                          "thinkingSkill":  "理解戲院規則文字並判斷恰當行為",
+                          "visualEmoji":  "🎬🍿📵",
+                          "prompt":  {
+                                         "zh-Hant":  "睇戲院入場守則：\u0027Cinema Rules: 1. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome.\u0027 入戲院帶邊樣嘢係可以嘅？",
+                                         "en":  "Read the Cinema Rules: \u00271. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome.\u0027 What is allowed inside?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇戲院守則：第一，關掉電話或轉靜音；第二，唔好用閃光燈影相；第三，唔好將腳踩喺前面張凳；第四，唔准帶外來熱食，但歡迎帶喺小賣部買嘅爆谷同樽裝水。入戲院可以帶邊樣嘢？",
+                                             "en":  "Read the Cinema Rules: 1. Switch off or mute your mobile phones. 2. No flash photography. 3. Keep your feet off the seat in front. 4. Outside hot food is not allowed; popcorn and bottled water from our snack bar are welcome. What is allowed inside?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Popcorn bought at the cinema snack bar.",
+                                                          "Hot curry fish balls from a street stall.",
+                                                          "Taking photos of the movie with flash.",
+                                                          "Making loud phone calls during the film."
+                                                      ],
+                                          "en":  [
+                                                     "Popcorn bought at the cinema snack bar.",
+                                                     "Hot curry fish balls from a street stall.",
+                                                     "Taking photos of the movie with flash.",
+                                                     "Making loud phone calls during the film."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "守則第四條寫明唔准帶外來熱食，但小賣部買嘅爆谷同樽裝水（popcorn and bottled water from our snack bar）係歡迎帶入去嘅！",
+                                              "en":  "Rule 4 says popcorn and bottled water from the cinema snack bar are welcome, whereas outside hot food is not allowed."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-18",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（閱讀圖書館借閱規則並推論）",
+                          "thinkingSkill":  "根據圖書館借閱限制進行實際計算與推論",
+                          "visualEmoji":  "📚💳🗓️",
+                          "prompt":  {
+                                         "zh-Hant":  "圖書館告示：\u0027Library Card Guide: Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of $1 per book per day applies for late returns.\u0027 樂樂依家手上已經借咗 6 本書未還，佢今日最多仲可以借幾多本書返屋企？",
+                                         "en":  "Read the Library Card Guide: \u0027Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of $1 per book per day applies for late returns.\u0027 Lok already has 6 library books at home. How many more books can he borrow today?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇圖書館指南：學生每次最多可以借八本書，借期十四日。雜誌只可以喺館內閱讀。遲還每本書每日罰款一元。樂樂屋企已經有六本書未還，佢今日最多仲可以借幾多本書？",
+                                             "en":  "Read the Library Card Guide: Students may borrow up to 8 books at a time for 14 days. Magazines can only be read inside the library. A fine of 1 dollar per book per day applies for late returns. Lok already has 6 library books at home. How many more books can he borrow today?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "8 more books.",
+                                                          "6 more books.",
+                                                          "2 more books.",
+                                                          "4 more books, plus 2 magazines."
+                                                      ],
+                                          "en":  [
+                                                     "8 more books.",
+                                                     "6 more books.",
+                                                     "2 more books.",
+                                                     "4 more books, plus 2 magazines."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "同一時間最多借 8 本（up to 8 books at a time），屋企已經有 6 本，8 減 6 即係今日最多只可以再借 2 本書（雜誌亦唔可以借走）。",
+                                              "en":  "The limit is 8 books at a time. Since he already has 6 books, he can only borrow 2 more books (and magazines cannot be taken home)."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-19",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（閱讀郊野公園告示與安全推理）",
+                          "thinkingSkill":  "讀懂郊野公園告示並推斷原因與正確做法",
+                          "visualEmoji":  "🐒⛰️🥪",
+                          "prompt":  {
+                                         "zh-Hant":  "行山見到告示牌：\u0027Country Park Notice: Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers.\u0027 點解唔可以拎住膠袋周圍行？",
+                                         "en":  "Read the Country Park Notice: \u0027Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers.\u0027 Why should hikers hide plastic bags?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "郊野公園告示寫住：呢區有野生馬騮，請將所有食物同膠袋收入背囊。千祈唔好餵馬騮，食人類食物會令佢哋唔舒服，而且佢哋可能會搶行山人士嘅袋。點解要收好膠袋？",
+                                             "en":  "Read the Country Park Notice: Wild monkeys live in this area. Please keep all food and plastic bags inside your backpack. Never feed the monkeys—eating human food makes them sick, and they may grab bags from hikers. Why should hikers hide plastic bags?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Because monkeys want to recycle plastic bags.",
+                                                          "Because plastic bags are too heavy to carry.",
+                                                          "Because hikers should give all backpacks to monkeys.",
+                                                          "Because monkeys may think there is food inside and grab the bags."
+                                                      ],
+                                          "en":  [
+                                                     "Because monkeys want to recycle plastic bags.",
+                                                     "Because plastic bags are too heavy to carry.",
+                                                     "Because hikers should give all backpacks to monkeys.",
+                                                     "Because monkeys may think there is food inside and grab the bags."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "野生馬騮習慣咗見到膠袋就以為入面有嘢食，會衝埋嚟搶（grab bags），所以收好食物同膠袋入背囊最安全，亦保護馬騮健康！",
+                                              "en":  "The notice warns that monkeys may grab bags from hikers, as they associate plastic bags with food."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P4-20",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS2 / MO DSEDJ P4（綜合閱讀食譜清單與購物計劃）",
+                          "thinkingSkill":  "比較食譜所需材料與雪櫃現有食材，推算要買的物品",
+                          "visualEmoji":  "🧁📝🛒",
+                          "prompt":  {
+                                         "zh-Hant":  "睇心怡嘅便條：\u0027Cake Plan: I need 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries. Oh, I don\u0027t have any butter!\u0027 心怡去超市要買咩？",
+                                         "en":  "Read Sum Yee\u0027s note: \u0027Cake Plan: I need 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries. Oh, I don\u0027t have any butter!\u0027 What does she need to buy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇心怡嘅便條：整蛋糕需要四隻蛋、一盒奶、一磚牛油同六粒士多啤梨。雪櫃依家有兩隻蛋、一盒奶同六粒士多啤梨，但係完全冇牛油。心怡去超市要買啲咩？",
+                                             "en":  "Read Sum Yee\u0027s note: Cake Plan needs 4 eggs, 1 carton of milk, a bar of butter, and 6 strawberries. In the fridge now: 2 eggs, 1 carton of milk, and 6 strawberries, and no butter. What does she need to buy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "4 eggs and 1 carton of milk.",
+                                                          "2 more eggs and a bar of butter.",
+                                                          "6 strawberries and a bar of butter.",
+                                                          "Only a carton of milk."
+                                                      ],
+                                          "en":  [
+                                                     "4 eggs and 1 carton of milk.",
+                                                     "2 more eggs and a bar of butter.",
+                                                     "6 strawberries and a bar of butter.",
+                                                     "Only a carton of milk."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "牛奶同士多啤梨已經夠晒，雞蛋要 4 隻但得 2 隻（仲欠 2 隻），另外完全冇牛油，所以要買 2 more eggs and a bar of butter！",
+                                              "en":  "She already has enough milk and strawberries, needs 2 more eggs (4 minus 2), and needs a bar of butter."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

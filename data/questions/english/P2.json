@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "english",
-  "subjectName": {
-    "zh-Hant": "英文",
-    "en": "English"
-  },
-  "grade": "P2",
-  "level": 2,
-  "age": 7,
-  "curriculumScope": "香港 EDB《小學英國語文課程指引》（KS1 小二）＆澳門 DSEDJ《小學英文基本學力要求》（P2 日常溝通與閱讀）",
-  "questions": [
-    {
-      "id": "ENG-P2-01",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述正在發生的動作）",
-      "thinkingSkill": "觀察生活畫面並運用現在進行式表達動作",
-      "visualEmoji": "🏊‍♂️💧💦",
-      "prompt": {
-        "zh-Hant": "你同哥哥去維多利亞公園游水，見到哥哥依家喺泳池入面游緊水，你會點用英文同媽媽講？",
-        "en": "You are at Victoria Park pool with your brother. He is in the water right now. How do you tell Mum?"
-      },
-      "speechText": {
-        "zh-Hant": "你同哥哥去維多利亞公園游水，見到哥哥依家喺泳池入面游緊水，你會點用英文同媽媽講？",
-        "en": "You are at Victoria Park pool with your brother. He is in the water right now. How do you tell Mum?"
-      },
-      "options": {
-        "zh-Hant": [
-          "He is swimming.",
-          "He is sleeping.",
-          "He swims yesterday.",
-          "He is swim."
-        ],
-        "en": [
-          "He is swimming.",
-          "He is sleeping.",
-          "He swims yesterday.",
-          "He is swim."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "講緊「依家做緊」嘅動作，要用「is + 動詞ing」，所以係 He is swimming！",
-        "en": "When someone is doing an action right now, we say 'He is swimming'."
-      }
-    },
-    {
-      "id": "ENG-P2-02",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述人物正在進行的活動）",
-      "thinkingSkill": "配合主詞數量選擇正確的日常動作描述",
-      "visualEmoji": "👧👦📖🏫",
-      "prompt": {
-        "zh-Hant": "小息嗰陣，你同同學去學校圖書館，見到兩個小朋友喺度睇緊故事書，點樣用英文形容佢哋？",
-        "en": "At recess in the school library, two children are looking at storybooks right now. Which sentence matches?"
-      },
-      "speechText": {
-        "zh-Hant": "小息嗰陣，你同同學去學校圖書館，見到兩個小朋友喺度睇緊故事書，點樣用英文形容佢哋？",
-        "en": "At recess in the school library, two children are looking at storybooks right now. Which sentence matches?"
-      },
-      "options": {
-        "zh-Hant": [
-          "They is reading.",
-          "They are reading.",
-          "She are reading.",
-          "They reading."
-        ],
-        "en": [
-          "They is reading.",
-          "They are reading.",
-          "She are reading.",
-          "They reading."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "有兩個小朋友（They），要配 are，加埋動作 reading，即係 They are reading。",
-        "en": "For more than one person ('They'), we use 'are' together with 'reading': They are reading."
-      }
-    },
-    {
-      "id": "ENG-P2-03",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（在食肆有禮貌點餐）",
-      "thinkingSkill": "在真實茶餐廳／餅店情境中有禮貌地提出請求",
-      "visualEmoji": "🥐🥧☕",
-      "prompt": {
-        "zh-Hant": "放學去餅店買新鮮出爐嘅蛋撻，點樣最有禮貌咁同店員講你想買一個蛋撻？",
-        "en": "At a bakery after school, you want to buy a warm egg tart. What is the most polite way to ask?"
-      },
-      "speechText": {
-        "zh-Hant": "放學去餅店買新鮮出爐嘅蛋撻，點樣最有禮貌咁同店員講你想買一個蛋撻？",
-        "en": "At a bakery after school, you want to buy a warm egg tart. What is the most polite way to ask?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Give me egg tart now.",
-          "Where is the egg tart?",
-          "Can I have an egg tart, please?",
-          "I take egg tart."
-        ],
-        "en": [
-          "Give me egg tart now.",
-          "Where is the egg tart?",
-          "Can I have an egg tart, please?",
-          "I take egg tart."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "買嘢或點餐講「Can I have..., please?」，又有禮貌又清楚！",
-        "en": "'Can I have an egg tart, please?' is polite and friendly when ordering food."
-      }
-    },
-    {
-      "id": "ENG-P2-04",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（購物時詢問價錢）",
-      "thinkingSkill": "在日常商店對話中準確詢問價錢",
-      "visualEmoji": "🧸🏷️💵",
-      "prompt": {
-        "zh-Hant": "你喺文具店睇中一隻可愛公仔，但上面冇寫價錢牌，你想問店員幾多錢，應該點講？",
-        "en": "You see a cute toy in a stationery shop without a price tag. How do you ask the shopkeeper the price?"
-      },
-      "speechText": {
-        "zh-Hant": "你喺文具店睇中一隻可愛公仔，但上面冇寫價錢牌，你想問店員幾多錢，應該點講？",
-        "en": "You see a cute toy in a stationery shop without a price tag. How do you ask the shopkeeper the price?"
-      },
-      "options": {
-        "zh-Hant": [
-          "How old is it?",
-          "How many is it?",
-          "What colour is it?",
-          "How much is it?"
-        ],
-        "en": [
-          "How old is it?",
-          "How many is it?",
-          "What colour is it?",
-          "How much is it?"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "問價錢「幾多錢」要用 How much is it?，店員聽完就會答你價錢啦。",
-        "en": "We ask 'How much is it?' when we want to know the price of one item."
-      }
-    },
-    {
-      "id": "ENG-P2-05",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（報時與日常作息）",
-      "thinkingSkill": "看懂時鐘並用英文說出整點時間",
-      "visualEmoji": "🕖🥣🎒",
-      "prompt": {
-        "zh-Hant": "鬧鐘顯示早上 7:00，係時候食早餐準備返學。點樣用英文講「喺七點鐘」？",
-        "en": "The clock shows 7:00 in the morning. Time for breakfast before school! How do you say the time in 'I have breakfast ___'?"
-      },
-      "speechText": {
-        "zh-Hant": "鬧鐘顯示早上七點正，係時候食早餐準備返學。點樣用英文講「喺七點鐘」？",
-        "en": "The clock shows 7 o'clock in the morning. Time for breakfast before school! How do you finish the sentence: I have breakfast?"
-      },
-      "options": {
-        "zh-Hant": [
-          "on seven o'clock",
-          "at seven o'clock",
-          "in seven o'clock",
-          "under seven o'clock"
-        ],
-        "en": [
-          "on seven o'clock",
-          "at seven o'clock",
-          "in seven o'clock",
-          "under seven o'clock"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "講準確嘅鐘點時間（幾點鐘），前面一定要用 at，即係 at seven o'clock。",
-        "en": "We always use 'at' before a clock time, so we say 'at seven o'clock'."
-      }
-    },
-    {
-      "id": "ENG-P2-06",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（星期與上學活動時間）",
-      "thinkingSkill": "辨識星期幾的時間表達並連結校園活動",
-      "visualEmoji": "📅🎵🏫",
-      "prompt": {
-        "zh-Hant": "學校每個星期一都有音樂堂，你好期待！英文點樣講「喺星期一」？",
-        "en": "You have Music lesson every Monday and feel excited! How do you say '___ Monday'?"
-      },
-      "speechText": {
-        "zh-Hant": "學校每個星期一都有音樂堂，你好期待！英文點樣講「喺星期一」？",
-        "en": "You have Music lesson every Monday and feel excited! How do you say which day it is?"
-      },
-      "options": {
-        "zh-Hant": [
-          "at Monday",
-          "in Monday",
-          "on Monday",
-          "to Monday"
-        ],
-        "en": [
-          "at Monday",
-          "in Monday",
-          "on Monday",
-          "to Monday"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "講星期幾（Monday, Tuesday...）同日期，前面都係用 on，所以係 on Monday！",
-        "en": "For days of the week like Monday, we use 'on': on Monday."
-      }
-    },
-    {
-      "id": "ENG-P2-07",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（半點報時與交通）",
-      "thinkingSkill": "讀懂半點時間並配對日常搭車情景",
-      "visualEmoji": "🕢🚌🏫",
-      "prompt": {
-        "zh-Hant": "校巴朝早 7:30 準時到屋企樓下接你返學。英文點樣講 7:30？",
-        "en": "The school bus arrives downstairs at 7:30 every morning. How do you say 7:30 in English?"
-      },
-      "speechText": {
-        "zh-Hant": "校巴朝早七點半準時到屋企樓下接你返學。英文點樣講七點半？",
-        "en": "The school bus arrives downstairs at 7:30 every morning. How do you say 7:30 in English?"
-      },
-      "options": {
-        "zh-Hant": [
-          "half past seven",
-          "half past eight",
-          "seven o'clock",
-          "half to seven"
-        ],
-        "en": [
-          "half past seven",
-          "half past eight",
-          "seven o'clock",
-          "half to seven"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "7:30 即係過咗 7 點半個鐘，英文叫 half past seven。",
-        "en": "30 minutes after seven is 'half past seven'."
-      }
-    },
-    {
-      "id": "ENG-P2-08",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述物品位置）",
-      "thinkingSkill": "透過生活尋物情境理解方位詞",
-      "visualEmoji": "🐱⬇️🪑",
-      "prompt": {
-        "zh-Hant": "屋企隻貓咪唔見咗，原來佢匿埋咗喺餐枱下面！邊句英文啱晒呢個畫面？",
-        "en": "Your cat was hiding, and now you spot it below the dining table! Which sentence describes where it is?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企隻貓咪唔見咗，原來佢匿埋咗喺餐枱下面！邊句英文啱晒呢個畫面？",
-        "en": "Your cat was hiding, and now you spot it below the dining table! Which sentence describes where it is?"
-      },
-      "options": {
-        "zh-Hant": [
-          "The cat is on the table.",
-          "The cat is in the table.",
-          "The cat is above the table.",
-          "The cat is under the table."
-        ],
-        "en": [
-          "The cat is on the table.",
-          "The cat is in the table.",
-          "The cat is above the table.",
-          "The cat is under the table."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「喺……下面」係 under，所以貓咪喺枱下面係 The cat is under the table。",
-        "en": "'Under' means below something, so 'The cat is under the table' is right."
-      }
-    },
-    {
-      "id": "ENG-P2-09",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述地點方位）",
-      "thinkingSkill": "在社區地圖中理解「在旁邊」的位置關係",
-      "visualEmoji": "🚇➡️🍞",
-      "prompt": {
-        "zh-Hant": "爸爸問你港鐵站出口隔離間餅店喺邊，你見到餅店就緊貼喺港鐵站旁邊，可以點答？",
-        "en": "Dad asks where the bakery is. You see it right beside the MTR exit. How do you tell him?"
-      },
-      "speechText": {
-        "zh-Hant": "爸爸問你港鐵站出口隔離間餅店喺邊，你見到餅店就緊貼喺港鐵站旁邊，可以點答？",
-        "en": "Dad asks where the bakery is. You see it right beside the MTR exit. How do you tell him?"
-      },
-      "options": {
-        "zh-Hant": [
-          "It is under the MTR station.",
-          "It is inside the MTR station.",
-          "It is next to the MTR station.",
-          "It is between the MTR station."
-        ],
-        "en": [
-          "It is under the MTR station.",
-          "It is inside the MTR station.",
-          "It is next to the MTR station.",
-          "It is between the MTR station."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「喺……隔離／旁邊」英文係 next to，所以係 next to the MTR station。",
-        "en": "'Next to' means right beside something, so the bakery is next to the MTR station."
-      }
-    },
-    {
-      "id": "ENG-P2-10",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（日常作息與一天時段）",
-      "thinkingSkill": "把日常習慣與一天中的時段配對",
-      "visualEmoji": "🌙🪥🛏️",
-      "prompt": {
-        "zh-Hant": "每晚臨瞓前你都會刷牙。點樣用英文講「喺夜晚」？",
-        "en": "Every night before bedtime, you brush your teeth. How do you finish 'I brush my teeth ___'?"
-      },
-      "speechText": {
-        "zh-Hant": "每晚臨瞓前你都會刷牙。點樣用英文講「喺夜晚」？",
-        "en": "Every night before bedtime, you brush your teeth. How do you say when you brush them?"
-      },
-      "options": {
-        "zh-Hant": [
-          "at night",
-          "on night",
-          "under night",
-          "by night"
-        ],
-        "en": [
-          "at night",
-          "on night",
-          "under night",
-          "by night"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「喺夜晚」習慣用 at night（而朝早同下午就用 in the morning / in the afternoon）。",
-        "en": "We say 'at night' for nighttime routines, like brushing our teeth before bed."
-      }
-    },
-    {
-      "id": "ENG-P2-11",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述當下天氣與戶外動作）",
-      "thinkingSkill": "觀察公園情境並選出符合現在進行式的句子",
-      "visualEmoji": "🪁🌬️🏞️",
-      "prompt": {
-        "zh-Hant": "星期日大風起嚟，你同妹妹喺西九文化區草地放緊風箏！媽媽影相時應該寫邊句？",
-        "en": "On a breezy Sunday, you and your sister are flying a kite on the grass at West Kowloon! Which caption fits the photo?"
-      },
-      "speechText": {
-        "zh-Hant": "星期日大風起嚟，你同妹妹喺西九文化區草地放緊風箏！媽媽影相時應該寫邊句？",
-        "en": "On a breezy Sunday, you and your sister are flying a kite on the grass at West Kowloon! Which caption fits the photo?"
-      },
-      "options": {
-        "zh-Hant": [
-          "We is flying a kite.",
-          "We fly a kite now.",
-          "We are fly a kite.",
-          "We are flying a kite."
-        ],
-        "en": [
-          "We is flying a kite.",
-          "We fly a kite now.",
-          "We are fly a kite.",
-          "We are flying a kite."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「我哋（We）」配 are，加埋動作 flying，即係 We are flying a kite。",
-        "en": "With 'We', we use 'are' and 'flying' to show what is happening right now."
-      }
-    },
-    {
-      "id": "ENG-P2-12",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（購物對話應對）",
-      "thinkingSkill": "理解店員的友善詢問並作出自然回應",
-      "visualEmoji": "🍎🛍️😊",
-      "prompt": {
-        "zh-Hant": "喺超級市場買完蘋果，收銀姐姐笑住問你：'Would you like a bag?' 唔使膠袋的話，點答最好？",
-        "en": "At the supermarket checkout, the cashier smiles and asks, 'Would you like a bag?' You brought your own reusable bag! How do you reply?"
-      },
-      "speechText": {
-        "zh-Hant": "喺超級市場買完蘋果，收銀姐姐笑住問你：Would you like a bag? 你自己帶咗環保袋唔使膠袋，點答最好？",
-        "en": "At the supermarket checkout, the cashier asks, Would you like a bag? You brought your own reusable bag. How do you reply politely?"
-      },
-      "options": {
-        "zh-Hant": [
-          "No, give me five.",
-          "No, thank you.",
-          "Yes, I don't want.",
-          "Here you are."
-        ],
-        "en": [
-          "No, give me five.",
-          "No, thank you.",
-          "Yes, I don't want.",
-          "Here you are."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "唔需要人哋提供嘅嘢時，有禮貌咁講 No, thank you! 係最友善嘅做法。",
-        "en": "'No, thank you.' is the polite way to turn down an offer."
-      }
-    },
-    {
-      "id": "ENG-P2-13",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（學校生活與日常習慣）",
-      "thinkingSkill": "理解早晨時段與上學準備的對話",
-      "visualEmoji": "🌅🍞🥛",
-      "prompt": {
-        "zh-Hant": "外婆問你幾時飲牛奶？你話每日「喺朝早」飲，英文係點講？",
-        "en": "Grandma asks when you drink milk. You drink it every morning. Which phrase completes 'I drink milk ___'?"
-      },
-      "speechText": {
-        "zh-Hant": "外婆問你幾時飲牛奶？你話每日喺朝早飲，英文係點講？",
-        "en": "Grandma asks when you drink milk. You drink it every morning. Which phrase completes I drink milk?"
-      },
-      "options": {
-        "zh-Hant": [
-          "in the morning",
-          "at the morning",
-          "on the morning",
-          "under the morning"
-        ],
-        "en": [
-          "in the morning",
-          "at the morning",
-          "on the morning",
-          "under the morning"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "朝早、下午同黃昏都用 in the...，所以「喺朝早」係 in the morning。",
-        "en": "We say 'in the morning' (just like 'in the afternoon' and 'in the evening')."
-      }
-    },
-    {
-      "id": "ENG-P2-14",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（描述廚房／家務動作）",
-      "thinkingSkill": "配對家庭成員與正在做的事",
-      "visualEmoji": "👩🍳🍲",
-      "prompt": {
-        "zh-Hant": "放學返到屋企聞到好香！原來媽媽依家喺廚房煮緊晚飯，應該用邊句？",
-        "en": "You get home and smell yummy food! Mum is cooking dinner in the kitchen right now. Which sentence is right?"
-      },
-      "speechText": {
-        "zh-Hant": "放學返到屋企聞到好香！原來媽媽依家喺廚房煮緊晚飯，應該用邊句？",
-        "en": "You get home and smell yummy food! Mum is cooking dinner in the kitchen right now. Which sentence is right?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Mum are cooking dinner.",
-          "Mum cook dinner now.",
-          "Mum is cooking dinner.",
-          "Mum is cook dinner."
-        ],
-        "en": [
-          "Mum are cooking dinner.",
-          "Mum cook dinner now.",
-          "Mum is cooking dinner.",
-          "Mum is cook dinner."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "媽媽係一個人，要用 is，再加 cooking，所以係 Mum is cooking dinner。",
-        "en": "'Mum' is one person, so we say 'Mum is cooking dinner'."
-      }
-    },
-    {
-      "id": "ENG-P2-15",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（茶室／餐廳點飲品對話）",
-      "thinkingSkill": "聽懂餐廳侍應問句並清楚點餐",
-      "visualEmoji": "🥤🍋🧊",
-      "prompt": {
-        "zh-Hant": "去飲茶或者茶餐廳，侍應問：'What would you like to drink?' 你想飲凍檸檬茶，點答最自然？",
-        "en": "At a cafe, the waiter asks, 'What would you like to drink?' You want iced lemon tea. How do you answer?"
-      },
-      "speechText": {
-        "zh-Hant": "喺茶餐廳，侍應問：What would you like to drink? 你想飲凍檸檬茶，點答最自然？",
-        "en": "At a cafe, the waiter asks, What would you like to drink? You want iced lemon tea. How do you answer?"
-      },
-      "options": {
-        "zh-Hant": [
-          "I am drinking now.",
-          "I like to eat noodles.",
-          "Ten dollars, please.",
-          "I would like an iced lemon tea, please."
-        ],
-        "en": [
-          "I am drinking now.",
-          "I like to eat noodles.",
-          "Ten dollars, please.",
-          "I would like an iced lemon tea, please."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "人哋問 'What would you like...?'，用 'I would like..., please.' 回答最有禮貌又對題！",
-        "en": "Answering 'What would you like?' with 'I would like..., please.' is natural and polite."
-      }
-    },
-    {
-      "id": "ENG-P2-16",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（辨識社區公共標誌）",
-      "thinkingSkill": "讀懂公園日常標誌並遵守守則",
-      "visualEmoji": "🌷🚫🐾",
-      "prompt": {
-        "zh-Hant": "喺香港動植物公園見到塊牌寫住 'Keep off the grass'，呢句係提醒大家唔好做咩？",
-        "en": "You see a sign in the park that says 'Keep off the grass'. What does it ask visitors NOT to do?"
-      },
-      "speechText": {
-        "zh-Hant": "喺香港動植物公園見到塊牌寫住 Keep off the grass，呢句係提醒大家唔好做咩？",
-        "en": "You see a sign in the park that says Keep off the grass. What does it ask visitors not to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Do not look at the trees.",
-          "Do not walk on the grass.",
-          "Do not sit on the bench.",
-          "Do not drink water."
-        ],
-        "en": [
-          "Do not look at the trees.",
-          "Do not walk on the grass.",
-          "Do not sit on the bench.",
-          "Do not drink water."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "'Keep off' 係行開、唔好踩上去嘅意思，所以見到 Keep off the grass 就唔好踐踏草地啦！",
-        "en": "'Keep off the grass' reminds everyone not to step or walk on the grass."
-      }
-    },
-    {
-      "id": "ENG-P2-17",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（閱讀社區活動海報）",
-      "thinkingSkill": "從短海報中找出日期與時間重點",
-      "visualEmoji": "🎨📄🏫",
-      "prompt": {
-        "zh-Hant": "睇海報：'Happy Drawing Day — Date: Saturday, 14 May | Time: 10:00 a.m. – 12:00 noon | Place: School Hall'。呢個畫畫活動喺幾時舉行？",
-        "en": "Read the poster: 'Happy Drawing Day — Date: Saturday, 14 May | Time: 10:00 a.m. – 12:00 noon | Place: School Hall'. When does it start?"
-      },
-      "speechText": {
-        "zh-Hant": "睇海報：Happy Drawing Day，日期係五月十四日星期六，時間由上午十點到中午十二點，地點係學校禮堂。呢個畫畫活動幾點開始？",
-        "en": "Read the poster: Happy Drawing Day, Date Saturday 14 May, Time 10 a.m. to 12 noon, Place School Hall. When does it start?"
-      },
-      "options": {
-        "zh-Hant": [
-          "On Sunday at ten o'clock.",
-          "On Saturday at noon.",
-          "On Saturday at ten o'clock in the morning.",
-          "On Friday at ten o'clock in the morning."
-        ],
-        "en": [
-          "On Sunday at ten o'clock.",
-          "On Saturday at noon.",
-          "On Saturday at ten o'clock in the morning.",
-          "On Friday at ten o'clock in the morning."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "海報寫明係 Saturday（星期六），10:00 a.m. 即係朝早十點開始！",
-        "en": "The poster says Saturday at 10:00 a.m., which is ten o'clock in the morning."
-      }
-    },
-    {
-      "id": "ENG-P2-18",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（閱讀海報並推論所需物品）",
-      "thinkingSkill": "讀懂海報提示並為活動作準備",
-      "visualEmoji": "🐶🎪🎟️",
-      "prompt": {
-        "zh-Hant": "海報寫住：'School Pet Day — Saturday, 2:00 p.m. in the Playground. Bring a photo of your pet! Fee: Free.' 去參加活動要帶啲咩？",
-        "en": "Read the poster: 'School Pet Day — Saturday, 2:00 p.m. in the Playground. Bring a photo of your pet! Fee: Free.' What should you bring?"
-      },
-      "speechText": {
-        "zh-Hant": "海報寫住：School Pet Day，星期六下午兩點喺操場舉行。Bring a photo of your pet! 費用全免。去參加活動要帶啲咩？",
-        "en": "Read the poster: School Pet Day, Saturday 2 p.m. in the Playground. Bring a photo of your pet! Fee: Free. What should you bring?"
-      },
-      "options": {
-        "zh-Hant": [
-          "A photo of your pet.",
-          "Twenty dollars.",
-          "Your real pet dog.",
-          "Your school textbook."
-        ],
-        "en": [
-          "A photo of your pet.",
-          "Twenty dollars.",
-          "Your real pet dog.",
-          "Your school textbook."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "海報寫咗 'Bring a photo of your pet!'（帶寵物嘅相），而且寫明 Free 免費入場，唔使帶錢亦唔使帶真動物返學。",
-        "en": "The poster says 'Bring a photo of your pet!' and 'Fee: Free', so just bring a photo."
-      }
-    },
-    {
-      "id": "ENG-P2-19",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（餅店餐牌閱讀與計算）",
-      "thinkingSkill": "閱讀英文價目表並解答實際購買問題",
-      "visualEmoji": "🧁🥛💲",
-      "prompt": {
-        "zh-Hant": "睇餐牌：'Pineapple Bun $8 | Egg Tart $6 | Milk Tea $12 | Fresh Milk $10'。你想買一個菠蘿包同埋一盒鮮奶，邊句講啱總共幾錢？",
-        "en": "Look at the menu: 'Pineapple Bun $8 | Egg Tart $6 | Milk Tea $12 | Fresh Milk $10'. You buy one pineapple bun and one fresh milk. How much is it in total?"
-      },
-      "speechText": {
-        "zh-Hant": "睇餐牌：菠蘿包八蚊、蛋撻六蚊、奶茶十二蚊、鮮奶十蚊。你想買一個菠蘿包同埋一盒鮮奶，總共幾多錢？",
-        "en": "Look at the menu: Pineapple Bun 8 dollars, Egg Tart 6 dollars, Milk Tea 12 dollars, Fresh Milk 10 dollars. You buy one pineapple bun and one fresh milk. How much is it in total?"
-      },
-      "options": {
-        "zh-Hant": [
-          "It is sixteen dollars.",
-          "It is fourteen dollars.",
-          "It is twenty dollars.",
-          "It is eighteen dollars."
-        ],
-        "en": [
-          "It is sixteen dollars.",
-          "It is fourteen dollars.",
-          "It is twenty dollars.",
-          "It is eighteen dollars."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "Pineapple Bun 係 $8，Fresh Milk 係 $10，加埋 $8 + $10 = $18，英文係 eighteen dollars！",
-        "en": "A pineapple bun ($8) plus fresh milk ($10) makes eighteen dollars ($18)."
-      }
-    },
-    {
-      "id": "ENG-P2-20",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB KS1 / MO DSEDJ P2（綜合時間表與日常對話閱讀）",
-      "thinkingSkill": "根據圖書館開放海報作出準確時間判斷",
-      "visualEmoji": "📚🕒🚪",
-      "prompt": {
-        "zh-Hant": "圖書館門口貼住：'Open: Mon–Fri 9:00 a.m. – 6:00 p.m. | Sat 10:00 a.m. – 4:00 p.m. | Closed on Sundays'。星期六下晝三點半去借書，開唔開門？",
-        "en": "The library sign says: 'Open: Mon–Fri 9:00 a.m. – 6:00 p.m. | Sat 10:00 a.m. – 4:00 p.m. | Closed on Sundays'. If you go at half past three on Saturday, is it open?"
-      },
-      "speechText": {
-        "zh-Hant": "圖書館門口貼住開放時間：星期一至五上午九點至下午六點，星期六上午十點至下午四點，星期日休息。星期六下晝三點半去借書，開唔開門？",
-        "en": "The library sign says: Open Mon to Fri 9 a.m. to 6 p.m., Sat 10 a.m. to 4 p.m., Closed on Sundays. If you go at half past three on Saturday, is it open?"
-      },
-      "options": {
-        "zh-Hant": [
-          "No, it is closed on Saturdays.",
-          "Yes, it is open until four o'clock.",
-          "No, it closes at three o'clock.",
-          "Yes, it is open until six o'clock."
-        ],
-        "en": [
-          "No, it is closed on Saturdays.",
-          "Yes, it is open until four o'clock.",
-          "No, it closes at three o'clock.",
-          "Yes, it is open until six o'clock."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "星期六開到下午四點（4:00 p.m.），三點半去仲有半個鐘，所以係有開門！",
-        "en": "On Saturdays it is open from 10:00 a.m. until 4:00 p.m., so at 3:30 p.m. it is still open!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "english",
+    "subjectName":  {
+                        "zh-Hant":  "英文",
+                        "en":  "English"
+                    },
+    "grade":  "P2",
+    "level":  2,
+    "age":  7,
+    "curriculumScope":  "香港 EDB《小學英國語文課程指引》（KS1 小二）＆澳門 DSEDJ《小學英文基本學力要求》（P2 日常溝通與閱讀）",
+    "questions":  [
+                      {
+                          "id":  "ENG-P2-01",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述正在發生的動作）",
+                          "thinkingSkill":  "觀察生活畫面並運用現在進行式表達動作",
+                          "visualEmoji":  "🏊‍♂️💧💦",
+                          "prompt":  {
+                                         "zh-Hant":  "你同哥哥去維多利亞公園游水，見到哥哥依家喺泳池入面游緊水，你會點用英文同媽媽講？",
+                                         "en":  "You are at Victoria Park pool with your brother. He is in the water right now. How do you tell Mum?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你同哥哥去維多利亞公園游水，見到哥哥依家喺泳池入面游緊水，你會點用英文同媽媽講？",
+                                             "en":  "You are at Victoria Park pool with your brother. He is in the water right now. How do you tell Mum?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "He is swimming.",
+                                                          "He is sleeping.",
+                                                          "He swims yesterday.",
+                                                          "He is swim."
+                                                      ],
+                                          "en":  [
+                                                     "He is swimming.",
+                                                     "He is sleeping.",
+                                                     "He swims yesterday.",
+                                                     "He is swim."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "講緊「依家做緊」嘅動作，要用「is + 動詞ing」，所以係 He is swimming！",
+                                              "en":  "When someone is doing an action right now, we say \u0027He is swimming\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-02",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述人物正在進行的活動）",
+                          "thinkingSkill":  "配合主詞數量選擇正確的日常動作描述",
+                          "visualEmoji":  "👧👦📖🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "小息嗰陣，你同同學去學校圖書館，見到兩個小朋友喺度睇緊故事書，點樣用英文形容佢哋？",
+                                         "en":  "At recess in the school library, two children are looking at storybooks right now. Which sentence matches?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小息嗰陣，你同同學去學校圖書館，見到兩個小朋友喺度睇緊故事書，點樣用英文形容佢哋？",
+                                             "en":  "At recess in the school library, two children are looking at storybooks right now. Which sentence matches?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "They is reading.",
+                                                          "They are reading.",
+                                                          "She are reading.",
+                                                          "They reading."
+                                                      ],
+                                          "en":  [
+                                                     "They is reading.",
+                                                     "They are reading.",
+                                                     "She are reading.",
+                                                     "They reading."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "有兩個小朋友（They），要配 are，加埋動作 reading，即係 They are reading。",
+                                              "en":  "For more than one person (\u0027They\u0027), we use \u0027are\u0027 together with \u0027reading\u0027: They are reading."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-03",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（在食肆有禮貌點餐）",
+                          "thinkingSkill":  "在真實茶餐廳／餅店情境中有禮貌地提出請求",
+                          "visualEmoji":  "🥐🥧☕",
+                          "prompt":  {
+                                         "zh-Hant":  "放學去餅店買新鮮出爐嘅蛋撻，點樣最有禮貌咁同店員講你想買一個蛋撻？",
+                                         "en":  "At a bakery after school, you want to buy a warm egg tart. What is the most polite way to ask?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學去餅店買新鮮出爐嘅蛋撻，點樣最有禮貌咁同店員講你想買一個蛋撻？",
+                                             "en":  "At a bakery after school, you want to buy a warm egg tart. What is the most polite way to ask?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Give me egg tart now.",
+                                                          "Where is the egg tart?",
+                                                          "Can I have an egg tart, please?",
+                                                          "I take egg tart."
+                                                      ],
+                                          "en":  [
+                                                     "Give me egg tart now.",
+                                                     "Where is the egg tart?",
+                                                     "Can I have an egg tart, please?",
+                                                     "I take egg tart."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "買嘢或點餐講「Can I have..., please?」，又有禮貌又清楚！",
+                                              "en":  "\u0027Can I have an egg tart, please?\u0027 is polite and friendly when ordering food."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-04",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（購物時詢問價錢）",
+                          "thinkingSkill":  "在日常商店對話中準確詢問價錢",
+                          "visualEmoji":  "🧸🏷️💵",
+                          "prompt":  {
+                                         "zh-Hant":  "你喺文具店睇中一隻可愛公仔，但上面冇寫價錢牌，你想問店員幾多錢，應該點講？",
+                                         "en":  "You see a cute toy in a stationery shop without a price tag. How do you ask the shopkeeper the price?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你喺文具店睇中一隻可愛公仔，但上面冇寫價錢牌，你想問店員幾多錢，應該點講？",
+                                             "en":  "You see a cute toy in a stationery shop without a price tag. How do you ask the shopkeeper the price?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "How old is it?",
+                                                          "How many is it?",
+                                                          "What colour is it?",
+                                                          "How much is it?"
+                                                      ],
+                                          "en":  [
+                                                     "How old is it?",
+                                                     "How many is it?",
+                                                     "What colour is it?",
+                                                     "How much is it?"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "問價錢「幾多錢」要用 How much is it?，店員聽完就會答你價錢啦。",
+                                              "en":  "We ask \u0027How much is it?\u0027 when we want to know the price of one item."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-05",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（報時與日常作息）",
+                          "thinkingSkill":  "看懂時鐘並用英文說出整點時間",
+                          "visualEmoji":  "🕖🥣🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "鬧鐘顯示早上 7:00，係時候食早餐準備返學。點樣用英文講「喺七點鐘」？",
+                                         "en":  "The clock shows 7:00 in the morning. Time for breakfast before school! How do you say the time in \u0027I have breakfast ___\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "鬧鐘顯示早上七點正，係時候食早餐準備返學。點樣用英文講「喺七點鐘」？",
+                                             "en":  "The clock shows 7 o\u0027clock in the morning. Time for breakfast before school! How do you finish the sentence: I have breakfast?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "on seven o\u0027clock",
+                                                          "at seven o\u0027clock",
+                                                          "in seven o\u0027clock",
+                                                          "under seven o\u0027clock"
+                                                      ],
+                                          "en":  [
+                                                     "on seven o\u0027clock",
+                                                     "at seven o\u0027clock",
+                                                     "in seven o\u0027clock",
+                                                     "under seven o\u0027clock"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "講準確嘅鐘點時間（幾點鐘），前面一定要用 at，即係 at seven o\u0027clock。",
+                                              "en":  "We always use \u0027at\u0027 before a clock time, so we say \u0027at seven o\u0027clock\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-06",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（星期與上學活動時間）",
+                          "thinkingSkill":  "辨識星期幾的時間表達並連結校園活動",
+                          "visualEmoji":  "📅🎵🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "學校每個星期一都有音樂堂，你好期待！英文點樣講「喺星期一」？",
+                                         "en":  "You have Music lesson every Monday and feel excited! How do you say \u0027___ Monday\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校每個星期一都有音樂堂，你好期待！英文點樣講「喺星期一」？",
+                                             "en":  "You have Music lesson every Monday and feel excited! How do you say which day it is?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "at Monday",
+                                                          "in Monday",
+                                                          "on Monday",
+                                                          "to Monday"
+                                                      ],
+                                          "en":  [
+                                                     "at Monday",
+                                                     "in Monday",
+                                                     "on Monday",
+                                                     "to Monday"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "講星期幾（Monday, Tuesday...）同日期，前面都係用 on，所以係 on Monday！",
+                                              "en":  "For days of the week like Monday, we use \u0027on\u0027: on Monday."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-07",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（半點報時與交通）",
+                          "thinkingSkill":  "讀懂半點時間並配對日常搭車情景",
+                          "visualEmoji":  "🕢🚌🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "校巴朝早 7:30 準時到屋企樓下接你返學。英文點樣講 7:30？",
+                                         "en":  "The school bus arrives downstairs at 7:30 every morning. How do you say 7:30 in English?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "校巴朝早七點半準時到屋企樓下接你返學。英文點樣講七點半？",
+                                             "en":  "The school bus arrives downstairs at 7:30 every morning. How do you say 7:30 in English?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "half past seven",
+                                                          "half past eight",
+                                                          "seven o\u0027clock",
+                                                          "half to seven"
+                                                      ],
+                                          "en":  [
+                                                     "half past seven",
+                                                     "half past eight",
+                                                     "seven o\u0027clock",
+                                                     "half to seven"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "7:30 即係過咗 7 點半個鐘，英文叫 half past seven。",
+                                              "en":  "30 minutes after seven is \u0027half past seven\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-08",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述物品位置）",
+                          "thinkingSkill":  "透過生活尋物情境理解方位詞",
+                          "visualEmoji":  "🐱⬇️🪑",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企隻貓咪唔見咗，原來佢匿埋咗喺餐枱下面！邊句英文啱晒呢個畫面？",
+                                         "en":  "Your cat was hiding, and now you spot it below the dining table! Which sentence describes where it is?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企隻貓咪唔見咗，原來佢匿埋咗喺餐枱下面！邊句英文啱晒呢個畫面？",
+                                             "en":  "Your cat was hiding, and now you spot it below the dining table! Which sentence describes where it is?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "The cat is on the table.",
+                                                          "The cat is in the table.",
+                                                          "The cat is above the table.",
+                                                          "The cat is under the table."
+                                                      ],
+                                          "en":  [
+                                                     "The cat is on the table.",
+                                                     "The cat is in the table.",
+                                                     "The cat is above the table.",
+                                                     "The cat is under the table."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「喺……下面」係 under，所以貓咪喺枱下面係 The cat is under the table。",
+                                              "en":  "\u0027Under\u0027 means below something, so \u0027The cat is under the table\u0027 is right."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-09",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述地點方位）",
+                          "thinkingSkill":  "在社區地圖中理解「在旁邊」的位置關係",
+                          "visualEmoji":  "🚇➡️🍞",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸問你港鐵站出口隔離間餅店喺邊，你見到餅店就緊貼喺港鐵站旁邊，可以點答？",
+                                         "en":  "Dad asks where the bakery is. You see it right beside the MTR exit. How do you tell him?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爸爸問你港鐵站出口隔離間餅店喺邊，你見到餅店就緊貼喺港鐵站旁邊，可以點答？",
+                                             "en":  "Dad asks where the bakery is. You see it right beside the MTR exit. How do you tell him?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "It is under the MTR station.",
+                                                          "It is inside the MTR station.",
+                                                          "It is next to the MTR station.",
+                                                          "It is between the MTR station."
+                                                      ],
+                                          "en":  [
+                                                     "It is under the MTR station.",
+                                                     "It is inside the MTR station.",
+                                                     "It is next to the MTR station.",
+                                                     "It is between the MTR station."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「喺……隔離／旁邊」英文係 next to，所以係 next to the MTR station。",
+                                              "en":  "\u0027Next to\u0027 means right beside something, so the bakery is next to the MTR station."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-10",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（日常作息與一天時段）",
+                          "thinkingSkill":  "把日常習慣與一天中的時段配對",
+                          "visualEmoji":  "🌙🪥🛏️",
+                          "prompt":  {
+                                         "zh-Hant":  "每晚臨瞓前你都會刷牙。點樣用英文講「喺夜晚」？",
+                                         "en":  "Every night before bedtime, you brush your teeth. How do you finish \u0027I brush my teeth ___\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "每晚臨瞓前你都會刷牙。點樣用英文講「喺夜晚」？",
+                                             "en":  "Every night before bedtime, you brush your teeth. How do you say when you brush them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "at night",
+                                                          "on night",
+                                                          "under night",
+                                                          "by night"
+                                                      ],
+                                          "en":  [
+                                                     "at night",
+                                                     "on night",
+                                                     "under night",
+                                                     "by night"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「喺夜晚」習慣用 at night（而朝早同下午就用 in the morning / in the afternoon）。",
+                                              "en":  "We say \u0027at night\u0027 for nighttime routines, like brushing our teeth before bed."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-11",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述當下天氣與戶外動作）",
+                          "thinkingSkill":  "觀察公園情境並選出符合現在進行式的句子",
+                          "visualEmoji":  "🪁🌬️🏞️",
+                          "prompt":  {
+                                         "zh-Hant":  "星期日大風起嚟，你同妹妹喺西九文化區草地放緊風箏！媽媽影相時應該寫邊句？",
+                                         "en":  "On a breezy Sunday, you and your sister are flying a kite on the grass at West Kowloon! Which caption fits the photo?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期日大風起嚟，你同妹妹喺西九文化區草地放緊風箏！媽媽影相時應該寫邊句？",
+                                             "en":  "On a breezy Sunday, you and your sister are flying a kite on the grass at West Kowloon! Which caption fits the photo?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "We is flying a kite.",
+                                                          "We fly a kite now.",
+                                                          "We are fly a kite.",
+                                                          "We are flying a kite."
+                                                      ],
+                                          "en":  [
+                                                     "We is flying a kite.",
+                                                     "We fly a kite now.",
+                                                     "We are fly a kite.",
+                                                     "We are flying a kite."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「我哋（We）」配 are，加埋動作 flying，即係 We are flying a kite。",
+                                              "en":  "With \u0027We\u0027, we use \u0027are\u0027 and \u0027flying\u0027 to show what is happening right now."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-12",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（購物對話應對）",
+                          "thinkingSkill":  "理解店員的友善詢問並作出自然回應",
+                          "visualEmoji":  "🍎🛍️😊",
+                          "prompt":  {
+                                         "zh-Hant":  "喺超級市場買完蘋果，收銀姐姐笑住問你：\u0027Would you like a bag?\u0027 唔使膠袋的話，點答最好？",
+                                         "en":  "At the supermarket checkout, the cashier smiles and asks, \u0027Would you like a bag?\u0027 You brought your own reusable bag! How do you reply?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺超級市場買完蘋果，收銀姐姐笑住問你：Would you like a bag? 你自己帶咗環保袋唔使膠袋，點答最好？",
+                                             "en":  "At the supermarket checkout, the cashier asks, Would you like a bag? You brought your own reusable bag. How do you reply politely?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "No, give me five.",
+                                                          "No, thank you.",
+                                                          "Yes, I don\u0027t want.",
+                                                          "Here you are."
+                                                      ],
+                                          "en":  [
+                                                     "No, give me five.",
+                                                     "No, thank you.",
+                                                     "Yes, I don\u0027t want.",
+                                                     "Here you are."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "唔需要人哋提供嘅嘢時，有禮貌咁講 No, thank you! 係最友善嘅做法。",
+                                              "en":  "\u0027No, thank you.\u0027 is the polite way to turn down an offer."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-13",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（學校生活與日常習慣）",
+                          "thinkingSkill":  "理解早晨時段與上學準備的對話",
+                          "visualEmoji":  "🌅🍞🥛",
+                          "prompt":  {
+                                         "zh-Hant":  "外婆問你幾時飲牛奶？你話每日「喺朝早」飲，英文係點講？",
+                                         "en":  "Grandma asks when you drink milk. You drink it every morning. Which phrase completes \u0027I drink milk ___\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "外婆問你幾時飲牛奶？你話每日喺朝早飲，英文係點講？",
+                                             "en":  "Grandma asks when you drink milk. You drink it every morning. Which phrase completes I drink milk?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "in the morning",
+                                                          "at the morning",
+                                                          "on the morning",
+                                                          "under the morning"
+                                                      ],
+                                          "en":  [
+                                                     "in the morning",
+                                                     "at the morning",
+                                                     "on the morning",
+                                                     "under the morning"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "朝早、下午同黃昏都用 in the...，所以「喺朝早」係 in the morning。",
+                                              "en":  "We say \u0027in the morning\u0027 (just like \u0027in the afternoon\u0027 and \u0027in the evening\u0027)."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-14",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（描述廚房／家務動作）",
+                          "thinkingSkill":  "配對家庭成員與正在做的事",
+                          "visualEmoji":  "👩🍳🍲",
+                          "prompt":  {
+                                         "zh-Hant":  "放學返到屋企聞到好香！原來媽媽依家喺廚房煮緊晚飯，應該用邊句？",
+                                         "en":  "You get home and smell yummy food! Mum is cooking dinner in the kitchen right now. Which sentence is right?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學返到屋企聞到好香！原來媽媽依家喺廚房煮緊晚飯，應該用邊句？",
+                                             "en":  "You get home and smell yummy food! Mum is cooking dinner in the kitchen right now. Which sentence is right?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Mum are cooking dinner.",
+                                                          "Mum cook dinner now.",
+                                                          "Mum is cooking dinner.",
+                                                          "Mum is cook dinner."
+                                                      ],
+                                          "en":  [
+                                                     "Mum are cooking dinner.",
+                                                     "Mum cook dinner now.",
+                                                     "Mum is cooking dinner.",
+                                                     "Mum is cook dinner."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "媽媽係一個人，要用 is，再加 cooking，所以係 Mum is cooking dinner。",
+                                              "en":  "\u0027Mum\u0027 is one person, so we say \u0027Mum is cooking dinner\u0027."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-15",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（茶室／餐廳點飲品對話）",
+                          "thinkingSkill":  "聽懂餐廳侍應問句並清楚點餐",
+                          "visualEmoji":  "🥤🍋🧊",
+                          "prompt":  {
+                                         "zh-Hant":  "去飲茶或者茶餐廳，侍應問：\u0027What would you like to drink?\u0027 你想飲凍檸檬茶，點答最自然？",
+                                         "en":  "At a cafe, the waiter asks, \u0027What would you like to drink?\u0027 You want iced lemon tea. How do you answer?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺茶餐廳，侍應問：What would you like to drink? 你想飲凍檸檬茶，點答最自然？",
+                                             "en":  "At a cafe, the waiter asks, What would you like to drink? You want iced lemon tea. How do you answer?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "I am drinking now.",
+                                                          "I like to eat noodles.",
+                                                          "Ten dollars, please.",
+                                                          "I would like an iced lemon tea, please."
+                                                      ],
+                                          "en":  [
+                                                     "I am drinking now.",
+                                                     "I like to eat noodles.",
+                                                     "Ten dollars, please.",
+                                                     "I would like an iced lemon tea, please."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "人哋問 \u0027What would you like...?\u0027，用 \u0027I would like..., please.\u0027 回答最有禮貌又對題！",
+                                              "en":  "Answering \u0027What would you like?\u0027 with \u0027I would like..., please.\u0027 is natural and polite."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-16",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（辨識社區公共標誌）",
+                          "thinkingSkill":  "讀懂公園日常標誌並遵守守則",
+                          "visualEmoji":  "🌷🚫🐾",
+                          "prompt":  {
+                                         "zh-Hant":  "喺香港動植物公園見到塊牌寫住 \u0027Keep off the grass\u0027，呢句係提醒大家唔好做咩？",
+                                         "en":  "You see a sign in the park that says \u0027Keep off the grass\u0027. What does it ask visitors NOT to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺香港動植物公園見到塊牌寫住 Keep off the grass，呢句係提醒大家唔好做咩？",
+                                             "en":  "You see a sign in the park that says Keep off the grass. What does it ask visitors not to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Do not look at the trees.",
+                                                          "Do not walk on the grass.",
+                                                          "Do not sit on the bench.",
+                                                          "Do not drink water."
+                                                      ],
+                                          "en":  [
+                                                     "Do not look at the trees.",
+                                                     "Do not walk on the grass.",
+                                                     "Do not sit on the bench.",
+                                                     "Do not drink water."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "\u0027Keep off\u0027 係行開、唔好踩上去嘅意思，所以見到 Keep off the grass 就唔好踐踏草地啦！",
+                                              "en":  "\u0027Keep off the grass\u0027 reminds everyone not to step or walk on the grass."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-17",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（閱讀社區活動海報）",
+                          "thinkingSkill":  "從短海報中找出日期與時間重點",
+                          "visualEmoji":  "🎨📄🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "睇海報：\u0027Happy Drawing Day — Date: Saturday, 14 May | Time: 10:00 a.m. – 12:00 noon | Place: School Hall\u0027。呢個畫畫活動喺幾時舉行？",
+                                         "en":  "Read the poster: \u0027Happy Drawing Day — Date: Saturday, 14 May | Time: 10:00 a.m. – 12:00 noon | Place: School Hall\u0027. When does it start?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇海報：Happy Drawing Day，日期係五月十四日星期六，時間由上午十點到中午十二點，地點係學校禮堂。呢個畫畫活動幾點開始？",
+                                             "en":  "Read the poster: Happy Drawing Day, Date Saturday 14 May, Time 10 a.m. to 12 noon, Place School Hall. When does it start?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "On Sunday at ten o\u0027clock.",
+                                                          "On Saturday at noon.",
+                                                          "On Saturday at ten o\u0027clock in the morning.",
+                                                          "On Friday at ten o\u0027clock in the morning."
+                                                      ],
+                                          "en":  [
+                                                     "On Sunday at ten o\u0027clock.",
+                                                     "On Saturday at noon.",
+                                                     "On Saturday at ten o\u0027clock in the morning.",
+                                                     "On Friday at ten o\u0027clock in the morning."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "海報寫明係 Saturday（星期六），10:00 a.m. 即係朝早十點開始！",
+                                              "en":  "The poster says Saturday at 10:00 a.m., which is ten o\u0027clock in the morning."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-18",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（閱讀海報並推論所需物品）",
+                          "thinkingSkill":  "讀懂海報提示並為活動作準備",
+                          "visualEmoji":  "🐶🎪🎟️",
+                          "prompt":  {
+                                         "zh-Hant":  "海報寫住：\u0027School Pet Day — Saturday, 2:00 p.m. in the Playground. Bring a photo of your pet! Fee: Free.\u0027 去參加活動要帶啲咩？",
+                                         "en":  "Read the poster: \u0027School Pet Day — Saturday, 2:00 p.m. in the Playground. Bring a photo of your pet! Fee: Free.\u0027 What should you bring?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "海報寫住：School Pet Day，星期六下午兩點喺操場舉行。Bring a photo of your pet! 費用全免。去參加活動要帶啲咩？",
+                                             "en":  "Read the poster: School Pet Day, Saturday 2 p.m. in the Playground. Bring a photo of your pet! Fee: Free. What should you bring?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A photo of your pet.",
+                                                          "Twenty dollars.",
+                                                          "Your real pet dog.",
+                                                          "Your school textbook."
+                                                      ],
+                                          "en":  [
+                                                     "A photo of your pet.",
+                                                     "Twenty dollars.",
+                                                     "Your real pet dog.",
+                                                     "Your school textbook."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "海報寫咗 \u0027Bring a photo of your pet!\u0027（帶寵物嘅相），而且寫明 Free 免費入場，唔使帶錢亦唔使帶真動物返學。",
+                                              "en":  "The poster says \u0027Bring a photo of your pet!\u0027 and \u0027Fee: Free\u0027, so just bring a photo."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-19",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（餅店餐牌閱讀與計算）",
+                          "thinkingSkill":  "閱讀英文價目表並解答實際購買問題",
+                          "visualEmoji":  "🧁🥛💲",
+                          "prompt":  {
+                                         "zh-Hant":  "睇餐牌：\u0027Pineapple Bun $8 | Egg Tart $6 | Milk Tea $12 | Fresh Milk $10\u0027。你想買一個菠蘿包同埋一盒鮮奶，邊句講啱總共幾錢？",
+                                         "en":  "Look at the menu: \u0027Pineapple Bun $8 | Egg Tart $6 | Milk Tea $12 | Fresh Milk $10\u0027. You buy one pineapple bun and one fresh milk. How much is it in total?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇餐牌：菠蘿包八蚊、蛋撻六蚊、奶茶十二蚊、鮮奶十蚊。你想買一個菠蘿包同埋一盒鮮奶，總共幾多錢？",
+                                             "en":  "Look at the menu: Pineapple Bun 8 dollars, Egg Tart 6 dollars, Milk Tea 12 dollars, Fresh Milk 10 dollars. You buy one pineapple bun and one fresh milk. How much is it in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "It is sixteen dollars.",
+                                                          "It is fourteen dollars.",
+                                                          "It is twenty dollars.",
+                                                          "It is eighteen dollars."
+                                                      ],
+                                          "en":  [
+                                                     "It is sixteen dollars.",
+                                                     "It is fourteen dollars.",
+                                                     "It is twenty dollars.",
+                                                     "It is eighteen dollars."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "Pineapple Bun 係 $8，Fresh Milk 係 $10，加埋 $8 + $10 = $18，英文係 eighteen dollars！",
+                                              "en":  "A pineapple bun ($8) plus fresh milk ($10) makes eighteen dollars ($18)."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P2-20",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 / MO DSEDJ P2（綜合時間表與日常對話閱讀）",
+                          "thinkingSkill":  "根據圖書館開放海報作出準確時間判斷",
+                          "visualEmoji":  "📚🕒🚪",
+                          "prompt":  {
+                                         "zh-Hant":  "圖書館門口貼住：\u0027Open: Mon–Fri 9:00 a.m. – 6:00 p.m. | Sat 10:00 a.m. – 4:00 p.m. | Closed on Sundays\u0027。星期六下晝三點半去借書，開唔開門？",
+                                         "en":  "The library sign says: \u0027Open: Mon–Fri 9:00 a.m. – 6:00 p.m. | Sat 10:00 a.m. – 4:00 p.m. | Closed on Sundays\u0027. If you go at half past three on Saturday, is it open?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "圖書館門口貼住開放時間：星期一至五上午九點至下午六點，星期六上午十點至下午四點，星期日休息。星期六下晝三點半去借書，開唔開門？",
+                                             "en":  "The library sign says: Open Mon to Fri 9 a.m. to 6 p.m., Sat 10 a.m. to 4 p.m., Closed on Sundays. If you go at half past three on Saturday, is it open?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "No, it is closed on Saturdays.",
+                                                          "Yes, it is open until four o\u0027clock.",
+                                                          "No, it closes at three o\u0027clock.",
+                                                          "Yes, it is open until six o\u0027clock."
+                                                      ],
+                                          "en":  [
+                                                     "No, it is closed on Saturdays.",
+                                                     "Yes, it is open until four o\u0027clock.",
+                                                     "No, it closes at three o\u0027clock.",
+                                                     "Yes, it is open until six o\u0027clock."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "星期六開到下午四點（4:00 p.m.），三點半去仲有半個鐘，所以係有開門！",
+                                              "en":  "On Saturdays it is open from 10:00 a.m. until 4:00 p.m., so at 3:30 p.m. it is still open!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

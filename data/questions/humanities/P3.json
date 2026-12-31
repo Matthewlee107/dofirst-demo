@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "humanities",
-  "subjectName": {
-    "zh-Hant": "人文與生活",
-    "en": "Humanities & Life"
-  },
-  "grade": "P3",
-  "level": 2,
-  "age": 8,
-  "curriculumScope": "香港 EDB 2025/26《小學人文》課程（小三）＆ 澳門 DSEDJ《基本學力要求》品德與公民／常識（小三）",
-  "questions": [
-    {
-      "id": "HUM-P3-01",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（香港社區地標與歷史文化）／ MO DSEDJ 常識小三（認識鄰近地區文化）",
-      "thinkingSkill": "認識維多利亞港與天星小輪的歷史及城市角色",
-      "visualEmoji": "⛴️🌊 🏙️✨",
-      "prompt": {
-        "zh-Hant": "香港好出名嘅「天星小輪」已經有百幾年歷史，佢主要喺維多利亞港連接邊兩個地方，仲帶畀市民同遊客咩體驗？",
-        "en": "Hong Kong's famous Star Ferry has over a hundred years of history. Which two areas does it mainly connect across Victoria Harbour?"
-      },
-      "speechText": {
-        "zh-Hant": "香港好出名嘅天星小輪已經有百幾年歷史，佢喺維多利亞港主要連接邊兩個地方？",
-        "en": "Hong Kong's historic Star Ferry sails across Victoria Harbour. Which two sides does it mainly connect?"
-      },
-      "options": {
-        "zh-Hant": [
-          "連接香港島（如中環、灣仔）同九龍半島（尖沙咀），係既環保又充滿情懷嘅渡海交通",
-          "連接香港島同大嶼山山頂",
-          "連接新界元朗同深圳灣",
-          "只係停喺海中心畀人釣魚嘅觀光船"
-        ],
-        "en": [
-          "Hong Kong Island (Central/Wan Chai) and Kowloon (Tsim Sha Tsui), offering scenic historic harbour crossings",
-          "Hong Kong Island and Ngong Ping Peak",
-          "Yuen Long and Shenzhen Bay",
-          "It stays anchored in the middle of the sea for fishing"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "天星小輪係香港珍貴嘅集體回憶同交通標誌，每日載住大家往返港島同九龍，吹住海風欣賞維多利亞港景色，特別有香港味道！",
-        "en": "The Star Ferry is a beloved heritage symbol connecting Hong Kong Island and Kowloon, letting passengers enjoy Victoria Harbour breezes along the way!"
-      }
-    },
-    {
-      "id": "HUM-P3-02",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（本土飲食文化與家庭禮儀）／ MO DSEDJ 品德與公民小三（中華傳統禮貌）",
-      "thinkingSkill": "認識廣東「飲茶」點心文化及待人接物禮儀",
-      "visualEmoji": "🥟🫖 🥢 👵👴",
-      "prompt": {
-        "zh-Hant": "假日同爺爺嫲嫲去酒樓「飲茶」食點心，當長輩幫你斟茶時，你可以用咩傳統動作或者說話表達感謝？",
-        "en": "At weekend dim sum with your grandparents, when an elder pours tea for you, how can you politely show thanks?"
-      },
-      "speechText": {
-        "zh-Hant": "假日同爺爺嫲嫲去酒樓飲茶食點心，當長輩幫你斟茶時，可以用咩禮儀表達感謝？",
-        "en": "When having dim sum with your grandparents and an elder pours tea for you, how should you politely say thank you?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻拎起杯茶一啖飲晒，唔使出聲",
-          "嫌茶太熱推開個茶杯",
-          "用手指輕輕敲兩下桌面行「叩指禮」，並講「唔該爺爺／嫲嫲」，等長輩先飲或先夾點心",
-          "搶先夾晒成籠蝦餃落自己碗"
-        ],
-        "en": [
-          "Drink it in one gulp without saying anything",
-          "Push the cup away because it is hot",
-          "Lightly tap two fingers on the table in gratitude, say thank you, and let elders taste first",
-          "Grab all the har gow dumplings for yourself first"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "廣東飲茶文化入面，「叩指禮」加上有禮貌咁講唔該，同埋尊重長輩先動筷，都係香港同澳門屋企人好重視嘅傳統美德！",
-        "en": "In Cantonese yum cha culture, lightly tapping two fingers, saying thank you, and letting elders go first show warmth and respect!"
-      }
-    },
-    {
-      "id": "HUM-P3-03",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "MO DSEDJ 常識／品德與公民小三（認識澳門世界文化遺產）／ HK EDB 小學人文 P3（大灣區文化地標）",
-      "thinkingSkill": "認識澳門大三巴牌坊並學習保護世界文化遺產",
-      "visualEmoji": "🏛️🇲🇴 📸 🚫🧗",
-      "prompt": {
-        "zh-Hant": "去澳門參觀世界文化遺產「大三巴牌坊」時，點解遊客只可以喺石階前影相欣賞，唔可以爬上古蹟石牆或者喺上面寫字？",
-        "en": "When visiting the Ruins of St. Paul's, a UNESCO World Heritage site in Macau, why must visitors admire and take photos without climbing or writing on the stone walls?"
-      },
-      "speechText": {
-        "zh-Hant": "去澳門參觀世界文化遺產大三巴牌坊時，點解只可以影相欣賞，唔可以爬上古蹟或者喺上面寫字？",
-        "en": "When visiting the Ruins of St. Paul's in Macau, why must visitors never climb or write on the ancient stone walls?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為石牆好滑唔好爬",
-          "因為百年歷史古蹟非常珍貴脆弱，破壞咗就無法復原，保護文物人人有責",
-          "因為大三巴係新起嘅遊樂場設施",
-          "因為只有星期日先可以爬上去"
-        ],
-        "en": [
-          "Because the stone wall is simply too slippery",
-          "Because centuries-old heritage is precious and fragile, and damage cannot be undone",
-          "Because it is a brand-new playground slide",
-          "Because climbing is only allowed on Sundays"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "大三巴牌坊係超過四百年歷史嘅澳門標誌同世界遺產！唔爬古蹟、唔亂畫、唔留垃圾，先可以令後代都繼續欣賞到佢嘅美。",
-        "en": "The Ruins of St. Paul's are over 400 years old and part of Macau's World Heritage. Respecting monuments keeps them safe for future generations!"
-      }
-    },
-    {
-      "id": "HUM-P3-04",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "MO DSEDJ 常識小三（澳門中西文化交融）／ HK EDB 小學人文 P3（認識澳門特色）",
-      "thinkingSkill": "理解澳門「中西文化交融」的生活與建築特色",
-      "visualEmoji": "🗼🇲🇴 🥧✨ 🏮",
-      "prompt": {
-        "zh-Hant": "喺澳門旅遊塔附近遊玩之後，好多人會買香脆嘅「葡撻」食，又會見到中式廟宇同葡式碎石路。呢啲景象反映澳門有咩獨特文化？",
-        "en": "After visiting Macau Tower, many families enjoy crispy Portuguese egg tarts and see Chinese temples alongside Portuguese cobbled streets. What does this show about Macau?"
-      },
-      "speechText": {
-        "zh-Hant": "喺澳門旅遊塔附近遊玩之後，大家會食葡撻，亦會見到中式廟宇同葡式碎石路。呢啲景象反映澳門有咩獨特文化？",
-        "en": "Near Macau Tower, people enjoy Portuguese egg tarts and see Chinese temples alongside cobbled streets. What makes Macau's culture special?"
-      },
-      "options": {
-        "zh-Hant": [
-          "澳門只有葡萄牙文化，無中華文化",
-          "澳門所有建築物都係今年先起好",
-          "澳門市民只可以食西餐唔食中菜",
-          "澳門擁有獨特嘅「中西文化交融」，中華傳統同葡萄牙文化一齊並存發展"
-        ],
-        "en": [
-          "Macau only has Portuguese culture and no Chinese heritage",
-          "All buildings in Macau were built this year",
-          "People in Macau are only allowed to eat Western food",
-          "Macau has a unique blend of Chinese and Portuguese cultures living side by side"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "澳門既有媽閣廟、中式茶樓等中華文化，又有葡撻、土生葡菜同南歐風格建築，呢種和諧共融正是澳門最迷人嘅地方！",
-        "en": "From traditional Chinese temples to Portuguese egg tarts and cobbled plazas, Macau's harmony of East and West is what makes it truly unique!"
-      }
-    },
-    {
-      "id": "HUM-P3-05",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（粵港澳大灣區交通聯繫）／ MO DSEDJ 常識小三（交通與城市連繫）",
-      "thinkingSkill": "認識港珠澳大橋如何促進粵港澳三地連繫",
-      "visualEmoji": "🌉🚌 🇭🇰 ↔️ 🇲🇴",
-      "prompt": {
-        "zh-Hant": "「港珠澳大橋」橫跨伶仃洋，將邊三個大灣區城市直接用橋樑同海底隧道連埋一齊，令大家探親旅遊方便好多？",
-        "en": "The Hong Kong-Zhuhai-Macao Bridge spans across the sea to directly connect which three Greater Bay Area cities?"
-      },
-      "speechText": {
-        "zh-Hant": "港珠澳大橋橫跨大海，將邊三個大灣區城市直接連埋一齊，令大家來往方便好多？",
-        "en": "The Hong Kong-Zhuhai-Macao Bridge directly connects which three Greater Bay Area cities across the sea?"
-      },
-      "options": {
-        "zh-Hant": [
-          "香港、東京、澳門",
-          "香港、珠海、澳門",
-          "香港、台北、澳門",
-          "珠海、新加坡、上海"
-        ],
-        "en": [
-          "Hong Kong, Tokyo, and Macau",
-          "Hong Kong, Zhuhai, and Macau",
-          "Hong Kong, Taipei, and Macau",
-          "Zhuhai, Singapore, and Shanghai"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "個名已經有提示啦！「港」係香港、「珠」係珠海、「澳」係澳門。以前坐船要一個鐘，依家經港珠澳大橋坐金巴大約四十分鐘就到，大灣區來往更緊密！",
-        "en": "The name gives a great clue: Hong Kong, Zhuhai, and Macao! The bridge-and-tunnel link cuts travel across the bay down to around 40 minutes by shuttle bus."
-      }
-    },
-    {
-      "id": "HUM-P3-06",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（網絡安全與個人私隱）／ MO DSEDJ 品德與公民小三（保護個人資料）",
-      "thinkingSkill": "辨識網上陌生人風險並保護個人隱私",
-      "visualEmoji": "🎮💬❓ 🚫🏠🏫 🛡️",
-      "prompt": {
-        "zh-Hant": "玩網上遊戲時，有個唔識嘅玩家私訊你，話只要講出屋企地址同讀邊間學校，就送你免費遊戲金幣。你應該點做？",
-        "en": "In an online game, a stranger messages you promising free game coins if you share your home address and school name. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "玩網上遊戲時，有個唔識嘅玩家私訊你，話講出屋企地址同學校名就送免費金幣。你應該點做？",
-        "en": "In an online game, a stranger promises free coins if you tell them your home address and school name. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "堅決拒絕透露任何個人資料，封鎖對方，並即刻話畀爸爸媽媽知",
-          "只講學校名，唔講屋企門牌號碼就無問題",
-          "為咗免費金幣，即刻打晒全部資料畀佢",
-          "問佢幾時送嚟學校門口等佢"
-        ],
-        "en": [
-          "Refuse to share any personal details, block the player, and tell your parents right away",
-          "Share only your school name so it feels safer",
-          "Give all your details quickly to get the free coins",
-          "Ask them to meet you outside your school gate"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "屋企地址、學校、電話、真名同密碼都係好重要嘅個人私隱！唔好被「免費禮物」呃到，記住「唔講、封鎖、話畀大人知」。",
-        "en": "Your home address, school, phone number, and real name are private! Never trade safety for 'free' gifts—refuse, block, and tell a trusted adult."
-      }
-    },
-    {
-      "id": "HUM-P3-07",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（密碼與帳戶安全）／ MO DSEDJ 品德與公民小三（資訊素養）",
-      "thinkingSkill": "建立安全密碼意識，不隨便外洩帳號",
-      "visualEmoji": "🔐🔑 📱🚫1️⃣2️⃣3️⃣",
-      "prompt": {
-        "zh-Hant": "點解學校同家長都提醒我哋，唔好用「123456」或者生日日期做平板電腦密碼，亦唔好同朋友交換密碼？",
-        "en": "Why do teachers and parents remind us never to use '123456' or our birthday as a password, and never share passwords with friends?"
-      },
-      "speechText": {
-        "zh-Hant": "點解唔好用一二三四五六或者生日日期做密碼，亦唔好隨便話畀朋友知？",
-        "en": "Why shouldn't we use one-two-three-four-five-six or our birthday as a password, or share passwords with friends?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為數字密碼唔夠靚",
-          "因為電腦唔識讀 123456",
-          "因為簡單密碼好易畀人撞中，而密碼好似屋企鎖匙，外洩會令帳號同私隱有危險",
-          "因為密碼越短越難記"
-        ],
-        "en": [
-          "Because number passwords look boring",
-          "Because computers cannot read 123456",
-          "Because simple passwords are easy to guess, and sharing them is like giving away your house key",
-          "Because shorter passwords are harder to remember"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "密碼就好似你電子世界嘅屋企鎖匙！用易記但唔易被猜中嘅密碼，同埋只同爸爸媽媽共用，先至保護到自己嘅資料安全。",
-        "en": "A password is like the key to your digital house! Keep it hard to guess and share it only with your parents, not friends."
-      }
-    },
-    {
-      "id": "HUM-P3-08",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（健康數碼生活）／ MO DSEDJ 品德與公民小三（均衡作息與護眼）",
-      "thinkingSkill": "平衡電子產品使用時間與身心健康",
-      "visualEmoji": "📱⏱️ 👀🌿 😴",
-      "prompt": {
-        "zh-Hant": "用平板電腦做完網上功課之後，好想繼續睇片打機多兩個鐘。邊個做法最能保護眼睛同保持健康作息？",
-        "en": "After finishing online homework on a tablet, you feel like watching videos for two more hours. What is the healthiest choice for your eyes and sleep?"
-      },
-      "speechText": {
-        "zh-Hant": "用平板電腦做完功課之後，好想繼續睇片打機兩個鐘。邊個做法最保護眼睛同身體健康？",
-        "en": "After finishing online homework on a tablet, you want to watch videos for two hours. What is the healthiest habit?"
-      },
-      "options": {
-        "zh-Hant": [
-          "熄晒房間全部燈躲喺被竇偷睇",
-          "一直睇到眼睛流眼水先停",
-          "將螢幕放到離眼睛得幾厘米近距離睇",
-          "跟從約定時間放低平板，望下遠處綠色景物休息雙眼，多去戶外郁動同準時瞓覺"
-        ],
-        "en": [
-          "Turn off all lights and watch under the blanket",
-          "Keep watching until your eyes start watering",
-          "Hold the screen just a few centimetres from your face",
-          "Stop at the agreed time, rest your eyes by looking at something far away, play actively, and sleep on time"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "長時間望住發光螢幕會令近視加深同影響睡眠質素！遵守用機時間、每 20 分鐘望遠景休息一下，眼睛先至精靈健康。",
-        "en": "Too much screen time strains your eyes and hurts sleep. Taking breaks to look far away and sticking to screen limits keeps you healthy!"
-      }
-    },
-    {
-      "id": "HUM-P3-09",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（體育精神與團體合作）／ MO DSEDJ 品德與公民小三（公平競爭與風度）",
-      "thinkingSkill": "在比賽輸贏中展現體育精神與團隊鼓勵",
-      "visualEmoji": "🏃‍♂️🏃‍♀️ 🥈 👏🤝",
-      "prompt": {
-        "zh-Hant": "學校陸運會接力賽，你哋班差少少跑第二名，其中一個隊友因為接棒失手好內疚。賽後你點做最有體育精神？",
-        "en": "In your school sports day relay, your class finishes second after a teammate fumbled the baton and feels guilty. What shows true sportsmanship?"
-      },
-      "speechText": {
-        "zh-Hant": "學校陸運會接力賽，你哋班跑第二名，有個隊友因為接棒失手好內疚。賽後點做最有體育精神？",
-        "en": "In the school relay, your class finishes second and a teammate feels bad about dropping the baton. What shows true sportsmanship?"
-      },
-      "options": {
-        "zh-Hant": [
-          "當眾大聲責怪佢害全班攞唔到冠軍",
-          "走去拍手恭喜冠軍班級，並安慰隊友「大家都盡咗力，一齊繼續努力」",
-          "嬲到唔同班上任何同學講嘢",
-          "話裁判偏心要求即刻重賽"
-        ],
-        "en": [
-          "Blame them loudly in front of everyone for losing first place",
-          "Clap to congratulate the winners and comfort your teammate for trying hard together",
-          "Refuse to speak to anyone in your class",
-          "Claim the referee cheated and demand a rematch"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "體育精神係「勝不驕、敗不餒」！懂得欣賞對手嘅努力，又喺隊友失誤時互相鼓勵，先至係真正強大嘅團隊！",
-        "en": "Sportsmanship means winning humbly and losing with grace. Cheering on the winners and encouraging your teammate builds real team spirit!"
-      }
-    },
-    {
-      "id": "HUM-P3-10",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（公平與誠信）／ MO DSEDJ 品德與公民小三（遵守規則與誠實）",
-      "thinkingSkill": "在無人察覺時仍能堅守比賽公平與誠實原則",
-      "visualEmoji": "🏐📏 👀 ✋✨",
-      "prompt": {
-        "zh-Hant": "體育堂玩閃避球，你閃避時隻腳唔小心踩出界外，但老師當時望緊另一邊無睇到。公平遊戲嘅表現係點？",
-        "en": "During PE dodgeball, your foot accidentally steps out of bounds, and the teacher is looking the other way. What is fair play?"
-      },
-      "speechText": {
-        "zh-Hant": "體育堂玩閃避球，你唔小心踩出界外，但老師無睇到。公平遊戲嘅表現應該點做？",
-        "en": "During dodgeball, your foot steps out of bounds, and the teacher did not notice. What shows fair play?"
-      },
-      "options": {
-        "zh-Hant": [
-          "主動舉手承認自己踩界出局，遵守規則行返去界外區",
-          "靜靜縮返隻腳入嚟當無件事",
-          "怪對手掉球太大力逼你踩界",
-          "叫同組同學一齊幫手隱瞞"
-        ],
-        "en": [
-          "Honesty first: raise your hand, admit you stepped out, and leave the court fairly",
-          "Quickly pull your foot back and pretend nothing happened",
-          "Blame the other team for throwing too hard",
-          "Tell your teammates to keep it a secret"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "即使無裁判睇到都主動守規矩，呢種「誠實」先係最令人敬佩！人人遵守規則，遊戲先會真正好玩同公平。",
-        "en": "Following rules even when nobody is watching shows true integrity. Games are only fun when everyone plays fairly!"
-      }
-    },
-    {
-      "id": "HUM-P3-11",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（環保 3R 原則：減廢為先）／ MO DSEDJ 常識小三（廢物分類與源頭減廢）",
-      "thinkingSkill": "理解環保 3R 優先次序：源頭減廢（Reduce）勝於回收（Recycle）",
-      "visualEmoji": "1️⃣Reduce 2️⃣Reuse 3️⃣Recycle 🍱🥄",
-      "prompt": {
-        "zh-Hant": "環保 3R 入面，「減少使用（Reduce）」、「物盡其用（Reuse）」同「循環再造（Recycle）」邊一個最優先、對地球最好？例如買外賣時點做？",
-        "en": "Among the 3Rs—Reduce, Reuse, and Recycle—which comes FIRST for protecting the Earth, such as when getting takeaway food?"
-      },
-      "speechText": {
-        "zh-Hant": "環保 3R 包括減少使用、物盡其用同循環再造，邊一個最優先？買外賣時可以點做？",
-        "en": "Among Reduce, Reuse, and Recycle, which comes first for the Earth, and what can you do when buying takeaway?"
-      },
-      "options": {
-        "zh-Hant": [
-          "買一大堆即棄膠盒再全部掉入回收箱就得",
-          "循環再造最優先，所以用多啲即棄用品無所謂",
-          "源頭減廢（Reduce）最優先！自備食物盒同餐具，一開始就唔製造垃圾",
-          "三樣都唔使理，交畀清潔工人處理"
-        ],
-        "en": [
-          "Take lots of disposable boxes as long as you bin them",
-          "Recycle comes first, so using disposables is totally fine",
-          "Reduce comes first! Bring your own food box and cutlery so no waste is created at all",
-          "Ignore all three and leave everything to cleaners"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "記住「Reduce > Reuse > Recycle」！回收工場再造物品都需要消耗水同電，所以從源頭「減少製造垃圾」永遠係最有效嘅環保方法！",
-        "en": "Remember: Reduce > Reuse > Recycle! Recycling still uses energy and water, so avoiding disposable items from the start is always best!"
-      }
-    },
-    {
-      "id": "HUM-P3-12",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（物盡其用）／ MO DSEDJ 常識小三（資源重用創意）",
-      "thinkingSkill": "實踐「物盡其用（Reuse）」，為舊物賦予新生命",
-      "visualEmoji": "🥮🥫 ➡️ ✏️🖌️✨",
-      "prompt": {
-        "zh-Hant": "中秋節食完月餅剩低個好靚嘅鐵盒，或者屋企食晒醬料剩低玻璃樽，以下邊個做法最符合「物盡其用（Reuse）」？",
-        "en": "After Mid-Autumn Festival, you have a sturdy mooncake tin or an empty glass jam jar at home. Which idea best shows 'Reuse'?"
-      },
-      "speechText": {
-        "zh-Hant": "中秋節食完月餅剩低個靚鐵盒，或者有空玻璃樽，邊個做法最符合「物盡其用」？",
-        "en": "After eating mooncakes or jam, you have an empty tin or glass jar. Which idea best shows Reuse?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻當垃圾掉去堆填區",
-          "買一個全新膠盒代替佢",
-          "擺喺櫃底成世唔理佢",
-          "洗乾淨抹乾之後，用嚟裝顏色筆、波子或者小手工材料"
-        ],
-        "en": [
-          "Throw it straight into the general rubbish bin",
-          "Buy a brand-new plastic box instead",
-          "Hide it at the back of a cupboard forever",
-          "Wash and dry it to store colour pencils, marbles, or craft supplies"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "將洗乾淨嘅月餅鐵盒、玻璃樽改做筆筒或者收納盒，唔使買新膠盒又少咗件垃圾，呢個就係充滿創意嘅「Reuse 物盡其用」！",
-        "en": "Turning a clean tin or jar into a pencil holder or craft box saves buying new plastic and cuts waste—that's creative Reusing!"
-      }
-    },
-    {
-      "id": "HUM-P3-13",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（乾淨回收）／ MO DSEDJ 常識小三（正確分類回收）",
-      "thinkingSkill": "執行「乾淨回收」步驟，避免污染整箱回收物",
-      "visualEmoji": "🥛🧴 ➡️ 🚿💧 ➡️ ♻️🟡",
-      "prompt": {
-        "zh-Hant": "飲完一盒紙包飲品或者膠樽檸檬茶，想將佢放入樓下或者學校「綠在區區」嘅回收箱前，點解要先沖洗乾淨？",
-        "en": "Before putting an empty plastic drink bottle or carton into a recycling bin (like GREEN@COMMUNITY), why should you rinse it out first?"
-      },
-      "speechText": {
-        "zh-Hant": "飲完膠樽飲品想放入回收箱之前，點解要先倒清同沖洗乾淨？",
-        "en": "Before placing an empty drink bottle or carton in the recycling bin, why should you rinse it clean first?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為濕答答先會重啲",
-          "因為殘留飲品會發臭、惹蟲，仲會整污糟同箱其他乾淨回收物令成批變廢物",
-          "因為唔沖洗回收箱門會鎖住",
-          "因為清潔姐姐鍾意睇到有泡泡"
-        ],
-        "en": [
-          "Because wet bottles weigh more",
-          "Because leftover liquid smells, attracts pests, and spoils other clean recyclables in the bin",
-          "Because the bin lid locks if it is dirty",
-          "Because cleaners like seeing soap bubbles"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「乾淨回收」好關鍵！如果一個膠樽仲有半樽甜飲品，倒出嚟會整污糟成箱廢紙同膠樽，全部都要送去堆填區，所以一定要「倒清、沖一沖、先回收」！",
-        "en": "Clean recycling matters! Leftover sugary drink spills onto paper and other bottles, ruining the whole batch so it ends up in landfills. Empty and rinse first!"
-      }
-    },
-    {
-      "id": "HUM-P3-14",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（傳統節日與公德心）／ MO DSEDJ 品德與公民小三（愛護社區環境）",
-      "thinkingSkill": "在慶祝中秋、端午等傳統節日時兼顧環保與安全",
-      "visualEmoji": "🏮🌕 🏖️ 🚫🕯️🗑️",
-      "prompt": {
-        "zh-Hant": "中秋節去海濱公園或者沙灘賞月，點做先可以既開心感受節日氣氛，又保護環境安全？",
-        "en": "When going to a waterfront park or beach for Mid-Autumn Festival lantern viewing, how can you celebrate safely and protect the environment?"
-      },
-      "speechText": {
-        "zh-Hant": "中秋節去海濱公園或者沙灘賞月，點做先可以既開心慶祝，又保護環境同安全？",
-        "en": "When visiting a park or beach for Mid-Autumn Festival, how can you celebrate safely while caring for the environment?"
-      },
-      "options": {
-        "zh-Hant": [
-          "用 LED 燈籠代替蠟燭唔煲蠟，並用「自己垃圾自己帶走」保持公園沙灘清潔",
-          "玩完將螢光棒同月餅盒留喺草地等漲潮沖走",
-          "喺沙灘點好多蠟燭煲蠟覺得好刺激",
-          "將舊燈籠拋上樹頂掛住"
-        ],
-        "en": [
-          "Use LED lanterns instead of candles (never wax-burning) and take all your litter home",
-          "Leave glow sticks and mooncake boxes on the grass",
-          "Melt candle wax on the beach sand for fun",
-          "Throw old lanterns up into the trees"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "煲蠟非常危險又易燒傷自己同他人，而螢光棒入面嘅化學物同垃圾會破壞海洋。用安全 LED 燈籠加上帶走垃圾，中秋賞月就最完美！",
-        "en": "Burning wax causes serious burns, and litter harms marine life. Using LED lanterns and taking every piece of trash home keeps the festival joyful and safe!"
-      }
-    },
-    {
-      "id": "HUM-P3-15",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（善用社區資源與公德）／ MO DSEDJ 品德與公民小三（愛惜公物）",
-      "thinkingSkill": "負責任地使用公共圖書館等社區設施",
-      "visualEmoji": "📚🏛️ 🤫🗓️ 👍",
-      "prompt": {
-        "zh-Hant": "去公共圖書館借故事書睇，點解要輕聲說話、唔可以摺頁或者畫花書本，仲要準時還書？",
-        "en": "When borrowing storybooks from a public library, why should we speak quietly, never fold or scribble on pages, and return books on time?"
-      },
-      "speechText": {
-        "zh-Hant": "去公共圖書館借故事書睇，點解要保持安靜、唔可以畫花書本，仲要準時還書？",
-        "en": "At a public library, why should we stay quiet, keep books clean, and return them on time?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為圖書館想你淨係去一次唔好再嚟",
-          "因為書本寫咗字就會自動消失",
-          "因為圖書館同書本係大家共享嘅資源，愛護公物同準時還書先可以令下一位小朋友都享受到閱讀樂趣",
-          "因為遲還書會被禁止入公園"
-        ],
-        "en": [
-          "Because the library only wants you to visit once",
-          "Because words disappear if you draw on pages",
-          "Because libraries and books are shared community treasures so the next child can enjoy them cleanly and on time",
-          "Because late books stop you from entering parks"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "公共圖書館係屬於社區每一個人嘅寶庫！保持安靜唔騷擾其他人、愛惜書本同準時歸還，就係最棒嘅小公民公德心。",
-        "en": "Public libraries belong to everyone in our community! Staying quiet, caring for shared books, and returning them on time helps every reader."
-      }
-    },
-    {
-      "id": "HUM-P3-16",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（天氣災害與社區防護）／ MO DSEDJ 常識小三（颱風安全措施）",
-      "thinkingSkill": "因應香港及澳門常見颱風天氣採取社區與家居安全行動",
-      "visualEmoji": "🌀8️⃣ 🪟🪴 🏠✅",
-      "prompt": {
-        "zh-Hant": "天文台同氣象局預告好快會掛「八號風球」（八號熱帶氣旋警告）。你同家人喺屋企做咩準備，可以保護自己又防止跌物傷到街坊？",
-        "en": "The observatory announces that Typhoon Signal No. 8 will soon be raised. How can you and your family prepare at home to protect yourselves and neighbours?"
-      },
-      "speechText": {
-        "zh-Hant": "天文台同氣象局預告就快掛八號風球，你同家人喺屋企點準備可以保護自己又唔會整傷街坊？",
-        "en": "When Typhoon Signal No. 8 is about to be raised, how should your family prepare to stay safe and protect neighbours?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻落海邊追風影相",
-          "將花盆同晾衫架擺喺露台欄杆最邊緣",
-          "打開晒全部窗吹自然風",
-          "幫手將露台或窗邊花盆雜物搬入屋內、鎖緊門窗，並留喺安全室內唔好外出"
-        ],
-        "en": [
-          "Go to the waterfront right away to watch giant waves",
-          "Put flowerpots on the edge of the balcony railing",
-          "Leave all windows wide open for cool wind",
-          "Bring balcony flowerpots indoors, lock windows securely, and stay safely inside"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "強風吹跌花盆或雜物落街會非常危險！提早搬入屋內、鎖好門窗同安心留喺室內，既保護屋企人，又保護樓下每位街坊同清潔、救援人員。",
-        "en": "Strong typhoon winds can blow loose pots off balconies and hurt people below. Bringing items inside, locking windows, and staying indoors protects everyone!"
-      }
-    },
-    {
-      "id": "HUM-P3-17",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（期末綜合應用：社區問題解決與 3R）／ MO DSEDJ 品德與公民小三（參與改善社區環境）",
-      "thinkingSkill": "分析社區廢物成因並提出符合 3R 的可行改善方案",
-      "visualEmoji": "🏞️🗑️🧴💦 🤔💡♻️",
-      "prompt": {
-        "zh-Hant": "你留意到屋邨公園每逢星期日傍晚，垃圾桶都塞滿飲剩一半嘅膠樽飲品，搞到周圍有蚊蟲。如果想從根本幫社區解決問題，邊個社區方案最有效？",
-        "en": "You notice that every Sunday evening, your estate playground bins overflow with half-full plastic drink bottles, attracting insects. Which community solution solves the root problem best?"
-      },
-      "speechText": {
-        "zh-Hant": "你留意到屋邨公園每個星期日傍晚，垃圾桶都塞滿飲剩一半嘅膠樽飲品，周圍惹蚊蟲。邊個社區方案最有效解決問題？",
-        "en": "Your estate playground bins overflow every Sunday with half-full plastic drink bottles, attracting bugs. Which community solution solves this best?"
-      },
-      "options": {
-        "zh-Hant": [
-          "搬走公園所有垃圾桶，叫大家唔好飲水",
-          "叫大家將飲剩嘅糖水倒落花槽入面",
-          "建議街坊自備水壺善用飲水機（源頭減廢），同時寫信向管理處建議喺回收箱旁加貼「倒清沖洗、乾淨回收」海報",
-          "買幾個特大垃圾桶照樣裝晒啲未飲完嘅膠樽"
-        ],
-        "en": [
-          "Remove all bins and tell kids not to drink water at the park",
-          "Tell everyone to pour sugary drinks into the flowerbeds",
-          "Encourage families to bring reusable bottles for water fountains (Reduce) and propose posters by bins reminding people to empty and rinse for recycling",
-          "Just buy giant rubbish bins so more wasted bottles fit inside"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "真正解決社區問題要搵出根源！一來鼓勵大家自備水壺「源頭減廢」，二來透過海報提示大家先倒清先回收，令公園更乾淨又減輕清潔人員負擔！",
-        "en": "Great community problem-solving tackles the root cause! Bringing reusable bottles reduces plastic waste, while clear posters promote clean recycling."
-      }
-    },
-    {
-      "id": "HUM-P3-18",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（期末綜合應用：數碼安全與友誼兩難）／ MO DSEDJ 品德與公民小三（網絡安全與誠實原則）",
-      "thinkingSkill": "在友情壓力下堅守帳號私隱與安全原則",
-      "visualEmoji": "💻🔑 👦❓👦 + 💬⚠️",
-      "prompt": {
-        "zh-Hant": "好朋友阿朗話唔記得帶課本，想問你拎學校學習平台嘅登入密碼睇功課；同時平台聊天室有個唔識嘅帳號問你哋幾點放學。點處理最妥當？",
-        "en": "Your good friend Long forgot his book and asks for your school learning-app password to copy homework, while an unknown account in chat asks what time school ends. How should you handle both?"
-      },
-      "speechText": {
-        "zh-Hant": "好朋友阿朗問你拎學校學習平台嘅密碼睇功課，同時聊天室有個唔識嘅帳號問你幾點放學。點處理最妥當？",
-        "en": "Your friend Long asks for your school learning-app password, while a stranger in the chat asks what time school ends. What is the safest response?"
-      },
-      "options": {
-        "zh-Hant": [
-          "溫柔拒絕分享密碼，提議直接影課本嗰頁傳畀阿朗或者一齊溫習；對唔識嘅帳號就唔回覆，截圖話畀老師同家長知",
-          "既然係好朋友就即刻畀密碼佢，順便答埋陌生人幾點放學",
-          "為免傷感情畀密碼阿朗，但叫佢千祈唔好話畀人聽",
-          "鬧走阿朗唔理佢，然後繼續同陌生人傾偈"
-        ],
-        "en": [
-          "Politely refuse sharing your password and offer to send a photo of the textbook page or study together; ignore the stranger, take a screenshot, and tell parents or teachers",
-          "Give your password to Long because he is a friend, and answer the stranger politely",
-          "Share your password secretly as long as Long promises not to tell",
-          "Get angry at Long and keep chatting with the stranger"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "幫朋友有好多安全又真誠嘅方法（例如借課本睇或一齊做），絕對唔需要交出密碼！面對打探放學時間嘅陌生帳號更要即刻截圖求助大人。",
-        "en": "You can help a friend safely—like sharing a photo of the textbook page—without ever sharing passwords! Never tell strangers your school schedule; report it to an adult."
-      }
-    },
-    {
-      "id": "HUM-P3-19",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（期末綜合應用：大灣區文化探索與負責任旅遊）／ MO DSEDJ 常識小三（澳門文化與綠色出行）",
-      "thinkingSkill": "綜合運用交通、文化禮儀及環保知識規劃港澳一日遊",
-      "visualEmoji": "🚌🌉 🇲🇴🏛️ 🥧🌿",
-      "prompt": {
-        "zh-Hant": "你幫屋企規劃週末由香港經港珠澳大橋去澳門一日遊，想參觀大三巴牌坊同食葡撻。以下邊個計劃兼顧咗環保交通、文化尊重同健康飲食？",
-        "en": "You are helping plan a family weekend trip from Hong Kong to Macau via the HZMB to see the Ruins of St. Paul's and try egg tarts. Which plan is eco-friendly, respectful, and balanced?"
-      },
-      "speechText": {
-        "zh-Hant": "你幫屋企規劃週末由香港經港珠澳大橋去澳門一日遊，參觀大三巴牌坊同食葡撻。邊個計劃最兼顧環保、文化禮儀同健康？",
-        "en": "You are helping plan a family day trip from Hong Kong to Macau via the bridge to see the Ruins of St. Paul's and try egg tarts. Which plan is smartest?"
-      },
-      "options": {
-        "zh-Hant": [
-          "每人買六個葡撻食晒佢當正餐，唔飲水",
-          "喺大三巴石階邊跑邊大叫，用膠袋裝滿垃圾留喺長凳",
-          "搭口岸穿梭巴士「金巴」過橋省資源，去大三巴唔帶水壺逐次買支裝水",
-          "搭「金巴」公共交通經大橋過澳門，自備水壺同手帕，參觀大三巴時輕聲守禮愛護古蹟，並同家人分食葡撻試本地特色"
-        ],
-        "en": [
-          "Eat six egg tarts each for lunch without drinking water",
-          "Run and shout on the heritage steps and leave snack wrappers on benches",
-          "Take the shuttle bus across the bridge, but buy disposable water bottles at every corner",
-          "Take the shuttle bus over the bridge, bring reusable water bottles, admire the heritage site respectfully without littering, and share egg tarts with family"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "呢個計劃太棒喇！搭「金巴」公共交通低碳環保，自備水壺減廢，參觀世界遺產守禮愛護古蹟，仲同屋企人分享葡撻唔浪費又健康！",
-        "en": "What a well-rounded plan! Public shuttle buses lower emissions, reusable bottles cut plastic waste, quiet manners protect heritage, and sharing egg tarts prevents overeating!"
-      }
-    },
-    {
-      "id": "HUM-P3-20",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8歲）",
-        "en": "P3 / Grade 3 (Age 8)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P3（期末綜合應用：社區共享空間與公平協商）／ MO DSEDJ 品德與公民小三（解決衝突與公平）",
-      "thinkingSkill": "面對社區公共資源爭執時以公平協商達致雙贏",
-      "visualEmoji": "🏀🏟️ 👦👧⏳ 🤝",
-      "prompt": {
-        "zh-Hant": "屋邨只有一個籃球場，兩班高年級同學打完一場又話唔走，旁邊仲有一班小三同學等咗好耐想玩。你提出咩解決方法最公平又有共融精神？",
-        "en": "Your housing estate has only one basketball court. Older kids keep playing without rotating while younger P3 kids have waited a long time. What is the fairest solution?"
-      },
-      "speechText": {
-        "zh-Hant": "屋邨只有一個籃球場，大哥哥打完一場又想繼續霸住場，旁邊一班小三同學等咗好耐。咩解決方法最公平？",
-        "en": "Your estate has one basketball court, and older kids want to stay on it all afternoon while P3 kids are waiting. What is the fairest solution?"
-      },
-      "options": {
-        "zh-Hant": [
-          "衝入球場搶走佢哋個籃球",
-          "禮貌同大哥哥協商定下「輪流制」（例如每場打 15 分鐘或打半場交替），甚至邀請一齊分隊練習傳球，大家共享球場",
-          "因為佢哋年紀大啲，永遠讓晒畀佢哋玩，細路仔唔好入去",
-          "坐喺場邊不停噓佢哋趕走佢哋"
-        ],
-        "en": [
-          "Run onto the court and snatch their basketball",
-          "Politely agree on a fair rotation (such as 15 minutes per group or sharing half-courts) so everyone gets a turn",
-          "Give up completely because older kids own the court",
-          "Boo from the sidelines to force them to leave"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "屋邨籃球場係所有街坊共享嘅公共設施！用有禮貌嘅溝通訂立「計時或計分輪換」或者分半場一齊玩，既遵守公平原則又維繫鄰里和諧。",
-        "en": "Community courts belong to all neighbours! Polite negotiation—like timed turns or sharing half-courts—keeps play fair and friendly for all ages."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "humanities",
+    "subjectName":  {
+                        "zh-Hant":  "人文與生活",
+                        "en":  "Humanities \u0026 Life"
+                    },
+    "grade":  "P3",
+    "level":  2,
+    "age":  8,
+    "curriculumScope":  "香港 EDB 2025/26《小學人文》課程（小三）＆ 澳門 DSEDJ《基本學力要求》品德與公民／常識（小三）",
+    "questions":  [
+                      {
+                          "id":  "HUM-P3-01",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（香港社區地標與歷史文化）／ MO DSEDJ 常識小三（認識鄰近地區文化）",
+                          "thinkingSkill":  "認識維多利亞港與天星小輪的歷史及城市角色",
+                          "visualEmoji":  "⛴️🌊 🏙️✨",
+                          "prompt":  {
+                                         "zh-Hant":  "香港好出名嘅「天星小輪」已經有百幾年歷史，佢主要喺維多利亞港連接邊兩個地方，仲帶畀市民同遊客咩體驗？",
+                                         "en":  "Hong Kong\u0027s famous Star Ferry has over a hundred years of history. Which two areas does it mainly connect across Victoria Harbour?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港好出名嘅天星小輪已經有百幾年歷史，佢喺維多利亞港主要連接邊兩個地方？",
+                                             "en":  "Hong Kong\u0027s historic Star Ferry sails across Victoria Harbour. Which two sides does it mainly connect?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "連接香港島（如中環、灣仔）同九龍半島（尖沙咀），係既環保又充滿情懷嘅渡海交通",
+                                                          "連接香港島同大嶼山山頂",
+                                                          "連接新界元朗同深圳灣",
+                                                          "只係停喺海中心畀人釣魚嘅觀光船"
+                                                      ],
+                                          "en":  [
+                                                     "Hong Kong Island (Central/Wan Chai) and Kowloon (Tsim Sha Tsui), offering scenic historic harbour crossings",
+                                                     "Hong Kong Island and Ngong Ping Peak",
+                                                     "Yuen Long and Shenzhen Bay",
+                                                     "It stays anchored in the middle of the sea for fishing"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "天星小輪係香港珍貴嘅集體回憶同交通標誌，每日載住大家往返港島同九龍，吹住海風欣賞維多利亞港景色，特別有香港味道！",
+                                              "en":  "The Star Ferry is a beloved heritage symbol connecting Hong Kong Island and Kowloon, letting passengers enjoy Victoria Harbour breezes along the way!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-02",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（本土飲食文化與家庭禮儀）／ MO DSEDJ 品德與公民小三（中華傳統禮貌）",
+                          "thinkingSkill":  "認識廣東「飲茶」點心文化及待人接物禮儀",
+                          "visualEmoji":  "🥟🫖 🥢 👵👴",
+                          "prompt":  {
+                                         "zh-Hant":  "假日同爺爺嫲嫲去酒樓「飲茶」食點心，當長輩幫你斟茶時，你可以用咩傳統動作或者說話表達感謝？",
+                                         "en":  "At weekend dim sum with your grandparents, when an elder pours tea for you, how can you politely show thanks?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "假日同爺爺嫲嫲去酒樓飲茶食點心，當長輩幫你斟茶時，可以用咩禮儀表達感謝？",
+                                             "en":  "When having dim sum with your grandparents and an elder pours tea for you, how should you politely say thank you?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻拎起杯茶一啖飲晒，唔使出聲",
+                                                          "嫌茶太熱推開個茶杯",
+                                                          "用手指輕輕敲兩下桌面行「叩指禮」，並講「唔該爺爺／嫲嫲」，等長輩先飲或先夾點心",
+                                                          "搶先夾晒成籠蝦餃落自己碗"
+                                                      ],
+                                          "en":  [
+                                                     "Drink it in one gulp without saying anything",
+                                                     "Push the cup away because it is hot",
+                                                     "Lightly tap two fingers on the table in gratitude, say thank you, and let elders taste first",
+                                                     "Grab all the har gow dumplings for yourself first"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "廣東飲茶文化入面，「叩指禮」加上有禮貌咁講唔該，同埋尊重長輩先動筷，都係香港同澳門屋企人好重視嘅傳統美德！",
+                                              "en":  "In Cantonese yum cha culture, lightly tapping two fingers, saying thank you, and letting elders go first show warmth and respect!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-03",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "MO DSEDJ 常識／品德與公民小三（認識澳門世界文化遺產）／ HK EDB 小學人文 P3（大灣區文化地標）",
+                          "thinkingSkill":  "認識澳門大三巴牌坊並學習保護世界文化遺產",
+                          "visualEmoji":  "🏛️🇲🇴 📸 🚫🧗",
+                          "prompt":  {
+                                         "zh-Hant":  "去澳門參觀世界文化遺產「大三巴牌坊」時，點解遊客只可以喺石階前影相欣賞，唔可以爬上古蹟石牆或者喺上面寫字？",
+                                         "en":  "When visiting the Ruins of St. Paul\u0027s, a UNESCO World Heritage site in Macau, why must visitors admire and take photos without climbing or writing on the stone walls?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去澳門參觀世界文化遺產大三巴牌坊時，點解只可以影相欣賞，唔可以爬上古蹟或者喺上面寫字？",
+                                             "en":  "When visiting the Ruins of St. Paul\u0027s in Macau, why must visitors never climb or write on the ancient stone walls?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為石牆好滑唔好爬",
+                                                          "因為百年歷史古蹟非常珍貴脆弱，破壞咗就無法復原，保護文物人人有責",
+                                                          "因為大三巴係新起嘅遊樂場設施",
+                                                          "因為只有星期日先可以爬上去"
+                                                      ],
+                                          "en":  [
+                                                     "Because the stone wall is simply too slippery",
+                                                     "Because centuries-old heritage is precious and fragile, and damage cannot be undone",
+                                                     "Because it is a brand-new playground slide",
+                                                     "Because climbing is only allowed on Sundays"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "大三巴牌坊係超過四百年歷史嘅澳門標誌同世界遺產！唔爬古蹟、唔亂畫、唔留垃圾，先可以令後代都繼續欣賞到佢嘅美。",
+                                              "en":  "The Ruins of St. Paul\u0027s are over 400 years old and part of Macau\u0027s World Heritage. Respecting monuments keeps them safe for future generations!"
+                                          },
+                          "visualImage":  "assets/questions/macau_ruins_stpaul.jpg"
+                      },
+                      {
+                          "id":  "HUM-P3-04",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "MO DSEDJ 常識小三（澳門中西文化交融）／ HK EDB 小學人文 P3（認識澳門特色）",
+                          "thinkingSkill":  "理解澳門「中西文化交融」的生活與建築特色",
+                          "visualEmoji":  "🗼🇲🇴 🥧✨ 🏮",
+                          "prompt":  {
+                                         "zh-Hant":  "喺澳門旅遊塔附近遊玩之後，好多人會買香脆嘅「葡撻」食，又會見到中式廟宇同葡式碎石路。呢啲景象反映澳門有咩獨特文化？",
+                                         "en":  "After visiting Macau Tower, many families enjoy crispy Portuguese egg tarts and see Chinese temples alongside Portuguese cobbled streets. What does this show about Macau?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺澳門旅遊塔附近遊玩之後，大家會食葡撻，亦會見到中式廟宇同葡式碎石路。呢啲景象反映澳門有咩獨特文化？",
+                                             "en":  "Near Macau Tower, people enjoy Portuguese egg tarts and see Chinese temples alongside cobbled streets. What makes Macau\u0027s culture special?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "澳門只有葡萄牙文化，無中華文化",
+                                                          "澳門所有建築物都係今年先起好",
+                                                          "澳門市民只可以食西餐唔食中菜",
+                                                          "澳門擁有獨特嘅「中西文化交融」，中華傳統同葡萄牙文化一齊並存發展"
+                                                      ],
+                                          "en":  [
+                                                     "Macau only has Portuguese culture and no Chinese heritage",
+                                                     "All buildings in Macau were built this year",
+                                                     "People in Macau are only allowed to eat Western food",
+                                                     "Macau has a unique blend of Chinese and Portuguese cultures living side by side"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "澳門既有媽閣廟、中式茶樓等中華文化，又有葡撻、土生葡菜同南歐風格建築，呢種和諧共融正是澳門最迷人嘅地方！",
+                                              "en":  "From traditional Chinese temples to Portuguese egg tarts and cobbled plazas, Macau\u0027s harmony of East and West is what makes it truly unique!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-05",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（粵港澳大灣區交通聯繫）／ MO DSEDJ 常識小三（交通與城市連繫）",
+                          "thinkingSkill":  "認識港珠澳大橋如何促進粵港澳三地連繫",
+                          "visualEmoji":  "🌉🚌 🇭🇰 ↔️ 🇲🇴",
+                          "prompt":  {
+                                         "zh-Hant":  "「港珠澳大橋」橫跨伶仃洋，將邊三個大灣區城市直接用橋樑同海底隧道連埋一齊，令大家探親旅遊方便好多？",
+                                         "en":  "The Hong Kong-Zhuhai-Macao Bridge spans across the sea to directly connect which three Greater Bay Area cities?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "港珠澳大橋橫跨大海，將邊三個大灣區城市直接連埋一齊，令大家來往方便好多？",
+                                             "en":  "The Hong Kong-Zhuhai-Macao Bridge directly connects which three Greater Bay Area cities across the sea?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "香港、東京、澳門",
+                                                          "香港、珠海、澳門",
+                                                          "香港、台北、澳門",
+                                                          "珠海、新加坡、上海"
+                                                      ],
+                                          "en":  [
+                                                     "Hong Kong, Tokyo, and Macau",
+                                                     "Hong Kong, Zhuhai, and Macau",
+                                                     "Hong Kong, Taipei, and Macau",
+                                                     "Zhuhai, Singapore, and Shanghai"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "個名已經有提示啦！「港」係香港、「珠」係珠海、「澳」係澳門。以前坐船要一個鐘，依家經港珠澳大橋坐金巴大約四十分鐘就到，大灣區來往更緊密！",
+                                              "en":  "The name gives a great clue: Hong Kong, Zhuhai, and Macao! The bridge-and-tunnel link cuts travel across the bay down to around 40 minutes by shuttle bus."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-06",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（網絡安全與個人私隱）／ MO DSEDJ 品德與公民小三（保護個人資料）",
+                          "thinkingSkill":  "辨識網上陌生人風險並保護個人隱私",
+                          "visualEmoji":  "🎮💬❓ 🚫🏠🏫 🛡️",
+                          "prompt":  {
+                                         "zh-Hant":  "玩網上遊戲時，有個唔識嘅玩家私訊你，話只要講出屋企地址同讀邊間學校，就送你免費遊戲金幣。你應該點做？",
+                                         "en":  "In an online game, a stranger messages you promising free game coins if you share your home address and school name. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "玩網上遊戲時，有個唔識嘅玩家私訊你，話講出屋企地址同學校名就送免費金幣。你應該點做？",
+                                             "en":  "In an online game, a stranger promises free coins if you tell them your home address and school name. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "堅決拒絕透露任何個人資料，封鎖對方，並即刻話畀爸爸媽媽知",
+                                                          "只講學校名，唔講屋企門牌號碼就無問題",
+                                                          "為咗免費金幣，即刻打晒全部資料畀佢",
+                                                          "問佢幾時送嚟學校門口等佢"
+                                                      ],
+                                          "en":  [
+                                                     "Refuse to share any personal details, block the player, and tell your parents right away",
+                                                     "Share only your school name so it feels safer",
+                                                     "Give all your details quickly to get the free coins",
+                                                     "Ask them to meet you outside your school gate"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "屋企地址、學校、電話、真名同密碼都係好重要嘅個人私隱！唔好被「免費禮物」呃到，記住「唔講、封鎖、話畀大人知」。",
+                                              "en":  "Your home address, school, phone number, and real name are private! Never trade safety for \u0027free\u0027 gifts—refuse, block, and tell a trusted adult."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-07",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（密碼與帳戶安全）／ MO DSEDJ 品德與公民小三（資訊素養）",
+                          "thinkingSkill":  "建立安全密碼意識，不隨便外洩帳號",
+                          "visualEmoji":  "🔐🔑 📱🚫1️⃣2️⃣3️⃣",
+                          "prompt":  {
+                                         "zh-Hant":  "點解學校同家長都提醒我哋，唔好用「123456」或者生日日期做平板電腦密碼，亦唔好同朋友交換密碼？",
+                                         "en":  "Why do teachers and parents remind us never to use \u0027123456\u0027 or our birthday as a password, and never share passwords with friends?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "點解唔好用一二三四五六或者生日日期做密碼，亦唔好隨便話畀朋友知？",
+                                             "en":  "Why shouldn\u0027t we use one-two-three-four-five-six or our birthday as a password, or share passwords with friends?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為數字密碼唔夠靚",
+                                                          "因為電腦唔識讀 123456",
+                                                          "因為簡單密碼好易畀人撞中，而密碼好似屋企鎖匙，外洩會令帳號同私隱有危險",
+                                                          "因為密碼越短越難記"
+                                                      ],
+                                          "en":  [
+                                                     "Because number passwords look boring",
+                                                     "Because computers cannot read 123456",
+                                                     "Because simple passwords are easy to guess, and sharing them is like giving away your house key",
+                                                     "Because shorter passwords are harder to remember"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "密碼就好似你電子世界嘅屋企鎖匙！用易記但唔易被猜中嘅密碼，同埋只同爸爸媽媽共用，先至保護到自己嘅資料安全。",
+                                              "en":  "A password is like the key to your digital house! Keep it hard to guess and share it only with your parents, not friends."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-08",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（健康數碼生活）／ MO DSEDJ 品德與公民小三（均衡作息與護眼）",
+                          "thinkingSkill":  "平衡電子產品使用時間與身心健康",
+                          "visualEmoji":  "📱⏱️ 👀🌿 😴",
+                          "prompt":  {
+                                         "zh-Hant":  "用平板電腦做完網上功課之後，好想繼續睇片打機多兩個鐘。邊個做法最能保護眼睛同保持健康作息？",
+                                         "en":  "After finishing online homework on a tablet, you feel like watching videos for two more hours. What is the healthiest choice for your eyes and sleep?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用平板電腦做完功課之後，好想繼續睇片打機兩個鐘。邊個做法最保護眼睛同身體健康？",
+                                             "en":  "After finishing online homework on a tablet, you want to watch videos for two hours. What is the healthiest habit?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "熄晒房間全部燈躲喺被竇偷睇",
+                                                          "一直睇到眼睛流眼水先停",
+                                                          "將螢幕放到離眼睛得幾厘米近距離睇",
+                                                          "跟從約定時間放低平板，望下遠處綠色景物休息雙眼，多去戶外郁動同準時瞓覺"
+                                                      ],
+                                          "en":  [
+                                                     "Turn off all lights and watch under the blanket",
+                                                     "Keep watching until your eyes start watering",
+                                                     "Hold the screen just a few centimetres from your face",
+                                                     "Stop at the agreed time, rest your eyes by looking at something far away, play actively, and sleep on time"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "長時間望住發光螢幕會令近視加深同影響睡眠質素！遵守用機時間、每 20 分鐘望遠景休息一下，眼睛先至精靈健康。",
+                                              "en":  "Too much screen time strains your eyes and hurts sleep. Taking breaks to look far away and sticking to screen limits keeps you healthy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-09",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（體育精神與團體合作）／ MO DSEDJ 品德與公民小三（公平競爭與風度）",
+                          "thinkingSkill":  "在比賽輸贏中展現體育精神與團隊鼓勵",
+                          "visualEmoji":  "🏃‍♂️🏃‍♀️ 🥈 👏🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "學校陸運會接力賽，你哋班差少少跑第二名，其中一個隊友因為接棒失手好內疚。賽後你點做最有體育精神？",
+                                         "en":  "In your school sports day relay, your class finishes second after a teammate fumbled the baton and feels guilty. What shows true sportsmanship?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校陸運會接力賽，你哋班跑第二名，有個隊友因為接棒失手好內疚。賽後點做最有體育精神？",
+                                             "en":  "In the school relay, your class finishes second and a teammate feels bad about dropping the baton. What shows true sportsmanship?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "當眾大聲責怪佢害全班攞唔到冠軍",
+                                                          "走去拍手恭喜冠軍班級，並安慰隊友「大家都盡咗力，一齊繼續努力」",
+                                                          "嬲到唔同班上任何同學講嘢",
+                                                          "話裁判偏心要求即刻重賽"
+                                                      ],
+                                          "en":  [
+                                                     "Blame them loudly in front of everyone for losing first place",
+                                                     "Clap to congratulate the winners and comfort your teammate for trying hard together",
+                                                     "Refuse to speak to anyone in your class",
+                                                     "Claim the referee cheated and demand a rematch"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "體育精神係「勝不驕、敗不餒」！懂得欣賞對手嘅努力，又喺隊友失誤時互相鼓勵，先至係真正強大嘅團隊！",
+                                              "en":  "Sportsmanship means winning humbly and losing with grace. Cheering on the winners and encouraging your teammate builds real team spirit!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-10",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（公平與誠信）／ MO DSEDJ 品德與公民小三（遵守規則與誠實）",
+                          "thinkingSkill":  "在無人察覺時仍能堅守比賽公平與誠實原則",
+                          "visualEmoji":  "🏐📏 👀 ✋✨",
+                          "prompt":  {
+                                         "zh-Hant":  "體育堂玩閃避球，你閃避時隻腳唔小心踩出界外，但老師當時望緊另一邊無睇到。公平遊戲嘅表現係點？",
+                                         "en":  "During PE dodgeball, your foot accidentally steps out of bounds, and the teacher is looking the other way. What is fair play?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "體育堂玩閃避球，你唔小心踩出界外，但老師無睇到。公平遊戲嘅表現應該點做？",
+                                             "en":  "During dodgeball, your foot steps out of bounds, and the teacher did not notice. What shows fair play?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "主動舉手承認自己踩界出局，遵守規則行返去界外區",
+                                                          "靜靜縮返隻腳入嚟當無件事",
+                                                          "怪對手掉球太大力逼你踩界",
+                                                          "叫同組同學一齊幫手隱瞞"
+                                                      ],
+                                          "en":  [
+                                                     "Honesty first: raise your hand, admit you stepped out, and leave the court fairly",
+                                                     "Quickly pull your foot back and pretend nothing happened",
+                                                     "Blame the other team for throwing too hard",
+                                                     "Tell your teammates to keep it a secret"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "即使無裁判睇到都主動守規矩，呢種「誠實」先係最令人敬佩！人人遵守規則，遊戲先會真正好玩同公平。",
+                                              "en":  "Following rules even when nobody is watching shows true integrity. Games are only fun when everyone plays fairly!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-11",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（環保 3R 原則：減廢為先）／ MO DSEDJ 常識小三（廢物分類與源頭減廢）",
+                          "thinkingSkill":  "理解環保 3R 優先次序：源頭減廢（Reduce）勝於回收（Recycle）",
+                          "visualEmoji":  "1️⃣Reduce 2️⃣Reuse 3️⃣Recycle 🍱🥄",
+                          "prompt":  {
+                                         "zh-Hant":  "環保 3R 入面，「減少使用（Reduce）」、「物盡其用（Reuse）」同「循環再造（Recycle）」邊一個最優先、對地球最好？例如買外賣時點做？",
+                                         "en":  "Among the 3Rs—Reduce, Reuse, and Recycle—which comes FIRST for protecting the Earth, such as when getting takeaway food?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "環保 3R 包括減少使用、物盡其用同循環再造，邊一個最優先？買外賣時可以點做？",
+                                             "en":  "Among Reduce, Reuse, and Recycle, which comes first for the Earth, and what can you do when buying takeaway?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "買一大堆即棄膠盒再全部掉入回收箱就得",
+                                                          "循環再造最優先，所以用多啲即棄用品無所謂",
+                                                          "源頭減廢（Reduce）最優先！自備食物盒同餐具，一開始就唔製造垃圾",
+                                                          "三樣都唔使理，交畀清潔工人處理"
+                                                      ],
+                                          "en":  [
+                                                     "Take lots of disposable boxes as long as you bin them",
+                                                     "Recycle comes first, so using disposables is totally fine",
+                                                     "Reduce comes first! Bring your own food box and cutlery so no waste is created at all",
+                                                     "Ignore all three and leave everything to cleaners"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "記住「Reduce \u003e Reuse \u003e Recycle」！回收工場再造物品都需要消耗水同電，所以從源頭「減少製造垃圾」永遠係最有效嘅環保方法！",
+                                              "en":  "Remember: Reduce \u003e Reuse \u003e Recycle! Recycling still uses energy and water, so avoiding disposable items from the start is always best!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-12",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（物盡其用）／ MO DSEDJ 常識小三（資源重用創意）",
+                          "thinkingSkill":  "實踐「物盡其用（Reuse）」，為舊物賦予新生命",
+                          "visualEmoji":  "🥮🥫 ➡️ ✏️🖌️✨",
+                          "prompt":  {
+                                         "zh-Hant":  "中秋節食完月餅剩低個好靚嘅鐵盒，或者屋企食晒醬料剩低玻璃樽，以下邊個做法最符合「物盡其用（Reuse）」？",
+                                         "en":  "After Mid-Autumn Festival, you have a sturdy mooncake tin or an empty glass jam jar at home. Which idea best shows \u0027Reuse\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "中秋節食完月餅剩低個靚鐵盒，或者有空玻璃樽，邊個做法最符合「物盡其用」？",
+                                             "en":  "After eating mooncakes or jam, you have an empty tin or glass jar. Which idea best shows Reuse?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻當垃圾掉去堆填區",
+                                                          "買一個全新膠盒代替佢",
+                                                          "擺喺櫃底成世唔理佢",
+                                                          "洗乾淨抹乾之後，用嚟裝顏色筆、波子或者小手工材料"
+                                                      ],
+                                          "en":  [
+                                                     "Throw it straight into the general rubbish bin",
+                                                     "Buy a brand-new plastic box instead",
+                                                     "Hide it at the back of a cupboard forever",
+                                                     "Wash and dry it to store colour pencils, marbles, or craft supplies"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "將洗乾淨嘅月餅鐵盒、玻璃樽改做筆筒或者收納盒，唔使買新膠盒又少咗件垃圾，呢個就係充滿創意嘅「Reuse 物盡其用」！",
+                                              "en":  "Turning a clean tin or jar into a pencil holder or craft box saves buying new plastic and cuts waste—that\u0027s creative Reusing!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-13",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（乾淨回收）／ MO DSEDJ 常識小三（正確分類回收）",
+                          "thinkingSkill":  "執行「乾淨回收」步驟，避免污染整箱回收物",
+                          "visualEmoji":  "🥛🧴 ➡️ 🚿💧 ➡️ ♻️🟡",
+                          "prompt":  {
+                                         "zh-Hant":  "飲完一盒紙包飲品或者膠樽檸檬茶，想將佢放入樓下或者學校「綠在區區」嘅回收箱前，點解要先沖洗乾淨？",
+                                         "en":  "Before putting an empty plastic drink bottle or carton into a recycling bin (like GREEN@COMMUNITY), why should you rinse it out first?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "飲完膠樽飲品想放入回收箱之前，點解要先倒清同沖洗乾淨？",
+                                             "en":  "Before placing an empty drink bottle or carton in the recycling bin, why should you rinse it clean first?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為濕答答先會重啲",
+                                                          "因為殘留飲品會發臭、惹蟲，仲會整污糟同箱其他乾淨回收物令成批變廢物",
+                                                          "因為唔沖洗回收箱門會鎖住",
+                                                          "因為清潔姐姐鍾意睇到有泡泡"
+                                                      ],
+                                          "en":  [
+                                                     "Because wet bottles weigh more",
+                                                     "Because leftover liquid smells, attracts pests, and spoils other clean recyclables in the bin",
+                                                     "Because the bin lid locks if it is dirty",
+                                                     "Because cleaners like seeing soap bubbles"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「乾淨回收」好關鍵！如果一個膠樽仲有半樽甜飲品，倒出嚟會整污糟成箱廢紙同膠樽，全部都要送去堆填區，所以一定要「倒清、沖一沖、先回收」！",
+                                              "en":  "Clean recycling matters! Leftover sugary drink spills onto paper and other bottles, ruining the whole batch so it ends up in landfills. Empty and rinse first!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-14",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（傳統節日與公德心）／ MO DSEDJ 品德與公民小三（愛護社區環境）",
+                          "thinkingSkill":  "在慶祝中秋、端午等傳統節日時兼顧環保與安全",
+                          "visualEmoji":  "🏮🌕 🏖️ 🚫🕯️🗑️",
+                          "prompt":  {
+                                         "zh-Hant":  "中秋節去海濱公園或者沙灘賞月，點做先可以既開心感受節日氣氛，又保護環境安全？",
+                                         "en":  "When going to a waterfront park or beach for Mid-Autumn Festival lantern viewing, how can you celebrate safely and protect the environment?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "中秋節去海濱公園或者沙灘賞月，點做先可以既開心慶祝，又保護環境同安全？",
+                                             "en":  "When visiting a park or beach for Mid-Autumn Festival, how can you celebrate safely while caring for the environment?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "用 LED 燈籠代替蠟燭唔煲蠟，並用「自己垃圾自己帶走」保持公園沙灘清潔",
+                                                          "玩完將螢光棒同月餅盒留喺草地等漲潮沖走",
+                                                          "喺沙灘點好多蠟燭煲蠟覺得好刺激",
+                                                          "將舊燈籠拋上樹頂掛住"
+                                                      ],
+                                          "en":  [
+                                                     "Use LED lanterns instead of candles (never wax-burning) and take all your litter home",
+                                                     "Leave glow sticks and mooncake boxes on the grass",
+                                                     "Melt candle wax on the beach sand for fun",
+                                                     "Throw old lanterns up into the trees"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "煲蠟非常危險又易燒傷自己同他人，而螢光棒入面嘅化學物同垃圾會破壞海洋。用安全 LED 燈籠加上帶走垃圾，中秋賞月就最完美！",
+                                              "en":  "Burning wax causes serious burns, and litter harms marine life. Using LED lanterns and taking every piece of trash home keeps the festival joyful and safe!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-15",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（善用社區資源與公德）／ MO DSEDJ 品德與公民小三（愛惜公物）",
+                          "thinkingSkill":  "負責任地使用公共圖書館等社區設施",
+                          "visualEmoji":  "📚🏛️ 🤫🗓️ 👍",
+                          "prompt":  {
+                                         "zh-Hant":  "去公共圖書館借故事書睇，點解要輕聲說話、唔可以摺頁或者畫花書本，仲要準時還書？",
+                                         "en":  "When borrowing storybooks from a public library, why should we speak quietly, never fold or scribble on pages, and return books on time?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去公共圖書館借故事書睇，點解要保持安靜、唔可以畫花書本，仲要準時還書？",
+                                             "en":  "At a public library, why should we stay quiet, keep books clean, and return them on time?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為圖書館想你淨係去一次唔好再嚟",
+                                                          "因為書本寫咗字就會自動消失",
+                                                          "因為圖書館同書本係大家共享嘅資源，愛護公物同準時還書先可以令下一位小朋友都享受到閱讀樂趣",
+                                                          "因為遲還書會被禁止入公園"
+                                                      ],
+                                          "en":  [
+                                                     "Because the library only wants you to visit once",
+                                                     "Because words disappear if you draw on pages",
+                                                     "Because libraries and books are shared community treasures so the next child can enjoy them cleanly and on time",
+                                                     "Because late books stop you from entering parks"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "公共圖書館係屬於社區每一個人嘅寶庫！保持安靜唔騷擾其他人、愛惜書本同準時歸還，就係最棒嘅小公民公德心。",
+                                              "en":  "Public libraries belong to everyone in our community! Staying quiet, caring for shared books, and returning them on time helps every reader."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-16",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（天氣災害與社區防護）／ MO DSEDJ 常識小三（颱風安全措施）",
+                          "thinkingSkill":  "因應香港及澳門常見颱風天氣採取社區與家居安全行動",
+                          "visualEmoji":  "🌀8️⃣ 🪟🪴 🏠✅",
+                          "prompt":  {
+                                         "zh-Hant":  "天文台同氣象局預告好快會掛「八號風球」（八號熱帶氣旋警告）。你同家人喺屋企做咩準備，可以保護自己又防止跌物傷到街坊？",
+                                         "en":  "The observatory announces that Typhoon Signal No. 8 will soon be raised. How can you and your family prepare at home to protect yourselves and neighbours?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "天文台同氣象局預告就快掛八號風球，你同家人喺屋企點準備可以保護自己又唔會整傷街坊？",
+                                             "en":  "When Typhoon Signal No. 8 is about to be raised, how should your family prepare to stay safe and protect neighbours?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻落海邊追風影相",
+                                                          "將花盆同晾衫架擺喺露台欄杆最邊緣",
+                                                          "打開晒全部窗吹自然風",
+                                                          "幫手將露台或窗邊花盆雜物搬入屋內、鎖緊門窗，並留喺安全室內唔好外出"
+                                                      ],
+                                          "en":  [
+                                                     "Go to the waterfront right away to watch giant waves",
+                                                     "Put flowerpots on the edge of the balcony railing",
+                                                     "Leave all windows wide open for cool wind",
+                                                     "Bring balcony flowerpots indoors, lock windows securely, and stay safely inside"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "強風吹跌花盆或雜物落街會非常危險！提早搬入屋內、鎖好門窗同安心留喺室內，既保護屋企人，又保護樓下每位街坊同清潔、救援人員。",
+                                              "en":  "Strong typhoon winds can blow loose pots off balconies and hurt people below. Bringing items inside, locking windows, and staying indoors protects everyone!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-17",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（期末綜合應用：社區問題解決與 3R）／ MO DSEDJ 品德與公民小三（參與改善社區環境）",
+                          "thinkingSkill":  "分析社區廢物成因並提出符合 3R 的可行改善方案",
+                          "visualEmoji":  "🏞️🗑️🧴💦 🤔💡♻️",
+                          "prompt":  {
+                                         "zh-Hant":  "你留意到屋邨公園每逢星期日傍晚，垃圾桶都塞滿飲剩一半嘅膠樽飲品，搞到周圍有蚊蟲。如果想從根本幫社區解決問題，邊個社區方案最有效？",
+                                         "en":  "You notice that every Sunday evening, your estate playground bins overflow with half-full plastic drink bottles, attracting insects. Which community solution solves the root problem best?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你留意到屋邨公園每個星期日傍晚，垃圾桶都塞滿飲剩一半嘅膠樽飲品，周圍惹蚊蟲。邊個社區方案最有效解決問題？",
+                                             "en":  "Your estate playground bins overflow every Sunday with half-full plastic drink bottles, attracting bugs. Which community solution solves this best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "搬走公園所有垃圾桶，叫大家唔好飲水",
+                                                          "叫大家將飲剩嘅糖水倒落花槽入面",
+                                                          "建議街坊自備水壺善用飲水機（源頭減廢），同時寫信向管理處建議喺回收箱旁加貼「倒清沖洗、乾淨回收」海報",
+                                                          "買幾個特大垃圾桶照樣裝晒啲未飲完嘅膠樽"
+                                                      ],
+                                          "en":  [
+                                                     "Remove all bins and tell kids not to drink water at the park",
+                                                     "Tell everyone to pour sugary drinks into the flowerbeds",
+                                                     "Encourage families to bring reusable bottles for water fountains (Reduce) and propose posters by bins reminding people to empty and rinse for recycling",
+                                                     "Just buy giant rubbish bins so more wasted bottles fit inside"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "真正解決社區問題要搵出根源！一來鼓勵大家自備水壺「源頭減廢」，二來透過海報提示大家先倒清先回收，令公園更乾淨又減輕清潔人員負擔！",
+                                              "en":  "Great community problem-solving tackles the root cause! Bringing reusable bottles reduces plastic waste, while clear posters promote clean recycling."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-18",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（期末綜合應用：數碼安全與友誼兩難）／ MO DSEDJ 品德與公民小三（網絡安全與誠實原則）",
+                          "thinkingSkill":  "在友情壓力下堅守帳號私隱與安全原則",
+                          "visualEmoji":  "💻🔑 👦❓👦 + 💬⚠️",
+                          "prompt":  {
+                                         "zh-Hant":  "好朋友阿朗話唔記得帶課本，想問你拎學校學習平台嘅登入密碼睇功課；同時平台聊天室有個唔識嘅帳號問你哋幾點放學。點處理最妥當？",
+                                         "en":  "Your good friend Long forgot his book and asks for your school learning-app password to copy homework, while an unknown account in chat asks what time school ends. How should you handle both?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "好朋友阿朗問你拎學校學習平台嘅密碼睇功課，同時聊天室有個唔識嘅帳號問你幾點放學。點處理最妥當？",
+                                             "en":  "Your friend Long asks for your school learning-app password, while a stranger in the chat asks what time school ends. What is the safest response?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "溫柔拒絕分享密碼，提議直接影課本嗰頁傳畀阿朗或者一齊溫習；對唔識嘅帳號就唔回覆，截圖話畀老師同家長知",
+                                                          "既然係好朋友就即刻畀密碼佢，順便答埋陌生人幾點放學",
+                                                          "為免傷感情畀密碼阿朗，但叫佢千祈唔好話畀人聽",
+                                                          "鬧走阿朗唔理佢，然後繼續同陌生人傾偈"
+                                                      ],
+                                          "en":  [
+                                                     "Politely refuse sharing your password and offer to send a photo of the textbook page or study together; ignore the stranger, take a screenshot, and tell parents or teachers",
+                                                     "Give your password to Long because he is a friend, and answer the stranger politely",
+                                                     "Share your password secretly as long as Long promises not to tell",
+                                                     "Get angry at Long and keep chatting with the stranger"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "幫朋友有好多安全又真誠嘅方法（例如借課本睇或一齊做），絕對唔需要交出密碼！面對打探放學時間嘅陌生帳號更要即刻截圖求助大人。",
+                                              "en":  "You can help a friend safely—like sharing a photo of the textbook page—without ever sharing passwords! Never tell strangers your school schedule; report it to an adult."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-19",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（期末綜合應用：大灣區文化探索與負責任旅遊）／ MO DSEDJ 常識小三（澳門文化與綠色出行）",
+                          "thinkingSkill":  "綜合運用交通、文化禮儀及環保知識規劃港澳一日遊",
+                          "visualEmoji":  "🚌🌉 🇲🇴🏛️ 🥧🌿",
+                          "prompt":  {
+                                         "zh-Hant":  "你幫屋企規劃週末由香港經港珠澳大橋去澳門一日遊，想參觀大三巴牌坊同食葡撻。以下邊個計劃兼顧咗環保交通、文化尊重同健康飲食？",
+                                         "en":  "You are helping plan a family weekend trip from Hong Kong to Macau via the HZMB to see the Ruins of St. Paul\u0027s and try egg tarts. Which plan is eco-friendly, respectful, and balanced?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你幫屋企規劃週末由香港經港珠澳大橋去澳門一日遊，參觀大三巴牌坊同食葡撻。邊個計劃最兼顧環保、文化禮儀同健康？",
+                                             "en":  "You are helping plan a family day trip from Hong Kong to Macau via the bridge to see the Ruins of St. Paul\u0027s and try egg tarts. Which plan is smartest?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "每人買六個葡撻食晒佢當正餐，唔飲水",
+                                                          "喺大三巴石階邊跑邊大叫，用膠袋裝滿垃圾留喺長凳",
+                                                          "搭口岸穿梭巴士「金巴」過橋省資源，去大三巴唔帶水壺逐次買支裝水",
+                                                          "搭「金巴」公共交通經大橋過澳門，自備水壺同手帕，參觀大三巴時輕聲守禮愛護古蹟，並同家人分食葡撻試本地特色"
+                                                      ],
+                                          "en":  [
+                                                     "Eat six egg tarts each for lunch without drinking water",
+                                                     "Run and shout on the heritage steps and leave snack wrappers on benches",
+                                                     "Take the shuttle bus across the bridge, but buy disposable water bottles at every corner",
+                                                     "Take the shuttle bus over the bridge, bring reusable water bottles, admire the heritage site respectfully without littering, and share egg tarts with family"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "呢個計劃太棒喇！搭「金巴」公共交通低碳環保，自備水壺減廢，參觀世界遺產守禮愛護古蹟，仲同屋企人分享葡撻唔浪費又健康！",
+                                              "en":  "What a well-rounded plan! Public shuttle buses lower emissions, reusable bottles cut plastic waste, quiet manners protect heritage, and sharing egg tarts prevents overeating!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P3-20",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8歲）",
+                                             "en":  "P3 / Grade 3 (Age 8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P3（期末綜合應用：社區共享空間與公平協商）／ MO DSEDJ 品德與公民小三（解決衝突與公平）",
+                          "thinkingSkill":  "面對社區公共資源爭執時以公平協商達致雙贏",
+                          "visualEmoji":  "🏀🏟️ 👦👧⏳ 🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "屋邨只有一個籃球場，兩班高年級同學打完一場又話唔走，旁邊仲有一班小三同學等咗好耐想玩。你提出咩解決方法最公平又有共融精神？",
+                                         "en":  "Your housing estate has only one basketball court. Older kids keep playing without rotating while younger P3 kids have waited a long time. What is the fairest solution?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋邨只有一個籃球場，大哥哥打完一場又想繼續霸住場，旁邊一班小三同學等咗好耐。咩解決方法最公平？",
+                                             "en":  "Your estate has one basketball court, and older kids want to stay on it all afternoon while P3 kids are waiting. What is the fairest solution?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "衝入球場搶走佢哋個籃球",
+                                                          "禮貌同大哥哥協商定下「輪流制」（例如每場打 15 分鐘或打半場交替），甚至邀請一齊分隊練習傳球，大家共享球場",
+                                                          "因為佢哋年紀大啲，永遠讓晒畀佢哋玩，細路仔唔好入去",
+                                                          "坐喺場邊不停噓佢哋趕走佢哋"
+                                                      ],
+                                          "en":  [
+                                                     "Run onto the court and snatch their basketball",
+                                                     "Politely agree on a fair rotation (such as 15 minutes per group or sharing half-courts) so everyone gets a turn",
+                                                     "Give up completely because older kids own the court",
+                                                     "Boo from the sidelines to force them to leave"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "屋邨籃球場係所有街坊共享嘅公共設施！用有禮貌嘅溝通訂立「計時或計分輪換」或者分半場一齊玩，既遵守公平原則又維繫鄰里和諧。",
+                                              "en":  "Community courts belong to all neighbours! Polite negotiation—like timed turns or sharing half-courts—keeps play fair and friendly for all ages."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

@@ -45,11 +45,16 @@
     ["locked", "ready", "open_common", "open_delight", "open_legendary"].forEach(st => {
       urls.push(`../assets/skins/teal_demon/chest/${st}.svg`);
     });
+    urls.push("assets/characters/play_sister.jpg", "assets/characters/play_hero.jpg");
     preloadImages(urls);
   }
 
   function preloadSessionAssets(qs) {
-    const urls = qs.filter(q => q.visualAsset).map(q => `../assets/${q.visualAsset}`);
+    const urls = [];
+    qs.forEach(q => {
+      if (q.visualImage) urls.push(q.visualImage);
+      else if (q.visualAsset) urls.push(`../assets/${q.visualAsset}`);
+    });
     preloadImages(urls);
   }
 
@@ -173,7 +178,7 @@
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
   }
 
-  // ---------- Data Loader ----------
+  // ---------- Data Loader (V2 reads ../data/questions/ so old /data/ & /demo/ stay untouched) ----------
   async function loadAllData() {
     if (location.protocol !== "file:") {
       try {
@@ -1156,13 +1161,15 @@
       ? t("quiz.bonusHeader", { current: session.qIndex + 1 })
       : t("quiz.basicHeader", { current: session.qIndex + 1, total: list.length });
 
-    // Preload next question's asset proactively too
-    if (list[session.qIndex + 1]?.visualAsset) preloadSessionAssets([list[session.qIndex + 1]]);
+    // Preload next question's 3D visualImage or asset proactively too
+    if (list[session.qIndex + 1]) preloadSessionAssets([list[session.qIndex + 1]]);
 
     const is3DPhoto = q.visualAsset && /\.(jpg|jpeg|png|webp)$/i.test(q.visualAsset);
-    const visualBlock = q.visualAsset
-      ? `<div class="q-visual-wrap" id="qVisualWrap"><img class="q-visual ${is3DPhoto ? "scene-3d" : "iq-hero"}" id="qVisualImg" src="${assetVisual(q.visualAsset)}" width="360" height="270" decoding="sync" loading="eager" alt="question illustration" /></div>`
-      : buildRichVisualFallback(q);
+    const visualBlock = q.visualImage
+      ? `<img class="q-visual-img" id="qVisualImg" src="${q.visualImage}" decoding="sync" loading="eager" alt="question 3D illustration" />`
+      : q.visualAsset
+        ? `<div class="q-visual-wrap" id="qVisualWrap"><img class="q-visual ${is3DPhoto ? "scene-3d" : "iq-hero"}" id="qVisualImg" src="${assetVisual(q.visualAsset)}" width="360" height="270" decoding="sync" loading="eager" alt="question illustration" /></div>`
+        : buildRichVisualFallback(q);
 
     const maxOptLen = Math.max(...opts.map(o => String(o).length));
     // Unified 2x2 grid for ALL 4-option questions (regardless of text length!), 3-col for short 3-option K1-K3
@@ -1205,12 +1212,13 @@
       </div>
     `;
 
-    // Safe image error fallback so IQ / SVG cards NEVER render blank
+    // Safe image error fallback so visual cards NEVER render blank
     const vImg = document.getElementById("qVisualImg");
     if (vImg) {
       vImg.onerror = () => {
         const wrap = document.getElementById("qVisualWrap");
         if (wrap) wrap.outerHTML = buildRichVisualFallback(q);
+        else vImg.outerHTML = buildRichVisualFallback(q);
       };
     }
 
@@ -1358,31 +1366,31 @@
       return;
     }
 
-    const playingSceneSrc = getCharImg(levelRoleId, "playing_tv");
+    const isSisterScene = session.level === 1;
+    const playingSceneSrc = isSisterScene
+      ? "assets/characters/play_sister.jpg"
+      : "assets/characters/play_hero.jpg";
+    const screenModeCls = isSisterScene ? "mode-sister" : "mode-hero";
     const dadWarnBadge = isWarn
-      ? `<img class="tv-dad-pop" src="${getCharImg("dad", "gentle_warn")}" alt="${getCharName("dad")}" />`
+      ? `<img class="play-scene-dad" src="${getCharImg("dad", "gentle_warn")}" alt="${getCharName("dad")}" />`
       : "";
+    const miniLabel = state.lang === "zh-Hant" ? "剩餘時間" : "TIME LEFT";
 
     screen.innerHTML = `
       <div class="play-room-wrap">
-        <div class="play-center-stage">
-          <!-- TV Displaying Live Remaining Playtime -->
-          <div class="tv-unit">
-            <div class="tv-bezel">
-              <div class="tv-screen ${isWarn ? "warn" : ""}">
-                <div class="tv-screen-label">🎮 ${t("playTimer.remainingLabel")}</div>
-                <div class="tv-digits" id="playClock">${fmtMMSS(session.playRemainingSec)}</div>
-              </div>
-              <div class="tv-led"></div>
-            </div>
-            <div class="tv-stand-neck"></div>
-            <div class="tv-console"></div>
-            ${dadWarnBadge}
-          </div>
+        <div class="play-scene-header">
+          <span class="play-scene-pill ${isWarn ? "warn" : ""}">🎮 ${t("playTimer.remainingLabel")}</span>
+          <span class="mascot-role-tag" style="margin:0">${getCharName(levelRoleId)}</span>
+        </div>
 
-          <!-- Character Centered: Cross-legged 3/4 Back-View with PS5 Controller, Big White Oval Rug & Big Cola Cup -->
-          <div class="play-gamer-stage">
-            <img class="play-gamer-img" src="${playingSceneSrc}" decoding="sync" alt="${getCharName(levelRoleId)}" />
+        <div class="play-center-stage">
+          <div class="play-scene-card">
+            <img class="play-scene-img" src="${playingSceneSrc}" decoding="sync" loading="eager" alt="${getCharName(levelRoleId)}" />
+            <div class="play-screen-overlay ${screenModeCls} ${isWarn ? "warn" : ""}">
+              <div class="play-screen-mini-lbl">${miniLabel}</div>
+              <div class="play-screen-digits" id="playClock">${fmtMMSS(session.playRemainingSec)}</div>
+            </div>
+            ${dadWarnBadge}
           </div>
         </div>
 
@@ -1470,6 +1478,85 @@
       body.classList.toggle("collapsed");
       document.getElementById("demoChevron").textContent = body.classList.contains("collapsed") ? "▸" : "▾";
     };
+
+    const demo3dBtn = document.getElementById("dtDemo3D");
+    if (demo3dBtn) {
+      demo3dBtn.onclick = () => {
+        const pool = [];
+        Object.values(DATA.banks || {}).forEach(bank => {
+          (bank.questions || []).forEach(item => {
+            if (item.visualImage) {
+              pool.push({
+                ...item,
+                subject: item.subject || bank.subject,
+                grade: item.grade || (bank.grade === "L2-L3" ? `L${item.level || 2}` : bank.grade)
+              });
+            }
+          });
+        });
+        if (pool.length === 0) return;
+        const picked = shuffle(pool).slice(0, 4);
+        preloadSessionAssets(picked);
+        const info = getAgeInfo(state);
+        session = {
+          grade: info.grade,
+          level: info.level,
+          basicQuestions: picked,
+          bonusQuestions: [],
+          qIndex: 0,
+          basicCorrect: 0,
+          bonusCorrect: 0,
+          earnedMinutes: BASIC_FLOOR_MIN,
+          streak: 0,
+          answered: false,
+          selectedIdx: -1,
+          bonusStage: 0,
+          actionCard: null,
+          chestResult: null,
+          chestOpened: false,
+          playRemainingSec: 0,
+          warned5Min: false
+        };
+        view = "basic_quiz";
+        render();
+        showToast(state.lang === "zh-Hant"
+          ? `🖼️ 已從 ${pool.length} 張 3D 題庫隨機抽出 4 題！`
+          : `🖼️ Picked 4 random 3D-illustrated questions (out of ${pool.length})!`);
+      };
+    }
+
+    const previewPlayBtn = document.getElementById("dtPreviewPlay");
+    if (previewPlayBtn) {
+      let nextPreviewLevel = 1;
+      previewPlayBtn.onclick = () => {
+        const useLv = nextPreviewLevel;
+        nextPreviewLevel = useLv === 1 ? 2 : 1;
+        session = {
+          grade: useLv === 1 ? "K2" : "P2",
+          level: useLv,
+          basicQuestions: [],
+          bonusQuestions: [],
+          qIndex: 0,
+          basicCorrect: 4,
+          bonusCorrect: 0,
+          earnedMinutes: 30,
+          streak: 0,
+          answered: false,
+          selectedIdx: -1,
+          bonusStage: 0,
+          actionCard: null,
+          chestResult: null,
+          chestOpened: false,
+          playRemainingSec: 30 * 60,
+          warned5Min: false
+        };
+        view = "play_timer";
+        render();
+        showToast(useLv === 1
+          ? "🎮 預覽：小魔王妹妹（Level 1 · 平板倒數）— 再撳可切換主角！"
+          : "🎮 預覽：小魔王主角（Level 2–3 · 電視倒數）— 再撳可切換妹妹！");
+      };
+    }
 
     document.getElementById("dtSkipCooldown").onclick = () => {
       state.cooldownUntil = 0;

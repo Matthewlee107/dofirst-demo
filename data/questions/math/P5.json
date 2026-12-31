@@ -1,618 +1,838 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "math",
-  "subjectName": {
-    "zh-Hant": "數學",
-    "en": "Math"
-  },
-  "grade": "P5",
-  "level": 3,
-  "age": 10,
-  "curriculumScope": "香港 EDB《小學數學課程》(5N / 5M / 5S / 5D) ＆ 澳門 DSEDJ《基本學力要求》(小五生活應用)",
-  "questions": [
-    {
-      "id": "MATH-P5-01",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N2（異分母分數加減）/ MO DSEDJ 小五（分數生活應用）",
-      "thinkingSkill": "睇量杯刻度理解異分母通分與剩餘量",
-      "visualAsset": "question-visuals/l3_b03_juice.svg",
-      "visualEmoji": "🫗 1整壺 − 1/2 − 1/4",
-      "prompt": {
-        "zh-Hant": "枱面有一滿壺果汁，哥哥飲咗 1/2 壺，妹妹再飲咗 1/4 壺。望下量杯刻度，成壺果汁仲剩幾分之幾？",
-        "en": "From a full pitcher of juice, brother drank 1/2 and sister drank 1/4. Look at the markings — how much juice is left?"
-      },
-      "speechText": {
-        "zh-Hant": "一滿壺果汁，哥哥飲咗二分之一壺，妹妹飲咗四分之一壺，成壺果汁仲剩低幾分之幾？",
-        "en": "From a full pitcher of juice, brother drank one half and sister drank one quarter. How much is left?"
-      },
-      "options": {
-        "zh-Hant": ["1/4 壺", "1/3 壺", "2/4 壺", "3/4 壺"],
-        "en": ["1/4 pitcher", "1/3 pitcher", "2/4 pitcher", "3/4 pitcher"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "將成壺果汁睇成 4 格：哥哥飲咗一半即係 2 格（2/4），妹妹飲咗 1 格（1/4），最後仲剩 1 格，即係 1/4 壺！",
-        "en": "Picture 4 equal parts: brother drank 2 parts (1/2), sister drank 1 part (1/4), leaving 1 part (1/4)!"
-      }
-    },
-    {
-      "id": "MATH-P5-02",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N4（小數乘法應用）/ MO DSEDJ 小五（小數生活解題）",
-      "thinkingSkill": "真實超市消費比較（小數乘法計算總容量）",
-      "visualAsset": "question-visuals/l3_b04_supermarket.svg",
-      "visualEmoji": "🛒 $18｜A: 1.5升 vs B: 0.35升×4盒",
-      "prompt": {
-        "zh-Hant": "超市兩款飲品都賣 $18：A 款係 1 大枝 1.5 公升；B 款係 4 細盒，每盒 0.35 公升。邊一款飲到多啲？",
-        "en": "Both cost $18: Option A is one 1.5 L bottle; Option B is four 0.35 L packs. Which gives more juice?"
-      },
-      "speechText": {
-        "zh-Hant": "超市兩款飲品都係賣十八元：A 款一枝一點五公升；B 款四盒每盒零點三五公升。買邊款會飲到多啲？",
-        "en": "Both cost 18 dollars: Option A has 1.5 liters, and Option B has four packs of 0.35 liters. Which has more?"
-      },
-      "options": {
-        "zh-Hant": ["A 款多啲（1.5 公升）", "B 款多啲（共 1.4 公升）", "兩款一樣多", "B 款多啲（共 1.8 公升）"],
-        "en": ["Option A (1.5 L)", "Option B (1.4 L)", "Exact same", "Option B (1.8 L)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "B 款一共係 4 × 0.35 = 1.4 公升，比 A 款嘅 1.5 公升少咗 0.1 公升，所以買 A 款抵飲啲！",
-        "en": "Option B totals 4 × 0.35 = 1.4 L, which is less than Option A's 1.5 L!"
-      }
-    },
-    {
-      "id": "MATH-P5-03",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N2（異分母分數加法）/ MO DSEDJ 小五（異分母分數通分相加）",
-      "thinkingSkill": "喺烘焙煮食中將唔同大小份數轉成相同分母後相加",
-      "visualEmoji": "🥛 1/3杯 + 1/6杯",
-      "prompt": {
-        "zh-Hant": "媽媽整木糠布甸同班戟：布甸用咗 1/3 杯牛奶，班戟用咗 1/6 杯牛奶。兩樣一共用咗幾分之幾杯牛奶？",
-        "en": "Mom uses 1/3 cup of milk for a Macau serradura pudding and 1/6 cup for pancakes. How much milk did she use altogether?"
-      },
-      "speechText": {
-        "zh-Hant": "整布甸用咗三分之一杯牛奶，整班戟用咗六分之一杯牛奶，一共用咗幾分之幾杯牛奶？",
-        "en": "Mom uses one-third cup of milk for pudding and one-sixth cup for pancakes. How much milk is that in total?"
-      },
-      "options": {
-        "zh-Hant": ["2/9 杯", "1/4 杯", "1/2 杯", "2/3 杯"],
-        "en": ["2/9 cup", "1/4 cup", "1/2 cup", "2/3 cup"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "把 1/3 睇成 2/6：2/6 加 1/6 等於 3/6，剛好係半杯（1/2 杯）！",
-        "en": "1/3 is the same as 2/6. Adding 2/6 + 1/6 gives 3/6, which simplifies to 1/2 cup!"
-      }
-    },
-    {
-      "id": "MATH-P5-04",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N2（異分母分數減法）/ MO DSEDJ 小五（異分母分數生活減法）",
-      "thinkingSkill": "由行山徑路程差計算剩餘距離",
-      "visualEmoji": "🥾 全長 3/4公里 − 已行 1/2公里",
-      "prompt": {
-        "zh-Hant": "一家大細去大嶼山行山，一條小徑全長 3/4 公里，已經行咗 1/2 公里。仲要行幾多公里先到終點？",
-        "en": "A family trail on Lantau Island is 3/4 km long. You have already walked 1/2 km. How far is left to reach the end?"
-      },
-      "speechText": {
-        "zh-Hant": "行山徑全長四分之三公里，已經行咗二分之一公里，仲有幾多公里先到終點？",
-        "en": "A trail is three-quarters of a kilometer long and you walked half a kilometer. How much farther is left?"
-      },
-      "options": {
-        "zh-Hant": ["1/8 公里", "1/2 公里", "2/3 公里", "1/4 公里"],
-        "en": ["1/8 km", "1/2 km", "2/3 km", "1/4 km"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "1/2 公里即係 2/4 公里；3/4 − 2/4 = 1/4 公里！",
-        "en": "1/2 km equals 2/4 km, so 3/4 − 2/4 = 1/4 km left!"
-      }
-    },
-    {
-      "id": "MATH-P5-05",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N2（異分母分數加法）/ MO DSEDJ 小五（分數長度合併）",
-      "thinkingSkill": "用擴分將五分之幾變成十分之幾再合併",
-      "visualEmoji": "🎀 紅絲帶 2/5米 + 藍絲帶 3/10米",
-      "prompt": {
-        "zh-Hant": "做班際壁報需要把絲帶駁長：紅絲帶長 2/5 米，藍絲帶長 3/10 米。兩條拼埋一共有幾多米？",
-        "en": "For a class noticeboard, you join 2/5 m of red ribbon with 3/10 m of blue ribbon. What is their combined length?"
-      },
-      "speechText": {
-        "zh-Hant": "紅絲帶長五分之二米，藍絲帶長十分之三米，兩條拼埋一共幾多米？",
-        "en": "You join two-fifths of a meter of red ribbon and three-tenths of a meter of blue ribbon. What is the total length?"
-      },
-      "options": {
-        "zh-Hant": ["7/10 米", "5/15 米", "1/2 米", "9/10 米"],
-        "en": ["7/10 m", "5/15 m", "1/2 m", "9/10 m"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "把 2/5 擴分成 4/10，再加 3/10 等於 7/10 米！",
-        "en": "Convert 2/5 to 4/10, then 4/10 + 3/10 = 7/10 m!"
-      }
-    },
-    {
-      "id": "MATH-P5-06",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N4（小數乘整數）/ MO DSEDJ 小五（小數乘法購物）",
-      "thinkingSkill": "心算 $8.5 × 4（先計整數元再計毫子）",
-      "visualEmoji": "🥭 $8.5 × 4個",
-      "prompt": {
-        "zh-Hant": "生果檔嘅香甜呂宋芒每個賣 $8.5，爸爸買咗 4 個返屋企做甜品，一共要幾多錢？",
-        "en": "Sweet mangoes at the fruit stall cost $8.50 each. Dad buys 4 mangoes for dessert. How much does he pay?"
-      },
-      "speechText": {
-        "zh-Hant": "生果檔每個芒果賣八元半，爸爸買咗四個，一共要幾多錢？",
-        "en": "Mangoes cost 8 dollars 50 cents each. Dad buys 4 of them. How much does he pay?"
-      },
-      "options": {
-        "zh-Hant": ["$32", "$33.5", "$34", "$36"],
-        "en": ["$32.00", "$33.50", "$34.00", "$36.00"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "先計 4 個 $8 = $32，再計 4 個 $0.5 = $2，夾埋 $32 + $2 = $34！",
-        "en": "4 × $8 = $32 and 4 × $0.50 = $2; together $32 + $2 = $34!"
-      }
-    },
-    {
-      "id": "MATH-P5-07",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N4（兩位小數乘整數）/ MO DSEDJ 小五（小數乘法重量計算）",
-      "thinkingSkill": "由四分之一公斤（0.25 kg）倍數理解小數乘法",
-      "visualEmoji": "🍘 0.25公斤 × 6包",
-      "prompt": {
-        "zh-Hant": "每大包紫菜脆片重 0.25 公斤，小賣部一次過買咗 6 包，一共有幾多公斤重？",
-        "en": "Each big pack of crispy seaweed weighs 0.25 kg. The tuck shop orders 6 packs. What is the total weight?"
-      },
-      "speechText": {
-        "zh-Hant": "每包紫菜重零點二五公斤，買咗六包一共重幾多公斤？",
-        "en": "Each pack weighs 0.25 kilograms. What is the total weight of 6 packs?"
-      },
-      "options": {
-        "zh-Hant": ["0.15 公斤", "1.25 公斤", "1.4 公斤", "1.5 公斤"],
-        "en": ["0.15 kg", "1.25 kg", "1.4 kg", "1.5 kg"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "4 包 0.25 公斤剛好等於 1 公斤，剩低 2 包係 0.5 公斤，加埋一共 1.5 公斤！",
-        "en": "4 packs of 0.25 kg make 1 kg, and 2 more packs make 0.5 kg — 1.5 kg in total!"
-      }
-    },
-    {
-      "id": "MATH-P5-08",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5N4（小數除法比價）/ MO DSEDJ 小五（小數與生活消費精算）",
-      "thinkingSkill": "將不同包裝換算成「每個價錢」比較邊款更抵買",
-      "visualEmoji": "🥐 甲袋: 3個$13.5 vs 乙袋: 5個$20",
-      "prompt": {
-        "zh-Hant": "餅店兩款餐包優惠：甲袋 3 個賣 $13.5，乙袋 5 個賣 $20。邊一袋平均每個餐包平啲？",
-        "en": "Two bun packs are on sale: Pack A has 3 buns for $13.50, and Pack B has 5 buns for $20.00. Which pack is cheaper per bun?"
-      },
-      "speechText": {
-        "zh-Hant": "甲袋三個餐包賣十三元半，乙袋五個餐包賣二十元，買邊一袋平均每個餐包平啲？",
-        "en": "Pack A has 3 buns for 13.50 dollars, and Pack B has 5 buns for 20 dollars. Which gives a cheaper price per bun?"
-      },
-      "options": {
-        "zh-Hant": ["甲袋平啲（每個 $4.5）", "乙袋平啲（每個 $4.0）", "兩袋每個價錢一樣", "甲袋平啲（每個 $3.5）"],
-        "en": ["Pack A ($4.50 each)", "Pack B ($4.00 each)", "Same price per bun", "Pack A ($3.50 each)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "甲袋平均每個：$13.5 ÷ 3 = $4.5；乙袋平均每個：$20 ÷ 5 = $4.0，所以乙袋每個平 $0.5！",
-        "en": "Pack A costs $13.50 ÷ 3 = $4.50 per bun, while Pack B costs $20 ÷ 5 = $4.00 per bun — Pack B is cheaper!"
-      }
-    },
-    {
-      "id": "MATH-P5-09",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5M1（平行四邊形面積割補概念）/ MO DSEDJ 小五（圖形轉化理解面積）",
-      "thinkingSkill": "用「剪下左邊三角移去右邊拼成長方形」直覺理解平行四邊形面積",
-      "visualEmoji": "▱ 剪角拼成長 5厘米 × 闊 3厘米長方形",
-      "prompt": {
-        "zh-Hant": "喺 1 平方厘米方格紙上，你將一個平行四邊形左邊突出來嘅直角三角形剪落嚟，移去右邊啱啱好拼成一個 5 厘米 × 3 厘米嘅長方形。原本平行四邊形面積係幾多？",
-        "en": "On a 1 cm² grid, you cut the overhanging triangle off one end of a parallelogram and slide it to the other end to form a 5 cm × 3 cm rectangle. What is the parallelogram's area?"
-      },
-      "speechText": {
-        "zh-Hant": "將一個平行四邊形剪一隻角移去另一邊，剛好拼成一個五厘米乘三厘米嘅長方形，原本平行四邊形面積係幾多平方厘米？",
-        "en": "By moving one triangle from one end of a parallelogram to the other, you form a 5 cm by 3 cm rectangle. What is the area?"
-      },
-      "options": {
-        "zh-Hant": ["8 平方厘米", "12 平方厘米", "15 平方厘米", "16 平方厘米"],
-        "en": ["8 cm²", "12 cm²", "15 cm²", "16 cm²"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "剪過去拼番好，紙張大細無增無減！拼出嘅長方形佔咗 5 × 3 = 15 格，所以平行四邊形面積都係 15 平方厘米！",
-        "en": "Cutting and sliding doesn't change the paper's area! The 5 × 3 rectangle has 15 square cm, so the parallelogram is 15 cm²!"
-      }
-    },
-    {
-      "id": "MATH-P5-10",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5M1（三角形為長方形一半直覺）/ MO DSEDJ 小五（三角形面積概念）",
-      "thinkingSkill": "由長方形多士對角切開理解三角形佔長方形一半",
-      "visualEmoji": "🥪 長方形多士 36平方厘米 → 對角切一半",
-      "prompt": {
-        "zh-Hant": "一塊長方形多士面積係 36 平方厘米，媽媽沿住對角線一刀切開成兩個一模一樣嘅三角形。其中一塊三角形多士面積係幾多？",
-        "en": "A rectangular slice of toast has an area of 36 cm². Mom cuts it diagonally into 2 identical triangles. What is the area of one triangle?"
-      },
-      "speechText": {
-        "zh-Hant": "一塊面積三十六平方厘米嘅長方形多士，沿對角線切開成兩個一樣嘅三角形，其中一塊三角形面積係幾多？",
-        "en": "A rectangular toast slice has an area of 36 square centimeters and is cut diagonally in half. What is the area of one triangle?"
-      },
-      "options": {
-        "zh-Hant": ["9 平方厘米", "12 平方厘米", "24 平方厘米", "18 平方厘米"],
-        "en": ["9 cm²", "12 cm²", "24 cm²", "18 cm²"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "沿對角線剛好平分兩半，每塊三角形佔長方形面積嘅一半：36 ÷ 2 = 18 平方厘米！",
-        "en": "Cutting diagonally splits the rectangle into two equal halves: 36 ÷ 2 = 18 cm²!"
-      }
-    },
-    {
-      "id": "MATH-P5-11",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5M2（體積與單位正方體概念）/ MO DSEDJ 小五（長方體體積直觀理解）",
-      "thinkingSkill": "由「底層幾多粒積木 × 疊幾多層」建立體積直覺",
-      "visualEmoji": "🧊 底層 (4×3) × 疊2層",
-      "prompt": {
-        "zh-Hant": "用體積 1 立方厘米嘅正方體木粒砌長方體：最底一層排咗長 4 粒、闊 3 粒，一共疊高咗 2 層。呢個長方體用咗幾多粒木粒（即係幾多立方厘米）？",
-        "en": "You build a block using 1 cm³ wooden cubes: the bottom layer is 4 cubes long by 3 cubes wide, stacked 2 layers high. How many cubes (cm³) is it?"
-      },
-      "speechText": {
-        "zh-Hant": "用一立方厘米嘅積木砌長方體，最底一層長四粒、闊三粒，疊高兩層，一共用咗幾多立方厘米積木？",
-        "en": "A block made of 1-cubic-centimeter cubes is 4 cubes long, 3 wide, and 2 layers high. What is its volume?"
-      },
-      "options": {
-        "zh-Hant": ["24 立方厘米", "12 立方厘米", "9 立方厘米", "18 立方厘米"],
-        "en": ["24 cm³", "12 cm³", "9 cm³", "18 cm³"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "先數底層有 4 × 3 = 12 粒積木；疊 2 層就有 12 × 2 = 24 粒，體積係 24 立方厘米！",
-        "en": "The bottom layer holds 4 × 3 = 12 cubes, and 2 layers hold 12 × 2 = 24 cubes (24 cm³)!"
-      }
-    },
-    {
-      "id": "MATH-P5-12",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5M2（體積與容量關係：1 cm³ = 1 mL）/ MO DSEDJ 小五（容積與水）",
-      "thinkingSkill": "由長方體水箱空間明白裝水毫升數與立方厘米相同",
-      "visualEmoji": "🐠 魚缸底 10×5 厘米・水深 4 厘米",
-      "prompt": {
-        "zh-Hant": "一個長方體小魚缸入面長 10 厘米、闊 5 厘米。如果倒入清水令水深去到 4 厘米（每 1 立方厘米等於 1 毫升），入面大約有幾多毫升水？",
-        "en": "A rectangular fish tank is 10 cm long and 5 cm wide inside. Water fills it to a depth of 4 cm. Since 1 cm³ equals 1 mL, how many milliliters of water are inside?"
-      },
-      "speechText": {
-        "zh-Hant": "長方體魚缸長十厘米、闊五厘米，水深去到四厘米，入面一共裝咗幾多毫升水？",
-        "en": "A tank is 10 cm long and 5 cm wide with water 4 cm deep. How many milliliters of water are inside?"
-      },
-      "options": {
-        "zh-Hant": ["100 毫升", "200 毫升", "250 毫升", "400 毫升"],
-        "en": ["100 mL", "200 mL", "250 mL", "400 mL"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "底層每 1 厘米高可裝 10 × 5 = 50 立方厘米水；4 厘米深就裝 50 × 4 = 200 立方厘米，即係 200 毫升！",
-        "en": "Each 1 cm layer holds 10 × 5 = 50 cm³, so 4 cm depth holds 50 × 4 = 200 cm³ = 200 mL!"
-      }
-    },
-    {
-      "id": "MATH-P5-13",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5A1（簡易方程概念）/ MO DSEDJ 小五（天平平衡思維）",
-      "thinkingSkill": "用天平左右兩盤重量相等理解未知數概念",
-      "visualEmoji": "⚖️ 🎁 + 200g ═══ 550g",
-      "prompt": {
-        "zh-Hant": "科學堂玩天平遊戲！天平左邊放咗 1 盒神祕禮物同一個 200 克法碼，右邊放咗 550 克法碼，兩邊啱啱好水平平衡。盒神祕禮物重幾多克？",
-        "en": "On a balanced scale, the left pan has 1 mystery gift box plus a 200 g weight, and the right pan has a 550 g weight. How heavy is the gift box?"
-      },
-      "speechText": {
-        "zh-Hant": "天平左邊放咗一盒神祕禮物加二百克法碼，右邊放咗五百五十克法碼，兩邊平衡。神祕禮物重幾多克？",
-        "en": "A mystery box plus 200 grams balances 550 grams on a scale. How heavy is the mystery box?"
-      },
-      "options": {
-        "zh-Hant": ["250 克", "300 克", "350 克", "750 克"],
-        "en": ["250 g", "300 g", "350 g", "750 g"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "兩邊同時拎走 200 克法碼仍然會保持平衡！右邊剩低 550 − 200 = 350 克，就係禮物嘅重量！",
-        "en": "Take 200 g off both sides to keep it balanced: 550 − 200 = 350 g for the gift box!"
-      }
-    },
-    {
-      "id": "MATH-P5-14",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5A1（兩步簡易方程生活解題）/ MO DSEDJ 小五（列式求未知價錢）",
-      "thinkingSkill": "由總價錢倒推單一件未知文具嘅價錢",
-      "visualEmoji": "🖊️🖊️🖊️ + 📓$12 = 共$36",
-      "prompt": {
-        "zh-Hant": "小健買咗 3 枝一模一樣嘅螢光筆同 1 本賣 $12 嘅筆記簿，收銀機顯示總數係 $36。每枝螢光筆賣幾多錢？",
-        "en": "Kin bought 3 identical highlighters and 1 notebook costing $12. The total bill was $36. How much did each highlighter cost?"
-      },
-      "speechText": {
-        "zh-Hant": "買三枝一樣嘅螢光筆同一本十二元嘅筆記簿，總共三十六元，每枝螢光筆幾多錢？",
-        "en": "3 identical highlighters plus a 12-dollar notebook cost 36 dollars altogether. What is the price of 1 highlighter?"
-      },
-      "options": {
-        "zh-Hant": ["$6", "$12", "$9", "$8"],
-        "en": ["$6", "$12", "$9", "$8"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "從總數 $36 扣走筆記簿嘅 $12，3 枝螢光筆一共賣 $24；每枝就係 $24 ÷ 3 = $8！",
-        "en": "Subtract the $12 notebook from $36 to find 3 highlighters cost $24; $24 ÷ 3 = $8 each!"
-      }
-    },
-    {
-      "id": "MATH-P5-15",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5D1（複合棒形圖解讀）/ MO DSEDJ 小五（複式條形統計圖）",
-      "thinkingSkill": "同時對比複合棒形圖兩組數據嘅差距",
-      "visualEmoji": "📊 游水(男14/女18)・羽毛球(男16/女12)・籃球(男20/女8)",
-      "prompt": {
-        "zh-Hant": "小五男女生最愛運動複合棒形圖顯示：游水（男14、女18）、羽毛球（男16、女12）、籃球（男20、女8）。邊一項運動男女生人數「相差最多」？",
-        "en": "A compound bar chart shows P5 favorite sports: Swimming (14 boys, 18 girls), Badminton (16 boys, 12 girls), Basketball (20 boys, 8 girls). Which sport has the BIGGEST gap between boys and girls?"
-      },
-      "speechText": {
-        "zh-Hant": "複合棒形圖顯示：游水男十四女十八，羽毛球男十六女十二，籃球男二十女八。邊項運動男女生人數相差最多？",
-        "en": "Swimming has 14 boys and 18 girls, Badminton has 16 boys and 12 girls, and Basketball has 20 boys and 8 girls. Which has the biggest difference?"
-      },
-      "options": {
-        "zh-Hant": ["游水", "籃球", "羽毛球", "游水同羽毛球一樣"],
-        "en": ["Swimming", "Basketball", "Badminton", "Swimming and Badminton tie"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "計下每項相差幾多人：游水差 4 人、羽毛球差 4 人、籃球差 20 − 8 = 12 人，所以籃球相差最多！",
-        "en": "Differences: Swimming = 4, Badminton = 4, Basketball = 20 − 8 = 12 — Basketball has the largest gap!"
-      }
-    },
-    {
-      "id": "MATH-P5-16",
-      "tier": "basic",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5（小五・10歲）",
-        "en": "P5 / Grade 5 (Age 10)"
-      },
-      "curriculumStandard": "HK EDB 5D1（複合棒形圖匯總）/ MO DSEDJ 小五（從複式棒形圖取數相加）",
-      "thinkingSkill": "由複合棒形圖篩選出「星期日」一組數據再求總數",
-      "visualEmoji": "📊 兒童區(六45/日55)・科學區(六30/日40)・漫畫區(六50/日35)",
-      "prompt": {
-        "zh-Hant": "中央圖書館周末各區訪客複合棒形圖：兒童區（週六45、週日55）、科學區（週六30、週日40）、漫畫區（週六50、週日35）。「星期日」三個區一共有幾多位訪客？",
-        "en": "A compound bar chart shows weekend library visitors: Kids Zone (Sat 45, Sun 55), Science (Sat 30, Sun 40), Comics (Sat 50, Sun 35). How many visitors came on Sunday in total?"
-      },
-      "speechText": {
-        "zh-Hant": "圖書館複合棒形圖顯示星期日訪客：兒童區五十五人、科學區四十人、漫畫區三十五人。星期日三個區一共有幾多位訪客？",
-        "en": "Sunday library visitors were 55 in Kids Zone, 40 in Science, and 35 in Comics. How many visitors came on Sunday altogether?"
-      },
-      "options": {
-        "zh-Hant": ["130 位", "125 位", "135 位", "120 位"],
-        "en": ["130 visitors", "125 visitors", "135 visitors", "120 visitors"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "只睇星期日嗰組棒形圖：55 + 40 + 35，先加 55 + 35 = 90，再加 40 等於 130 位訪客！",
-        "en": "Add Sunday's bars only: 55 + 35 = 90, plus 40 = 130 visitors!"
-      }
-    },
-    {
-      "id": "MATH-P5-17",
-      "tier": "bonus",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5 期末挑戰（睇圖理解三角形面積）",
-        "en": "P5 Year-End (Visual Triangle Area)"
-      },
-      "curriculumStandard": "HK EDB 5M1（三角形面積概念）/ MO DSEDJ 小五期末（多邊形面積割補理解）",
-      "thinkingSkill": "透過方格紙圖直覺領悟「三角形剛好係長方形一半」，唔靠死背公式",
-      "visualAsset": "question-visuals/l3_x01_triangle_grid.svg",
-      "visualEmoji": "📐 6×4方格紙(24格)內塗色三角形",
-      "prompt": {
-        "zh-Hant": "睇下幅方格紙（每格 1 平方厘米）：成個 6×4 大長方形佔咗 24 格，入面塗色嘅大三角形面積係幾多平方厘米？",
-        "en": "On this 1 cm² grid, the whole 6×4 rectangle covers 24 squares. What is the area of the shaded triangle inside?"
-      },
-      "speechText": {
-        "zh-Hant": "期末應用挑戰！睇下幅方格紙，成個大長方形有二十四格，入面塗色嘅大三角形面積係幾多平方厘米？",
-        "en": "Year-end challenge! The full rectangle covers 24 square centimeters. What is the area of the shaded triangle inside?"
-      },
-      "options": {
-        "zh-Hant": ["10 平方厘米", "12 平方厘米", "16 平方厘米", "24 平方厘米"],
-        "en": ["10 cm²", "12 cm²", "16 cm²", "24 cm²"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "唔使背公式都睇得出！白色兩邊拼埋剛好同塗色三角形一樣大，所以三角形佔整個長方形一半：24 ÷ 2 = 12 平方厘米！",
-        "en": "No memorizing needed! The shaded triangle takes up exactly half of the 24-square rectangle: 24 ÷ 2 = 12 cm²!"
-      }
-    },
-    {
-      "id": "MATH-P5-18",
-      "tier": "bonus",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5 期末挑戰（小數購物兩步找續）",
-        "en": "P5 Year-End (Decimal Shopping)"
-      },
-      "curriculumStandard": "HK EDB 5N4（小數四則混合生活應用）/ MO DSEDJ 小五期末（小數購物解題）",
-      "thinkingSkill": "真實文具店購物估算與小數找續",
-      "visualAsset": "question-visuals/l3_x02_stationery.svg",
-      "visualEmoji": "🖊️$7.5 × 2 + 📓$12.5｜付 $50",
-      "prompt": {
-        "zh-Hant": "文具店入面，原子筆每枝 $7.5、筆記簿每本 $12.5。小明買咗 2 枝筆同 1 本簿，畀咗 $50，應該找返幾多錢？",
-        "en": "Pens cost $7.50 each and notebooks cost $12.50 each. Ming buys 2 pens and 1 notebook with $50. What is his change?"
-      },
-      "speechText": {
-        "zh-Hant": "期末應用挑戰！原子筆每枝七元半、筆記簿每本十二元半。買兩枝筆同一本簿，畀五十元，應該找返幾多錢？",
-        "en": "Year-end challenge! Pens are 7.50 and notebooks are 12.50. Ming buys 2 pens and 1 notebook with 50 dollars. What is his change?"
-      },
-      "options": {
-        "zh-Hant": ["$20.0", "$22.5", "$27.5", "$30.0"],
-        "en": ["$20.00", "$22.50", "$27.50", "$30.00"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "2 枝原子筆 = $7.5 × 2 = $15；加埋筆記簿 $12.5 一共 $27.5；$50 − $27.5 = 找返 $22.5！",
-        "en": "2 pens cost $15, plus $12.50 notebook = $27.50 total. $50 − $27.50 = $22.50 change!"
-      }
-    },
-    {
-      "id": "MATH-P5-19",
-      "tier": "bonus",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5 期末挑戰（異分母兩步剩餘量）",
-        "en": "P5 Year-End (Unlike Fractions Left)"
-      },
-      "curriculumStandard": "HK EDB 5N2（異分母分數加減混合）/ MO DSEDJ 小五期末（分數兩步生活應用）",
-      "thinkingSkill": "將兩個異分母分數通分後，再由整體「1」減出剩餘部分",
-      "visualEmoji": "🍫 1整盤 − 2/5(送老師) − 1/4(送小一)",
-      "prompt": {
-        "zh-Hant": "小五同學家政堂焗咗一大盤朱古力布朗尼，將其中 2/5 送畀老師，1/4 送畀小一學弟妹。全盤布朗尼仲剩返幾分之幾留畀自己班？",
-        "en": "P5 baked a tray of brownies. They gave 2/5 to teachers and 1/4 to P1 buddies. What fraction of the tray is left for their own class?"
-      },
-      "speechText": {
-        "zh-Hant": "期末應用挑戰！一大盤布朗尼送咗五分之二畀老師，四分之一畀小一同學，仲剩幾分之幾留畀自己班？",
-        "en": "Year-end challenge! P5 gave two-fifths of a brownie tray to teachers and one-quarter to P1 students. What fraction is left?"
-      },
-      "options": {
-        "zh-Hant": ["3/9", "13/20", "7/20", "9/20"],
-        "en": ["3/9", "13/20", "7/20", "9/20"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "通分成 20 份：2/5 = 8/20，1/4 = 5/20，一共送出 8/20 + 5/20 = 13/20；成盤 20/20 − 13/20 = 仲剩 7/20！",
-        "en": "Use 20 equal parts: 2/5 = 8/20 and 1/4 = 5/20, so 13/20 was given away. Left over: 20/20 − 13/20 = 7/20!"
-      }
-    },
-    {
-      "id": "MATH-P5-20",
-      "tier": "bonus",
-      "subject": "math",
-      "grade": "P5",
-      "gradeLabel": {
-        "zh-Hant": "P5 期末挑戰（水位上升求石頭體積）",
-        "en": "P5 Year-End (Water Displacement Volume)"
-      },
-      "curriculumStandard": "HK EDB 5M2（排水法與長方體體積）/ MO DSEDJ 小五期末（不規則物體體積）",
-      "thinkingSkill": "由水位上升高度乘魚缸底面積，推算浸入水中物體體積",
-      "visualEmoji": "🪨 魚缸底10×8厘米｜水位 5→7厘米",
-      "prompt": {
-        "zh-Hant": "一個長方體水箱入面長 10 厘米、闊 8 厘米，原本水位高 5 厘米。放一塊完全沉入水底嘅靚石頭後，水位升到 7 厘米。呢塊石頭嘅體積係幾多立方厘米？",
-        "en": "A rectangular tank is 10 cm long and 8 cm wide with water 5 cm deep. Dropping a stone completely underwater raises the water level to 7 cm. What is the volume of the stone?"
-      },
-      "speechText": {
-        "zh-Hant": "期末應用挑戰！長十厘米、闊八厘米嘅水箱原本水深五厘米，放入一塊完全沉底嘅石頭後，水位升到七厘米。石頭體積係幾多立方厘米？",
-        "en": "Year-end challenge! A 10 cm by 8 cm tank has 5 cm of water. Dropping a stone completely underwater raises the water to 7 cm. What is the stone's volume?"
-      },
-      "options": {
-        "zh-Hant": ["80 立方厘米", "400 立方厘米", "560 立方厘米", "160 立方厘米"],
-        "en": ["80 cm³", "400 cm³", "560 cm³", "160 cm³"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "水位升咗 7 − 5 = 2 厘米，升起嗰層水嘅體積就等於石頭體積：10 × 8 × 2 = 160 立方厘米！",
-        "en": "The water rose by 7 − 5 = 2 cm. That risen water layer matches the stone's volume: 10 × 8 × 2 = 160 cm³!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "math",
+    "subjectName":  {
+                        "zh-Hant":  "數學",
+                        "en":  "Math"
+                    },
+    "grade":  "P5",
+    "level":  3,
+    "age":  10,
+    "curriculumScope":  "香港 EDB《小學數學課程》(5N / 5M / 5S / 5D) ＆ 澳門 DSEDJ《基本學力要求》(小五生活應用)",
+    "questions":  [
+                      {
+                          "id":  "MATH-P5-01",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N2（異分母分數加減）/ MO DSEDJ 小五（分數生活應用）",
+                          "thinkingSkill":  "睇量杯刻度理解異分母通分與剩餘量",
+                          "visualAsset":  "question-visuals/l3_b03_juice.svg",
+                          "visualEmoji":  "🫗 1整壺 − 1/2 − 1/4",
+                          "prompt":  {
+                                         "zh-Hant":  "枱面有一滿壺果汁，哥哥飲咗 1/2 壺，妹妹再飲咗 1/4 壺。望下量杯刻度，成壺果汁仲剩幾分之幾？",
+                                         "en":  "From a full pitcher of juice, brother drank 1/2 and sister drank 1/4. Look at the markings — how much juice is left?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "一滿壺果汁，哥哥飲咗二分之一壺，妹妹飲咗四分之一壺，成壺果汁仲剩低幾分之幾？",
+                                             "en":  "From a full pitcher of juice, brother drank one half and sister drank one quarter. How much is left?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "1/4 壺",
+                                                          "1/3 壺",
+                                                          "2/4 壺",
+                                                          "3/4 壺"
+                                                      ],
+                                          "en":  [
+                                                     "1/4 pitcher",
+                                                     "1/3 pitcher",
+                                                     "2/4 pitcher",
+                                                     "3/4 pitcher"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "將成壺果汁睇成 4 格：哥哥飲咗一半即係 2 格（2/4），妹妹飲咗 1 格（1/4），最後仲剩 1 格，即係 1/4 壺！",
+                                              "en":  "Picture 4 equal parts: brother drank 2 parts (1/2), sister drank 1 part (1/4), leaving 1 part (1/4)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-02",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N4（小數乘法應用）/ MO DSEDJ 小五（小數生活解題）",
+                          "thinkingSkill":  "真實超市消費比較（小數乘法計算總容量）",
+                          "visualAsset":  "question-visuals/l3_b04_supermarket.svg",
+                          "visualEmoji":  "🛒 $18｜A: 1.5升 vs B: 0.35升×4盒",
+                          "prompt":  {
+                                         "zh-Hant":  "超市兩款飲品都賣 $18：A 款係 1 大枝 1.5 公升；B 款係 4 細盒，每盒 0.35 公升。邊一款飲到多啲？",
+                                         "en":  "Both cost $18: Option A is one 1.5 L bottle; Option B is four 0.35 L packs. Which gives more juice?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "超市兩款飲品都係賣十八元：A 款一枝一點五公升；B 款四盒每盒零點三五公升。買邊款會飲到多啲？",
+                                             "en":  "Both cost 18 dollars: Option A has 1.5 liters, and Option B has four packs of 0.35 liters. Which has more?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A 款多啲（1.5 公升）",
+                                                          "B 款多啲（共 1.4 公升）",
+                                                          "兩款一樣多",
+                                                          "B 款多啲（共 1.8 公升）"
+                                                      ],
+                                          "en":  [
+                                                     "Option A (1.5 L)",
+                                                     "Option B (1.4 L)",
+                                                     "Exact same",
+                                                     "Option B (1.8 L)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "B 款一共係 4 × 0.35 = 1.4 公升，比 A 款嘅 1.5 公升少咗 0.1 公升，所以買 A 款抵飲啲！",
+                                              "en":  "Option B totals 4 × 0.35 = 1.4 L, which is less than Option A\u0027s 1.5 L!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-03",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N2（異分母分數加法）/ MO DSEDJ 小五（異分母分數通分相加）",
+                          "thinkingSkill":  "喺烘焙煮食中將唔同大小份數轉成相同分母後相加",
+                          "visualEmoji":  "🥛 1/3杯 + 1/6杯",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽整木糠布甸同班戟：布甸用咗 1/3 杯牛奶，班戟用咗 1/6 杯牛奶。兩樣一共用咗幾分之幾杯牛奶？",
+                                         "en":  "Mom uses 1/3 cup of milk for a Macau serradura pudding and 1/6 cup for pancakes. How much milk did she use altogether?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "整布甸用咗三分之一杯牛奶，整班戟用咗六分之一杯牛奶，一共用咗幾分之幾杯牛奶？",
+                                             "en":  "Mom uses one-third cup of milk for pudding and one-sixth cup for pancakes. How much milk is that in total?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "2/9 杯",
+                                                          "1/4 杯",
+                                                          "1/2 杯",
+                                                          "2/3 杯"
+                                                      ],
+                                          "en":  [
+                                                     "2/9 cup",
+                                                     "1/4 cup",
+                                                     "1/2 cup",
+                                                     "2/3 cup"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "把 1/3 睇成 2/6：2/6 加 1/6 等於 3/6，剛好係半杯（1/2 杯）！",
+                                              "en":  "1/3 is the same as 2/6. Adding 2/6 + 1/6 gives 3/6, which simplifies to 1/2 cup!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-04",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N2（異分母分數減法）/ MO DSEDJ 小五（異分母分數生活減法）",
+                          "thinkingSkill":  "由行山徑路程差計算剩餘距離",
+                          "visualEmoji":  "🥾 全長 3/4公里 − 已行 1/2公里",
+                          "prompt":  {
+                                         "zh-Hant":  "一家大細去大嶼山行山，一條小徑全長 3/4 公里，已經行咗 1/2 公里。仲要行幾多公里先到終點？",
+                                         "en":  "A family trail on Lantau Island is 3/4 km long. You have already walked 1/2 km. How far is left to reach the end?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "行山徑全長四分之三公里，已經行咗二分之一公里，仲有幾多公里先到終點？",
+                                             "en":  "A trail is three-quarters of a kilometer long and you walked half a kilometer. How much farther is left?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "1/8 公里",
+                                                          "1/2 公里",
+                                                          "2/3 公里",
+                                                          "1/4 公里"
+                                                      ],
+                                          "en":  [
+                                                     "1/8 km",
+                                                     "1/2 km",
+                                                     "2/3 km",
+                                                     "1/4 km"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "1/2 公里即係 2/4 公里；3/4 − 2/4 = 1/4 公里！",
+                                              "en":  "1/2 km equals 2/4 km, so 3/4 − 2/4 = 1/4 km left!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-05",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N2（異分母分數加法）/ MO DSEDJ 小五（分數長度合併）",
+                          "thinkingSkill":  "用擴分將五分之幾變成十分之幾再合併",
+                          "visualEmoji":  "🎀 紅絲帶 2/5米 + 藍絲帶 3/10米",
+                          "prompt":  {
+                                         "zh-Hant":  "做班際壁報需要把絲帶駁長：紅絲帶長 2/5 米，藍絲帶長 3/10 米。兩條拼埋一共有幾多米？",
+                                         "en":  "For a class noticeboard, you join 2/5 m of red ribbon with 3/10 m of blue ribbon. What is their combined length?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "紅絲帶長五分之二米，藍絲帶長十分之三米，兩條拼埋一共幾多米？",
+                                             "en":  "You join two-fifths of a meter of red ribbon and three-tenths of a meter of blue ribbon. What is the total length?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "7/10 米",
+                                                          "5/15 米",
+                                                          "1/2 米",
+                                                          "9/10 米"
+                                                      ],
+                                          "en":  [
+                                                     "7/10 m",
+                                                     "5/15 m",
+                                                     "1/2 m",
+                                                     "9/10 m"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "把 2/5 擴分成 4/10，再加 3/10 等於 7/10 米！",
+                                              "en":  "Convert 2/5 to 4/10, then 4/10 + 3/10 = 7/10 m!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-06",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N4（小數乘整數）/ MO DSEDJ 小五（小數乘法購物）",
+                          "thinkingSkill":  "心算 $8.5 × 4（先計整數元再計毫子）",
+                          "visualEmoji":  "🥭 $8.5 × 4個",
+                          "prompt":  {
+                                         "zh-Hant":  "生果檔嘅香甜呂宋芒每個賣 $8.5，爸爸買咗 4 個返屋企做甜品，一共要幾多錢？",
+                                         "en":  "Sweet mangoes at the fruit stall cost $8.50 each. Dad buys 4 mangoes for dessert. How much does he pay?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "生果檔每個芒果賣八元半，爸爸買咗四個，一共要幾多錢？",
+                                             "en":  "Mangoes cost 8 dollars 50 cents each. Dad buys 4 of them. How much does he pay?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "$32",
+                                                          "$33.5",
+                                                          "$34",
+                                                          "$36"
+                                                      ],
+                                          "en":  [
+                                                     "$32.00",
+                                                     "$33.50",
+                                                     "$34.00",
+                                                     "$36.00"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "先計 4 個 $8 = $32，再計 4 個 $0.5 = $2，夾埋 $32 + $2 = $34！",
+                                              "en":  "4 × $8 = $32 and 4 × $0.50 = $2; together $32 + $2 = $34!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-07",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N4（兩位小數乘整數）/ MO DSEDJ 小五（小數乘法重量計算）",
+                          "thinkingSkill":  "由四分之一公斤（0.25 kg）倍數理解小數乘法",
+                          "visualEmoji":  "🍘 0.25公斤 × 6包",
+                          "prompt":  {
+                                         "zh-Hant":  "每大包紫菜脆片重 0.25 公斤，小賣部一次過買咗 6 包，一共有幾多公斤重？",
+                                         "en":  "Each big pack of crispy seaweed weighs 0.25 kg. The tuck shop orders 6 packs. What is the total weight?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "每包紫菜重零點二五公斤，買咗六包一共重幾多公斤？",
+                                             "en":  "Each pack weighs 0.25 kilograms. What is the total weight of 6 packs?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "0.15 公斤",
+                                                          "1.25 公斤",
+                                                          "1.4 公斤",
+                                                          "1.5 公斤"
+                                                      ],
+                                          "en":  [
+                                                     "0.15 kg",
+                                                     "1.25 kg",
+                                                     "1.4 kg",
+                                                     "1.5 kg"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "4 包 0.25 公斤剛好等於 1 公斤，剩低 2 包係 0.5 公斤，加埋一共 1.5 公斤！",
+                                              "en":  "4 packs of 0.25 kg make 1 kg, and 2 more packs make 0.5 kg — 1.5 kg in total!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-08",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N4（小數除法比價）/ MO DSEDJ 小五（小數與生活消費精算）",
+                          "thinkingSkill":  "將不同包裝換算成「每個價錢」比較邊款更抵買",
+                          "visualEmoji":  "🥐 甲袋: 3個$13.5 vs 乙袋: 5個$20",
+                          "prompt":  {
+                                         "zh-Hant":  "餅店兩款餐包優惠：甲袋 3 個賣 $13.5，乙袋 5 個賣 $20。邊一袋平均每個餐包平啲？",
+                                         "en":  "Two bun packs are on sale: Pack A has 3 buns for $13.50, and Pack B has 5 buns for $20.00. Which pack is cheaper per bun?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "甲袋三個餐包賣十三元半，乙袋五個餐包賣二十元，買邊一袋平均每個餐包平啲？",
+                                             "en":  "Pack A has 3 buns for 13.50 dollars, and Pack B has 5 buns for 20 dollars. Which gives a cheaper price per bun?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "甲袋平啲（每個 $4.5）",
+                                                          "乙袋平啲（每個 $4.0）",
+                                                          "兩袋每個價錢一樣",
+                                                          "甲袋平啲（每個 $3.5）"
+                                                      ],
+                                          "en":  [
+                                                     "Pack A ($4.50 each)",
+                                                     "Pack B ($4.00 each)",
+                                                     "Same price per bun",
+                                                     "Pack A ($3.50 each)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "甲袋平均每個：$13.5 ÷ 3 = $4.5；乙袋平均每個：$20 ÷ 5 = $4.0，所以乙袋每個平 $0.5！",
+                                              "en":  "Pack A costs $13.50 ÷ 3 = $4.50 per bun, while Pack B costs $20 ÷ 5 = $4.00 per bun — Pack B is cheaper!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-09",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M1（平行四邊形面積割補概念）/ MO DSEDJ 小五（圖形轉化理解面積）",
+                          "thinkingSkill":  "用「剪下左邊三角移去右邊拼成長方形」直覺理解平行四邊形面積",
+                          "visualEmoji":  "▱ 剪角拼成長 5厘米 × 闊 3厘米長方形",
+                          "prompt":  {
+                                         "zh-Hant":  "喺 1 平方厘米方格紙上，你將一個平行四邊形左邊突出來嘅直角三角形剪落嚟，移去右邊啱啱好拼成一個 5 厘米 × 3 厘米嘅長方形。原本平行四邊形面積係幾多？",
+                                         "en":  "On a 1 cm² grid, you cut the overhanging triangle off one end of a parallelogram and slide it to the other end to form a 5 cm × 3 cm rectangle. What is the parallelogram\u0027s area?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "將一個平行四邊形剪一隻角移去另一邊，剛好拼成一個五厘米乘三厘米嘅長方形，原本平行四邊形面積係幾多平方厘米？",
+                                             "en":  "By moving one triangle from one end of a parallelogram to the other, you form a 5 cm by 3 cm rectangle. What is the area?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "8 平方厘米",
+                                                          "12 平方厘米",
+                                                          "15 平方厘米",
+                                                          "16 平方厘米"
+                                                      ],
+                                          "en":  [
+                                                     "8 cm²",
+                                                     "12 cm²",
+                                                     "15 cm²",
+                                                     "16 cm²"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "剪過去拼番好，紙張大細無增無減！拼出嘅長方形佔咗 5 × 3 = 15 格，所以平行四邊形面積都係 15 平方厘米！",
+                                              "en":  "Cutting and sliding doesn\u0027t change the paper\u0027s area! The 5 × 3 rectangle has 15 square cm, so the parallelogram is 15 cm²!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-10",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M1（三角形為長方形一半直覺）/ MO DSEDJ 小五（三角形面積概念）",
+                          "thinkingSkill":  "由長方形多士對角切開理解三角形佔長方形一半",
+                          "visualEmoji":  "🥪 長方形多士 36平方厘米 → 對角切一半",
+                          "prompt":  {
+                                         "zh-Hant":  "一塊長方形多士面積係 36 平方厘米，媽媽沿住對角線一刀切開成兩個一模一樣嘅三角形。其中一塊三角形多士面積係幾多？",
+                                         "en":  "A rectangular slice of toast has an area of 36 cm². Mom cuts it diagonally into 2 identical triangles. What is the area of one triangle?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "一塊面積三十六平方厘米嘅長方形多士，沿對角線切開成兩個一樣嘅三角形，其中一塊三角形面積係幾多？",
+                                             "en":  "A rectangular toast slice has an area of 36 square centimeters and is cut diagonally in half. What is the area of one triangle?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "9 平方厘米",
+                                                          "12 平方厘米",
+                                                          "24 平方厘米",
+                                                          "18 平方厘米"
+                                                      ],
+                                          "en":  [
+                                                     "9 cm²",
+                                                     "12 cm²",
+                                                     "24 cm²",
+                                                     "18 cm²"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "沿對角線剛好平分兩半，每塊三角形佔長方形面積嘅一半：36 ÷ 2 = 18 平方厘米！",
+                                              "en":  "Cutting diagonally splits the rectangle into two equal halves: 36 ÷ 2 = 18 cm²!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-11",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M2（體積與單位正方體概念）/ MO DSEDJ 小五（長方體體積直觀理解）",
+                          "thinkingSkill":  "由「底層幾多粒積木 × 疊幾多層」建立體積直覺",
+                          "visualEmoji":  "🧊 底層 (4×3) × 疊2層",
+                          "prompt":  {
+                                         "zh-Hant":  "用體積 1 立方厘米嘅正方體木粒砌長方體：最底一層排咗長 4 粒、闊 3 粒，一共疊高咗 2 層。呢個長方體用咗幾多粒木粒（即係幾多立方厘米）？",
+                                         "en":  "You build a block using 1 cm³ wooden cubes: the bottom layer is 4 cubes long by 3 cubes wide, stacked 2 layers high. How many cubes (cm³) is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用一立方厘米嘅積木砌長方體，最底一層長四粒、闊三粒，疊高兩層，一共用咗幾多立方厘米積木？",
+                                             "en":  "A block made of 1-cubic-centimeter cubes is 4 cubes long, 3 wide, and 2 layers high. What is its volume?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "24 立方厘米",
+                                                          "12 立方厘米",
+                                                          "9 立方厘米",
+                                                          "18 立方厘米"
+                                                      ],
+                                          "en":  [
+                                                     "24 cm³",
+                                                     "12 cm³",
+                                                     "9 cm³",
+                                                     "18 cm³"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "先數底層有 4 × 3 = 12 粒積木；疊 2 層就有 12 × 2 = 24 粒，體積係 24 立方厘米！",
+                                              "en":  "The bottom layer holds 4 × 3 = 12 cubes, and 2 layers hold 12 × 2 = 24 cubes (24 cm³)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-12",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M2（體積與容量關係：1 cm³ = 1 mL）/ MO DSEDJ 小五（容積與水）",
+                          "thinkingSkill":  "由長方體水箱空間明白裝水毫升數與立方厘米相同",
+                          "visualEmoji":  "🐠 魚缸底 10×5 厘米・水深 4 厘米",
+                          "prompt":  {
+                                         "zh-Hant":  "一個長方體小魚缸入面長 10 厘米、闊 5 厘米。如果倒入清水令水深去到 4 厘米（每 1 立方厘米等於 1 毫升），入面大約有幾多毫升水？",
+                                         "en":  "A rectangular fish tank is 10 cm long and 5 cm wide inside. Water fills it to a depth of 4 cm. Since 1 cm³ equals 1 mL, how many milliliters of water are inside?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "長方體魚缸長十厘米、闊五厘米，水深去到四厘米，入面一共裝咗幾多毫升水？",
+                                             "en":  "A tank is 10 cm long and 5 cm wide with water 4 cm deep. How many milliliters of water are inside?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "100 毫升",
+                                                          "200 毫升",
+                                                          "250 毫升",
+                                                          "400 毫升"
+                                                      ],
+                                          "en":  [
+                                                     "100 mL",
+                                                     "200 mL",
+                                                     "250 mL",
+                                                     "400 mL"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "底層每 1 厘米高可裝 10 × 5 = 50 立方厘米水；4 厘米深就裝 50 × 4 = 200 立方厘米，即係 200 毫升！",
+                                              "en":  "Each 1 cm layer holds 10 × 5 = 50 cm³, so 4 cm depth holds 50 × 4 = 200 cm³ = 200 mL!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-13",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5A1（簡易方程概念）/ MO DSEDJ 小五（天平平衡思維）",
+                          "thinkingSkill":  "用天平左右兩盤重量相等理解未知數概念",
+                          "visualEmoji":  "⚖️ 🎁 + 200g ═══ 550g",
+                          "prompt":  {
+                                         "zh-Hant":  "科學堂玩天平遊戲！天平左邊放咗 1 盒神祕禮物同一個 200 克法碼，右邊放咗 550 克法碼，兩邊啱啱好水平平衡。盒神祕禮物重幾多克？",
+                                         "en":  "On a balanced scale, the left pan has 1 mystery gift box plus a 200 g weight, and the right pan has a 550 g weight. How heavy is the gift box?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "天平左邊放咗一盒神祕禮物加二百克法碼，右邊放咗五百五十克法碼，兩邊平衡。神祕禮物重幾多克？",
+                                             "en":  "A mystery box plus 200 grams balances 550 grams on a scale. How heavy is the mystery box?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "250 克",
+                                                          "300 克",
+                                                          "350 克",
+                                                          "750 克"
+                                                      ],
+                                          "en":  [
+                                                     "250 g",
+                                                     "300 g",
+                                                     "350 g",
+                                                     "750 g"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "兩邊同時拎走 200 克法碼仍然會保持平衡！右邊剩低 550 − 200 = 350 克，就係禮物嘅重量！",
+                                              "en":  "Take 200 g off both sides to keep it balanced: 550 − 200 = 350 g for the gift box!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-14",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5A1（兩步簡易方程生活解題）/ MO DSEDJ 小五（列式求未知價錢）",
+                          "thinkingSkill":  "由總價錢倒推單一件未知文具嘅價錢",
+                          "visualEmoji":  "🖊️🖊️🖊️ + 📓$12 = 共$36",
+                          "prompt":  {
+                                         "zh-Hant":  "小健買咗 3 枝一模一樣嘅螢光筆同 1 本賣 $12 嘅筆記簿，收銀機顯示總數係 $36。每枝螢光筆賣幾多錢？",
+                                         "en":  "Kin bought 3 identical highlighters and 1 notebook costing $12. The total bill was $36. How much did each highlighter cost?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "買三枝一樣嘅螢光筆同一本十二元嘅筆記簿，總共三十六元，每枝螢光筆幾多錢？",
+                                             "en":  "3 identical highlighters plus a 12-dollar notebook cost 36 dollars altogether. What is the price of 1 highlighter?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "$6",
+                                                          "$12",
+                                                          "$9",
+                                                          "$8"
+                                                      ],
+                                          "en":  [
+                                                     "$6",
+                                                     "$12",
+                                                     "$9",
+                                                     "$8"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "從總數 $36 扣走筆記簿嘅 $12，3 枝螢光筆一共賣 $24；每枝就係 $24 ÷ 3 = $8！",
+                                              "en":  "Subtract the $12 notebook from $36 to find 3 highlighters cost $24; $24 ÷ 3 = $8 each!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-15",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5D1（複合棒形圖解讀）/ MO DSEDJ 小五（複式條形統計圖）",
+                          "thinkingSkill":  "同時對比複合棒形圖兩組數據嘅差距",
+                          "visualEmoji":  "📊 游水(男14/女18)・羽毛球(男16/女12)・籃球(男20/女8)",
+                          "prompt":  {
+                                         "zh-Hant":  "小五男女生最愛運動複合棒形圖顯示：游水（男14、女18）、羽毛球（男16、女12）、籃球（男20、女8）。邊一項運動男女生人數「相差最多」？",
+                                         "en":  "A compound bar chart shows P5 favorite sports: Swimming (14 boys, 18 girls), Badminton (16 boys, 12 girls), Basketball (20 boys, 8 girls). Which sport has the BIGGEST gap between boys and girls?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "複合棒形圖顯示：游水男十四女十八，羽毛球男十六女十二，籃球男二十女八。邊項運動男女生人數相差最多？",
+                                             "en":  "Swimming has 14 boys and 18 girls, Badminton has 16 boys and 12 girls, and Basketball has 20 boys and 8 girls. Which has the biggest difference?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "游水",
+                                                          "籃球",
+                                                          "羽毛球",
+                                                          "游水同羽毛球一樣"
+                                                      ],
+                                          "en":  [
+                                                     "Swimming",
+                                                     "Basketball",
+                                                     "Badminton",
+                                                     "Swimming and Badminton tie"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "計下每項相差幾多人：游水差 4 人、羽毛球差 4 人、籃球差 20 − 8 = 12 人，所以籃球相差最多！",
+                                              "en":  "Differences: Swimming = 4, Badminton = 4, Basketball = 20 − 8 = 12 — Basketball has the largest gap!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-16",
+                          "tier":  "basic",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5（小五・10歲）",
+                                             "en":  "P5 / Grade 5 (Age 10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5D1（複合棒形圖匯總）/ MO DSEDJ 小五（從複式棒形圖取數相加）",
+                          "thinkingSkill":  "由複合棒形圖篩選出「星期日」一組數據再求總數",
+                          "visualEmoji":  "📊 兒童區(六45/日55)・科學區(六30/日40)・漫畫區(六50/日35)",
+                          "prompt":  {
+                                         "zh-Hant":  "中央圖書館周末各區訪客複合棒形圖：兒童區（週六45、週日55）、科學區（週六30、週日40）、漫畫區（週六50、週日35）。「星期日」三個區一共有幾多位訪客？",
+                                         "en":  "A compound bar chart shows weekend library visitors: Kids Zone (Sat 45, Sun 55), Science (Sat 30, Sun 40), Comics (Sat 50, Sun 35). How many visitors came on Sunday in total?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "圖書館複合棒形圖顯示星期日訪客：兒童區五十五人、科學區四十人、漫畫區三十五人。星期日三個區一共有幾多位訪客？",
+                                             "en":  "Sunday library visitors were 55 in Kids Zone, 40 in Science, and 35 in Comics. How many visitors came on Sunday altogether?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "130 位",
+                                                          "125 位",
+                                                          "135 位",
+                                                          "120 位"
+                                                      ],
+                                          "en":  [
+                                                     "130 visitors",
+                                                     "125 visitors",
+                                                     "135 visitors",
+                                                     "120 visitors"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "只睇星期日嗰組棒形圖：55 + 40 + 35，先加 55 + 35 = 90，再加 40 等於 130 位訪客！",
+                                              "en":  "Add Sunday\u0027s bars only: 55 + 35 = 90, plus 40 = 130 visitors!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-17",
+                          "tier":  "bonus",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5 期末挑戰（睇圖理解三角形面積）",
+                                             "en":  "P5 Year-End (Visual Triangle Area)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M1（三角形面積概念）/ MO DSEDJ 小五期末（多邊形面積割補理解）",
+                          "thinkingSkill":  "透過方格紙圖直覺領悟「三角形剛好係長方形一半」，唔靠死背公式",
+                          "visualAsset":  "question-visuals/l3_x01_triangle_grid.svg",
+                          "visualEmoji":  "📐 6×4方格紙(24格)內塗色三角形",
+                          "prompt":  {
+                                         "zh-Hant":  "睇下幅方格紙（每格 1 平方厘米）：成個 6×4 大長方形佔咗 24 格，入面塗色嘅大三角形面積係幾多平方厘米？",
+                                         "en":  "On this 1 cm² grid, the whole 6×4 rectangle covers 24 squares. What is the area of the shaded triangle inside?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "期末應用挑戰！睇下幅方格紙，成個大長方形有二十四格，入面塗色嘅大三角形面積係幾多平方厘米？",
+                                             "en":  "Year-end challenge! The full rectangle covers 24 square centimeters. What is the area of the shaded triangle inside?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "10 平方厘米",
+                                                          "12 平方厘米",
+                                                          "16 平方厘米",
+                                                          "24 平方厘米"
+                                                      ],
+                                          "en":  [
+                                                     "10 cm²",
+                                                     "12 cm²",
+                                                     "16 cm²",
+                                                     "24 cm²"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "唔使背公式都睇得出！白色兩邊拼埋剛好同塗色三角形一樣大，所以三角形佔整個長方形一半：24 ÷ 2 = 12 平方厘米！",
+                                              "en":  "No memorizing needed! The shaded triangle takes up exactly half of the 24-square rectangle: 24 ÷ 2 = 12 cm²!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-18",
+                          "tier":  "bonus",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5 期末挑戰（小數購物兩步找續）",
+                                             "en":  "P5 Year-End (Decimal Shopping)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N4（小數四則混合生活應用）/ MO DSEDJ 小五期末（小數購物解題）",
+                          "thinkingSkill":  "真實文具店購物估算與小數找續",
+                          "visualAsset":  "question-visuals/l3_x02_stationery.svg",
+                          "visualEmoji":  "🖊️$7.5 × 2 + 📓$12.5｜付 $50",
+                          "prompt":  {
+                                         "zh-Hant":  "文具店入面，原子筆每枝 $7.5、筆記簿每本 $12.5。小明買咗 2 枝筆同 1 本簿，畀咗 $50，應該找返幾多錢？",
+                                         "en":  "Pens cost $7.50 each and notebooks cost $12.50 each. Ming buys 2 pens and 1 notebook with $50. What is his change?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "期末應用挑戰！原子筆每枝七元半、筆記簿每本十二元半。買兩枝筆同一本簿，畀五十元，應該找返幾多錢？",
+                                             "en":  "Year-end challenge! Pens are 7.50 and notebooks are 12.50. Ming buys 2 pens and 1 notebook with 50 dollars. What is his change?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "$20.0",
+                                                          "$22.5",
+                                                          "$27.5",
+                                                          "$30.0"
+                                                      ],
+                                          "en":  [
+                                                     "$20.00",
+                                                     "$22.50",
+                                                     "$27.50",
+                                                     "$30.00"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "2 枝原子筆 = $7.5 × 2 = $15；加埋筆記簿 $12.5 一共 $27.5；$50 − $27.5 = 找返 $22.5！",
+                                              "en":  "2 pens cost $15, plus $12.50 notebook = $27.50 total. $50 − $27.50 = $22.50 change!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-19",
+                          "tier":  "bonus",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5 期末挑戰（異分母兩步剩餘量）",
+                                             "en":  "P5 Year-End (Unlike Fractions Left)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5N2（異分母分數加減混合）/ MO DSEDJ 小五期末（分數兩步生活應用）",
+                          "thinkingSkill":  "將兩個異分母分數通分後，再由整體「1」減出剩餘部分",
+                          "visualEmoji":  "🍫 1整盤 − 2/5(送老師) − 1/4(送小一)",
+                          "prompt":  {
+                                         "zh-Hant":  "小五同學家政堂焗咗一大盤朱古力布朗尼，將其中 2/5 送畀老師，1/4 送畀小一學弟妹。全盤布朗尼仲剩返幾分之幾留畀自己班？",
+                                         "en":  "P5 baked a tray of brownies. They gave 2/5 to teachers and 1/4 to P1 buddies. What fraction of the tray is left for their own class?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "期末應用挑戰！一大盤布朗尼送咗五分之二畀老師，四分之一畀小一同學，仲剩幾分之幾留畀自己班？",
+                                             "en":  "Year-end challenge! P5 gave two-fifths of a brownie tray to teachers and one-quarter to P1 students. What fraction is left?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "3/9",
+                                                          "13/20",
+                                                          "7/20",
+                                                          "9/20"
+                                                      ],
+                                          "en":  [
+                                                     "3/9",
+                                                     "13/20",
+                                                     "7/20",
+                                                     "9/20"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "通分成 20 份：2/5 = 8/20，1/4 = 5/20，一共送出 8/20 + 5/20 = 13/20；成盤 20/20 − 13/20 = 仲剩 7/20！",
+                                              "en":  "Use 20 equal parts: 2/5 = 8/20 and 1/4 = 5/20, so 13/20 was given away. Left over: 20/20 − 13/20 = 7/20!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "MATH-P5-20",
+                          "tier":  "bonus",
+                          "subject":  "math",
+                          "grade":  "P5",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P5 期末挑戰（水位上升求石頭體積）",
+                                             "en":  "P5 Year-End (Water Displacement Volume)"
+                                         },
+                          "curriculumStandard":  "HK EDB 5M2（排水法與長方體體積）/ MO DSEDJ 小五期末（不規則物體體積）",
+                          "thinkingSkill":  "由水位上升高度乘魚缸底面積，推算浸入水中物體體積",
+                          "visualEmoji":  "🪨 魚缸底10×8厘米｜水位 5→7厘米",
+                          "prompt":  {
+                                         "zh-Hant":  "一個長方體水箱入面長 10 厘米、闊 8 厘米，原本水位高 5 厘米。放一塊完全沉入水底嘅靚石頭後，水位升到 7 厘米。呢塊石頭嘅體積係幾多立方厘米？",
+                                         "en":  "A rectangular tank is 10 cm long and 8 cm wide with water 5 cm deep. Dropping a stone completely underwater raises the water level to 7 cm. What is the volume of the stone?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "期末應用挑戰！長十厘米、闊八厘米嘅水箱原本水深五厘米，放入一塊完全沉底嘅石頭後，水位升到七厘米。石頭體積係幾多立方厘米？",
+                                             "en":  "Year-end challenge! A 10 cm by 8 cm tank has 5 cm of water. Dropping a stone completely underwater raises the water to 7 cm. What is the stone\u0027s volume?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "80 立方厘米",
+                                                          "400 立方厘米",
+                                                          "560 立方厘米",
+                                                          "160 立方厘米"
+                                                      ],
+                                          "en":  [
+                                                     "80 cm³",
+                                                     "400 cm³",
+                                                     "560 cm³",
+                                                     "160 cm³"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "水位升咗 7 − 5 = 2 厘米，升起嗰層水嘅體積就等於石頭體積：10 × 8 × 2 = 160 立方厘米！",
+                                              "en":  "The water rose by 7 − 5 = 2 cm. That risen water layer matches the stone\u0027s volume: 10 × 8 × 2 = 160 cm³!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

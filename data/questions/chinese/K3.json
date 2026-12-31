@@ -1,614 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "chinese",
-  "subjectName": {
-    "zh-Hant": "中文",
-    "en": "Chinese"
-  },
-  "grade": "K3",
-  "level": 1,
-  "age": 5,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K3 社區標誌、量詞、反義詞與短篇理解）",
-  "questions": [
-    {
-      "id": "CHI-K3-01",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（社區文字標誌辨識）／ MO DSEDJ 幼兒基本學力（環境文字認讀）",
-      "thinkingSkill": "生活標誌認讀",
-      "visualEmoji": "🟩🏃‍♂️➡️",
-      "prompt": {
-        "zh-Hant": "喺港鐵站或者商場見到綠色公仔跑出去嘅牌，上面通常寫住邊兩個字？",
-        "en": "In an MTR station or shopping mall, you see a green sign with a person running out. Which two Chinese characters are usually written on it?"
-      },
-      "speechText": {
-        "zh-Hant": "喺港鐵站或者商場見到綠色公仔跑出去嘅牌，上面通常寫住邊兩個字？",
-        "en": "In an MTR station or shopping mall, you see a green sign with a person running out. Which two Chinese characters are usually written on it?"
-      },
-      "options": {
-        "zh-Hant": ["出口", "入口", "洗手間"],
-        "en": ["出口 (Exit)", "入口 (Entrance)", "洗手間 (Washroom)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "綠色指示牌「出口」話俾我哋知可以由呢度行出去街外或者安全位置。",
-        "en": "The green '出口' (Exit) sign shows us the way out to the street or a safe area."
-      }
-    },
-    {
-      "id": "CHI-K3-02",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（安全標誌認讀）／ MO DSEDJ 幼兒基本學力（生活安全意識）",
-      "thinkingSkill": "安全告示理解",
-      "visualEmoji": "⚠️🟨🧹💧",
-      "prompt": {
-        "zh-Hant": "清潔姐姐剛拖完商場地下，放咗個黃色三角形嘅牌，上面寫住咩提醒大家行慢啲？",
-        "en": "After mopping the mall floor, the cleaner puts out a yellow triangle sign to remind everyone to walk carefully. What does it say?"
-      },
-      "speechText": {
-        "zh-Hant": "清潔姐姐剛拖完商場地下，放咗個黃色三角形嘅牌，上面寫住咩提醒大家行慢啲？",
-        "en": "After mopping the mall floor, the cleaner puts out a yellow triangle sign to remind everyone to walk carefully. What does it say?"
-      },
-      "options": {
-        "zh-Hant": ["歡迎光臨", "小心滑倒", "保持安靜"],
-        "en": ["Welcome", "小心滑倒 (Caution: Wet Floor)", "保持安靜 (Keep Quiet)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「小心滑倒」提醒我哋地下濕滑，唔可以跑，要慢慢行先安全！",
-        "en": "'小心滑倒' (Caution: Wet Floor) warns us not to run so we won't slip and fall!"
-      }
-    },
-    {
-      "id": "CHI-K3-03",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（公共規則標誌認讀）／ MO DSEDJ 幼兒基本學力（公德心與文字理解）",
-      "thinkingSkill": "公共規則標誌配對",
-      "visualEmoji": "🚇🚫🍔🥤",
-      "prompt": {
-        "zh-Hant": "搭港鐵或者輕鐵嗰陣，見到有個牌畫住漢堡包同飲品打咗個大交叉，意思係……",
-        "en": "On the MTR or Light Rail, you see a sign with a burger and drink crossed out. What does it mean?"
-      },
-      "speechText": {
-        "zh-Hant": "搭港鐵或者輕鐵嗰陣，見到有個牌畫住漢堡包同飲品打咗個大交叉，意思係咩呢？",
-        "en": "On the MTR or Light Rail, you see a sign with a burger and drink crossed out. What does it mean?"
-      },
-      "options": {
-        "zh-Hant": ["小心夾手", "請勿排隊", "切勿飲食"],
-        "en": ["Mind the gap", "Do not queue", "切勿飲食 (No eating or drinking)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "車廂入面貼住「切勿飲食」，代表唔可以食嘢同飲嘢，保持車廂清潔！",
-        "en": "'切勿飲食' means no eating or drinking on the train, helping keep the carriage clean for everyone!"
-      }
-    },
-    {
-      "id": "CHI-K3-04",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（公共場所標誌認讀）／ MO DSEDJ 幼兒基本學力（環境文字認讀）",
-      "thinkingSkill": "場所規則標誌辨識",
-      "visualEmoji": "🤫📖🚫📢",
-      "prompt": {
-        "zh-Hant": "圖書館牆上面貼住「🤫」手指放喺嘴邊嘅標誌，寫住邊四個字？",
-        "en": "On the library wall, there is a sign with a finger on the lips. Which four Chinese characters are written on it?"
-      },
-      "speechText": {
-        "zh-Hant": "圖書館牆上面貼住手指放喺嘴邊嘅標誌，寫住邊四個字？",
-        "en": "On the library wall, there is a sign with a finger on the lips. Which four Chinese characters are written on it?"
-      },
-      "options": {
-        "zh-Hant": ["保持安靜", "小心碰頭", "請勿拍照"],
-        "en": ["保持安靜 (Keep Quiet)", "小心碰頭 (Mind Your Head)", "請勿拍照 (No Photography)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "圖書館大家要專心睇書，所以要「保持安靜」，細聲講嘢！",
-        "en": "In the library everyone is reading, so we must '保持安靜' (Keep Quiet) and speak softly!"
-      }
-    },
-    {
-      "id": "CHI-K3-05",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
-      "thinkingSkill": "生活物品量詞配對",
-      "visualEmoji": "☂️",
-      "prompt": {
-        "zh-Hant": "有柄可以拎住嘅雨傘，正確嘅量詞應該點講？",
-        "en": "An umbrella has a handle we hold. Which measure word correctly matches 'one umbrella'?"
-      },
-      "speechText": {
-        "zh-Hant": "有柄可以拎住嘅雨傘，正確嘅量詞應該點講？",
-        "en": "An umbrella has a handle we hold. Which measure word correctly matches one umbrella?"
-      },
-      "options": {
-        "zh-Hant": ["一張雨傘", "一把雨傘", "一條雨傘"],
-        "en": ["一張雨傘 (zhang - flat things)", "一把雨傘 (ba - objects with handles)", "一條雨傘 (tiao - long things)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "有手柄可以揸住嘅嘢，例如雨傘、剪刀、扇，都會用量詞「把」——「一把雨傘」！",
-        "en": "Things with handles like umbrellas, scissors, and fans use the measure word '把' (ba): 一把雨傘!"
-      }
-    },
-    {
-      "id": "CHI-K3-06",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
-      "thinkingSkill": "平面家具量詞配對",
-      "visualEmoji": "🍽️🪵",
-      "prompt": {
-        "zh-Hant": "課室中間放住好大塊平面嘅木枱，用嚟擺圖畫書，我哋會講……",
-        "en": "In the middle of the classroom is a flat wooden table for placing picture books. How do we say 'one table'?"
-      },
-      "speechText": {
-        "zh-Hant": "課室中間放住好大塊平面嘅木枱，用嚟擺圖畫書，我哋會講咩呢？",
-        "en": "In the middle of the classroom is a flat wooden table for placing picture books. How do we say one table?"
-      },
-      "options": {
-        "zh-Hant": ["一條枱", "一隻枱", "一張枱"],
-        "en": ["一條枱 (tiao)", "一隻枱 (zhi)", "一張枱 (zhang - flat surfaces)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "枱面平平地，同紙、床、椅一樣，量詞會用「張」，所以係「一張枱」！",
-        "en": "Flat surfaces like tables, paper, and beds use the measure word '張' (zhang): 一張枱!"
-      }
-    },
-    {
-      "id": "CHI-K3-07",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
-      "thinkingSkill": "形狀與動物量詞配對",
-      "visualEmoji": "🐟💦",
-      "prompt": {
-        "zh-Hant": "喺魚缸入面游嚟游去、身體長長嘅金魚，應該點講？",
-        "en": "A goldfish with a long sleek body swims in a tank. How do we say 'one fish'?"
-      },
-      "speechText": {
-        "zh-Hant": "喺魚缸入面游嚟游去、身體長長嘅金魚，應該點講？",
-        "en": "A goldfish with a long sleek body swims in a tank. How do we say one fish?"
-      },
-      "options": {
-        "zh-Hant": ["一條魚", "一本魚", "一架魚"],
-        "en": ["一條魚 (tiao - long/slender shapes)", "一本魚 (ben - books)", "一架魚 (jia - vehicles)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "魚嘅身體長長地，所以中文量詞係「一條魚」！",
-        "en": "Because a fish has a long, slender shape, we say 一條魚!"
-      }
-    },
-    {
-      "id": "CHI-K3-08",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（自然詞彙量詞）",
-      "thinkingSkill": "植物量詞配對",
-      "visualEmoji": "🌸",
-      "prompt": {
-        "zh-Hant": "春天去維多利亞公園賞花，見到草地上面開咗粉紅色嘅……",
-        "en": "In spring at Victoria Park, you see a pink flower blooming on the lawn. How do we say 'one flower'?"
-      },
-      "speechText": {
-        "zh-Hant": "春天去維多利亞公園賞花，見到草地上面開咗粉紅色嘅一咩花呢？",
-        "en": "In spring at Victoria Park, you see a pink flower blooming on the lawn. How do we say one flower?"
-      },
-      "options": {
-        "zh-Hant": ["一架花", "一朵花", "一本花"],
-        "en": ["一架花 (jia)", "一朵花 (duo - for flowers/clouds)", "一本花 (ben)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "花兒同雲彩都可以用量詞「朵」，所以係「一朵花」！",
-        "en": "Flowers and clouds use the lovely measure word '朵' (duo): 一朵花!"
-      }
-    },
-    {
-      "id": "CHI-K3-09",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（反義詞運用）／ MO DSEDJ 幼兒基本學力（詞義對比）",
-      "thinkingSkill": "速度反義詞辨識",
-      "visualEmoji": "🚄🆚🐢",
-      "prompt": {
-        "zh-Hant": "高鐵行得好「快」，小烏龜行得好……（搵出相反詞）",
-        "en": "The high-speed train goes very 'fast'. The little turtle walks very... (find the opposite)"
-      },
-      "speechText": {
-        "zh-Hant": "高鐵行得好快，咁小烏龜行得好點樣呢？請搵出相反詞。",
-        "en": "The high-speed train goes very fast. What is the opposite word for how the little turtle walks?"
-      },
-      "options": {
-        "zh-Hant": ["多", "重", "慢"],
-        "en": ["Many", "Heavy", "Slow"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「快」嘅相反詞係「慢」。高鐵好快，小烏龜慢慢行！",
-        "en": "The opposite of 'fast' is 'slow'. Trains are fast, and turtles walk slowly!"
-      }
-    },
-    {
-      "id": "CHI-K3-10",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（反義詞運用）／ MO DSEDJ 幼兒基本學力（動作相反詞）",
-      "thinkingSkill": "動作反義詞辨識",
-      "visualEmoji": "🚪🔓🆚🚪🔒",
-      "prompt": {
-        "zh-Hant": "天氣凍開住冷氣唔好吹風，爸爸叫你唔好「開門」，要記得……",
-        "en": "When the air-con is on, Dad asks you not to 'open the door', and instead remember to..."
-      },
-      "speechText": {
-        "zh-Hant": "天氣凍或者開住冷氣嗰陣，爸爸叫你唔好開門，要記得點做呢？",
-        "en": "When the air-con is on, Dad asks you not to open the door, and instead remember to do what?"
-      },
-      "options": {
-        "zh-Hant": ["關門", "敲門", "出門"],
-        "en": ["Close the door", "Knock on the door", "Go out the door"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「開」同「關」係相反詞，「開門」嘅相反就係「關門」！",
-        "en": "'Open' and 'close' are opposites—the opposite of '開門' (open the door) is '關門' (close the door)!"
-      }
-    },
-    {
-      "id": "CHI-K3-11",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（近義詞認識）／ MO DSEDJ 幼兒基本學力（詞彙擴展）",
-      "thinkingSkill": "近義詞理解",
-      "visualEmoji": "😊👍",
-      "prompt": {
-        "zh-Hant": "得到老師貼紙獎勵好「開心」，邊個詞語同「開心」嘅意思差唔多？",
-        "en": "Getting a sticker reward from your teacher makes you very '開心' (happy). Which word means almost the same thing?"
-      },
-      "speechText": {
-        "zh-Hant": "得到老師貼紙獎勵好開心，邊個詞語同開心嘅意思差唔多？",
-        "en": "Getting a sticker reward from your teacher makes you very happy. Which Chinese word means almost the same thing?"
-      },
-      "options": {
-        "zh-Hant": ["難過", "高興", "害怕"],
-        "en": ["難過 (Sad)", "高興 (Glad / Happy)", "害怕 (Scared)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「開心」同「高興」都係形容心情好好、笑哈哈嘅意思！",
-        "en": "'開心' and '高興' both describe feeling happy and cheerful!"
-      }
-    },
-    {
-      "id": "CHI-K3-12",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（近義詞認識）／ MO DSEDJ 幼兒基本學力（語意理解）",
-      "thinkingSkill": "近義詞理解",
-      "visualEmoji": "🤝🧹",
-      "prompt": {
-        "zh-Hant": "做值日生「幫忙」派茶點，邊個詞語同「幫忙」意思一樣？",
-        "en": "Being a class helper to '幫忙' (help) pass out snacks—which word has the same meaning as '幫忙'?"
-      },
-      "speechText": {
-        "zh-Hant": "做值日生幫忙派茶點，邊個詞語同幫忙意思一樣？",
-        "en": "Being a class helper to help pass out snacks, which word has the same meaning as help?"
-      },
-      "options": {
-        "zh-Hant": ["休息", "忘記", "幫手"],
-        "en": ["休息 (Rest)", "忘記 (Forget)", "幫手 (Give a hand / Help)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「幫忙」同「幫手」都係協助別人完成事情嘅意思！",
-        "en": "'幫忙' and '幫手' both mean helping others!"
-      }
-    },
-    {
-      "id": "CHI-K3-13",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（完整禮貌句子組織）／ MO DSEDJ 幼兒基本學力（句子表達）",
-      "thinkingSkill": "禮貌完整句填空",
-      "visualEmoji": "🍼🔧👨",
-      "prompt": {
-        "zh-Hant": "水樽蓋扭得太實開唔到，你想請爸爸幫手，點講成句先最有禮貌？「爸爸，______你幫我開水樽蓋。」",
-        "en": "Your water bottle cap is too tight to open. How do you complete this polite sentence to ask Dad? 'Dad, ___ help me open the bottle cap.'"
-      },
-      "speechText": {
-        "zh-Hant": "水樽蓋扭得太實開唔到，你想請爸爸幫手，應該講爸爸點樣你幫我開水樽蓋呢？",
-        "en": "Your water bottle cap is too tight to open. How do you complete the polite sentence to ask Dad for help?"
-      },
-      "options": {
-        "zh-Hant": ["唔該", "再見", "對唔住"],
-        "en": ["唔該 (Please)", "再見 (Goodbye)", "對唔住 (Sorry)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「爸爸，唔該你幫我開水樽蓋。」呢句又完整又有禮貌！",
-        "en": "'Dad, please help me open the bottle cap' is a complete and polite request!"
-      }
-    },
-    {
-      "id": "CHI-K3-14",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（節日文化與句子填空）／ MO DSEDJ 幼兒基本學力（傳統文化詞彙）",
-      "thinkingSkill": "節日語境詞彙搭配",
-      "visualEmoji": "🧧🎊👵",
-      "prompt": {
-        "zh-Hant": "農曆新年去拜年，跟婆婆講完「身體健康」之後，收到紅色封套，我哋會講：「多謝婆婆派______！」",
-        "en": "During Chinese New Year visits, after wishing Grandma good health, she hands you a red packet. We say: 'Thank you Grandma for the ___!'"
-      },
-      "speechText": {
-        "zh-Hant": "農曆新年去拜年，跟婆婆講完身體健康之後，收到紅色封套，我哋會講多謝婆婆派咩呀？",
-        "en": "During Chinese New Year visits, after wishing Grandma good health, she hands you a red packet. What do we thank Grandma for?"
-      },
-      "options": {
-        "zh-Hant": ["功課", "利是", "車票"],
-        "en": ["Homework", "Red packet (利是)", "Bus ticket"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "過新年長輩送俾小朋友祝福嘅紅色封套叫「利是」，寓意大吉大利！",
-        "en": "The red packet elders give children at Chinese New Year for good luck is called '利是' (lai see)!"
-      }
-    },
-    {
-      "id": "CHI-K3-15",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（社區標誌理解）／ MO DSEDJ 幼兒基本學力（環境文字運用）",
-      "thinkingSkill": "標誌字義分辨",
-      "visualEmoji": "🏛️➡️「入口」",
-      "prompt": {
-        "zh-Hant": "去澳門大賽車博物館或者香港科學館門口，見到門上寫住「入口」，即係代表……",
-        "en": "At the door of the Macau Grand Prix Museum or Hong Kong Science Museum, you see a sign saying '入口'. What does it mean?"
-      },
-      "speechText": {
-        "zh-Hant": "去科學館門口，見到門上寫住入口，即係代表咩意思？",
-        "en": "At the door of the Science Museum, you see a sign saying Entrance. What does it mean?"
-      },
-      "options": {
-        "zh-Hant": ["唔准行過去", "由呢度行出去", "由呢度行入去"],
-        "en": ["Do not walk there", "Walk out from here", "Walk in from here"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「入」係行入去，所以「入口」就係行入去館內嘅大門！",
-        "en": "'入' means enter, so '入口' (Entrance) is the door where we walk in!"
-      }
-    },
-    {
-      "id": "CHI-K3-16",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（交通規則常識）／ MO DSEDJ 幼兒基本學力（安全規則理解）",
-      "thinkingSkill": "交通燈規則與語言理解",
-      "visualEmoji": "🚦🟢🚶",
-      "prompt": {
-        "zh-Hant": "喺斑馬線等過馬路，見到行人燈號著起「綠色公仔」企定或者行，爸爸拖實你手講而家可以……",
-        "en": "Waiting at the zebra crossing, the pedestrian light turns to the 'green man'. Holding your hand tightly, Dad says now we can..."
-      },
-      "speechText": {
-        "zh-Hant": "喺斑馬線等過馬路，見到行人燈號著起綠色公仔，爸爸拖實你手講而家可以點樣？",
-        "en": "Waiting at the zebra crossing, the pedestrian light turns to the green man. Holding your hand tightly, Dad says now we can do what?"
-      },
-      "options": {
-        "zh-Hant": ["望清楚左右再過馬路", "喺馬路中間坐低", "閉上眼睛跑"],
-        "en": ["Look left and right, then cross the road", "Sit down in the middle of the road", "Close eyes and run"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "綠燈先可以過馬路，過之前仲要「望左、望右、再望左」，確保車停定先安全！",
-        "en": "Only cross on the green light, and always look left, right, and left again to make sure cars have stopped!"
-      }
-    },
-    {
-      "id": "CHI-K3-17",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（閱讀與原因推論）",
-      "thinkingSkill": "短故事原因理解",
-      "visualEmoji": "🌧️☂️👧👦🚌",
-      "prompt": {
-        "zh-Hant": "「今日放學落大雨，小美帶咗一把紅色雨傘。佢見到同學小強冇帶遮，就主動同佢一齊擔遮行去巴士站。」點解小美要同小強一齊擔遮？",
-        "en": "'It rained heavily after school today, and Siu Mei brought a red umbrella. Seeing her classmate Siu Keung had no umbrella, she shared hers with him to the bus stop.' Why did Siu Mei share her umbrella?"
-      },
-      "speechText": {
-        "zh-Hant": "今日放學落大雨，小美帶咗一把紅色雨傘。佢見到同學小強冇帶遮，就主動同佢一齊擔遮行去巴士站。點解小美要同小強一齊擔遮呀？",
-        "en": "It rained heavily after school today, and Siu Mei brought a red umbrella. Seeing her classmate Siu Keung had no umbrella, she shared hers with him to the bus stop. Why did Siu Mei share her umbrella?"
-      },
-      "options": {
-        "zh-Hant": ["因為小美唔鍾意紅色雨傘", "因為小強冇帶遮，小美想幫同學", "因為巴士站好近"],
-        "en": ["Because Siu Mei dislikes red umbrellas", "Because Siu Keung had no umbrella and she wanted to help", "Because the bus stop was nearby"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "故事講小強冇帶遮，小美主動同佢分享雨傘，係一個好樂於助人嘅同學！",
-        "en": "Siu Keung didn't have an umbrella, so kind Siu Mei shared hers to help him stay dry!"
-      }
-    },
-    {
-      "id": "CHI-K3-18",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（行為結果理解）",
-      "thinkingSkill": "故事細節與行為對應",
-      "visualEmoji": "🏛️📚🤫👦",
-      "prompt": {
-        "zh-Hant": "「星期日爸爸帶樂樂去圖書館借咗兩本書。樂樂見到牆上寫住『保持安靜』嘅牌，就即刻放輕腳步同細聲講嘢。」樂樂見到個牌之後點做？",
-        "en": "'On Sunday, Dad took Lok Lok to the library to borrow two books. When Lok Lok saw the Keep Quiet sign on the wall, he walked softly and spoke quietly.' What did Lok Lok do after seeing the sign?"
-      },
-      "speechText": {
-        "zh-Hant": "星期日爸爸帶樂樂去圖書館借咗兩本書。樂樂見到牆上寫住保持安靜嘅牌，就即刻放輕腳步同細聲講嘢。樂樂見到個牌之後點做呀？",
-        "en": "On Sunday, Dad took Lok Lok to the library to borrow two books. When Lok Lok saw the Keep Quiet sign on the wall, he walked softly and spoke quietly. What did Lok Lok do after seeing the sign?"
-      },
-      "options": {
-        "zh-Hant": ["大聲唱歌", "喺書架中間跑", "放輕腳步同細聲講嘢"],
-        "en": ["Sang loudly", "Ran between bookshelves", "Walked softly and spoke quietly"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "樂樂睇懂咗「保持安靜」嘅標誌，即時放輕腳步同細聲講嘢，好守規矩！",
-        "en": "Lok Lok read the 'Keep Quiet' sign and immediately walked softly and spoke quietly—great manners!"
-      }
-    },
-    {
-      "id": "CHI-K3-19",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（記憶與細節提取）",
-      "thinkingSkill": "短故事關鍵詞提取",
-      "visualEmoji": "🐟🥚🛍️❄️",
-      "prompt": {
-        "zh-Hant": "「媽媽喺街市買咗一條魚同三隻雞蛋，放喺環保袋入面。返到屋企之後，媽媽即時將條魚放入雪櫃。」媽媽返到屋企將條魚放喺邊度？",
-        "en": "'Mom bought one fish and three eggs at the wet market and put them in her reusable bag. Once home, Mom immediately put the fish into the fridge.' Where did Mom put the fish at home?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽喺街市買咗一條魚同三隻雞蛋，放喺環保袋入面。返到屋企之後，媽媽即時將條魚放入雪櫃。媽媽返到屋企將條魚放喺邊度？",
-        "en": "Mom bought one fish and three eggs at the wet market and put them in her reusable bag. Once home, Mom immediately put the fish into the fridge. Where did Mom put the fish at home?"
-      },
-      "options": {
-        "zh-Hant": ["雪櫃", "書包", "衣櫃"],
-        "en": ["Fridge", "Schoolbag", "Wardrobe"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "故事最後話媽媽返到屋企即時將條魚放入「雪櫃」，咁樣食物先可以保持新鮮！",
-        "en": "The story says Mom put the fish straight into the fridge so the food stays fresh!"
-      }
-    },
-    {
-      "id": "CHI-K3-20",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5歲）",
-        "en": "K3 / Kindergarten (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（觀察與情緒推論）",
-      "thinkingSkill": "動作表徵與情緒推論",
-      "visualEmoji": "🐕🥣😋🐾",
-      "prompt": {
-        "zh-Hant": "「小狗波波好肚餓，見到碗入面有狗糧，即刻跑過嚟食晒。食飽之後，佢開心地搖搖尾巴。」我哋點樣知道波波好開心？",
-        "en": "'Bobo the puppy was hungry, saw dog food in his bowl, and ran over to finish it all. After getting full, he happily wagged his tail.' How do we know Bobo was happy?"
-      },
-      "speechText": {
-        "zh-Hant": "小狗波波好肚餓，見到碗入面有狗糧，即刻跑過嚟食晒。食飽之後，佢開心地搖搖尾巴。我哋點樣知道波波好開心呀？",
-        "en": "Bobo the puppy was hungry, saw dog food in his bowl, and ran over to finish it all. After getting full, he happily wagged his tail. How do we know Bobo was happy?"
-      },
-      "options": {
-        "zh-Hant": ["佢即刻瞓著咗", "佢開心地搖搖尾巴", "佢走咗出門口"],
-        "en": ["He fell asleep right away", "He happily wagged his tail", "He walked out the door"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "小狗開心嗰陣會「搖搖尾巴」，係小狗表達高興嘅動作！",
-        "en": "When dogs are happy, they wag their tails!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "chinese",
+    "subjectName":  {
+                        "zh-Hant":  "中文",
+                        "en":  "Chinese"
+                    },
+    "grade":  "K3",
+    "level":  1,
+    "age":  5,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K3 社區標誌、量詞、反義詞與短篇理解）",
+    "questions":  [
+                      {
+                          "id":  "CHI-K3-01",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（社區文字標誌辨識）／ MO DSEDJ 幼兒基本學力（環境文字認讀）",
+                          "thinkingSkill":  "生活標誌認讀",
+                          "visualEmoji":  "🟩🏃‍♂️➡️",
+                          "prompt":  {
+                                         "zh-Hant":  "喺港鐵站或者商場見到綠色公仔跑出去嘅牌，上面通常寫住邊兩個字？",
+                                         "en":  "In an MTR station or shopping mall, you see a green sign with a person running out. Which two Chinese characters are usually written on it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺港鐵站或者商場見到綠色公仔跑出去嘅牌，上面通常寫住邊兩個字？",
+                                             "en":  "In an MTR station or shopping mall, you see a green sign with a person running out. Which two Chinese characters are usually written on it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "出口",
+                                                          "入口",
+                                                          "洗手間"
+                                                      ],
+                                          "en":  [
+                                                     "出口 (Exit)",
+                                                     "入口 (Entrance)",
+                                                     "洗手間 (Washroom)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "綠色指示牌「出口」話俾我哋知可以由呢度行出去街外或者安全位置。",
+                                              "en":  "The green \u0027出口\u0027 (Exit) sign shows us the way out to the street or a safe area."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-02",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（安全標誌認讀）／ MO DSEDJ 幼兒基本學力（生活安全意識）",
+                          "thinkingSkill":  "安全告示理解",
+                          "visualEmoji":  "⚠️🟨🧹💧",
+                          "prompt":  {
+                                         "zh-Hant":  "清潔姐姐剛拖完商場地下，放咗個黃色三角形嘅牌，上面寫住咩提醒大家行慢啲？",
+                                         "en":  "After mopping the mall floor, the cleaner puts out a yellow triangle sign to remind everyone to walk carefully. What does it say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "清潔姐姐剛拖完商場地下，放咗個黃色三角形嘅牌，上面寫住咩提醒大家行慢啲？",
+                                             "en":  "After mopping the mall floor, the cleaner puts out a yellow triangle sign to remind everyone to walk carefully. What does it say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "歡迎光臨",
+                                                          "小心滑倒",
+                                                          "保持安靜"
+                                                      ],
+                                          "en":  [
+                                                     "Welcome",
+                                                     "小心滑倒 (Caution: Wet Floor)",
+                                                     "保持安靜 (Keep Quiet)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「小心滑倒」提醒我哋地下濕滑，唔可以跑，要慢慢行先安全！",
+                                              "en":  "\u0027小心滑倒\u0027 (Caution: Wet Floor) warns us not to run so we won\u0027t slip and fall!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-03",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（公共規則標誌認讀）／ MO DSEDJ 幼兒基本學力（公德心與文字理解）",
+                          "thinkingSkill":  "公共規則標誌配對",
+                          "visualEmoji":  "🚇🚫🍔🥤",
+                          "prompt":  {
+                                         "zh-Hant":  "搭港鐵或者輕鐵嗰陣，見到有個牌畫住漢堡包同飲品打咗個大交叉，意思係……",
+                                         "en":  "On the MTR or Light Rail, you see a sign with a burger and drink crossed out. What does it mean?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "搭港鐵或者輕鐵嗰陣，見到有個牌畫住漢堡包同飲品打咗個大交叉，意思係咩呢？",
+                                             "en":  "On the MTR or Light Rail, you see a sign with a burger and drink crossed out. What does it mean?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "小心夾手",
+                                                          "請勿排隊",
+                                                          "切勿飲食"
+                                                      ],
+                                          "en":  [
+                                                     "Mind the gap",
+                                                     "Do not queue",
+                                                     "切勿飲食 (No eating or drinking)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "車廂入面貼住「切勿飲食」，代表唔可以食嘢同飲嘢，保持車廂清潔！",
+                                              "en":  "\u0027切勿飲食\u0027 means no eating or drinking on the train, helping keep the carriage clean for everyone!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-04",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（公共場所標誌認讀）／ MO DSEDJ 幼兒基本學力（環境文字認讀）",
+                          "thinkingSkill":  "場所規則標誌辨識",
+                          "visualEmoji":  "🤫📖🚫📢",
+                          "prompt":  {
+                                         "zh-Hant":  "圖書館牆上面貼住「🤫」手指放喺嘴邊嘅標誌，寫住邊四個字？",
+                                         "en":  "On the library wall, there is a sign with a finger on the lips. Which four Chinese characters are written on it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "圖書館牆上面貼住手指放喺嘴邊嘅標誌，寫住邊四個字？",
+                                             "en":  "On the library wall, there is a sign with a finger on the lips. Which four Chinese characters are written on it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "保持安靜",
+                                                          "小心碰頭",
+                                                          "請勿拍照"
+                                                      ],
+                                          "en":  [
+                                                     "保持安靜 (Keep Quiet)",
+                                                     "小心碰頭 (Mind Your Head)",
+                                                     "請勿拍照 (No Photography)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "圖書館大家要專心睇書，所以要「保持安靜」，細聲講嘢！",
+                                              "en":  "In the library everyone is reading, so we must \u0027保持安靜\u0027 (Keep Quiet) and speak softly!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-05",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+                          "thinkingSkill":  "生活物品量詞配對",
+                          "visualEmoji":  "☂️",
+                          "prompt":  {
+                                         "zh-Hant":  "有柄可以拎住嘅雨傘，正確嘅量詞應該點講？",
+                                         "en":  "An umbrella has a handle we hold. Which measure word correctly matches \u0027one umbrella\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "有柄可以拎住嘅雨傘，正確嘅量詞應該點講？",
+                                             "en":  "An umbrella has a handle we hold. Which measure word correctly matches one umbrella?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一張雨傘",
+                                                          "一把雨傘",
+                                                          "一條雨傘"
+                                                      ],
+                                          "en":  [
+                                                     "一張雨傘 (zhang - flat things)",
+                                                     "一把雨傘 (ba - objects with handles)",
+                                                     "一條雨傘 (tiao - long things)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "有手柄可以揸住嘅嘢，例如雨傘、剪刀、扇，都會用量詞「把」——「一把雨傘」！",
+                                              "en":  "Things with handles like umbrellas, scissors, and fans use the measure word \u0027把\u0027 (ba): 一把雨傘!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-06",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+                          "thinkingSkill":  "平面家具量詞配對",
+                          "visualEmoji":  "🍽️🪵",
+                          "prompt":  {
+                                         "zh-Hant":  "課室中間放住好大塊平面嘅木枱，用嚟擺圖畫書，我哋會講……",
+                                         "en":  "In the middle of the classroom is a flat wooden table for placing picture books. How do we say \u0027one table\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "課室中間放住好大塊平面嘅木枱，用嚟擺圖畫書，我哋會講咩呢？",
+                                             "en":  "In the middle of the classroom is a flat wooden table for placing picture books. How do we say one table?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一條枱",
+                                                          "一隻枱",
+                                                          "一張枱"
+                                                      ],
+                                          "en":  [
+                                                     "一條枱 (tiao)",
+                                                     "一隻枱 (zhi)",
+                                                     "一張枱 (zhang - flat surfaces)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "枱面平平地，同紙、床、椅一樣，量詞會用「張」，所以係「一張枱」！",
+                                              "en":  "Flat surfaces like tables, paper, and beds use the measure word \u0027張\u0027 (zhang): 一張枱!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-07",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（量詞搭配）",
+                          "thinkingSkill":  "形狀與動物量詞配對",
+                          "visualEmoji":  "🐟💦",
+                          "prompt":  {
+                                         "zh-Hant":  "喺魚缸入面游嚟游去、身體長長嘅金魚，應該點講？",
+                                         "en":  "A goldfish with a long sleek body swims in a tank. How do we say \u0027one fish\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺魚缸入面游嚟游去、身體長長嘅金魚，應該點講？",
+                                             "en":  "A goldfish with a long sleek body swims in a tank. How do we say one fish?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一條魚",
+                                                          "一本魚",
+                                                          "一架魚"
+                                                      ],
+                                          "en":  [
+                                                     "一條魚 (tiao - long/slender shapes)",
+                                                     "一本魚 (ben - books)",
+                                                     "一架魚 (jia - vehicles)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "魚嘅身體長長地，所以中文量詞係「一條魚」！",
+                                              "en":  "Because a fish has a long, slender shape, we say 一條魚!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-08",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（豐富量詞運用）／ MO DSEDJ 幼兒基本學力（自然詞彙量詞）",
+                          "thinkingSkill":  "植物量詞配對",
+                          "visualEmoji":  "🌸",
+                          "prompt":  {
+                                         "zh-Hant":  "春天去維多利亞公園賞花，見到草地上面開咗粉紅色嘅……",
+                                         "en":  "In spring at Victoria Park, you see a pink flower blooming on the lawn. How do we say \u0027one flower\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "春天去維多利亞公園賞花，見到草地上面開咗粉紅色嘅一咩花呢？",
+                                             "en":  "In spring at Victoria Park, you see a pink flower blooming on the lawn. How do we say one flower?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一架花",
+                                                          "一朵花",
+                                                          "一本花"
+                                                      ],
+                                          "en":  [
+                                                     "一架花 (jia)",
+                                                     "一朵花 (duo - for flowers/clouds)",
+                                                     "一本花 (ben)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "花兒同雲彩都可以用量詞「朵」，所以係「一朵花」！",
+                                              "en":  "Flowers and clouds use the lovely measure word \u0027朵\u0027 (duo): 一朵花!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-09",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（反義詞運用）／ MO DSEDJ 幼兒基本學力（詞義對比）",
+                          "thinkingSkill":  "速度反義詞辨識",
+                          "visualEmoji":  "🚄🆚🐢",
+                          "prompt":  {
+                                         "zh-Hant":  "高鐵行得好「快」，小烏龜行得好……（搵出相反詞）",
+                                         "en":  "The high-speed train goes very \u0027fast\u0027. The little turtle walks very... (find the opposite)"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "高鐵行得好快，咁小烏龜行得好點樣呢？請搵出相反詞。",
+                                             "en":  "The high-speed train goes very fast. What is the opposite word for how the little turtle walks?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "多",
+                                                          "重",
+                                                          "慢"
+                                                      ],
+                                          "en":  [
+                                                     "Many",
+                                                     "Heavy",
+                                                     "Slow"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「快」嘅相反詞係「慢」。高鐵好快，小烏龜慢慢行！",
+                                              "en":  "The opposite of \u0027fast\u0027 is \u0027slow\u0027. Trains are fast, and turtles walk slowly!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-10",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（反義詞運用）／ MO DSEDJ 幼兒基本學力（動作相反詞）",
+                          "thinkingSkill":  "動作反義詞辨識",
+                          "visualEmoji":  "🚪🔓🆚🚪🔒",
+                          "prompt":  {
+                                         "zh-Hant":  "天氣凍開住冷氣唔好吹風，爸爸叫你唔好「開門」，要記得……",
+                                         "en":  "When the air-con is on, Dad asks you not to \u0027open the door\u0027, and instead remember to..."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "天氣凍或者開住冷氣嗰陣，爸爸叫你唔好開門，要記得點做呢？",
+                                             "en":  "When the air-con is on, Dad asks you not to open the door, and instead remember to do what?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "關門",
+                                                          "敲門",
+                                                          "出門"
+                                                      ],
+                                          "en":  [
+                                                     "Close the door",
+                                                     "Knock on the door",
+                                                     "Go out the door"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「開」同「關」係相反詞，「開門」嘅相反就係「關門」！",
+                                              "en":  "\u0027Open\u0027 and \u0027close\u0027 are opposites—the opposite of \u0027開門\u0027 (open the door) is \u0027關門\u0027 (close the door)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-11",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（近義詞認識）／ MO DSEDJ 幼兒基本學力（詞彙擴展）",
+                          "thinkingSkill":  "近義詞理解",
+                          "visualEmoji":  "😊👍",
+                          "prompt":  {
+                                         "zh-Hant":  "得到老師貼紙獎勵好「開心」，邊個詞語同「開心」嘅意思差唔多？",
+                                         "en":  "Getting a sticker reward from your teacher makes you very \u0027開心\u0027 (happy). Which word means almost the same thing?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "得到老師貼紙獎勵好開心，邊個詞語同開心嘅意思差唔多？",
+                                             "en":  "Getting a sticker reward from your teacher makes you very happy. Which Chinese word means almost the same thing?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "難過",
+                                                          "高興",
+                                                          "害怕"
+                                                      ],
+                                          "en":  [
+                                                     "難過 (Sad)",
+                                                     "高興 (Glad / Happy)",
+                                                     "害怕 (Scared)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「開心」同「高興」都係形容心情好好、笑哈哈嘅意思！",
+                                              "en":  "\u0027開心\u0027 and \u0027高興\u0027 both describe feeling happy and cheerful!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-12",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（近義詞認識）／ MO DSEDJ 幼兒基本學力（語意理解）",
+                          "thinkingSkill":  "近義詞理解",
+                          "visualEmoji":  "🤝🧹",
+                          "prompt":  {
+                                         "zh-Hant":  "做值日生「幫忙」派茶點，邊個詞語同「幫忙」意思一樣？",
+                                         "en":  "Being a class helper to \u0027幫忙\u0027 (help) pass out snacks—which word has the same meaning as \u0027幫忙\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "做值日生幫忙派茶點，邊個詞語同幫忙意思一樣？",
+                                             "en":  "Being a class helper to help pass out snacks, which word has the same meaning as help?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "休息",
+                                                          "忘記",
+                                                          "幫手"
+                                                      ],
+                                          "en":  [
+                                                     "休息 (Rest)",
+                                                     "忘記 (Forget)",
+                                                     "幫手 (Give a hand / Help)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「幫忙」同「幫手」都係協助別人完成事情嘅意思！",
+                                              "en":  "\u0027幫忙\u0027 and \u0027幫手\u0027 both mean helping others!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-13",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（完整禮貌句子組織）／ MO DSEDJ 幼兒基本學力（句子表達）",
+                          "thinkingSkill":  "禮貌完整句填空",
+                          "visualEmoji":  "🍼🔧👨",
+                          "prompt":  {
+                                         "zh-Hant":  "水樽蓋扭得太實開唔到，你想請爸爸幫手，點講成句先最有禮貌？「爸爸，______你幫我開水樽蓋。」",
+                                         "en":  "Your water bottle cap is too tight to open. How do you complete this polite sentence to ask Dad? \u0027Dad, ___ help me open the bottle cap.\u0027"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "水樽蓋扭得太實開唔到，你想請爸爸幫手，應該講爸爸點樣你幫我開水樽蓋呢？",
+                                             "en":  "Your water bottle cap is too tight to open. How do you complete the polite sentence to ask Dad for help?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔該",
+                                                          "再見",
+                                                          "對唔住"
+                                                      ],
+                                          "en":  [
+                                                     "唔該 (Please)",
+                                                     "再見 (Goodbye)",
+                                                     "對唔住 (Sorry)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「爸爸，唔該你幫我開水樽蓋。」呢句又完整又有禮貌！",
+                                              "en":  "\u0027Dad, please help me open the bottle cap\u0027 is a complete and polite request!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-14",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（節日文化與句子填空）／ MO DSEDJ 幼兒基本學力（傳統文化詞彙）",
+                          "thinkingSkill":  "節日語境詞彙搭配",
+                          "visualEmoji":  "🧧🎊👵",
+                          "prompt":  {
+                                         "zh-Hant":  "農曆新年去拜年，跟婆婆講完「身體健康」之後，收到紅色封套，我哋會講：「多謝婆婆派______！」",
+                                         "en":  "During Chinese New Year visits, after wishing Grandma good health, she hands you a red packet. We say: \u0027Thank you Grandma for the ___!\u0027"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "農曆新年去拜年，跟婆婆講完身體健康之後，收到紅色封套，我哋會講多謝婆婆派咩呀？",
+                                             "en":  "During Chinese New Year visits, after wishing Grandma good health, she hands you a red packet. What do we thank Grandma for?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "功課",
+                                                          "利是",
+                                                          "車票"
+                                                      ],
+                                          "en":  [
+                                                     "Homework",
+                                                     "Red packet (利是)",
+                                                     "Bus ticket"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "過新年長輩送俾小朋友祝福嘅紅色封套叫「利是」，寓意大吉大利！",
+                                              "en":  "The red packet elders give children at Chinese New Year for good luck is called \u0027利是\u0027 (lai see)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-15",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（社區標誌理解）／ MO DSEDJ 幼兒基本學力（環境文字運用）",
+                          "thinkingSkill":  "標誌字義分辨",
+                          "visualEmoji":  "🏛️➡️「入口」",
+                          "prompt":  {
+                                         "zh-Hant":  "去澳門大賽車博物館或者香港科學館門口，見到門上寫住「入口」，即係代表……",
+                                         "en":  "At the door of the Macau Grand Prix Museum or Hong Kong Science Museum, you see a sign saying \u0027入口\u0027. What does it mean?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去科學館門口，見到門上寫住入口，即係代表咩意思？",
+                                             "en":  "At the door of the Science Museum, you see a sign saying Entrance. What does it mean?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔准行過去",
+                                                          "由呢度行出去",
+                                                          "由呢度行入去"
+                                                      ],
+                                          "en":  [
+                                                     "Do not walk there",
+                                                     "Walk out from here",
+                                                     "Walk in from here"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「入」係行入去，所以「入口」就係行入去館內嘅大門！",
+                                              "en":  "\u0027入\u0027 means enter, so \u0027入口\u0027 (Entrance) is the door where we walk in!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-16",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（交通規則常識）／ MO DSEDJ 幼兒基本學力（安全規則理解）",
+                          "thinkingSkill":  "交通燈規則與語言理解",
+                          "visualEmoji":  "🚦🟢🚶",
+                          "prompt":  {
+                                         "zh-Hant":  "喺斑馬線等過馬路，見到行人燈號著起「綠色公仔」企定或者行，爸爸拖實你手講而家可以……",
+                                         "en":  "Waiting at the zebra crossing, the pedestrian light turns to the \u0027green man\u0027. Holding your hand tightly, Dad says now we can..."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺斑馬線等過馬路，見到行人燈號著起綠色公仔，爸爸拖實你手講而家可以點樣？",
+                                             "en":  "Waiting at the zebra crossing, the pedestrian light turns to the green man. Holding your hand tightly, Dad says now we can do what?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "望清楚左右再過馬路",
+                                                          "喺馬路中間坐低",
+                                                          "閉上眼睛跑"
+                                                      ],
+                                          "en":  [
+                                                     "Look left and right, then cross the road",
+                                                     "Sit down in the middle of the road",
+                                                     "Close eyes and run"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "綠燈先可以過馬路，過之前仲要「望左、望右、再望左」，確保車停定先安全！",
+                                              "en":  "Only cross on the green light, and always look left, right, and left again to make sure cars have stopped!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-17",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（閱讀與原因推論）",
+                          "thinkingSkill":  "短故事原因理解",
+                          "visualEmoji":  "🌧️☂️👧👦🚌",
+                          "prompt":  {
+                                         "zh-Hant":  "「今日放學落大雨，小美帶咗一把紅色雨傘。佢見到同學小強冇帶遮，就主動同佢一齊擔遮行去巴士站。」點解小美要同小強一齊擔遮？",
+                                         "en":  "\u0027It rained heavily after school today, and Siu Mei brought a red umbrella. Seeing her classmate Siu Keung had no umbrella, she shared hers with him to the bus stop.\u0027 Why did Siu Mei share her umbrella?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "今日放學落大雨，小美帶咗一把紅色雨傘。佢見到同學小強冇帶遮，就主動同佢一齊擔遮行去巴士站。點解小美要同小強一齊擔遮呀？",
+                                             "en":  "It rained heavily after school today, and Siu Mei brought a red umbrella. Seeing her classmate Siu Keung had no umbrella, she shared hers with him to the bus stop. Why did Siu Mei share her umbrella?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為小美唔鍾意紅色雨傘",
+                                                          "因為小強冇帶遮，小美想幫同學",
+                                                          "因為巴士站好近"
+                                                      ],
+                                          "en":  [
+                                                     "Because Siu Mei dislikes red umbrellas",
+                                                     "Because Siu Keung had no umbrella and she wanted to help",
+                                                     "Because the bus stop was nearby"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "故事講小強冇帶遮，小美主動同佢分享雨傘，係一個好樂於助人嘅同學！",
+                                              "en":  "Siu Keung didn\u0027t have an umbrella, so kind Siu Mei shared hers to help him stay dry!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-18",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（行為結果理解）",
+                          "thinkingSkill":  "故事細節與行為對應",
+                          "visualEmoji":  "🏛️📚🤫👦",
+                          "prompt":  {
+                                         "zh-Hant":  "「星期日爸爸帶樂樂去圖書館借咗兩本書。樂樂見到牆上寫住『保持安靜』嘅牌，就即刻放輕腳步同細聲講嘢。」樂樂見到個牌之後點做？",
+                                         "en":  "\u0027On Sunday, Dad took Lok Lok to the library to borrow two books. When Lok Lok saw the Keep Quiet sign on the wall, he walked softly and spoke quietly.\u0027 What did Lok Lok do after seeing the sign?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期日爸爸帶樂樂去圖書館借咗兩本書。樂樂見到牆上寫住保持安靜嘅牌，就即刻放輕腳步同細聲講嘢。樂樂見到個牌之後點做呀？",
+                                             "en":  "On Sunday, Dad took Lok Lok to the library to borrow two books. When Lok Lok saw the Keep Quiet sign on the wall, he walked softly and spoke quietly. What did Lok Lok do after seeing the sign?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "大聲唱歌",
+                                                          "喺書架中間跑",
+                                                          "放輕腳步同細聲講嘢"
+                                                      ],
+                                          "en":  [
+                                                     "Sang loudly",
+                                                     "Ran between bookshelves",
+                                                     "Walked softly and spoke quietly"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "樂樂睇懂咗「保持安靜」嘅標誌，即時放輕腳步同細聲講嘢，好守規矩！",
+                                              "en":  "Lok Lok read the \u0027Keep Quiet\u0027 sign and immediately walked softly and spoke quietly—great manners!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-19",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（記憶與細節提取）",
+                          "thinkingSkill":  "短故事關鍵詞提取",
+                          "visualEmoji":  "🐟🥚🛍️❄️",
+                          "prompt":  {
+                                         "zh-Hant":  "「媽媽喺街市買咗一條魚同三隻雞蛋，放喺環保袋入面。返到屋企之後，媽媽即時將條魚放入雪櫃。」媽媽返到屋企將條魚放喺邊度？",
+                                         "en":  "\u0027Mom bought one fish and three eggs at the wet market and put them in her reusable bag. Once home, Mom immediately put the fish into the fridge.\u0027 Where did Mom put the fish at home?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽喺街市買咗一條魚同三隻雞蛋，放喺環保袋入面。返到屋企之後，媽媽即時將條魚放入雪櫃。媽媽返到屋企將條魚放喺邊度？",
+                                             "en":  "Mom bought one fish and three eggs at the wet market and put them in her reusable bag. Once home, Mom immediately put the fish into the fridge. Where did Mom put the fish at home?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雪櫃",
+                                                          "書包",
+                                                          "衣櫃"
+                                                      ],
+                                          "en":  [
+                                                     "Fridge",
+                                                     "Schoolbag",
+                                                     "Wardrobe"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "故事最後話媽媽返到屋企即時將條魚放入「雪櫃」，咁樣食物先可以保持新鮮！",
+                                              "en":  "The story says Mom put the fish straight into the fridge so the food stays fresh!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K3-20",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5歲）",
+                                             "en":  "K3 / Kindergarten (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（兩句短篇故事理解）／ MO DSEDJ 幼兒基本學力（觀察與情緒推論）",
+                          "thinkingSkill":  "動作表徵與情緒推論",
+                          "visualEmoji":  "🐕🥣😋🐾",
+                          "prompt":  {
+                                         "zh-Hant":  "「小狗波波好肚餓，見到碗入面有狗糧，即刻跑過嚟食晒。食飽之後，佢開心地搖搖尾巴。」我哋點樣知道波波好開心？",
+                                         "en":  "\u0027Bobo the puppy was hungry, saw dog food in his bowl, and ran over to finish it all. After getting full, he happily wagged his tail.\u0027 How do we know Bobo was happy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小狗波波好肚餓，見到碗入面有狗糧，即刻跑過嚟食晒。食飽之後，佢開心地搖搖尾巴。我哋點樣知道波波好開心呀？",
+                                             "en":  "Bobo the puppy was hungry, saw dog food in his bowl, and ran over to finish it all. After getting full, he happily wagged his tail. How do we know Bobo was happy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "佢即刻瞓著咗",
+                                                          "佢開心地搖搖尾巴",
+                                                          "佢走咗出門口"
+                                                      ],
+                                          "en":  [
+                                                     "He fell asleep right away",
+                                                     "He happily wagged his tail",
+                                                     "He walked out the door"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "小狗開心嗰陣會「搖搖尾巴」，係小狗表達高興嘅動作！",
+                                              "en":  "When dogs are happy, they wag their tails!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

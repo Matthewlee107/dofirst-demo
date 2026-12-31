@@ -1,774 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "humanities",
-  "subjectName": {
-    "zh-Hant": "人文與生活",
-    "en": "Humanities & Life"
-  },
-  "grade": "K3",
-  "level": 1,
-  "age": 5,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（個人與群體・公德心、自我保護與責任感）＆澳門 DSEDJ《幼兒教育基本學力要求》（社會生活／自我保護與品德）",
-  "questions": [
-    {
-      "id": "HUM-K3-01",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒公德心與乘車禮儀 / MO DSEDJ 公共場所禮貌",
-      "thinkingSkill": "公共空間同理心（理解乘搭港鐵／巴士的禮儀）",
-      "visualEmoji": "🚇🤫📱🎧",
-      "prompt": {
-        "zh-Hant": "喺港鐵車廂或者巴士上層，你想同媽媽分享今日幼稚園發生嘅趣事，或者想睇動畫片，應該點做先有公德心？",
-        "en": "On the MTR or a bus, you want to tell Mom about your fun day at school or watch a cartoon. What shows good public manners?"
-      },
-      "speechText": {
-        "zh-Hant": "喺港鐵車廂或者巴士上，你想同媽媽講嘢或者睇動畫片，應該點做先有公德心？",
-        "en": "On the MTR or a bus, how should you talk or watch videos to be polite to other passengers?"
-      },
-      "options": {
-        "zh-Hant": [
-          "大聲叫出嚟講，仲開最大聲播手機片",
-          "喺車廂行來行去搵其他人傾偈",
-          "放低聲量輕輕聲同媽媽講；如果睇片就開靜音或者戴耳機"
-        ],
-        "en": [
-          "Talk loudly and play videos at full speaker volume",
-          "Walk up and down the aisle chatting loudly",
-          "Speak in a soft voice, and mute videos or wear headphones"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "車廂入面好多乘客可能啱啱返工放學好攰想休息，保持輕聲細語、唔開大聲播片，就係體貼他人嘅表現！",
-        "en": "Many passengers are tired and resting on buses and trains. Keeping voices low and speakers off shows great care for others!"
-      }
-    },
-    {
-      "id": "HUM-K3-02",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒關愛長者與社區公德 / MO DSEDJ 關懷弱勢群體",
-      "thinkingSkill": "同理心行動（主動讓座予有需要人士）",
-      "visualEmoji": "💺👵🦯➡️👦😊",
-      "prompt": {
-        "zh-Hant": "你同爸爸喺巴士坐緊「關愛座」，下一站有位撐住拐杖嘅伯伯上車，身邊已經冇晒空位，你應該點做？",
-        "en": "You and Dad are sitting on a bus when an elderly grandpa with a walking stick boards and there are no empty seats left. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "你喺巴士坐緊座位，下一站有位撐住拐杖嘅伯伯上車，車上冇晒空位，你應該點做？",
-        "en": "You are sitting on a bus when an elderly grandpa with a cane gets on and no seats are free. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "主動起身禮貌讓座，話：「伯伯，你請坐啦！」自己企好扶實扶手",
-          "合埋雙眼扮瞓着覺",
-          "望住窗外唔理伯伯"
-        ],
-        "en": [
-          "Stand up politely and say, \"Grandpa, please sit here!\" while holding onto the handrail safely",
-          "Close your eyes and pretend to be asleep",
-          "Stare out the window and ignore him"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "長者、孕婦、傷健人士或者抱住小嬰兒嘅大人企唔穩容易跌親，主動讓座係好有愛心嘅小小公民表現！",
-        "en": "Elderly folks, pregnant moms, and people with canes need seats to stay safe. Offering your seat is super kind!"
-      }
-    },
-    {
-      "id": "HUM-K3-03",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒公共場所禮儀 / MO DSEDJ 遵守圖書館規則",
-      "thinkingSkill": "場所規則轉化（圖書館愛護圖書與保持安靜）",
-      "visualEmoji": "📚🤫📖✨",
-      "prompt": {
-        "zh-Hant": "星期六去香港中央圖書館或者澳門公共圖書館睇故事書，下面邊個行為最啱？",
-        "en": "On Saturday you visit the public library in Hong Kong or Macau to read storybooks. Which behavior is right?"
-      },
-      "speechText": {
-        "zh-Hant": "星期六去公共圖書館睇故事書，下面邊個行為最啱？",
-        "en": "When visiting the public library to read storybooks, which behavior is right?"
-      },
-      "options": {
-        "zh-Hant": [
-          "喺書架之間跑嚟跑去捉迷藏",
-          "行路輕手輕腳、細聲講話，睇完本書輕輕放回書車或原位",
-          "一邊食薯片一邊揭書睇"
-        ],
-        "en": [
-          "Run around playing hide-and-seek between bookshelves",
-          "Walk gently, whisper quietly, and put books neatly back when done",
-          "Eat potato chips while flipping pages"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "圖書館係大家一齊靜心閱讀嘅好地方！唔奔跑、唔飲食、愛護圖書，下一個小朋友都可以睇到乾淨靚靚嘅書。",
-        "en": "Libraries are quiet spaces for everyone to enjoy reading. Walking softly and keeping books clean helps the next reader too!"
-      }
-    },
-    {
-      "id": "HUM-K3-04",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒自我保護教育 / MO DSEDJ 防範走失安全守則",
-      "thinkingSkill": "走失應變步驟（原地等待並向穿制服職員求助）",
-      "visualEmoji": "🏬👦❓➡️👮‍♂️🧑‍💼",
-      "prompt": {
-        "zh-Hant": "喺大商場或者超級市場突然望唔見爸爸媽媽，你千祈唔好亂跑，應該搵邊個幫手最安全？",
-        "en": "In a big shopping mall or supermarket, you suddenly cannot see Mom or Dad. Who is the safest person to ask for help without running away?"
-      },
-      "speechText": {
-        "zh-Hant": "喺大商場或者超級市場突然望唔見爸爸媽媽，應該點做同搵邊個幫手最安全？",
-        "en": "If you lose sight of Mom or Dad in a shopping mall, what should you do and who should you ask for help?"
-      },
-      "options": {
-        "zh-Hant": [
-          "跟住門口一個唔識嘅哥哥出街搵",
-          "自己搭扶手電梯周圍衝去搵",
-          "企喺原位或安全收銀台旁唔好亂走，搵着住制服嘅商場保安、店員或警察叔叔阿姨求助"
-        ],
-        "en": [
-          "Follow an unfamiliar stranger outside the mall",
-          "Ride escalators up and down by yourself searching",
-          "Stay put near a counter and ask a uniformed security guard, shop staff, or police officer for help"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "記住「原地企定、唔跟陌生人走、搵穿制服職員或警察幫手」！亂跑反而令爸爸媽媽搵你唔到，穿制服嘅職員可以幫手廣播聯絡家長。",
-        "en": "Stay put, never leave with strangers, and find a uniformed guard, store staff, or police officer so they can help call your parents!"
-      }
-    },
-    {
-      "id": "HUM-K3-05",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒人身安全教育 / MO DSEDJ 拒絕陌生人誘惑",
-      "thinkingSkill": "危機辨識與堅定拒絕（拒絕陌生人禮物及帶走要求）",
-      "visualEmoji": "🍭🐶❓🕵️🚫🏃‍♀️",
-      "prompt": {
-        "zh-Hant": "喺公園門口有個唔認識嘅叔叔行埋嚟，話：「妹妹，我車上有好得意嘅小狗同好多朱古力，跟我上車睇下啦！」你應該點做？",
-        "en": "At the park gate, a stranger walks up and says, \"Come to my car, I have a cute puppy and lots of chocolates to show you!\" What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "有個唔認識嘅叔叔話車上有小狗同朱古力，想叫你跟佢上車睇。你應該點做？",
-        "en": "A stranger says he has a puppy and chocolates in his car and asks you to come look. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "堅定講「唔要！」，即刻退後跑返去爸爸媽媽、老師或人多安全嘅地方大聲求助",
-          "小狗好得意，行近架車望一眼先",
-          "接過佢啲朱古力先至走"
-        ],
-        "en": [
-          "Say \"NO!\" firmly, step back, and run straight to Mom, Dad, Teacher, or a crowded safe place",
-          "Walk over just to take a quick peek at the puppy",
-          "Take the chocolates first before leaving"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "無論陌生人用糖果、玩具定可愛動物做藉口，冇爸爸媽媽同意絕對唔可以跟陌生人走或者食佢俾嘅嘢！要即刻行開搵大人。",
-        "en": "Never accept treats or go anywhere with a stranger—even if they mention puppies or candy! Move away fast and tell your trusted grown-up."
-      }
-    },
-    {
-      "id": "HUM-K3-06",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒自理與責任感 / MO DSEDJ 生活自理訓練（準備上小學）",
-      "thinkingSkill": "預備及責任感（睡前自己執好書包）",
-      "visualEmoji": "🎒📚💧🧴✅",
-      "prompt": {
-        "zh-Hant": "下年好快升小一啦！想每日朝早從容返學唔會漏帶功課同水壺，養成邊個好習慣最幫到手？",
-        "en": "You will soon be heading toward Primary 1! Which habit helps you go to school calmly every morning without forgetting your water bottle or folder?"
-      },
-      "speechText": {
-        "zh-Hant": "想每日朝早從容返學唔會漏帶功課同水壺，養成邊個好習慣最幫到手？",
-        "en": "Which habit helps you get ready for school calmly without forgetting your water bottle or folder?"
-      },
-      "options": {
-        "zh-Hant": [
-          "夜晚睇電視睇到眼瞓，朝早先叫媽媽幫手執書包",
-          "每日瞓覺前自己檢查日程，執齊書本、手冊同水壺放入書包",
-          "有咩唔記得帶就返到學校先喊"
-        ],
-        "en": [
-          "Wait until morning and ask Mom to pack everything for you",
-          "Check your schedule before bedtime and pack your own books, handbook, and bottle",
-          "Just cry at school if you forget something"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "自己嘅書包自己執！睡前執好書包唔單止培養責任感，朝早仲唔會手忙腳亂，爸爸媽媽一定讚你有大哥哥大姐姐風範！",
-        "en": "Packing your own schoolbag the night before builds independence and keeps mornings stress-free!"
-      }
-    },
-    {
-      "id": "HUM-K3-07",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒愛護長輩 / MO DSEDJ 孝親與關懷長者",
-      "thinkingSkill": "觀察長者需要並付諸體貼行動",
-      "visualEmoji": "👵🛍️🚶‍♀️➡️👦🤝",
-      "prompt": {
-        "zh-Hant": "同嫲嫲去街市買完餸返屋企，嫲嫲雙手拎住兩大袋蔬菜行得好慢，你可以點樣幫嫲嫲？",
-        "en": "After buying groceries with Grandma, she carries two heavy bags of vegetables and walks slowly. How can you help?"
-      },
-      "speechText": {
-        "zh-Hant": "同嫲嫲買完餸返屋企，嫲嫲雙手拎住兩大袋蔬菜行得好慢，你可以點樣幫嫲嫲？",
-        "en": "Grandma is carrying two heavy grocery bags and walking slowly. How can you help her?"
-      },
-      "options": {
-        "zh-Hant": [
-          "自己跑快啲返屋企等嫲嫲",
-          "話嫲嫲行太慢催佢行快啲",
-          "行慢啲陪住嫲嫲，問：「嫲嫲，我幫你拎一袋輕啲嘅菜或者幫你按𨋢啦！」"
-        ],
-        "en": [
-          "Run ahead to the building by yourself",
-          "Tell Grandma to hurry up",
-          "Match her slow pace and offer: \"Grandma, let me carry the lighter bag or press the lift button for you!\""
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "配合長輩腳步、主動分擔一袋輕啲嘅物品或幫手開門按𨋢，小小動作已經令嫲嫲暖入心！",
-        "en": "Walking at Grandma's pace and helping carry a lighter bag or press the elevator button warms her heart!"
-      }
-    },
-    {
-      "id": "HUM-K3-08",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒品德培養（誠實承擔）/ MO DSEDJ 誠實與負責任",
-      "thinkingSkill": "誠實與負責任（犯錯不推卸，主動承擔修補）",
-      "visualEmoji": "🖍️🖼️😟➡️🗣️🙏🧽",
-      "prompt": {
-        "zh-Hant": "你唔小心用黑色箱頭筆畫花咗客廳幅牆，爸爸問邊個畫嘅，下面邊樣做法最勇敢又誠實？",
-        "en": "You accidentally drew on the living room wall with a marker, and Dad asks who did it. What is the bravest and most honest choice?"
-      },
-      "speechText": {
-        "zh-Hant": "你唔小心畫花咗客廳幅牆，爸爸問邊個畫嘅，下面邊樣做法最勇敢又誠實？",
-        "en": "You accidentally drew on the living room wall, and Dad asks who did it. What is the most honest choice?"
-      },
-      "options": {
-        "zh-Hant": [
-          "誠實承認係自己唔小心整到，講「對唔住」，再問爸爸點樣一齊清潔乾淨",
-          "推卸責任話係屋企隻貓咪畫嘅",
-          "用一張海報遮住幅牆唔話俾任何人知"
-        ],
-        "en": [
-          "Admit honestly it was you by mistake, say \"I'm sorry,\" and ask Dad how to help clean it",
-          "Blame it on the family cat",
-          "Hide it behind a poster and say nothing"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "每個人都會有唔小心犯錯嘅時候，勇敢認錯再一齊諗辦法補救，爸爸媽媽唔會淨係鬧你，仲會欣賞你誠實有擔當！",
-        "en": "Everyone makes mistakes sometimes. Being brave enough to tell the truth and help fix it earns real trust!"
-      }
-    },
-    {
-      "id": "HUM-K3-09",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒公共交通禮儀 / MO DSEDJ 乘搭公共交通守則",
-      "thinkingSkill": "有序乘車禮儀（先落後上、不飲食）",
-      "visualEmoji": "🚇🚪⬅️🚶‍♀️🚶‍♂️➡️",
-      "prompt": {
-        "zh-Hant": "港鐵或者輕軌列車停定開門啦！月台上面排緊隊等上車，應該點樣上車先至又快又禮貌？",
-        "en": "The MTR or Light Rail train stops and the doors open! You are waiting on the platform. How should everyone board smoothly and politely?"
-      },
-      "speechText": {
-        "zh-Hant": "港鐵或者輕軌列車停定開門啦！應該點樣上車先至又快又禮貌？",
-        "en": "The train doors open at the station! How should passengers board politely and smoothly?"
-      },
-      "options": {
-        "zh-Hant": [
-          "門一開即刻衝入去搶位坐",
-          "企喺車門兩邊排隊，「先讓車內乘客落車，後上車」",
-          "企正喺車門中間阻住人落車"
-        ],
-        "en": [
-          "Dash straight in to grab a seat before people exit",
-          "Stand in line to the side, let passengers get off first, then board",
-          "Stand right in the middle of the doorway"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「先落後上」好重要！讓車入面嘅人先落車，車廂就有空間俾大家安全上車，唔會撞埋一嚿。",
-        "en": "Letting passengers exit first clears space on the train so everyone boards safely without bumping!"
-      }
-    },
-    {
-      "id": "HUM-K3-10",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒愛護生命與責任感 / MO DSEDJ 關愛動植物",
-      "thinkingSkill": "日常照料責任（愛護班房植物或小寵物）",
-      "visualEmoji": "🌱🪴💧🌞👦",
-      "prompt": {
-        "zh-Hant": "幼稚園老師委任你做今個星期嘅「小園丁」，負責照顧班房窗邊盆小綠豆苗，你應該點做？",
-        "en": "Teacher appoints you as this week's \"Little Gardener\" to care for the green bean plant in class. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "老師委任你做今個星期嘅小園丁，負責照顧班房盆小綠豆苗，你應該點做？",
-        "en": "Teacher asks you to be the Little Gardener for the class bean plant this week. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔理佢，等佢自己乾枯",
-          "貪玩搣晒啲嫩葉落嚟玩",
-          "每日記得檢查泥土乾唔乾，定時淋適量嘅水，唔用力扯葉片"
-        ],
-        "en": [
-          "Forget about it and let it dry out",
-          "Pull off the little leaves for fun",
-          "Check the soil each day, give the right amount of water, and handle leaves gently"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "答應做小園丁就要負責任！每日細心留意植物需要適量水分同陽光，小生命就會健康長大。",
-        "en": "Taking a job seriously means caring for the plant every day with just the right water and gentle hands!"
-      }
-    },
-    {
-      "id": "HUM-K3-11",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒家庭責任與分擔 / MO DSEDJ 參與家務與敬老",
-      "thinkingSkill": "主動分擔家務（體諒照顧者辛勞）",
-      "visualEmoji": "🍽️🥢🧻👦😊",
-      "prompt": {
-        "zh-Hant": "爸爸媽媽返工返到好攰先放工煮飯，5歲嘅你喺屋企開飯前後可以幫手做邊樣簡單家務？",
-        "en": "Mom and Dad came home tired from work to cook dinner. At age 5, what simple chore can you do to help?"
-      },
-      "speechText": {
-        "zh-Hant": "爸爸媽媽返工好攰先放工煮飯，五歲嘅你喺開飯前後可以幫手做邊樣簡單家務？",
-        "en": "Mom and Dad worked hard all day before cooking dinner. What helpful chore can a 5-year-old do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "幫手擺放安全嘅膠碗、紙巾，食完自己收拾碗筷去鋅盤",
-          "自己喺廚房開猛火煮滾湯",
-          "坐喺梳化大嗌「點解仲未有得食」"
-        ],
-        "en": [
-          "Set out safe bowls and napkins, and bring your own empty bowl to the sink after eating",
-          "Turn on the big gas stove in the kitchen by yourself",
-          "Sit on the sofa shouting, \"Why isn't dinner ready yet?\""
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "擺碗筷、遞紙巾同食完飯執返自己隻碗，都係安全又窩心嘅小幫手家務！全家一齊分擔最溫馨。",
-        "en": "Setting napkins and safe bowls and clearing your own spot are safe, thoughtful ways to help your tired parents!"
-      }
-    },
-    {
-      "id": "HUM-K3-12",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒個人安全知識 / MO DSEDJ 記住緊急聯絡資料",
-      "thinkingSkill": "預備性安全知識（熟記家長姓名與電話）",
-      "visualEmoji": "🧠📞👩👨🛡️",
-      "prompt": {
-        "zh-Hant": "為咗防止去人多地方走失時唔知點聯絡家人，5歲小朋友平時應該預先記熟邊樣重要資料？",
-        "en": "In case you ever get separated in a busy place, what important information should a 5-year-old practice remembering?"
-      },
-      "speechText": {
-        "zh-Hant": "為咗防止去人多地方走失時唔知點聯絡家人，平時應該預先記熟邊樣重要資料？",
-        "en": "In case you ever get separated in a crowded place, what important information should you practice remembering?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔同陌生人講但要記熟自己最鍾意食邊間雪糕店",
-          "記熟爸爸媽媽嘅真實姓名同其中一個聯絡電話號碼，只係喺求助警察／職員時講出",
-          "將屋企鎖匙掛喺頸外面俾人睇"
-        ],
-        "en": [
-          "The name of your favorite ice cream shop",
-          "Your parents' full names and one phone number—to share only with a uniformed officer or staff when seeking help",
-          "Hang your house keys outside your shirt for everyone to see"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "記熟父母全名同電話號碼，但平時唔亂話俾陌生人知，只有搵警察或商場職員求助時先講，就好快搵得返家人啦！",
-        "en": "Knowing your parents' full names and phone number—and sharing it only with trusted helpers like police or staff—helps reunite you fast!"
-      }
-    },
-    {
-      "id": "HUM-K3-13",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒愛護公物與社區公德 / MO DSEDJ 愛護公共設施",
-      "thinkingSkill": "公共資源愛護（不破壞公園與商場設施）",
-      "visualEmoji": "🎠🌳🎨🚫🖍️",
-      "prompt": {
-        "zh-Hant": "去屋苑公園玩搖搖馬時，見到有小朋友拎住支蠟筆想畫花張公園長櫈，你可以點勸佢？",
-        "en": "At the estate park, you see a child about to scribble on the public bench with a crayon. What can you say?"
-      },
-      "speechText": {
-        "zh-Hant": "去公園玩時，見到有小朋友拎住蠟筆想畫花張公園長櫈，你可以點勸佢？",
-        "en": "At the park, you see a child about to draw on a park bench with a crayon. What can you say?"
-      },
-      "options": {
-        "zh-Hant": [
-          "同佢一齊畫花成張櫈",
-          "推跌佢再搶走支蠟筆",
-          "溫柔提醒佢：「長櫈係大家一齊坐嘅，唔好畫花佢，我哋畫喺紙上面啦！」"
-        ],
-        "en": [
-          "Grab a crayon and scribble on the bench together",
-          "Push the child down to take the crayon",
-          "Remind them kindly: \"This bench is for everyone to share—let's draw on paper instead!\""
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "公園設施係屬於社區每一位朋友嘅！溫柔咁勸同學仔愛護公物，唔整污糟或整爛設施，係優秀小公民。",
-        "en": "Park benches belong to the whole neighborhood! Politely reminding others to draw on paper keeps the park clean for all."
-      }
-    },
-    {
-      "id": "HUM-K3-14",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒同理心與敬老 / MO DSEDJ 耐性對待長者",
-      "thinkingSkill": "耐心傾聽長輩（尊重與跨代關懷）",
-      "visualEmoji": "👴🗣️📖👦👂❤️",
-      "prompt": {
-        "zh-Hant": "公公講佢細個時嘅故事已經講過好幾次，但佢講緊時依然好開心。你應該點樣回應公公？",
-        "en": "Grandpa is telling a story from his childhood again—even though you have heard it before, he looks so happy sharing it. How should you respond?"
-      },
-      "speechText": {
-        "zh-Hant": "公公講佢細個嘅故事已經講過好幾次，但佢講緊時好開心。你應該點樣回應公公？",
-        "en": "Grandpa is happily telling his childhood story again, even though you've heard it before. How should you respond?"
-      },
-      "options": {
-        "zh-Hant": [
-          "望住公公微笑細心聽，或者問多一兩句，令公公感受到你重視佢",
-          "「好悶呀，你講過一百次啦！」然後行開",
-          "塞住耳仔唔聽公公講嘢"
-        ],
-        "en": [
-          "Smile, listen nicely, or ask a curious question so Grandpa feels loved and heard",
-          "Say \"Boring! You already told me!\" and walk off",
-          "Cover your ears so you can't hear him"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "長輩分享往事係想同我哋親近同傳遞記憶！專心聽同微笑回應，公公會好幸福好開心。",
-        "en": "Grandparents share memories because they love connecting with you! Listening with a smile makes Grandpa feel cherished."
-      }
-    },
-    {
-      "id": "HUM-K3-15",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒飲食衛生與公德 / MO DSEDJ 公共運輸規則",
-      "thinkingSkill": "公共規則自覺（港鐵／輕軌車廂內不飲食）",
-      "visualEmoji": "🚇🥐🥤🚫⏳",
-      "prompt": {
-        "zh-Hant": "放學搭港鐵嗰陣個肚有少少餓，書包入面有半個菠蘿包，應該點處理？",
-        "en": "On the MTR ride home after school, your tummy feels a bit hungry and you have half a pineapple bun in your bag. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "放學搭港鐵嗰陣個肚有少少餓，書包入面有半個菠蘿包，應該點處理？",
-        "en": "You feel a bit hungry on the MTR train and have a bun in your bag. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "偷偷地喺座位後面咬幾啖",
-          "忍耐一下，等出咗車廂同收費區之後先至拎出嚟食",
-          "一邊行一邊食，跌晒啲麵包碎落地下"
-        ],
-        "en": [
-          "Hide behind a seat and take secret bites",
-          "Wait patiently until you exit the train and paid area before eating",
-          "Eat while walking and drop crumbs on the train floor"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "港鐵同澳門輕軌車廂及月台都唔准飲食，咁樣先唔會有食物碎引嚟昆蟲或整污糟人哋件衫，忍耐一下出閘先食最守規矩！",
-        "en": "Eating and drinking are not allowed on MTR and Light Rail trains so floors stay clean and crumb-free. Waiting until you exit shows self-control!"
-      }
-    },
-    {
-      "id": "HUM-K3-16",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒愛護環境與責任感 / MO DSEDJ 珍惜資源（節約水電）",
-      "thinkingSkill": "環保生活責任（隨手關燈關水龍頭）",
-      "visualEmoji": "💡🚰👧✅🌍",
-      "prompt": {
-        "zh-Hant": "你行出房門發現房間冇人喺度，但盞燈仲開住；廁所個水龍頭又仲「滴滴答答」漏緊水。有責任感嘅做法係咩？",
-        "en": "You leave a room and notice the light is still on with nobody inside, and the bathroom tap is dripping. What is the responsible thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "你離開房間發現冇人喺度但盞燈仲開住，水龍頭又滴緊水。有責任感嘅做法係咩？",
-        "en": "Nobody is in the room, yet the light is still on and the tap is dripping. What is the responsible thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔係自己開嘅就唔理佢",
-          "開多把風扇一齊吹",
-          "順手關燈，再扭緊水龍頭（如果扭唔實就叫大人幫忙），珍惜水電資源"
-        ],
-        "en": [
-          "Ignore them since you weren't the one who left them on",
-          "Turn on a fan too",
-          "Switch off the light and turn off the tap tightly (or ask an adult if stuck) to save water and energy"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "水同電都好珍貴，隨手關燈關水唔單止幫屋企慳資源，仲係愛護地球媽媽嘅好行為！",
-        "en": "Water and electricity are precious! Turning off unused lights and dripping taps helps both your family and our Earth."
-      }
-    },
-    {
-      "id": "HUM-K3-17",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒衝突處理與協商能力 / MO DSEDJ 同伴衝突解決",
-      "thinkingSkill": "K3 學年綜合應用：雙贏衝突解決（同時想用同一組玩具）",
-      "visualEmoji": "🧩👦👧💬🤝✨",
-      "prompt": {
-        "zh-Hant": "【挑戰題】美勞時間你同小朗都想用最後一把綠色較剪同藍色卡紙整恐龍。邊個解決方法既公平又可以做到好作品？",
-        "en": "[Challenge] During craft time, both you and Long want the last green scissors and blue cardstock to make dinosaurs. Which solution is fair and lets you both finish great crafts?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！美勞時間你同小朗都想用最後一把綠色較剪同藍色卡紙整恐龍。邊個解決方法最公平？",
-        "en": "Challenge! You and Long both want the last green scissors and blue paper for crafts. Which solution is fairest?"
-      },
-      "options": {
-        "zh-Hant": [
-          "協議輪流用較剪（一個剪緊時，另一個先畫線或貼裝飾），或者合力一齊整一隻超大合作恐龍",
-          "一人拉一邊較剪鬥大力搶",
-          "將張藍色卡紙搣爛等大家都冇得用"
-        ],
-        "en": [
-          "Agree to take turns with the scissors while the other draws or glues—or team up to build one giant dinosaur together",
-          "Pull on the scissors from both ends to see who is stronger",
-          "Rip the blue paper in half out of frustration"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "用較剪時搶奪好危險！動動腦筋「輪流分工」或者「合作創作」，唔單止安全，仲多咗一位好拍檔！",
-        "en": "Tugging scissors is unsafe! Taking turns with different steps or teaming up creates a win-win and keeps everyone safe."
-      }
-    },
-    {
-      "id": "HUM-K3-18",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒社交情緒與換位思考 / MO DSEDJ 同理心與衝突化解",
-      "thinkingSkill": "K3 學年綜合應用：換位思考與化解誤會",
-      "visualEmoji": "🏰💥😠➡️🗣️🤝",
-      "prompt": {
-        "zh-Hant": "【挑戰題】小希行過時隻書包唔小心掃跌咗你砌好嘅火車軌，佢好緊張企喺度唔敢出聲。如果你想冷靜處理呢件事，應該點講？",
-        "en": "[Challenge] Hei's backpack accidentally brushed against your finished train track and knocked it over. Hei looks nervous and freezes. How can you handle this calmly?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！小希行過時隻書包唔小心掃跌咗你砌好嘅火車軌，佢好緊張唔敢出聲。你應該點講先冷靜？",
-        "en": "Challenge! Hei's backpack accidentally knocked down your train track and he looks nervous. What is the calmest way to respond?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻大聲鬧佢「你專登整爛我啲嘢！」再推佢一下",
-          "先深呼吸，問佢「你唔小心整跌係咪呀？我好花心機砌㗎，你可唔可以同我一齊砌返好佢？」",
-          "去搵老師講大話話小希特登踢爛"
-        ],
-        "en": [
-          "Shout \"You broke it on purpose!\" and shove him",
-          "Take a breath and say: \"I know it was an accident, but I worked hard on it—can we rebuild it together?\"",
-          "Tell the teacher a lie that Hei kicked it on purpose"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "分清楚「唔小心」同「專登」好重要！講出自己感到可惜，又邀請小希一齊砌返好，就化解咗一場衝突，仲變得更加友好！",
-        "en": "Distinguishing an accident from doing something on purpose is super mature! Inviting Hei to rebuild together turns frustration into teamwork."
-      }
-    },
-    {
-      "id": "HUM-K3-19",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒安全與公共應變 / MO DSEDJ 乘車與防走失綜合判斷",
-      "thinkingSkill": "K3 學年綜合應用：港鐵月台／車門關閉突發走散應變",
-      "visualEmoji": "🚇👨🚪🔔👧🛑🧑‍✈️",
-      "prompt": {
-        "zh-Hant": "【挑戰題】如果搭港鐵時人太擠迫，媽媽上咗車但車門關門響聲響起，你仲企喺月台上面！千祈唔可以夾硬衝門，應該點做最安全？",
-        "en": "[Challenge] On a crowded MTR platform, Mom steps onto the train, the door-closing beep sounds, and you are still on the platform! Never rush the closing doors—what is the safest action?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！如果搭港鐵時人太擠迫，媽媽上咗車但車門關門響聲響起，你仲企喺月台！點做最安全？",
-        "en": "Challenge! Mom stepped onto the crowded MTR, the door beep rings, and you are still on the platform. What is the safest thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "夾硬用隻手伸入車門罅撐開道門衝入去",
-          "急到跳落去追架列車或者跑出車站街外",
-          "企喺月台安全黃線後唔好亂走，即刻搵月台上面着制服嘅港鐵職員或去客務中心搵媽媽"
-        ],
-        "en": [
-          "Force your hand into the closing doors to squeeze inside",
-          "Run out onto the street alone to look for Mom",
-          "Stay behind the yellow line on the platform and immediately ask a uniformed MTR staff member or Customer Service Centre for help"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "夾硬衝車門好容易被夾親！媽媽下一站就會即刻搭返轉頭嚟搵你，所以企喺月台安全位置搵港鐵職員幫手聯絡媽媽係最醒目安全嘅做法！",
-        "en": "Rushing closing train doors is dangerous! Mom will ride right back from the next stop, so staying on the platform and alerting MTR staff keeps you 100% safe."
-      }
-    },
-    {
-      "id": "HUM-K3-20",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼大班・5歲）",
-        "en": "K3 / Upper K (Age 5)"
-      },
-      "curriculumStandard": "HK EDB 幼兒公民責任與群體合作 / MO DSEDJ 社區關懷與解決問題",
-      "thinkingSkill": "K3 學年綜合應用：排隊禮儀＋關愛長者＋衝突和平處理",
-      "visualEmoji": "🛍️👵🥤📦👦🤝",
-      "prompt": {
-        "zh-Hant": "【挑戰題】屋企樓下茶餐廳外賣區有條長龍，你排緊隊幫爺爺買熱奶茶，有個人想插隊，同時前面有位婆婆跌咗包紙巾。點處理最展現 K3 大哥哥大姐姐風範？",
-        "en": "[Challenge] While waiting in a long takeaway line downstairs for Grandpa's milk tea, someone tries to cut in line, and at the same time an elderly lady drops her tissue pack. What shows true K3 maturity?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！幫爺爺排隊買奶茶時，有人想插隊，前面又有婆婆跌咗紙巾。點處理最有風範？",
-        "en": "Challenge! While queuing for Grandpa's drink, someone cuts in line and a grandma drops her tissues. What is the best response?"
-      },
-      "options": {
-        "zh-Hant": [
-          "先有禮貌幫婆婆執番包紙巾，再同想插隊嘅人禮貌講：「唔好意思，後面仲有好多人排緊隊，請一齊排隊呀！」",
-          "鬧到想插隊嘅人喊，唔理跌咗嘢嘅婆婆",
-          "見人插隊自己都一齊打尖衝去櫃檯"
-        ],
-        "en": [
-          "Kindly pick up Grandma's tissue pack first, then politely tell the cutter: \"Excuse me, everyone is waiting in line—please queue at the back!\"",
-          "Yell angrily at the cutter and ignore the elderly lady",
-          "Cut in line yourself to get ahead"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "既懂得主動幫助有需要嘅長輩，又可以用禮貌又堅定嘅態度維護排隊公平，唔使發脾氣鬧交，真係好適合準備升小學嘅小領袖！",
-        "en": "Helping an elder kindly while standing up politely for fair queuing—without losing your temper—shows you are ready for primary school!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "humanities",
+    "subjectName":  {
+                        "zh-Hant":  "人文與生活",
+                        "en":  "Humanities \u0026 Life"
+                    },
+    "grade":  "K3",
+    "level":  1,
+    "age":  5,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》（個人與群體・公德心、自我保護與責任感）＆澳門 DSEDJ《幼兒教育基本學力要求》（社會生活／自我保護與品德）",
+    "questions":  [
+                      {
+                          "id":  "HUM-K3-01",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒公德心與乘車禮儀 / MO DSEDJ 公共場所禮貌",
+                          "thinkingSkill":  "公共空間同理心（理解乘搭港鐵／巴士的禮儀）",
+                          "visualEmoji":  "🚇🤫📱🎧",
+                          "prompt":  {
+                                         "zh-Hant":  "喺港鐵車廂或者巴士上層，你想同媽媽分享今日幼稚園發生嘅趣事，或者想睇動畫片，應該點做先有公德心？",
+                                         "en":  "On the MTR or a bus, you want to tell Mom about your fun day at school or watch a cartoon. What shows good public manners?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺港鐵車廂或者巴士上，你想同媽媽講嘢或者睇動畫片，應該點做先有公德心？",
+                                             "en":  "On the MTR or a bus, how should you talk or watch videos to be polite to other passengers?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "大聲叫出嚟講，仲開最大聲播手機片",
+                                                          "喺車廂行來行去搵其他人傾偈",
+                                                          "放低聲量輕輕聲同媽媽講；如果睇片就開靜音或者戴耳機"
+                                                      ],
+                                          "en":  [
+                                                     "Talk loudly and play videos at full speaker volume",
+                                                     "Walk up and down the aisle chatting loudly",
+                                                     "Speak in a soft voice, and mute videos or wear headphones"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "車廂入面好多乘客可能啱啱返工放學好攰想休息，保持輕聲細語、唔開大聲播片，就係體貼他人嘅表現！",
+                                              "en":  "Many passengers are tired and resting on buses and trains. Keeping voices low and speakers off shows great care for others!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-02",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒關愛長者與社區公德 / MO DSEDJ 關懷弱勢群體",
+                          "thinkingSkill":  "同理心行動（主動讓座予有需要人士）",
+                          "visualEmoji":  "💺👵🦯➡️👦😊",
+                          "prompt":  {
+                                         "zh-Hant":  "你同爸爸喺巴士坐緊「關愛座」，下一站有位撐住拐杖嘅伯伯上車，身邊已經冇晒空位，你應該點做？",
+                                         "en":  "You and Dad are sitting on a bus when an elderly grandpa with a walking stick boards and there are no empty seats left. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你喺巴士坐緊座位，下一站有位撐住拐杖嘅伯伯上車，車上冇晒空位，你應該點做？",
+                                             "en":  "You are sitting on a bus when an elderly grandpa with a cane gets on and no seats are free. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "主動起身禮貌讓座，話：「伯伯，你請坐啦！」自己企好扶實扶手",
+                                                          "合埋雙眼扮瞓着覺",
+                                                          "望住窗外唔理伯伯"
+                                                      ],
+                                          "en":  [
+                                                     "Stand up politely and say, \"Grandpa, please sit here!\" while holding onto the handrail safely",
+                                                     "Close your eyes and pretend to be asleep",
+                                                     "Stare out the window and ignore him"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "長者、孕婦、傷健人士或者抱住小嬰兒嘅大人企唔穩容易跌親，主動讓座係好有愛心嘅小小公民表現！",
+                                              "en":  "Elderly folks, pregnant moms, and people with canes need seats to stay safe. Offering your seat is super kind!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-03",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒公共場所禮儀 / MO DSEDJ 遵守圖書館規則",
+                          "thinkingSkill":  "場所規則轉化（圖書館愛護圖書與保持安靜）",
+                          "visualEmoji":  "📚🤫📖✨",
+                          "prompt":  {
+                                         "zh-Hant":  "星期六去香港中央圖書館或者澳門公共圖書館睇故事書，下面邊個行為最啱？",
+                                         "en":  "On Saturday you visit the public library in Hong Kong or Macau to read storybooks. Which behavior is right?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期六去公共圖書館睇故事書，下面邊個行為最啱？",
+                                             "en":  "When visiting the public library to read storybooks, which behavior is right?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "喺書架之間跑嚟跑去捉迷藏",
+                                                          "行路輕手輕腳、細聲講話，睇完本書輕輕放回書車或原位",
+                                                          "一邊食薯片一邊揭書睇"
+                                                      ],
+                                          "en":  [
+                                                     "Run around playing hide-and-seek between bookshelves",
+                                                     "Walk gently, whisper quietly, and put books neatly back when done",
+                                                     "Eat potato chips while flipping pages"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "圖書館係大家一齊靜心閱讀嘅好地方！唔奔跑、唔飲食、愛護圖書，下一個小朋友都可以睇到乾淨靚靚嘅書。",
+                                              "en":  "Libraries are quiet spaces for everyone to enjoy reading. Walking softly and keeping books clean helps the next reader too!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-04",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒自我保護教育 / MO DSEDJ 防範走失安全守則",
+                          "thinkingSkill":  "走失應變步驟（原地等待並向穿制服職員求助）",
+                          "visualEmoji":  "🏬👦❓➡️👮‍♂️🧑‍💼",
+                          "prompt":  {
+                                         "zh-Hant":  "喺大商場或者超級市場突然望唔見爸爸媽媽，你千祈唔好亂跑，應該搵邊個幫手最安全？",
+                                         "en":  "In a big shopping mall or supermarket, you suddenly cannot see Mom or Dad. Who is the safest person to ask for help without running away?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺大商場或者超級市場突然望唔見爸爸媽媽，應該點做同搵邊個幫手最安全？",
+                                             "en":  "If you lose sight of Mom or Dad in a shopping mall, what should you do and who should you ask for help?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "跟住門口一個唔識嘅哥哥出街搵",
+                                                          "自己搭扶手電梯周圍衝去搵",
+                                                          "企喺原位或安全收銀台旁唔好亂走，搵着住制服嘅商場保安、店員或警察叔叔阿姨求助"
+                                                      ],
+                                          "en":  [
+                                                     "Follow an unfamiliar stranger outside the mall",
+                                                     "Ride escalators up and down by yourself searching",
+                                                     "Stay put near a counter and ask a uniformed security guard, shop staff, or police officer for help"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "記住「原地企定、唔跟陌生人走、搵穿制服職員或警察幫手」！亂跑反而令爸爸媽媽搵你唔到，穿制服嘅職員可以幫手廣播聯絡家長。",
+                                              "en":  "Stay put, never leave with strangers, and find a uniformed guard, store staff, or police officer so they can help call your parents!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-05",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒人身安全教育 / MO DSEDJ 拒絕陌生人誘惑",
+                          "thinkingSkill":  "危機辨識與堅定拒絕（拒絕陌生人禮物及帶走要求）",
+                          "visualEmoji":  "🍭🐶❓🕵️🚫🏃‍♀️",
+                          "prompt":  {
+                                         "zh-Hant":  "喺公園門口有個唔認識嘅叔叔行埋嚟，話：「妹妹，我車上有好得意嘅小狗同好多朱古力，跟我上車睇下啦！」你應該點做？",
+                                         "en":  "At the park gate, a stranger walks up and says, \"Come to my car, I have a cute puppy and lots of chocolates to show you!\" What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "有個唔認識嘅叔叔話車上有小狗同朱古力，想叫你跟佢上車睇。你應該點做？",
+                                             "en":  "A stranger says he has a puppy and chocolates in his car and asks you to come look. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "堅定講「唔要！」，即刻退後跑返去爸爸媽媽、老師或人多安全嘅地方大聲求助",
+                                                          "小狗好得意，行近架車望一眼先",
+                                                          "接過佢啲朱古力先至走"
+                                                      ],
+                                          "en":  [
+                                                     "Say \"NO!\" firmly, step back, and run straight to Mom, Dad, Teacher, or a crowded safe place",
+                                                     "Walk over just to take a quick peek at the puppy",
+                                                     "Take the chocolates first before leaving"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "無論陌生人用糖果、玩具定可愛動物做藉口，冇爸爸媽媽同意絕對唔可以跟陌生人走或者食佢俾嘅嘢！要即刻行開搵大人。",
+                                              "en":  "Never accept treats or go anywhere with a stranger—even if they mention puppies or candy! Move away fast and tell your trusted grown-up."
+                                          },
+                          "visualImage":  "assets/questions/stranger_safety.jpg"
+                      },
+                      {
+                          "id":  "HUM-K3-06",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒自理與責任感 / MO DSEDJ 生活自理訓練（準備上小學）",
+                          "thinkingSkill":  "預備及責任感（睡前自己執好書包）",
+                          "visualEmoji":  "🎒📚💧🧴✅",
+                          "prompt":  {
+                                         "zh-Hant":  "下年好快升小一啦！想每日朝早從容返學唔會漏帶功課同水壺，養成邊個好習慣最幫到手？",
+                                         "en":  "You will soon be heading toward Primary 1! Which habit helps you go to school calmly every morning without forgetting your water bottle or folder?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "想每日朝早從容返學唔會漏帶功課同水壺，養成邊個好習慣最幫到手？",
+                                             "en":  "Which habit helps you get ready for school calmly without forgetting your water bottle or folder?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "夜晚睇電視睇到眼瞓，朝早先叫媽媽幫手執書包",
+                                                          "每日瞓覺前自己檢查日程，執齊書本、手冊同水壺放入書包",
+                                                          "有咩唔記得帶就返到學校先喊"
+                                                      ],
+                                          "en":  [
+                                                     "Wait until morning and ask Mom to pack everything for you",
+                                                     "Check your schedule before bedtime and pack your own books, handbook, and bottle",
+                                                     "Just cry at school if you forget something"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "自己嘅書包自己執！睡前執好書包唔單止培養責任感，朝早仲唔會手忙腳亂，爸爸媽媽一定讚你有大哥哥大姐姐風範！",
+                                              "en":  "Packing your own schoolbag the night before builds independence and keeps mornings stress-free!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-07",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒愛護長輩 / MO DSEDJ 孝親與關懷長者",
+                          "thinkingSkill":  "觀察長者需要並付諸體貼行動",
+                          "visualEmoji":  "👵🛍️🚶‍♀️➡️👦🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "同嫲嫲去街市買完餸返屋企，嫲嫲雙手拎住兩大袋蔬菜行得好慢，你可以點樣幫嫲嫲？",
+                                         "en":  "After buying groceries with Grandma, she carries two heavy bags of vegetables and walks slowly. How can you help?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "同嫲嫲買完餸返屋企，嫲嫲雙手拎住兩大袋蔬菜行得好慢，你可以點樣幫嫲嫲？",
+                                             "en":  "Grandma is carrying two heavy grocery bags and walking slowly. How can you help her?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "自己跑快啲返屋企等嫲嫲",
+                                                          "話嫲嫲行太慢催佢行快啲",
+                                                          "行慢啲陪住嫲嫲，問：「嫲嫲，我幫你拎一袋輕啲嘅菜或者幫你按𨋢啦！」"
+                                                      ],
+                                          "en":  [
+                                                     "Run ahead to the building by yourself",
+                                                     "Tell Grandma to hurry up",
+                                                     "Match her slow pace and offer: \"Grandma, let me carry the lighter bag or press the lift button for you!\""
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "配合長輩腳步、主動分擔一袋輕啲嘅物品或幫手開門按𨋢，小小動作已經令嫲嫲暖入心！",
+                                              "en":  "Walking at Grandma\u0027s pace and helping carry a lighter bag or press the elevator button warms her heart!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-08",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒品德培養（誠實承擔）/ MO DSEDJ 誠實與負責任",
+                          "thinkingSkill":  "誠實與負責任（犯錯不推卸，主動承擔修補）",
+                          "visualEmoji":  "🖍️🖼️😟➡️🗣️🙏🧽",
+                          "prompt":  {
+                                         "zh-Hant":  "你唔小心用黑色箱頭筆畫花咗客廳幅牆，爸爸問邊個畫嘅，下面邊樣做法最勇敢又誠實？",
+                                         "en":  "You accidentally drew on the living room wall with a marker, and Dad asks who did it. What is the bravest and most honest choice?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你唔小心畫花咗客廳幅牆，爸爸問邊個畫嘅，下面邊樣做法最勇敢又誠實？",
+                                             "en":  "You accidentally drew on the living room wall, and Dad asks who did it. What is the most honest choice?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "誠實承認係自己唔小心整到，講「對唔住」，再問爸爸點樣一齊清潔乾淨",
+                                                          "推卸責任話係屋企隻貓咪畫嘅",
+                                                          "用一張海報遮住幅牆唔話俾任何人知"
+                                                      ],
+                                          "en":  [
+                                                     "Admit honestly it was you by mistake, say \"I\u0027m sorry,\" and ask Dad how to help clean it",
+                                                     "Blame it on the family cat",
+                                                     "Hide it behind a poster and say nothing"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "每個人都會有唔小心犯錯嘅時候，勇敢認錯再一齊諗辦法補救，爸爸媽媽唔會淨係鬧你，仲會欣賞你誠實有擔當！",
+                                              "en":  "Everyone makes mistakes sometimes. Being brave enough to tell the truth and help fix it earns real trust!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-09",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒公共交通禮儀 / MO DSEDJ 乘搭公共交通守則",
+                          "thinkingSkill":  "有序乘車禮儀（先落後上、不飲食）",
+                          "visualEmoji":  "🚇🚪⬅️🚶‍♀️🚶‍♂️➡️",
+                          "prompt":  {
+                                         "zh-Hant":  "港鐵或者輕軌列車停定開門啦！月台上面排緊隊等上車，應該點樣上車先至又快又禮貌？",
+                                         "en":  "The MTR or Light Rail train stops and the doors open! You are waiting on the platform. How should everyone board smoothly and politely?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "港鐵或者輕軌列車停定開門啦！應該點樣上車先至又快又禮貌？",
+                                             "en":  "The train doors open at the station! How should passengers board politely and smoothly?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "門一開即刻衝入去搶位坐",
+                                                          "企喺車門兩邊排隊，「先讓車內乘客落車，後上車」",
+                                                          "企正喺車門中間阻住人落車"
+                                                      ],
+                                          "en":  [
+                                                     "Dash straight in to grab a seat before people exit",
+                                                     "Stand in line to the side, let passengers get off first, then board",
+                                                     "Stand right in the middle of the doorway"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「先落後上」好重要！讓車入面嘅人先落車，車廂就有空間俾大家安全上車，唔會撞埋一嚿。",
+                                              "en":  "Letting passengers exit first clears space on the train so everyone boards safely without bumping!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-10",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒愛護生命與責任感 / MO DSEDJ 關愛動植物",
+                          "thinkingSkill":  "日常照料責任（愛護班房植物或小寵物）",
+                          "visualEmoji":  "🌱🪴💧🌞👦",
+                          "prompt":  {
+                                         "zh-Hant":  "幼稚園老師委任你做今個星期嘅「小園丁」，負責照顧班房窗邊盆小綠豆苗，你應該點做？",
+                                         "en":  "Teacher appoints you as this week\u0027s \"Little Gardener\" to care for the green bean plant in class. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "老師委任你做今個星期嘅小園丁，負責照顧班房盆小綠豆苗，你應該點做？",
+                                             "en":  "Teacher asks you to be the Little Gardener for the class bean plant this week. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔理佢，等佢自己乾枯",
+                                                          "貪玩搣晒啲嫩葉落嚟玩",
+                                                          "每日記得檢查泥土乾唔乾，定時淋適量嘅水，唔用力扯葉片"
+                                                      ],
+                                          "en":  [
+                                                     "Forget about it and let it dry out",
+                                                     "Pull off the little leaves for fun",
+                                                     "Check the soil each day, give the right amount of water, and handle leaves gently"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "答應做小園丁就要負責任！每日細心留意植物需要適量水分同陽光，小生命就會健康長大。",
+                                              "en":  "Taking a job seriously means caring for the plant every day with just the right water and gentle hands!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-11",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒家庭責任與分擔 / MO DSEDJ 參與家務與敬老",
+                          "thinkingSkill":  "主動分擔家務（體諒照顧者辛勞）",
+                          "visualEmoji":  "🍽️🥢🧻👦😊",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸媽媽返工返到好攰先放工煮飯，5歲嘅你喺屋企開飯前後可以幫手做邊樣簡單家務？",
+                                         "en":  "Mom and Dad came home tired from work to cook dinner. At age 5, what simple chore can you do to help?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爸爸媽媽返工好攰先放工煮飯，五歲嘅你喺開飯前後可以幫手做邊樣簡單家務？",
+                                             "en":  "Mom and Dad worked hard all day before cooking dinner. What helpful chore can a 5-year-old do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "幫手擺放安全嘅膠碗、紙巾，食完自己收拾碗筷去鋅盤",
+                                                          "自己喺廚房開猛火煮滾湯",
+                                                          "坐喺梳化大嗌「點解仲未有得食」"
+                                                      ],
+                                          "en":  [
+                                                     "Set out safe bowls and napkins, and bring your own empty bowl to the sink after eating",
+                                                     "Turn on the big gas stove in the kitchen by yourself",
+                                                     "Sit on the sofa shouting, \"Why isn\u0027t dinner ready yet?\""
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "擺碗筷、遞紙巾同食完飯執返自己隻碗，都係安全又窩心嘅小幫手家務！全家一齊分擔最溫馨。",
+                                              "en":  "Setting napkins and safe bowls and clearing your own spot are safe, thoughtful ways to help your tired parents!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-12",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒個人安全知識 / MO DSEDJ 記住緊急聯絡資料",
+                          "thinkingSkill":  "預備性安全知識（熟記家長姓名與電話）",
+                          "visualEmoji":  "🧠📞👩👨🛡️",
+                          "prompt":  {
+                                         "zh-Hant":  "為咗防止去人多地方走失時唔知點聯絡家人，5歲小朋友平時應該預先記熟邊樣重要資料？",
+                                         "en":  "In case you ever get separated in a busy place, what important information should a 5-year-old practice remembering?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "為咗防止去人多地方走失時唔知點聯絡家人，平時應該預先記熟邊樣重要資料？",
+                                             "en":  "In case you ever get separated in a crowded place, what important information should you practice remembering?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔同陌生人講但要記熟自己最鍾意食邊間雪糕店",
+                                                          "記熟爸爸媽媽嘅真實姓名同其中一個聯絡電話號碼，只係喺求助警察／職員時講出",
+                                                          "將屋企鎖匙掛喺頸外面俾人睇"
+                                                      ],
+                                          "en":  [
+                                                     "The name of your favorite ice cream shop",
+                                                     "Your parents\u0027 full names and one phone number—to share only with a uniformed officer or staff when seeking help",
+                                                     "Hang your house keys outside your shirt for everyone to see"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "記熟父母全名同電話號碼，但平時唔亂話俾陌生人知，只有搵警察或商場職員求助時先講，就好快搵得返家人啦！",
+                                              "en":  "Knowing your parents\u0027 full names and phone number—and sharing it only with trusted helpers like police or staff—helps reunite you fast!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-13",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒愛護公物與社區公德 / MO DSEDJ 愛護公共設施",
+                          "thinkingSkill":  "公共資源愛護（不破壞公園與商場設施）",
+                          "visualEmoji":  "🎠🌳🎨🚫🖍️",
+                          "prompt":  {
+                                         "zh-Hant":  "去屋苑公園玩搖搖馬時，見到有小朋友拎住支蠟筆想畫花張公園長櫈，你可以點勸佢？",
+                                         "en":  "At the estate park, you see a child about to scribble on the public bench with a crayon. What can you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去公園玩時，見到有小朋友拎住蠟筆想畫花張公園長櫈，你可以點勸佢？",
+                                             "en":  "At the park, you see a child about to draw on a park bench with a crayon. What can you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "同佢一齊畫花成張櫈",
+                                                          "推跌佢再搶走支蠟筆",
+                                                          "溫柔提醒佢：「長櫈係大家一齊坐嘅，唔好畫花佢，我哋畫喺紙上面啦！」"
+                                                      ],
+                                          "en":  [
+                                                     "Grab a crayon and scribble on the bench together",
+                                                     "Push the child down to take the crayon",
+                                                     "Remind them kindly: \"This bench is for everyone to share—let\u0027s draw on paper instead!\""
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "公園設施係屬於社區每一位朋友嘅！溫柔咁勸同學仔愛護公物，唔整污糟或整爛設施，係優秀小公民。",
+                                              "en":  "Park benches belong to the whole neighborhood! Politely reminding others to draw on paper keeps the park clean for all."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-14",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒同理心與敬老 / MO DSEDJ 耐性對待長者",
+                          "thinkingSkill":  "耐心傾聽長輩（尊重與跨代關懷）",
+                          "visualEmoji":  "👴🗣️📖👦👂❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "公公講佢細個時嘅故事已經講過好幾次，但佢講緊時依然好開心。你應該點樣回應公公？",
+                                         "en":  "Grandpa is telling a story from his childhood again—even though you have heard it before, he looks so happy sharing it. How should you respond?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "公公講佢細個嘅故事已經講過好幾次，但佢講緊時好開心。你應該點樣回應公公？",
+                                             "en":  "Grandpa is happily telling his childhood story again, even though you\u0027ve heard it before. How should you respond?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "望住公公微笑細心聽，或者問多一兩句，令公公感受到你重視佢",
+                                                          "「好悶呀，你講過一百次啦！」然後行開",
+                                                          "塞住耳仔唔聽公公講嘢"
+                                                      ],
+                                          "en":  [
+                                                     "Smile, listen nicely, or ask a curious question so Grandpa feels loved and heard",
+                                                     "Say \"Boring! You already told me!\" and walk off",
+                                                     "Cover your ears so you can\u0027t hear him"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "長輩分享往事係想同我哋親近同傳遞記憶！專心聽同微笑回應，公公會好幸福好開心。",
+                                              "en":  "Grandparents share memories because they love connecting with you! Listening with a smile makes Grandpa feel cherished."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-15",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒飲食衛生與公德 / MO DSEDJ 公共運輸規則",
+                          "thinkingSkill":  "公共規則自覺（港鐵／輕軌車廂內不飲食）",
+                          "visualEmoji":  "🚇🥐🥤🚫⏳",
+                          "prompt":  {
+                                         "zh-Hant":  "放學搭港鐵嗰陣個肚有少少餓，書包入面有半個菠蘿包，應該點處理？",
+                                         "en":  "On the MTR ride home after school, your tummy feels a bit hungry and you have half a pineapple bun in your bag. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學搭港鐵嗰陣個肚有少少餓，書包入面有半個菠蘿包，應該點處理？",
+                                             "en":  "You feel a bit hungry on the MTR train and have a bun in your bag. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "偷偷地喺座位後面咬幾啖",
+                                                          "忍耐一下，等出咗車廂同收費區之後先至拎出嚟食",
+                                                          "一邊行一邊食，跌晒啲麵包碎落地下"
+                                                      ],
+                                          "en":  [
+                                                     "Hide behind a seat and take secret bites",
+                                                     "Wait patiently until you exit the train and paid area before eating",
+                                                     "Eat while walking and drop crumbs on the train floor"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "港鐵同澳門輕軌車廂及月台都唔准飲食，咁樣先唔會有食物碎引嚟昆蟲或整污糟人哋件衫，忍耐一下出閘先食最守規矩！",
+                                              "en":  "Eating and drinking are not allowed on MTR and Light Rail trains so floors stay clean and crumb-free. Waiting until you exit shows self-control!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-16",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒愛護環境與責任感 / MO DSEDJ 珍惜資源（節約水電）",
+                          "thinkingSkill":  "環保生活責任（隨手關燈關水龍頭）",
+                          "visualEmoji":  "💡🚰👧✅🌍",
+                          "prompt":  {
+                                         "zh-Hant":  "你行出房門發現房間冇人喺度，但盞燈仲開住；廁所個水龍頭又仲「滴滴答答」漏緊水。有責任感嘅做法係咩？",
+                                         "en":  "You leave a room and notice the light is still on with nobody inside, and the bathroom tap is dripping. What is the responsible thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你離開房間發現冇人喺度但盞燈仲開住，水龍頭又滴緊水。有責任感嘅做法係咩？",
+                                             "en":  "Nobody is in the room, yet the light is still on and the tap is dripping. What is the responsible thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔係自己開嘅就唔理佢",
+                                                          "開多把風扇一齊吹",
+                                                          "順手關燈，再扭緊水龍頭（如果扭唔實就叫大人幫忙），珍惜水電資源"
+                                                      ],
+                                          "en":  [
+                                                     "Ignore them since you weren\u0027t the one who left them on",
+                                                     "Turn on a fan too",
+                                                     "Switch off the light and turn off the tap tightly (or ask an adult if stuck) to save water and energy"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "水同電都好珍貴，隨手關燈關水唔單止幫屋企慳資源，仲係愛護地球媽媽嘅好行為！",
+                                              "en":  "Water and electricity are precious! Turning off unused lights and dripping taps helps both your family and our Earth."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-17",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒衝突處理與協商能力 / MO DSEDJ 同伴衝突解決",
+                          "thinkingSkill":  "K3 學年綜合應用：雙贏衝突解決（同時想用同一組玩具）",
+                          "visualEmoji":  "🧩👦👧💬🤝✨",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】美勞時間你同小朗都想用最後一把綠色較剪同藍色卡紙整恐龍。邊個解決方法既公平又可以做到好作品？",
+                                         "en":  "[Challenge] During craft time, both you and Long want the last green scissors and blue cardstock to make dinosaurs. Which solution is fair and lets you both finish great crafts?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！美勞時間你同小朗都想用最後一把綠色較剪同藍色卡紙整恐龍。邊個解決方法最公平？",
+                                             "en":  "Challenge! You and Long both want the last green scissors and blue paper for crafts. Which solution is fairest?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "協議輪流用較剪（一個剪緊時，另一個先畫線或貼裝飾），或者合力一齊整一隻超大合作恐龍",
+                                                          "一人拉一邊較剪鬥大力搶",
+                                                          "將張藍色卡紙搣爛等大家都冇得用"
+                                                      ],
+                                          "en":  [
+                                                     "Agree to take turns with the scissors while the other draws or glues—or team up to build one giant dinosaur together",
+                                                     "Pull on the scissors from both ends to see who is stronger",
+                                                     "Rip the blue paper in half out of frustration"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "用較剪時搶奪好危險！動動腦筋「輪流分工」或者「合作創作」，唔單止安全，仲多咗一位好拍檔！",
+                                              "en":  "Tugging scissors is unsafe! Taking turns with different steps or teaming up creates a win-win and keeps everyone safe."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-18",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒社交情緒與換位思考 / MO DSEDJ 同理心與衝突化解",
+                          "thinkingSkill":  "K3 學年綜合應用：換位思考與化解誤會",
+                          "visualEmoji":  "🏰💥😠➡️🗣️🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】小希行過時隻書包唔小心掃跌咗你砌好嘅火車軌，佢好緊張企喺度唔敢出聲。如果你想冷靜處理呢件事，應該點講？",
+                                         "en":  "[Challenge] Hei\u0027s backpack accidentally brushed against your finished train track and knocked it over. Hei looks nervous and freezes. How can you handle this calmly?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！小希行過時隻書包唔小心掃跌咗你砌好嘅火車軌，佢好緊張唔敢出聲。你應該點講先冷靜？",
+                                             "en":  "Challenge! Hei\u0027s backpack accidentally knocked down your train track and he looks nervous. What is the calmest way to respond?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻大聲鬧佢「你專登整爛我啲嘢！」再推佢一下",
+                                                          "先深呼吸，問佢「你唔小心整跌係咪呀？我好花心機砌㗎，你可唔可以同我一齊砌返好佢？」",
+                                                          "去搵老師講大話話小希特登踢爛"
+                                                      ],
+                                          "en":  [
+                                                     "Shout \"You broke it on purpose!\" and shove him",
+                                                     "Take a breath and say: \"I know it was an accident, but I worked hard on it—can we rebuild it together?\"",
+                                                     "Tell the teacher a lie that Hei kicked it on purpose"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "分清楚「唔小心」同「專登」好重要！講出自己感到可惜，又邀請小希一齊砌返好，就化解咗一場衝突，仲變得更加友好！",
+                                              "en":  "Distinguishing an accident from doing something on purpose is super mature! Inviting Hei to rebuild together turns frustration into teamwork."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-19",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒安全與公共應變 / MO DSEDJ 乘車與防走失綜合判斷",
+                          "thinkingSkill":  "K3 學年綜合應用：港鐵月台／車門關閉突發走散應變",
+                          "visualEmoji":  "🚇👨🚪🔔👧🛑🧑‍✈️",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】如果搭港鐵時人太擠迫，媽媽上咗車但車門關門響聲響起，你仲企喺月台上面！千祈唔可以夾硬衝門，應該點做最安全？",
+                                         "en":  "[Challenge] On a crowded MTR platform, Mom steps onto the train, the door-closing beep sounds, and you are still on the platform! Never rush the closing doors—what is the safest action?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！如果搭港鐵時人太擠迫，媽媽上咗車但車門關門響聲響起，你仲企喺月台！點做最安全？",
+                                             "en":  "Challenge! Mom stepped onto the crowded MTR, the door beep rings, and you are still on the platform. What is the safest thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "夾硬用隻手伸入車門罅撐開道門衝入去",
+                                                          "急到跳落去追架列車或者跑出車站街外",
+                                                          "企喺月台安全黃線後唔好亂走，即刻搵月台上面着制服嘅港鐵職員或去客務中心搵媽媽"
+                                                      ],
+                                          "en":  [
+                                                     "Force your hand into the closing doors to squeeze inside",
+                                                     "Run out onto the street alone to look for Mom",
+                                                     "Stay behind the yellow line on the platform and immediately ask a uniformed MTR staff member or Customer Service Centre for help"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "夾硬衝車門好容易被夾親！媽媽下一站就會即刻搭返轉頭嚟搵你，所以企喺月台安全位置搵港鐵職員幫手聯絡媽媽係最醒目安全嘅做法！",
+                                              "en":  "Rushing closing train doors is dangerous! Mom will ride right back from the next stop, so staying on the platform and alerting MTR staff keeps you 100% safe."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-K3-20",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼大班・5歲）",
+                                             "en":  "K3 / Upper K (Age 5)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒公民責任與群體合作 / MO DSEDJ 社區關懷與解決問題",
+                          "thinkingSkill":  "K3 學年綜合應用：排隊禮儀＋關愛長者＋衝突和平處理",
+                          "visualEmoji":  "🛍️👵🥤📦👦🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】屋企樓下茶餐廳外賣區有條長龍，你排緊隊幫爺爺買熱奶茶，有個人想插隊，同時前面有位婆婆跌咗包紙巾。點處理最展現 K3 大哥哥大姐姐風範？",
+                                         "en":  "[Challenge] While waiting in a long takeaway line downstairs for Grandpa\u0027s milk tea, someone tries to cut in line, and at the same time an elderly lady drops her tissue pack. What shows true K3 maturity?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！幫爺爺排隊買奶茶時，有人想插隊，前面又有婆婆跌咗紙巾。點處理最有風範？",
+                                             "en":  "Challenge! While queuing for Grandpa\u0027s drink, someone cuts in line and a grandma drops her tissues. What is the best response?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "先有禮貌幫婆婆執番包紙巾，再同想插隊嘅人禮貌講：「唔好意思，後面仲有好多人排緊隊，請一齊排隊呀！」",
+                                                          "鬧到想插隊嘅人喊，唔理跌咗嘢嘅婆婆",
+                                                          "見人插隊自己都一齊打尖衝去櫃檯"
+                                                      ],
+                                          "en":  [
+                                                     "Kindly pick up Grandma\u0027s tissue pack first, then politely tell the cutter: \"Excuse me, everyone is waiting in line—please queue at the back!\"",
+                                                     "Yell angrily at the cutter and ignore the elderly lady",
+                                                     "Cut in line yourself to get ahead"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "既懂得主動幫助有需要嘅長輩，又可以用禮貌又堅定嘅態度維護排隊公平，唔使發脾氣鬧交，真係好適合準備升小學嘅小領袖！",
+                                              "en":  "Helping an elder kindly while standing up politely for fair queuing—without losing your temper—shows you are ready for primary school!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

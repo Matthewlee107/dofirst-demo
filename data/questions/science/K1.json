@@ -1,614 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "science",
-  "subjectName": {
-    "zh-Hant": "科學與自然",
-    "en": "Science & Nature"
-  },
-  "grade": "K1",
-  "level": 1,
-  "age": 3,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（大自然與生活）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與科學領域・K1 感官與自然探索）",
-  "questions": [
-    {
-      "id": "SCI-K1-01",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
-      "thinkingSkill": "感官配對與生活觀察（視覺）",
-      "visualEmoji": "👀 🌈 🌸",
-      "prompt": {
-        "zh-Hant": "去公園散步時，我哋用身體邊個部位嚟睇清楚五顏六色嘅花朵呀？",
-        "en": "When walking in the park, which body part do we use to see the colorful flowers?"
-      },
-      "speechText": {
-        "zh-Hant": "去公園散步時，我哋用身體邊個部位嚟睇清楚五顏六色嘅花朵呀？",
-        "en": "When walking in the park, which body part do we use to see the colorful flowers?"
-      },
-      "options": {
-        "zh-Hant": ["耳朵", "眼睛", "鼻子"],
-        "en": ["Ears", "Eyes", "Nose"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "眼睛幫我哋睇到花朵嘅顏色同形狀，所以要好好保護雙眼呀！",
-        "en": "Our eyes let us see the colors and shapes of flowers, so we take good care of them!"
-      }
-    },
-    {
-      "id": "SCI-K1-02",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
-      "thinkingSkill": "感官配對與生活觀察（聽覺）",
-      "visualEmoji": "👂 🚌 叮叮",
-      "prompt": {
-        "zh-Hant": "喺馬路邊等過馬路時，聽到巴士「嘟嘟」聲同電車「叮叮」聲，係用邊度聽架？",
-        "en": "While waiting to cross the street, we hear buses honking and trams ringing. Which part helps us hear?"
-      },
-      "speechText": {
-        "zh-Hant": "喺馬路邊等過馬路時，聽到巴士嘟嘟聲同電車叮叮聲，係用邊度聽架？",
-        "en": "While waiting to cross the street, we hear buses honking and trams ringing. Which part helps us hear?"
-      },
-      "options": {
-        "zh-Hant": ["嘴巴", "雙手", "耳朵"],
-        "en": ["Mouth", "Hands", "Ears"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "耳朵可以聽到周圍嘅聲音，幫我哋留意交通安全！",
-        "en": "Our ears hear sounds around us, which helps keep us safe near the road!"
-      }
-    },
-    {
-      "id": "SCI-K1-03",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
-      "thinkingSkill": "感官配對與生活觀察（嗅覺）",
-      "visualEmoji": "👃 🥐 🥧",
-      "prompt": {
-        "zh-Hant": "經過屋企樓下間麵包店，聞到熱辣辣嘅菠蘿包同蛋撻香味，係用邊度聞到呀？",
-        "en": "Walking past the bakery downstairs, you smell warm pineapple buns and egg tarts. Which part smells them?"
-      },
-      "speechText": {
-        "zh-Hant": "經過屋企樓下間麵包店，聞到熱辣辣嘅菠蘿包同蛋撻香味，係用邊度聞到呀？",
-        "en": "Walking past the bakery downstairs, you smell warm pineapple buns and egg tarts. Which part smells them?"
-      },
-      "options": {
-        "zh-Hant": ["鼻子", "膝頭", "腳仔"],
-        "en": ["Nose", "Knees", "Feet"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "鼻子可以幫我哋呼吸，仲可以聞到香噴噴嘅麵包味添！",
-        "en": "Our nose helps us breathe and smell yummy fresh bread!"
-      }
-    },
-    {
-      "id": "SCI-K1-04",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
-      "thinkingSkill": "感官配對與生活觀察（味覺）",
-      "visualEmoji": "👅 🍉 🍋",
-      "prompt": {
-        "zh-Hant": "食西瓜覺得好甜，試一啖檸檬又覺得好酸，邊個部位幫我哋試到味道呢？",
-        "en": "Watermelon tastes sweet and lemon tastes sour. Which body part helps us taste food?"
-      },
-      "speechText": {
-        "zh-Hant": "食西瓜覺得好甜，試一啖檸檬又覺得好酸，邊個部位幫我哋試到味道呢？",
-        "en": "Watermelon tastes sweet and lemon tastes sour. Which body part helps us taste food?"
-      },
-      "options": {
-        "zh-Hant": ["頭髮", "舌頭", "手肘"],
-        "en": ["Hair", "Tongue", "Elbows"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "舌頭上面有小小嘅味蕾，所以食嘢時可以分到甜、酸同鹹味！",
-        "en": "Our tongue has tiny taste buds that let us tell sweet, sour, and salty flavors apart!"
-      }
-    },
-    {
-      "id": "SCI-K1-05",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
-      "thinkingSkill": "感官探索與觸覺辨別",
-      "visualEmoji": "🧸 🪨 🖐️",
-      "prompt": {
-        "zh-Hant": "用手仔摸一摸毛公仔同石頭，邊樣感覺軟綿綿呀？",
-        "en": "When you touch a plush toy and a rock with your hands, which one feels soft?"
-      },
-      "speechText": {
-        "zh-Hant": "用手仔摸一摸毛公仔同石頭，邊樣感覺軟綿綿呀？",
-        "en": "When you touch a plush toy and a rock with your hands, which one feels soft?"
-      },
-      "options": {
-        "zh-Hant": ["石頭", "鐵匙羹", "毛公仔"],
-        "en": ["A rock", "A metal spoon", "A plush toy"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "毛公仔外面有軟綿綿嘅布同棉花，摸落去好舒服；石頭同鐵匙羹就硬邦邦。",
-        "en": "A plush toy is made with soft fabric and fluff, while rocks and metal spoons feel hard."
-      }
-    },
-    {
-      "id": "SCI-K1-06",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（晝夜與自然現象）",
-      "thinkingSkill": "晝夜觀察與時間直覺",
-      "visualEmoji": "☀️ 🏫 🎒",
-      "prompt": {
-        "zh-Hant": "朝早背書包返幼稚園時，光猛嘅天空上面通常會見到邊個出嚟照住我哋？",
-        "en": "In the morning when you carry your schoolbag to kindergarten, what shines brightly in the daytime sky?"
-      },
-      "speechText": {
-        "zh-Hant": "朝早背書包返幼稚園時，光猛嘅天空上面通常會見到邊個出嚟照住我哋？",
-        "en": "In the morning when you carry your schoolbag to kindergarten, what shines brightly in the daytime sky?"
-      },
-      "options": {
-        "zh-Hant": ["太陽", "月亮", "星星"],
-        "en": ["The Sun", "The Moon", "The stars"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "日頭有大太陽照住我哋，令天空光猛又暖笠笠！",
-        "en": "During the day, the Sun shines brightly and warms up the sky!"
-      }
-    },
-    {
-      "id": "SCI-K1-07",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（晝夜與自然現象）",
-      "thinkingSkill": "晝夜觀察與生活作息聯繫",
-      "visualEmoji": "🌙 ⭐ 🛏️",
-      "prompt": {
-        "zh-Hant": "夜晚天黑黑，準備上床瞓覺時，望出窗外天空通常會見到咩呀？",
-        "en": "At night when it is dark and time for bed, what can you often see outside in the night sky?"
-      },
-      "speechText": {
-        "zh-Hant": "夜晚天黑黑，準備上床瞓覺時，望出窗外天空通常會見到咩呀？",
-        "en": "At night when it is dark and time for bed, what can you often see outside in the night sky?"
-      },
-      "options": {
-        "zh-Hant": ["大太陽", "月亮同星星", "彩虹"],
-        "en": ["The bright Sun", "The Moon and stars", "A rainbow"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "到咗夜晚太陽落山，天空變黑，就可以見到月亮同閃閃下嘅星星啦！",
-        "en": "At night the Sun sets and the sky turns dark, so we can see the Moon and twinkling stars!"
-      }
-    },
-    {
-      "id": "SCI-K1-08",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物與棲息地）",
-      "thinkingSkill": "動物生活環境分類",
-      "visualEmoji": "🐠 🌊 🫧",
-      "prompt": {
-        "zh-Hant": "喺公園魚池或者水族館入面，金魚仔一定要住喺邊度先可以游水同生活？",
-        "en": "In a park pond or aquarium, where must a goldfish live so it can swim and stay healthy?"
-      },
-      "speechText": {
-        "zh-Hant": "喺公園魚池或者水族館入面，金魚仔一定要住喺邊度先可以游水同生活？",
-        "en": "In a park pond or aquarium, where must a goldfish live so it can swim and stay healthy?"
-      },
-      "options": {
-        "zh-Hant": ["樹枝上面", "沙堆入面", "水入面"],
-        "en": ["On a tree branch", "In a pile of sand", "In the water"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "魚仔用鰓喺水入面呼吸，又用鰭喺水度游嚟游去，唔可以離開水架！",
-        "en": "Fish breathe and swim in water using their gills and fins, so water is their home!"
-      }
-    },
-    {
-      "id": "SCI-K1-09",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物特徵與運動）",
-      "thinkingSkill": "動物身體特徵觀察",
-      "visualEmoji": "🕊️ ☁️ 🌳",
-      "prompt": {
-        "zh-Hant": "邊一種動物有對翼，可以拍拍翼喺天空飛上樹梢呢？",
-        "en": "Which animal has wings and can flap them to fly up into the treetops?"
-      },
-      "speechText": {
-        "zh-Hant": "邊一種動物有對翼，可以拍拍翼喺天空飛上樹梢呢？",
-        "en": "Which animal has wings and can flap them to fly up into the treetops?"
-      },
-      "options": {
-        "zh-Hant": ["小鳥", "烏龜", "小狗"],
-        "en": ["A little bird", "A turtle", "A puppy"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "小鳥有羽毛同翅膀，可以喺天空飛翔；烏龜同小狗就冇翅膀飛唔起。",
-        "en": "Birds have feathers and wings for flying, while turtles and puppies walk on the ground."
-      }
-    },
-    {
-      "id": "SCI-K1-10",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物運動方式）",
-      "thinkingSkill": "動物特徵與行動觀察",
-      "visualEmoji": "🐸 🪷 💦",
-      "prompt": {
-        "zh-Hant": "荷葉上面隻綠色小青蛙「呱呱」叫，佢最叻點樣由一塊荷葉去另一塊荷葉呀？",
-        "en": "A green frog sits on a lily pad saying ribbit! How does it best get from one lily pad to another?"
-      },
-      "speechText": {
-        "zh-Hant": "荷葉上面隻綠色小青蛙呱呱叫，佢最叻點樣由一塊荷葉去另一塊荷葉呀？",
-        "en": "A green frog sits on a lily pad saying ribbit! How does it best get from one lily pad to another?"
-      },
-      "options": {
-        "zh-Hant": ["喺天空飛", "用長後腳跳過去", "用車輪碌過去"],
-        "en": ["Fly in the sky", "Hop with its strong back legs", "Roll on wheels"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "青蛙嘅後腳好長好有力，一蹬就可以跳到好遠！",
-        "en": "Frogs have long, strong back legs that help them hop from pad to pad!"
-      }
-    },
-    {
-      "id": "SCI-K1-11",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱感覺與生活安全）",
-      "thinkingSkill": "冷熱辨別與生活安全意識",
-      "visualEmoji": "🍲 💨 ♨️",
-      "prompt": {
-        "zh-Hant": "媽媽啱啱煲好一碗熱湯，碗上面冒緊白煙，點樣做最安全呀？",
-        "en": "Mom just served a bowl of hot soup with steam rising from it. What is the safest thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽啱啱煲好一碗熱湯，碗上面冒緊白煙，點樣做最安全呀？",
-        "en": "Mom just served a bowl of hot soup with steam rising from it. What is the safest thing to do?"
-      },
-      "options": {
-        "zh-Hant": ["即刻用手拎起個碗", "一啖吞晒入肚", "等佢涼少少、吹一吹先飲"],
-        "en": ["Grab the hot bowl right away", "Swallow a huge spoonful fast", "Let it cool and blow gently first"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "冒白煙代表湯好滾燙，唔小心會焫親手同嘴仔，等涼少少再吹吹就最安全！",
-        "en": "Steam means the soup is very hot! Waiting for it to cool and blowing gently keeps your hands and mouth safe."
-      }
-    },
-    {
-      "id": "SCI-K1-12",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱物質比較）",
-      "thinkingSkill": "溫度感覺比較",
-      "visualEmoji": "🍦 ❄️ vs ☕ ♨️",
-      "prompt": {
-        "zh-Hant": "下面邊一樣嘢食摸落或者食落係凍冰冰架？",
-        "en": "Which of these foods feels icy cold when you touch or eat it?"
-      },
-      "speechText": {
-        "zh-Hant": "下面邊一樣嘢食摸落或者食落係凍冰冰架？",
-        "en": "Which of these foods feels icy cold when you touch or eat it?"
-      },
-      "options": {
-        "zh-Hant": ["雪糕", "熱奶茶", "剛出爐麵包"],
-        "en": ["Ice cream", "Hot milk tea", "Freshly baked bread"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "雪糕放喺雪櫃冰格入面，所以凍冰冰，擺喺太陽底下就會慢慢融化！",
-        "en": "Ice cream is kept in the freezer, so it is icy cold and melts if left out in the warm sun!"
-      }
-    },
-    {
-      "id": "SCI-K1-13",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（天氣變化與生活應對）",
-      "thinkingSkill": "天氣觀察與物品配對",
-      "visualEmoji": "🌧️ 💧 👧🏻",
-      "prompt": {
-        "zh-Hant": "出面落緊好大雨，爸爸媽媽帶你出街搭車，要帶邊樣嘢先唔會淋濕呀？",
-        "en": "It is raining heavily outside! When going out with your parents, what should you bring to stay dry?"
-      },
-      "speechText": {
-        "zh-Hant": "出面落緊好大雨，爸爸媽媽帶你出街搭車，要帶邊樣嘢先唔會淋濕呀？",
-        "en": "It is raining heavily outside! When going out with your parents, what should you bring to stay dry?"
-      },
-      "options": {
-        "zh-Hant": ["太陽眼鏡", "雨遮或者雨衣", "沙灘波"],
-        "en": ["Sunglasses", "An umbrella or raincoat", "A beach ball"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "雨遮同雨衣可以擋住雨水，保護我哋唔會淋濕冷親！",
-        "en": "An umbrella or raincoat blocks the rain so we stay dry and cozy!"
-      }
-    },
-    {
-      "id": "SCI-K1-14",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（天氣變化與日常準備）",
-      "thinkingSkill": "天氣現象與生活應對",
-      "visualEmoji": "☀️ 🏖️ 🧢",
-      "prompt": {
-        "zh-Hant": "大晴天太陽好猛，去海邊或者公園玩時，帶邊樣嘢可以幫頭仔遮太陽呀？",
-        "en": "It is a bright sunny day at the park or beach. What can we wear on our head for shade?"
-      },
-      "speechText": {
-        "zh-Hant": "大晴天太陽好猛，去海邊或者公園玩時，帶邊樣嘢可以幫頭仔遮太陽呀？",
-        "en": "It is a bright sunny day at the park or beach. What can we wear on our head for shade?"
-      },
-      "options": {
-        "zh-Hant": ["雨靴", "冷頸巾", "太陽帽"],
-        "en": ["Rain boots", "A wool scarf", "A sun hat"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "太陽帽可以幫頭仔同塊面遮住猛烈陽光，玩完仲要記住飲水呀！",
-        "en": "A sun hat shades your head and face from the strong sun, and remember to drink water too!"
-      }
-    },
-    {
-      "id": "SCI-K1-15",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（常見自然現象：風）",
-      "thinkingSkill": "自然現象觀察（風的力量）",
-      "visualEmoji": "💨 🪁 🌳",
-      "prompt": {
-        "zh-Hant": "去草地放風箏時，見到樹葉沙沙響、風箏飛上天，係咩推起隻風箏架？",
-        "en": "When flying a kite on the grass, you see leaves rustling and the kite rising up. What pushes the kite up?"
-      },
-      "speechText": {
-        "zh-Hant": "去草地放風箏時，見到樹葉沙沙響、風箏飛上天，係咩推起隻風箏架？",
-        "en": "When flying a kite on the grass, you see leaves rustling and the kite rising up. What pushes the kite up?"
-      },
-      "options": {
-        "zh-Hant": ["風（流動嘅空氣）", "泥土", "彩虹"],
-        "en": ["The wind (moving air)", "Soil", "A rainbow"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "雖然睇唔到風，但風吹過會令樹葉郁動，仲可以托起風箏飛上天！",
-        "en": "We cannot see the wind, but we can see it blow leaves and lift a kite into the sky!"
-      }
-    },
-    {
-      "id": "SCI-K1-16",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（家居冷熱安全）",
-      "thinkingSkill": "安全意識與溫度判斷",
-      "visualEmoji": "🫖 🔥 ⚠️",
-      "prompt": {
-        "zh-Hant": "廚房入面電熱水煲啱啱煲滾水，小朋友應該點做？",
-        "en": "The electric kettle in the kitchen just finished boiling water. What should children do?"
-      },
-      "speechText": {
-        "zh-Hant": "廚房入面電熱水煲啱啱煲滾水，小朋友應該點做？",
-        "en": "The electric kettle in the kitchen just finished boiling water. What should children do?"
-      },
-      "options": {
-        "zh-Hant": ["自己行埋去摸下個煲", "行開少少唔好亂摸，由大人處理", "倒啲水出嚟玩"],
-        "en": ["Walk up and touch the kettle", "Stay back and let a grown-up handle it", "Pour the water out to play"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "剛煲滾嘅水煲外面同入面都好熱，唔好走近亂摸，由爸爸媽媽倒水先最安全！",
-        "en": "A freshly boiled kettle is super hot! Staying away and letting a grown-up pour keeps you safe."
-      }
-    },
-    {
-      "id": "SCI-K1-17",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（綜合感官與天氣推斷）",
-      "thinkingSkill": "聽覺線索＋日常天氣推斷",
-      "visualEmoji": "👂 🪟 💧💧",
-      "prompt": {
-        "zh-Hant": "未開窗簾前，聽見窗玻璃外面傳嚟「滴滴答答」聲，出街最可能要帶邊樣嘢？",
-        "en": "Before opening the curtains, you hear pitter-patter drops hitting the window. What will you likely need outside?"
-      },
-      "speechText": {
-        "zh-Hant": "未開窗簾前，聽見窗玻璃外面傳嚟滴滴答答聲，出街最可能要帶邊樣嘢？",
-        "en": "Before opening the curtains, you hear pitter-patter drops hitting the window. What will you likely need outside?"
-      },
-      "options": {
-        "zh-Hant": ["泳圈", "風箏", "雨遮"],
-        "en": ["A swim ring", "A kite", "An umbrella"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "窗外面「滴滴答答」係雨點打落嚟嘅聲音，即係落緊雨，出街記住帶雨遮呀！",
-        "en": "The pitter-patter sound on the glass is raindrops falling! That means it is raining, so bring an umbrella."
-      }
-    },
-    {
-      "id": "SCI-K1-18",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（多感官辨識）",
-      "thinkingSkill": "無視覺線索下的感官推理",
-      "visualEmoji": "🙈 🍊 👃🖐️",
-      "prompt": {
-        "zh-Hant": "玩估嘢遊戲時要合埋眼，爸爸遞一個柑畀你，你可以用邊兩種方法估到佢係柑？",
-        "en": "In a blindfolded guessing game, Dad hands you a mandarin orange. Which two ways help you guess what it is?"
-      },
-      "speechText": {
-        "zh-Hant": "玩估嘢遊戲時要合埋眼，爸爸遞一個柑畀你，你可以用邊兩種方法估到佢係柑？",
-        "en": "In a blindfolded guessing game, Dad hands you a mandarin orange. Which two ways help you guess what it is?"
-      },
-      "options": {
-        "zh-Hant": ["用手摸形狀、用鼻聞果香", "用眼睛睇顏色、用腳踢下", "用耳朵聽佢有冇唱歌"],
-        "en": ["Touch its shape and smell its scent", "Look at its color and kick it", "Listen to hear if it sings"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "合埋眼唔用眼睛睇時，我哋仲可以用手摸到圓圓嘅皮，同埋用鼻聞到清香嘅柑味！",
-        "en": "Even with eyes closed, your hands can feel its round peel and your nose can smell its fresh citrus scent!"
-      }
-    },
-    {
-      "id": "SCI-K1-19",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物與植物棲息配對）",
-      "thinkingSkill": "自然觀察與對應配對",
-      "visualEmoji": "🐝 🌸 vs 🐟 🌊",
-      "prompt": {
-        "zh-Hant": "蜜蜂仔鍾意喺花叢邊飛嚟飛去採花蜜，邊度最適合小蜜蜂搵食呀？",
-        "en": "Little bees love flying around to sip nectar. Where is the best place for a bee to look for food?"
-      },
-      "speechText": {
-        "zh-Hant": "蜜蜂仔鍾意喺花叢邊飛嚟飛去採花蜜，邊度最適合小蜜蜂搵食呀？",
-        "en": "Little bees love flying around to sip nectar. Where is the best place for a bee to look for food?"
-      },
-      "options": {
-        "zh-Hant": ["黑媽媽嘅水底", "開滿鮮花嘅公園草地", "凍冰冰嘅雪櫃入面"],
-        "en": ["Deep underwater", "A sunny garden full of flowers", "Inside a cold refrigerator"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "花朵入面有甜甜嘅花蜜，所以小蜜蜂會飛去花叢搵食，仲會幫花朵傳花粉添！",
-        "en": "Flowers hold sweet nectar, so bees visit sunny gardens with blossoms to eat and help plants too!"
-      }
-    },
-    {
-      "id": "SCI-K1-20",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱變化生活觀察）",
-      "thinkingSkill": "日常溫度變化預測",
-      "visualEmoji": "🧊 ☀️ 💧",
-      "prompt": {
-        "zh-Hant": "將一粒凍冰冰嘅冰塊放喺陽光曬住嘅杯碟上面，過一陣佢會變成點呀？",
-        "en": "If you put an ice cube on a saucer in the warm sunshine, what happens to it after a little while?"
-      },
-      "speechText": {
-        "zh-Hant": "將一粒凍冰冰嘅冰塊放喺陽光曬住嘅杯碟上面，過一陣佢會變成點呀？",
-        "en": "If you put an ice cube on a saucer in the warm sunshine, what happens to it after a little while?"
-      },
-      "options": {
-        "zh-Hant": ["變成一粒石頭", "越變越大嚿", "融化變成一灘水"],
-        "en": ["It turns into a rock", "It grows bigger and bigger", "It melts into a puddle of water"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "冰塊受熱就會融化，變返做水，呢個就係大自然神奇嘅小變化！",
-        "en": "When ice warms up in the sun, it melts back into water — a neat everyday science change!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "science",
+    "subjectName":  {
+                        "zh-Hant":  "科學與自然",
+                        "en":  "Science \u0026 Nature"
+                    },
+    "grade":  "K1",
+    "level":  1,
+    "age":  3,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》（大自然與生活）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與科學領域・K1 感官與自然探索）",
+    "questions":  [
+                      {
+                          "id":  "SCI-K1-01",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
+                          "thinkingSkill":  "感官配對與生活觀察（視覺）",
+                          "visualEmoji":  "👀 🌈 🌸",
+                          "prompt":  {
+                                         "zh-Hant":  "去公園散步時，我哋用身體邊個部位嚟睇清楚五顏六色嘅花朵呀？",
+                                         "en":  "When walking in the park, which body part do we use to see the colorful flowers?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去公園散步時，我哋用身體邊個部位嚟睇清楚五顏六色嘅花朵呀？",
+                                             "en":  "When walking in the park, which body part do we use to see the colorful flowers?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "耳朵",
+                                                          "眼睛",
+                                                          "鼻子"
+                                                      ],
+                                          "en":  [
+                                                     "Ears",
+                                                     "Eyes",
+                                                     "Nose"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "眼睛幫我哋睇到花朵嘅顏色同形狀，所以要好好保護雙眼呀！",
+                                              "en":  "Our eyes let us see the colors and shapes of flowers, so we take good care of them!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-02",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
+                          "thinkingSkill":  "感官配對與生活觀察（聽覺）",
+                          "visualEmoji":  "👂 🚌 叮叮",
+                          "prompt":  {
+                                         "zh-Hant":  "喺馬路邊等過馬路時，聽到巴士「嘟嘟」聲同電車「叮叮」聲，係用邊度聽架？",
+                                         "en":  "While waiting to cross the street, we hear buses honking and trams ringing. Which part helps us hear?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺馬路邊等過馬路時，聽到巴士嘟嘟聲同電車叮叮聲，係用邊度聽架？",
+                                             "en":  "While waiting to cross the street, we hear buses honking and trams ringing. Which part helps us hear?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "嘴巴",
+                                                          "雙手",
+                                                          "耳朵"
+                                                      ],
+                                          "en":  [
+                                                     "Mouth",
+                                                     "Hands",
+                                                     "Ears"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "耳朵可以聽到周圍嘅聲音，幫我哋留意交通安全！",
+                                              "en":  "Our ears hear sounds around us, which helps keep us safe near the road!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-03",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
+                          "thinkingSkill":  "感官配對與生活觀察（嗅覺）",
+                          "visualEmoji":  "👃 🥐 🥧",
+                          "prompt":  {
+                                         "zh-Hant":  "經過屋企樓下間麵包店，聞到熱辣辣嘅菠蘿包同蛋撻香味，係用邊度聞到呀？",
+                                         "en":  "Walking past the bakery downstairs, you smell warm pineapple buns and egg tarts. Which part smells them?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "經過屋企樓下間麵包店，聞到熱辣辣嘅菠蘿包同蛋撻香味，係用邊度聞到呀？",
+                                             "en":  "Walking past the bakery downstairs, you smell warm pineapple buns and egg tarts. Which part smells them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "鼻子",
+                                                          "膝頭",
+                                                          "腳仔"
+                                                      ],
+                                          "en":  [
+                                                     "Nose",
+                                                     "Knees",
+                                                     "Feet"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "鼻子可以幫我哋呼吸，仲可以聞到香噴噴嘅麵包味添！",
+                                              "en":  "Our nose helps us breathe and smell yummy fresh bread!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-04",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
+                          "thinkingSkill":  "感官配對與生活觀察（味覺）",
+                          "visualEmoji":  "👅 🍉 🍋",
+                          "prompt":  {
+                                         "zh-Hant":  "食西瓜覺得好甜，試一啖檸檬又覺得好酸，邊個部位幫我哋試到味道呢？",
+                                         "en":  "Watermelon tastes sweet and lemon tastes sour. Which body part helps us taste food?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "食西瓜覺得好甜，試一啖檸檬又覺得好酸，邊個部位幫我哋試到味道呢？",
+                                             "en":  "Watermelon tastes sweet and lemon tastes sour. Which body part helps us taste food?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "頭髮",
+                                                          "舌頭",
+                                                          "手肘"
+                                                      ],
+                                          "en":  [
+                                                     "Hair",
+                                                     "Tongue",
+                                                     "Elbows"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "舌頭上面有小小嘅味蕾，所以食嘢時可以分到甜、酸同鹹味！",
+                                              "en":  "Our tongue has tiny taste buds that let us tell sweet, sour, and salty flavors apart!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-05",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（認識五官功能）",
+                          "thinkingSkill":  "感官探索與觸覺辨別",
+                          "visualEmoji":  "🧸 🪨 🖐️",
+                          "prompt":  {
+                                         "zh-Hant":  "用手仔摸一摸毛公仔同石頭，邊樣感覺軟綿綿呀？",
+                                         "en":  "When you touch a plush toy and a rock with your hands, which one feels soft?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用手仔摸一摸毛公仔同石頭，邊樣感覺軟綿綿呀？",
+                                             "en":  "When you touch a plush toy and a rock with your hands, which one feels soft?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "石頭",
+                                                          "鐵匙羹",
+                                                          "毛公仔"
+                                                      ],
+                                          "en":  [
+                                                     "A rock",
+                                                     "A metal spoon",
+                                                     "A plush toy"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "毛公仔外面有軟綿綿嘅布同棉花，摸落去好舒服；石頭同鐵匙羹就硬邦邦。",
+                                              "en":  "A plush toy is made with soft fabric and fluff, while rocks and metal spoons feel hard."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-06",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（晝夜與自然現象）",
+                          "thinkingSkill":  "晝夜觀察與時間直覺",
+                          "visualEmoji":  "☀️ 🏫 🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "朝早背書包返幼稚園時，光猛嘅天空上面通常會見到邊個出嚟照住我哋？",
+                                         "en":  "In the morning when you carry your schoolbag to kindergarten, what shines brightly in the daytime sky?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "朝早背書包返幼稚園時，光猛嘅天空上面通常會見到邊個出嚟照住我哋？",
+                                             "en":  "In the morning when you carry your schoolbag to kindergarten, what shines brightly in the daytime sky?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "太陽",
+                                                          "月亮",
+                                                          "星星"
+                                                      ],
+                                          "en":  [
+                                                     "The Sun",
+                                                     "The Moon",
+                                                     "The stars"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "日頭有大太陽照住我哋，令天空光猛又暖笠笠！",
+                                              "en":  "During the day, the Sun shines brightly and warms up the sky!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-07",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（晝夜與自然現象）",
+                          "thinkingSkill":  "晝夜觀察與生活作息聯繫",
+                          "visualEmoji":  "🌙 ⭐ 🛏️",
+                          "prompt":  {
+                                         "zh-Hant":  "夜晚天黑黑，準備上床瞓覺時，望出窗外天空通常會見到咩呀？",
+                                         "en":  "At night when it is dark and time for bed, what can you often see outside in the night sky?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "夜晚天黑黑，準備上床瞓覺時，望出窗外天空通常會見到咩呀？",
+                                             "en":  "At night when it is dark and time for bed, what can you often see outside in the night sky?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "大太陽",
+                                                          "月亮同星星",
+                                                          "彩虹"
+                                                      ],
+                                          "en":  [
+                                                     "The bright Sun",
+                                                     "The Moon and stars",
+                                                     "A rainbow"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "到咗夜晚太陽落山，天空變黑，就可以見到月亮同閃閃下嘅星星啦！",
+                                              "en":  "At night the Sun sets and the sky turns dark, so we can see the Moon and twinkling stars!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-08",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物與棲息地）",
+                          "thinkingSkill":  "動物生活環境分類",
+                          "visualEmoji":  "🐠 🌊 🫧",
+                          "prompt":  {
+                                         "zh-Hant":  "喺公園魚池或者水族館入面，金魚仔一定要住喺邊度先可以游水同生活？",
+                                         "en":  "In a park pond or aquarium, where must a goldfish live so it can swim and stay healthy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺公園魚池或者水族館入面，金魚仔一定要住喺邊度先可以游水同生活？",
+                                             "en":  "In a park pond or aquarium, where must a goldfish live so it can swim and stay healthy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "樹枝上面",
+                                                          "沙堆入面",
+                                                          "水入面"
+                                                      ],
+                                          "en":  [
+                                                     "On a tree branch",
+                                                     "In a pile of sand",
+                                                     "In the water"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "魚仔用鰓喺水入面呼吸，又用鰭喺水度游嚟游去，唔可以離開水架！",
+                                              "en":  "Fish breathe and swim in water using their gills and fins, so water is their home!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-09",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物特徵與運動）",
+                          "thinkingSkill":  "動物身體特徵觀察",
+                          "visualEmoji":  "🕊️ ☁️ 🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "邊一種動物有對翼，可以拍拍翼喺天空飛上樹梢呢？",
+                                         "en":  "Which animal has wings and can flap them to fly up into the treetops?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "邊一種動物有對翼，可以拍拍翼喺天空飛上樹梢呢？",
+                                             "en":  "Which animal has wings and can flap them to fly up into the treetops?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "小鳥",
+                                                          "烏龜",
+                                                          "小狗"
+                                                      ],
+                                          "en":  [
+                                                     "A little bird",
+                                                     "A turtle",
+                                                     "A puppy"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "小鳥有羽毛同翅膀，可以喺天空飛翔；烏龜同小狗就冇翅膀飛唔起。",
+                                              "en":  "Birds have feathers and wings for flying, while turtles and puppies walk on the ground."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-10",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物運動方式）",
+                          "thinkingSkill":  "動物特徵與行動觀察",
+                          "visualEmoji":  "🐸 🪷 💦",
+                          "prompt":  {
+                                         "zh-Hant":  "荷葉上面隻綠色小青蛙「呱呱」叫，佢最叻點樣由一塊荷葉去另一塊荷葉呀？",
+                                         "en":  "A green frog sits on a lily pad saying ribbit! How does it best get from one lily pad to another?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "荷葉上面隻綠色小青蛙呱呱叫，佢最叻點樣由一塊荷葉去另一塊荷葉呀？",
+                                             "en":  "A green frog sits on a lily pad saying ribbit! How does it best get from one lily pad to another?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "喺天空飛",
+                                                          "用長後腳跳過去",
+                                                          "用車輪碌過去"
+                                                      ],
+                                          "en":  [
+                                                     "Fly in the sky",
+                                                     "Hop with its strong back legs",
+                                                     "Roll on wheels"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "青蛙嘅後腳好長好有力，一蹬就可以跳到好遠！",
+                                              "en":  "Frogs have long, strong back legs that help them hop from pad to pad!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-11",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱感覺與生活安全）",
+                          "thinkingSkill":  "冷熱辨別與生活安全意識",
+                          "visualEmoji":  "🍲 💨 ♨️",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽啱啱煲好一碗熱湯，碗上面冒緊白煙，點樣做最安全呀？",
+                                         "en":  "Mom just served a bowl of hot soup with steam rising from it. What is the safest thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽啱啱煲好一碗熱湯，碗上面冒緊白煙，點樣做最安全呀？",
+                                             "en":  "Mom just served a bowl of hot soup with steam rising from it. What is the safest thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻用手拎起個碗",
+                                                          "一啖吞晒入肚",
+                                                          "等佢涼少少、吹一吹先飲"
+                                                      ],
+                                          "en":  [
+                                                     "Grab the hot bowl right away",
+                                                     "Swallow a huge spoonful fast",
+                                                     "Let it cool and blow gently first"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "冒白煙代表湯好滾燙，唔小心會焫親手同嘴仔，等涼少少再吹吹就最安全！",
+                                              "en":  "Steam means the soup is very hot! Waiting for it to cool and blowing gently keeps your hands and mouth safe."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-12",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱物質比較）",
+                          "thinkingSkill":  "溫度感覺比較",
+                          "visualEmoji":  "🍦 ❄️ vs ☕ ♨️",
+                          "prompt":  {
+                                         "zh-Hant":  "下面邊一樣嘢食摸落或者食落係凍冰冰架？",
+                                         "en":  "Which of these foods feels icy cold when you touch or eat it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "下面邊一樣嘢食摸落或者食落係凍冰冰架？",
+                                             "en":  "Which of these foods feels icy cold when you touch or eat it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雪糕",
+                                                          "熱奶茶",
+                                                          "剛出爐麵包"
+                                                      ],
+                                          "en":  [
+                                                     "Ice cream",
+                                                     "Hot milk tea",
+                                                     "Freshly baked bread"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "雪糕放喺雪櫃冰格入面，所以凍冰冰，擺喺太陽底下就會慢慢融化！",
+                                              "en":  "Ice cream is kept in the freezer, so it is icy cold and melts if left out in the warm sun!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-13",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（天氣變化與生活應對）",
+                          "thinkingSkill":  "天氣觀察與物品配對",
+                          "visualEmoji":  "🌧️ 💧 👧🏻",
+                          "prompt":  {
+                                         "zh-Hant":  "出面落緊好大雨，爸爸媽媽帶你出街搭車，要帶邊樣嘢先唔會淋濕呀？",
+                                         "en":  "It is raining heavily outside! When going out with your parents, what should you bring to stay dry?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "出面落緊好大雨，爸爸媽媽帶你出街搭車，要帶邊樣嘢先唔會淋濕呀？",
+                                             "en":  "It is raining heavily outside! When going out with your parents, what should you bring to stay dry?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "太陽眼鏡",
+                                                          "雨遮或者雨衣",
+                                                          "沙灘波"
+                                                      ],
+                                          "en":  [
+                                                     "Sunglasses",
+                                                     "An umbrella or raincoat",
+                                                     "A beach ball"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "雨遮同雨衣可以擋住雨水，保護我哋唔會淋濕冷親！",
+                                              "en":  "An umbrella or raincoat blocks the rain so we stay dry and cozy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-14",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（天氣變化與日常準備）",
+                          "thinkingSkill":  "天氣現象與生活應對",
+                          "visualEmoji":  "☀️ 🏖️ 🧢",
+                          "prompt":  {
+                                         "zh-Hant":  "大晴天太陽好猛，去海邊或者公園玩時，帶邊樣嘢可以幫頭仔遮太陽呀？",
+                                         "en":  "It is a bright sunny day at the park or beach. What can we wear on our head for shade?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "大晴天太陽好猛，去海邊或者公園玩時，帶邊樣嘢可以幫頭仔遮太陽呀？",
+                                             "en":  "It is a bright sunny day at the park or beach. What can we wear on our head for shade?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雨靴",
+                                                          "冷頸巾",
+                                                          "太陽帽"
+                                                      ],
+                                          "en":  [
+                                                     "Rain boots",
+                                                     "A wool scarf",
+                                                     "A sun hat"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "太陽帽可以幫頭仔同塊面遮住猛烈陽光，玩完仲要記住飲水呀！",
+                                              "en":  "A sun hat shades your head and face from the strong sun, and remember to drink water too!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-15",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（常見自然現象：風）",
+                          "thinkingSkill":  "自然現象觀察（風的力量）",
+                          "visualEmoji":  "💨 🪁 🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "去草地放風箏時，見到樹葉沙沙響、風箏飛上天，係咩推起隻風箏架？",
+                                         "en":  "When flying a kite on the grass, you see leaves rustling and the kite rising up. What pushes the kite up?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去草地放風箏時，見到樹葉沙沙響、風箏飛上天，係咩推起隻風箏架？",
+                                             "en":  "When flying a kite on the grass, you see leaves rustling and the kite rising up. What pushes the kite up?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "風（流動嘅空氣）",
+                                                          "泥土",
+                                                          "彩虹"
+                                                      ],
+                                          "en":  [
+                                                     "The wind (moving air)",
+                                                     "Soil",
+                                                     "A rainbow"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "雖然睇唔到風，但風吹過會令樹葉郁動，仲可以托起風箏飛上天！",
+                                              "en":  "We cannot see the wind, but we can see it blow leaves and lift a kite into the sky!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-16",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（家居冷熱安全）",
+                          "thinkingSkill":  "安全意識與溫度判斷",
+                          "visualEmoji":  "🫖 🔥 ⚠️",
+                          "prompt":  {
+                                         "zh-Hant":  "廚房入面電熱水煲啱啱煲滾水，小朋友應該點做？",
+                                         "en":  "The electric kettle in the kitchen just finished boiling water. What should children do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "廚房入面電熱水煲啱啱煲滾水，小朋友應該點做？",
+                                             "en":  "The electric kettle in the kitchen just finished boiling water. What should children do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "自己行埋去摸下個煲",
+                                                          "行開少少唔好亂摸，由大人處理",
+                                                          "倒啲水出嚟玩"
+                                                      ],
+                                          "en":  [
+                                                     "Walk up and touch the kettle",
+                                                     "Stay back and let a grown-up handle it",
+                                                     "Pour the water out to play"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "剛煲滾嘅水煲外面同入面都好熱，唔好走近亂摸，由爸爸媽媽倒水先最安全！",
+                                              "en":  "A freshly boiled kettle is super hot! Staying away and letting a grown-up pour keeps you safe."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-17",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（綜合感官與天氣推斷）",
+                          "thinkingSkill":  "聽覺線索＋日常天氣推斷",
+                          "visualEmoji":  "👂 🪟 💧💧",
+                          "prompt":  {
+                                         "zh-Hant":  "未開窗簾前，聽見窗玻璃外面傳嚟「滴滴答答」聲，出街最可能要帶邊樣嘢？",
+                                         "en":  "Before opening the curtains, you hear pitter-patter drops hitting the window. What will you likely need outside?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "未開窗簾前，聽見窗玻璃外面傳嚟滴滴答答聲，出街最可能要帶邊樣嘢？",
+                                             "en":  "Before opening the curtains, you hear pitter-patter drops hitting the window. What will you likely need outside?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "泳圈",
+                                                          "風箏",
+                                                          "雨遮"
+                                                      ],
+                                          "en":  [
+                                                     "A swim ring",
+                                                     "A kite",
+                                                     "An umbrella"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "窗外面「滴滴答答」係雨點打落嚟嘅聲音，即係落緊雨，出街記住帶雨遮呀！",
+                                              "en":  "The pitter-patter sound on the glass is raindrops falling! That means it is raining, so bring an umbrella."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-18",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（多感官辨識）",
+                          "thinkingSkill":  "無視覺線索下的感官推理",
+                          "visualEmoji":  "🙈 🍊 👃🖐️",
+                          "prompt":  {
+                                         "zh-Hant":  "玩估嘢遊戲時要合埋眼，爸爸遞一個柑畀你，你可以用邊兩種方法估到佢係柑？",
+                                         "en":  "In a blindfolded guessing game, Dad hands you a mandarin orange. Which two ways help you guess what it is?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "玩估嘢遊戲時要合埋眼，爸爸遞一個柑畀你，你可以用邊兩種方法估到佢係柑？",
+                                             "en":  "In a blindfolded guessing game, Dad hands you a mandarin orange. Which two ways help you guess what it is?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "用手摸形狀、用鼻聞果香",
+                                                          "用眼睛睇顏色、用腳踢下",
+                                                          "用耳朵聽佢有冇唱歌"
+                                                      ],
+                                          "en":  [
+                                                     "Touch its shape and smell its scent",
+                                                     "Look at its color and kick it",
+                                                     "Listen to hear if it sings"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "合埋眼唔用眼睛睇時，我哋仲可以用手摸到圓圓嘅皮，同埋用鼻聞到清香嘅柑味！",
+                                              "en":  "Even with eyes closed, your hands can feel its round peel and your nose can smell its fresh citrus scent!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-19",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（動物與植物棲息配對）",
+                          "thinkingSkill":  "自然觀察與對應配對",
+                          "visualEmoji":  "🐝 🌸 vs 🐟 🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "蜜蜂仔鍾意喺花叢邊飛嚟飛去採花蜜，邊度最適合小蜜蜂搵食呀？",
+                                         "en":  "Little bees love flying around to sip nectar. Where is the best place for a bee to look for food?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "蜜蜂仔鍾意喺花叢邊飛嚟飛去採花蜜，邊度最適合小蜜蜂搵食呀？",
+                                             "en":  "Little bees love flying around to sip nectar. Where is the best place for a bee to look for food?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "黑媽媽嘅水底",
+                                                          "開滿鮮花嘅公園草地",
+                                                          "凍冰冰嘅雪櫃入面"
+                                                      ],
+                                          "en":  [
+                                                     "Deep underwater",
+                                                     "A sunny garden full of flowers",
+                                                     "Inside a cold refrigerator"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "花朵入面有甜甜嘅花蜜，所以小蜜蜂會飛去花叢搵食，仲會幫花朵傳花粉添！",
+                                              "en":  "Flowers hold sweet nectar, so bees visit sunny gardens with blossoms to eat and help plants too!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K1-20",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（冷熱變化生活觀察）",
+                          "thinkingSkill":  "日常溫度變化預測",
+                          "visualEmoji":  "🧊 ☀️ 💧",
+                          "prompt":  {
+                                         "zh-Hant":  "將一粒凍冰冰嘅冰塊放喺陽光曬住嘅杯碟上面，過一陣佢會變成點呀？",
+                                         "en":  "If you put an ice cube on a saucer in the warm sunshine, what happens to it after a little while?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "將一粒凍冰冰嘅冰塊放喺陽光曬住嘅杯碟上面，過一陣佢會變成點呀？",
+                                             "en":  "If you put an ice cube on a saucer in the warm sunshine, what happens to it after a little while?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "變成一粒石頭",
+                                                          "越變越大嚿",
+                                                          "融化變成一灘水"
+                                                      ],
+                                          "en":  [
+                                                     "It turns into a rock",
+                                                     "It grows bigger and bigger",
+                                                     "It melts into a puddle of water"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "冰塊受熱就會融化，變返做水，呢個就係大自然神奇嘅小變化！",
+                                              "en":  "When ice warms up in the sun, it melts back into water — a neat everyday science change!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

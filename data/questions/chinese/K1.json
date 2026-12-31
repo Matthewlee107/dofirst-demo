@@ -1,614 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "chinese",
-  "subjectName": {
-    "zh-Hant": "中文",
-    "en": "Chinese"
-  },
-  "grade": "K1",
-  "level": 1,
-  "age": 3,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K1 語文與生活溝通）",
-  "questions": [
-    {
-      "id": "CHI-K1-01",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（禮貌溝通）",
-      "thinkingSkill": "生活情境禮貌應對",
-      "visualEmoji": "🏫☀️👩‍🏫",
-      "prompt": {
-        "zh-Hant": "早上返到幼稚園門口，見到老師笑住迎接你，應該講邊句禮貌說話呀？",
-        "en": "When you arrive at kindergarten in the morning and see your teacher smiling at the gate, what polite greeting should you say?"
-      },
-      "speechText": {
-        "zh-Hant": "早上返到幼稚園門口，見到老師笑住迎接你，應該講邊句禮貌說話呀？",
-        "en": "When you arrive at kindergarten in the morning and see your teacher smiling at the gate, what polite greeting should you say?"
-      },
-      "options": {
-        "zh-Hant": ["對唔住", "早晨", "晚安"],
-        "en": ["Sorry", "Good morning", "Good night"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "朝早見到老師、同學或者屋企人，講一聲「早晨」，大家都會好開心！",
-        "en": "In the morning, saying 'Good morning' to your teacher, classmates, or family makes everyone happy!"
-      }
-    },
-    {
-      "id": "CHI-K1-02",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（感恩表達）",
-      "thinkingSkill": "生活情境禮貌應對",
-      "visualEmoji": "👴🎁🥧",
-      "prompt": {
-        "zh-Hant": "爺爺買咗一個香噴噴嘅蛋撻送俾你食，接過蛋撻嗰陣應該講咩呀？",
-        "en": "Grandpa bought a yummy egg tart as a treat for you. What should you say when you take it?"
-      },
-      "speechText": {
-        "zh-Hant": "爺爺買咗一個香噴噴嘅蛋撻送俾你食，接過蛋撻嗰陣應該講咩呀？",
-        "en": "Grandpa bought a yummy egg tart as a treat for you. What should you say when you take it?"
-      },
-      "options": {
-        "zh-Hant": ["多謝爺爺", "拜拜爺爺", "對唔住"],
-        "en": ["Thank you, Grandpa", "Bye-bye, Grandpa", "I'm sorry"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "長輩送食物或者禮物俾我哋，記得講「多謝」，做個有禮貌嘅乖小朋友！",
-        "en": "When elders give us food or gifts, we say 'Thank you' to show our gratitude!"
-      }
-    },
-    {
-      "id": "CHI-K1-03",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（請求協助）",
-      "thinkingSkill": "情境禮貌請求",
-      "visualEmoji": "🚪🙋‍♂️",
-      "prompt": {
-        "zh-Hant": "你兩隻手都拎住圖書，想請前面位哥哥幫手扶住度門，應該點講先最有禮貌？",
-        "en": "Both of your hands are holding books, and you want the older boy ahead to hold the door open for you. What is the polite way to ask?"
-      },
-      "speechText": {
-        "zh-Hant": "你兩隻手都拎住圖書，想請前面位哥哥幫手扶住度門，應該點講先最有禮貌？",
-        "en": "Both of your hands are holding books, and you want the older boy ahead to hold the door open for you. What is the polite way to ask?"
-      },
-      "options": {
-        "zh-Hant": ["早晨！", "快啲開門！", "唔該哥哥！"],
-        "en": ["Good morning!", "Open it fast!", "Excuse me, please!"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "請人幫手做嘢嗰陣講「唔該」，別人就會樂意幫你喇！",
-        "en": "Saying 'Excuse me, please' when asking for help is polite and kind!"
-      }
-    },
-    {
-      "id": "CHI-K1-04",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（人際交往）",
-      "thinkingSkill": "認錯與同理心",
-      "visualEmoji": "🧱💥😟",
-      "prompt": {
-        "zh-Hant": "行路唔小心撞跌咗同學砌緊嘅積木，應該即刻講咩呀？",
-        "en": "You accidentally knocked over a classmate's building blocks while walking. What should you say right away?"
-      },
-      "speechText": {
-        "zh-Hant": "行路唔小心撞跌咗同學砌緊嘅積木，應該即刻講咩呀？",
-        "en": "You accidentally knocked over a classmate's building blocks while walking. What should you say right away?"
-      },
-      "options": {
-        "zh-Hant": ["對唔住", "多謝", "早晨"],
-        "en": ["I'm sorry", "Thank you", "Good morning"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "唔小心整跌人哋嘅嘢，要即刻講「對唔住」，仲可以幫手一齊執返好添！",
-        "en": "When we accidentally knock over someone's things, we say 'I'm sorry' right away and help pick them up!"
-      }
-    },
-    {
-      "id": "CHI-K1-05",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
-      "thinkingSkill": "家庭親屬關係配對",
-      "visualEmoji": "👨➡️👴",
-      "prompt": {
-        "zh-Hant": "爸爸嘅爸爸，我哋喺屋企會點叫佢呀？",
-        "en": "What do we call our dad's dad at home?"
-      },
-      "speechText": {
-        "zh-Hant": "爸爸嘅爸爸，我哋喺屋企會點叫佢呀？",
-        "en": "What do we call our dad's dad at home?"
-      },
-      "options": {
-        "zh-Hant": ["公公", "爺爺", "叔叔"],
-        "en": ["Maternal Grandpa", "Paternal Grandpa", "Uncle"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "爸爸嘅爸爸係「爺爺」，爸爸嘅媽媽係「嫲嫲」！",
-        "en": "Dad's dad is Paternal Grandpa (Ye Ye), and Dad's mom is Paternal Grandma (Ma Ma)!"
-      }
-    },
-    {
-      "id": "CHI-K1-06",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
-      "thinkingSkill": "家庭親屬關係配對",
-      "visualEmoji": "👩➡️👵",
-      "prompt": {
-        "zh-Hant": "媽媽嘅媽媽好錫你，經常煲湯俾你飲，我哋會叫佢做咩呀？",
-        "en": "Your mom's mom loves you very much and often makes soup for you. What do we call her?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽嘅媽媽好錫你，經常煲湯俾你飲，我哋會叫佢做咩呀？",
-        "en": "Your mom's mom loves you very much and often makes soup for you. What do we call her?"
-      },
-      "options": {
-        "zh-Hant": ["嫲嫲", "姐姐", "婆婆"],
-        "en": ["Paternal Grandma", "Older Sister", "Maternal Grandma"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "媽媽嘅媽媽叫「婆婆」，媽媽嘅爸爸叫「公公」！",
-        "en": "Mom's mom is Maternal Grandma (Po Po), and Mom's dad is Maternal Grandpa (Gung Gung)!"
-      }
-    },
-    {
-      "id": "CHI-K1-07",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
-      "thinkingSkill": "生活角色理解",
-      "visualEmoji": "👩‍👧‍👦❤️",
-      "prompt": {
-        "zh-Hant": "生你出嚟、每日同爸爸一齊照顧你長大嘅係邊個呀？",
-        "en": "Who gave birth to you and takes care of you every day together with Dad?"
-      },
-      "speechText": {
-        "zh-Hant": "生你出嚟、每日同爸爸一齊照顧你長大嘅係邊個呀？",
-        "en": "Who gave birth to you and takes care of you every day together with Dad?"
-      },
-      "options": {
-        "zh-Hant": ["媽媽", "妹妹", "老師"],
-        "en": ["Mom", "Little Sister", "Teacher"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "係「媽媽」！爸爸媽媽都好愛錫我哋。",
-        "en": "It is Mom! Both Mom and Dad love us very much."
-      }
-    },
-    {
-      "id": "CHI-K1-08",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（生活詞彙比較）",
-      "thinkingSkill": "生活大小比較與相反詞",
-      "visualEmoji": "🐘🆚🐭",
-      "prompt": {
-        "zh-Hant": "大象嘅身體好「大」，咁旁邊隻小老鼠嘅身體就係好……",
-        "en": "An elephant's body is very 'big'. What is the little mouse beside it?"
-      },
-      "speechText": {
-        "zh-Hant": "大象嘅身體好大，咁旁邊隻小老鼠嘅身體就係好點樣呢？",
-        "en": "An elephant's body is very big. What is the little mouse beside it?"
-      },
-      "options": {
-        "zh-Hant": ["高", "細", "長"],
-        "en": ["Tall", "Small", "Long"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「大」嘅相反係「細」。大象好大隻，小老鼠好細隻！",
-        "en": "The opposite of 'big' is 'small'. An elephant is big, and a little mouse is small!"
-      }
-    },
-    {
-      "id": "CHI-K1-09",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（感官詞彙）",
-      "thinkingSkill": "冷熱感官詞彙配對",
-      "visualEmoji": "🥖♨️🆚🍦❄️",
-      "prompt": {
-        "zh-Hant": "剛出爐嘅菠蘿包熱辣辣好「熱」，雪櫃攞出嚟嘅雪條就會覺得好……",
-        "en": "A freshly baked pineapple bun is warm and 'hot'. How does an ice lolly from the freezer feel?"
-      },
-      "speechText": {
-        "zh-Hant": "剛出爐嘅菠蘿包熱辣辣好熱，雪櫃攞出嚟嘅雪條就會覺得好點樣呢？",
-        "en": "A freshly baked pineapple bun is warm and hot. How does an ice lolly from the freezer feel?"
-      },
-      "options": {
-        "zh-Hant": ["大", "甜", "冷"],
-        "en": ["Big", "Sweet", "Cold"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「熱」嘅相反係「冷」（凍）。雪條冰冰涼涼好凍㗎！",
-        "en": "The opposite of 'hot' is 'cold'. An ice lolly feels icy cold!"
-      }
-    },
-    {
-      "id": "CHI-K1-10",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（生活詞彙比較）",
-      "thinkingSkill": "高矮比較與相反詞",
-      "visualEmoji": "🦒🆚🐥",
-      "prompt": {
-        "zh-Hant": "長頸鹿企喺度好「高」，咁隻黃色小鴨企喺草地上面就顯得好……",
-        "en": "The giraffe standing there is very 'tall'. The little yellow duckling on the grass looks very..."
-      },
-      "speechText": {
-        "zh-Hant": "長頸鹿企喺度好高，咁隻黃色小鴨企喺草地上面就顯得好點樣呢？",
-        "en": "The giraffe standing there is very tall. The little yellow duckling on the grass looks very what?"
-      },
-      "options": {
-        "zh-Hant": ["矮", "重", "熱"],
-        "en": ["Short", "Heavy", "Hot"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「高」嘅相反係「矮」。長頸鹿高高，小鴨仔矮矮！",
-        "en": "The opposite of 'tall' is 'short'. A giraffe is tall, and a duckling is short!"
-      }
-    },
-    {
-      "id": "CHI-K1-11",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（聆聽與動物聲音聯想）／ MO DSEDJ 幼兒基本學力（生活事物認知）",
-      "thinkingSkill": "聲音與詞語聯想",
-      "visualEmoji": "🎵「喵～喵～」",
-      "prompt": {
-        "zh-Hant": "屋企客廳傳嚟「喵～喵～」嘅叫聲，係邊種小動物呀？",
-        "en": "You hear a 'meow, meow' sound in the living room. Which animal is it?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企客廳傳嚟喵喵嘅叫聲，係邊種小動物呀？",
-        "en": "You hear a meow, meow sound in the living room. Which animal is it?"
-      },
-      "options": {
-        "zh-Hant": ["狗", "貓", "魚"],
-        "en": ["Dog", "Cat", "Fish"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "小「貓」會「喵喵」叫，小狗就會「汪汪」叫！",
-        "en": "A little cat says 'meow', while a puppy says 'woof'!"
-      }
-    },
-    {
-      "id": "CHI-K1-12",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（社區交通與聲音聯想）／ MO DSEDJ 幼兒基本學力（社區環境認知）",
-      "thinkingSkill": "生活聲音與社區事物辨識",
-      "visualEmoji": "🚨「咇咇～咇咇～」🔥",
-      "prompt": {
-        "zh-Hant": "馬路上面響起警號聲，紅色大車開住閃燈趕去救火，呢架係咩車？",
-        "en": "A siren rings on the road and a big red truck with flashing lights rushes to put out a fire. What vehicle is it?"
-      },
-      "speechText": {
-        "zh-Hant": "馬路上面響起警號聲，紅色大車開住閃燈趕去救火，呢架係咩車？",
-        "en": "A siren rings on the road and a big red truck with flashing lights rushes to put out a fire. What vehicle is it?"
-      },
-      "options": {
-        "zh-Hant": ["雪糕車", "單車", "消防車"],
-        "en": ["Ice cream van", "Bicycle", "Fire engine"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "紅色去救火嘅係「消防車」，聽到佢嘅警號聲記得讓路呀！",
-        "en": "The red truck that puts out fires is a fire engine. Always make way when you hear its siren!"
-      }
-    },
-    {
-      "id": "CHI-K1-13",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（生活物品詞彙）／ MO DSEDJ 幼兒基本學力（生活自理認知）",
-      "thinkingSkill": "天氣與生活物品配對",
-      "visualEmoji": "🌧️☔🚶",
-      "prompt": {
-        "zh-Hant": "出面落緊雨，媽媽叫你拎一樣嘢遮住頭先好出門口，係咩嚟㗎？",
-        "en": "It is raining outside! Mom asks you to take something to cover your head before going out. What is it?"
-      },
-      "speechText": {
-        "zh-Hant": "出面落緊雨，媽媽叫你拎一樣嘢遮住頭先好出門口，係咩嚟㗎？",
-        "en": "It is raining outside! Mom asks you to take something to cover your head before going out. What is it?"
-      },
-      "options": {
-        "zh-Hant": ["雨傘", "枕頭", "湯匙"],
-        "en": ["Umbrella", "Pillow", "Spoon"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "落雨要用「雨傘」（雨遮）擋住雨水，咁就唔會整濕個頭喇！",
-        "en": "We use an umbrella on rainy days to keep the rain off our head!"
-      }
-    },
-    {
-      "id": "CHI-K1-14",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（圖詞配對）／ MO DSEDJ 幼兒基本學力（圖像認讀）",
-      "thinkingSkill": "圖像與詞語聯想",
-      "visualEmoji": "🍌",
-      "prompt": {
-        "zh-Hant": "睇下幅圖，呢種黃色、彎彎地又香甜嘅生果叫咩名？",
-        "en": "Look at the picture. What is the name of this yellow, curved, sweet fruit?"
-      },
-      "speechText": {
-        "zh-Hant": "睇下幅圖，呢種黃色、彎彎地又香甜嘅生果叫咩名？",
-        "en": "Look at the picture. What is the name of this yellow, curved, sweet fruit?"
-      },
-      "options": {
-        "zh-Hant": ["蘋果", "香蕉", "西瓜"],
-        "en": ["Apple", "Banana", "Watermelon"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "黃色彎彎地嘅生果係「香蕉」，食之前要剝皮！",
-        "en": "This yellow curved fruit is a banana. Remember to peel it before eating!"
-      }
-    },
-    {
-      "id": "CHI-K1-15",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（生活自理物品圖詞配對）／ MO DSEDJ 幼兒基本學力（個人衛生詞彙）",
-      "thinkingSkill": "圖像與生活用途配對",
-      "visualEmoji": "🪥🦷",
-      "prompt": {
-        "zh-Hant": "每朝起身同瞓覺前，我哋會用呢件有刷毛嘅物品清潔牙齒，佢叫咩名？",
-        "en": "Every morning and before bedtime, we use this brush to clean our teeth. What is it called?"
-      },
-      "speechText": {
-        "zh-Hant": "每朝起身同瞓覺前，我哋會用呢件有刷毛嘅物品清潔牙齒，佢叫咩名？",
-        "en": "Every morning and before bedtime, we use this brush to clean our teeth. What is it called?"
-      },
-      "options": {
-        "zh-Hant": ["毛巾", "水杯", "牙刷"],
-        "en": ["Towel", "Cup", "Toothbrush"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "用「牙刷」刷牙，牙齒就會白雪雪又健康！",
-        "en": "Using a toothbrush keeps our teeth sparkling clean and healthy!"
-      }
-    },
-    {
-      "id": "CHI-K1-16",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（社區交通圖詞配對）／ MO DSEDJ 幼兒基本學力（生活詞彙）",
-      "thinkingSkill": "圖詞配對與交通識別",
-      "visualEmoji": "🚌🛣️",
-      "prompt": {
-        "zh-Hant": "呢架雙層大車喺馬路上面載住好多乘客一齊去唔同地方，佢叫咩呀？",
-        "en": "This big double-decker vehicle carries many passengers along the road to different places. What is it?"
-      },
-      "speechText": {
-        "zh-Hant": "呢架雙層大車喺馬路上面載住好多乘客一齊去唔同地方，佢叫咩呀？",
-        "en": "This big double-decker vehicle carries many passengers along the road to different places. What is it?"
-      },
-      "options": {
-        "zh-Hant": ["巴士", "飛機", "輪船"],
-        "en": ["Bus", "Airplane", "Ship"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "喺香港同澳門嘅馬路上面，我哋成日會見到雙層「巴士」！",
-        "en": "On the streets of Hong Kong and Macau, we often ride the double-decker bus!"
-      }
-    },
-    {
-      "id": "CHI-K1-17",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（綜合禮貌情境應用）／ MO DSEDJ 幼兒基本學力（社交語言運用）",
-      "thinkingSkill": "社交情境禮貌判斷",
-      "visualEmoji": "🎂🎁👩‍🦱",
-      "prompt": {
-        "zh-Hant": "生日會上，阿姨送咗一盒新故事書俾你做禮物。你雙手接過禮物嗰陣應該講咩？",
-        "en": "At your birthday party, Auntie gives you a box of new storybooks as a gift. What should you say as you receive it with both hands?"
-      },
-      "speechText": {
-        "zh-Hant": "生日會上，阿姨送咗一盒新故事書俾你做禮物。你雙手接過禮物嗰陣應該講咩？",
-        "en": "At your birthday party, Auntie gives you a box of new storybooks as a gift. What should you say as you receive it with both hands?"
-      },
-      "options": {
-        "zh-Hant": ["對唔住，阿姨", "多謝阿姨", "早晨，阿姨"],
-        "en": ["Sorry, Auntie", "Thank you, Auntie", "Good morning, Auntie"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "收到禮物要笑住同長輩講「多謝阿姨」，阿姨見到你咁有禮貌一定好開心！",
-        "en": "When you receive a gift, smile and say 'Thank you, Auntie!' She will be so happy to see your good manners!"
-      }
-    },
-    {
-      "id": "CHI-K1-18",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（多線索物品推理）／ MO DSEDJ 幼兒基本學力（語意理解）",
-      "thinkingSkill": "雙重線索生活猜謎",
-      "visualEmoji": "🛞🛞🛞🛞📢「咇咇」",
-      "prompt": {
-        "zh-Hant": "猜一猜：我有四個車轆，喺馬路上面行，仲會「咇咇」響！我係邊個字？",
-        "en": "Guess what I am: I have four wheels, I travel on the road, and my horn goes 'beep beep'! Which word am I?"
-      },
-      "speechText": {
-        "zh-Hant": "猜一猜：我有四個車轆，喺馬路上面行，仲會咇咇響！我係邊個字呢？",
-        "en": "Guess what I am: I have four wheels, I travel on the road, and my horn goes beep beep! Which word am I?"
-      },
-      "options": {
-        "zh-Hant": ["船", "飛機", "車"],
-        "en": ["Boat", "Airplane", "Car"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "船喺海度行、飛機喺天空飛，有四個轆又喺馬路行嘅就係「車」！",
-        "en": "Boats sail on the sea and airplanes fly in the sky—the one with four wheels on the road is a car!"
-      }
-    },
-    {
-      "id": "CHI-K1-19",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（情境相反詞推理）／ MO DSEDJ 幼兒基本學力（生活語意對比）",
-      "thinkingSkill": "季節情境與相反詞推理",
-      "visualEmoji": "🧥❄️🆚🏖️☀️",
-      "prompt": {
-        "zh-Hant": "冬天去公園玩，哥哥着住厚厚嘅羽絨衫，因為天氣好「冷」；夏天去沙灘玩，太陽曬住就覺得好……",
-        "en": "In winter at the park, Brother wears a thick coat because it is 'cold'. In summer at the beach under the sun, it feels very..."
-      },
-      "speechText": {
-        "zh-Hant": "冬天去公園玩，哥哥着住厚厚嘅羽絨衫，因為天氣好冷；夏天去沙灘玩，太陽曬住就覺得好點樣呢？",
-        "en": "In winter at the park, Brother wears a thick coat because it is cold. In summer at the beach under the sun, it feels very what?"
-      },
-      "options": {
-        "zh-Hant": ["熱", "細", "矮"],
-        "en": ["Hot", "Small", "Short"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "冬天好「冷」，夏天好「熱」，冷同熱係一對相反詞！",
-        "en": "Winter is 'cold' and summer is 'hot'—cold and hot are opposites!"
-      }
-    },
-    {
-      "id": "CHI-K1-20",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3歲）",
-        "en": "K1 / Pre-K (Age 3)"
-      },
-      "curriculumStandard": "HK EDB 幼兒語文（生活處境解決與禮貌）／ MO DSEDJ 幼兒基本學力（情緒與品德表達）",
-      "thinkingSkill": "生活禮貌衝突解決",
-      "visualEmoji": "👟💥👦👧",
-      "prompt": {
-        "zh-Hant": "排隊行路嗰陣，你唔小心踩到前面同學隻鞋，應該點做先啱呀？",
-        "en": "While walking in line, you accidentally step on the shoe of the classmate in front of you. What is the right thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "排隊行路嗰陣，你唔小心踩到前面同學隻鞋，應該點做先啱呀？",
-        "en": "While walking in line, you accidentally step on the shoe of the classmate in front of you. What is the right thing to do?"
-      },
-      "options": {
-        "zh-Hant": ["唔出聲走開", "講「對唔住」，睇下佢有冇痛", "大聲笑佢"],
-        "en": ["Walk away quietly", "Say 'I'm sorry' and check if they are okay", "Laugh loudly"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "真誠講「對唔住」同關心同學，同學就會原諒你，仲會同你繼續做朋友添！",
-        "en": "Saying 'I'm sorry' kindly and checking on your classmate helps you stay good friends!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "chinese",
+    "subjectName":  {
+                        "zh-Hant":  "中文",
+                        "en":  "Chinese"
+                    },
+    "grade":  "K1",
+    "level":  1,
+    "age":  3,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K1 語文與生活溝通）",
+    "questions":  [
+                      {
+                          "id":  "CHI-K1-01",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（禮貌溝通）",
+                          "thinkingSkill":  "生活情境禮貌應對",
+                          "visualEmoji":  "🏫☀️👩‍🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "早上返到幼稚園門口，見到老師笑住迎接你，應該講邊句禮貌說話呀？",
+                                         "en":  "When you arrive at kindergarten in the morning and see your teacher smiling at the gate, what polite greeting should you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "早上返到幼稚園門口，見到老師笑住迎接你，應該講邊句禮貌說話呀？",
+                                             "en":  "When you arrive at kindergarten in the morning and see your teacher smiling at the gate, what polite greeting should you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "對唔住",
+                                                          "早晨",
+                                                          "晚安"
+                                                      ],
+                                          "en":  [
+                                                     "Sorry",
+                                                     "Good morning",
+                                                     "Good night"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "朝早見到老師、同學或者屋企人，講一聲「早晨」，大家都會好開心！",
+                                              "en":  "In the morning, saying \u0027Good morning\u0027 to your teacher, classmates, or family makes everyone happy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-02",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（感恩表達）",
+                          "thinkingSkill":  "生活情境禮貌應對",
+                          "visualEmoji":  "👴🎁🥧",
+                          "prompt":  {
+                                         "zh-Hant":  "爺爺買咗一個香噴噴嘅蛋撻送俾你食，接過蛋撻嗰陣應該講咩呀？",
+                                         "en":  "Grandpa bought a yummy egg tart as a treat for you. What should you say when you take it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爺爺買咗一個香噴噴嘅蛋撻送俾你食，接過蛋撻嗰陣應該講咩呀？",
+                                             "en":  "Grandpa bought a yummy egg tart as a treat for you. What should you say when you take it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "多謝爺爺",
+                                                          "拜拜爺爺",
+                                                          "對唔住"
+                                                      ],
+                                          "en":  [
+                                                     "Thank you, Grandpa",
+                                                     "Bye-bye, Grandpa",
+                                                     "I\u0027m sorry"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "長輩送食物或者禮物俾我哋，記得講「多謝」，做個有禮貌嘅乖小朋友！",
+                                              "en":  "When elders give us food or gifts, we say \u0027Thank you\u0027 to show our gratitude!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-03",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（請求協助）",
+                          "thinkingSkill":  "情境禮貌請求",
+                          "visualEmoji":  "🚪🙋‍♂️",
+                          "prompt":  {
+                                         "zh-Hant":  "你兩隻手都拎住圖書，想請前面位哥哥幫手扶住度門，應該點講先最有禮貌？",
+                                         "en":  "Both of your hands are holding books, and you want the older boy ahead to hold the door open for you. What is the polite way to ask?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你兩隻手都拎住圖書，想請前面位哥哥幫手扶住度門，應該點講先最有禮貌？",
+                                             "en":  "Both of your hands are holding books, and you want the older boy ahead to hold the door open for you. What is the polite way to ask?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "早晨！",
+                                                          "快啲開門！",
+                                                          "唔該哥哥！"
+                                                      ],
+                                          "en":  [
+                                                     "Good morning!",
+                                                     "Open it fast!",
+                                                     "Excuse me, please!"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "請人幫手做嘢嗰陣講「唔該」，別人就會樂意幫你喇！",
+                                              "en":  "Saying \u0027Excuse me, please\u0027 when asking for help is polite and kind!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-04",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（日常禮貌用語）／ MO DSEDJ 幼兒基本學力（人際交往）",
+                          "thinkingSkill":  "認錯與同理心",
+                          "visualEmoji":  "🧱💥😟",
+                          "prompt":  {
+                                         "zh-Hant":  "行路唔小心撞跌咗同學砌緊嘅積木，應該即刻講咩呀？",
+                                         "en":  "You accidentally knocked over a classmate\u0027s building blocks while walking. What should you say right away?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "行路唔小心撞跌咗同學砌緊嘅積木，應該即刻講咩呀？",
+                                             "en":  "You accidentally knocked over a classmate\u0027s building blocks while walking. What should you say right away?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "對唔住",
+                                                          "多謝",
+                                                          "早晨"
+                                                      ],
+                                          "en":  [
+                                                     "I\u0027m sorry",
+                                                     "Thank you",
+                                                     "Good morning"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "唔小心整跌人哋嘅嘢，要即刻講「對唔住」，仲可以幫手一齊執返好添！",
+                                              "en":  "When we accidentally knock over someone\u0027s things, we say \u0027I\u0027m sorry\u0027 right away and help pick them up!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-05",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
+                          "thinkingSkill":  "家庭親屬關係配對",
+                          "visualEmoji":  "👨➡️👴",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸嘅爸爸，我哋喺屋企會點叫佢呀？",
+                                         "en":  "What do we call our dad\u0027s dad at home?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爸爸嘅爸爸，我哋喺屋企會點叫佢呀？",
+                                             "en":  "What do we call our dad\u0027s dad at home?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "公公",
+                                                          "爺爺",
+                                                          "叔叔"
+                                                      ],
+                                          "en":  [
+                                                     "Maternal Grandpa",
+                                                     "Paternal Grandpa",
+                                                     "Uncle"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "爸爸嘅爸爸係「爺爺」，爸爸嘅媽媽係「嫲嫲」！",
+                                              "en":  "Dad\u0027s dad is Paternal Grandpa (Ye Ye), and Dad\u0027s mom is Paternal Grandma (Ma Ma)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-06",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
+                          "thinkingSkill":  "家庭親屬關係配對",
+                          "visualEmoji":  "👩➡️👵",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽嘅媽媽好錫你，經常煲湯俾你飲，我哋會叫佢做咩呀？",
+                                         "en":  "Your mom\u0027s mom loves you very much and often makes soup for you. What do we call her?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽嘅媽媽好錫你，經常煲湯俾你飲，我哋會叫佢做咩呀？",
+                                             "en":  "Your mom\u0027s mom loves you very much and often makes soup for you. What do we call her?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "嫲嫲",
+                                                          "姐姐",
+                                                          "婆婆"
+                                                      ],
+                                          "en":  [
+                                                     "Paternal Grandma",
+                                                     "Older Sister",
+                                                     "Maternal Grandma"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "媽媽嘅媽媽叫「婆婆」，媽媽嘅爸爸叫「公公」！",
+                                              "en":  "Mom\u0027s mom is Maternal Grandma (Po Po), and Mom\u0027s dad is Maternal Grandpa (Gung Gung)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-07",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 個人與群體（家庭成員稱謂）／ MO DSEDJ 幼兒基本學力（親屬認識）",
+                          "thinkingSkill":  "生活角色理解",
+                          "visualEmoji":  "👩‍👧‍👦❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "生你出嚟、每日同爸爸一齊照顧你長大嘅係邊個呀？",
+                                         "en":  "Who gave birth to you and takes care of you every day together with Dad?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "生你出嚟、每日同爸爸一齊照顧你長大嘅係邊個呀？",
+                                             "en":  "Who gave birth to you and takes care of you every day together with Dad?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "媽媽",
+                                                          "妹妹",
+                                                          "老師"
+                                                      ],
+                                          "en":  [
+                                                     "Mom",
+                                                     "Little Sister",
+                                                     "Teacher"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "係「媽媽」！爸爸媽媽都好愛錫我哋。",
+                                              "en":  "It is Mom! Both Mom and Dad love us very much."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-08",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（生活詞彙比較）",
+                          "thinkingSkill":  "生活大小比較與相反詞",
+                          "visualEmoji":  "🐘🆚🐭",
+                          "prompt":  {
+                                         "zh-Hant":  "大象嘅身體好「大」，咁旁邊隻小老鼠嘅身體就係好……",
+                                         "en":  "An elephant\u0027s body is very \u0027big\u0027. What is the little mouse beside it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "大象嘅身體好大，咁旁邊隻小老鼠嘅身體就係好點樣呢？",
+                                             "en":  "An elephant\u0027s body is very big. What is the little mouse beside it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "高",
+                                                          "細",
+                                                          "長"
+                                                      ],
+                                          "en":  [
+                                                     "Tall",
+                                                     "Small",
+                                                     "Long"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「大」嘅相反係「細」。大象好大隻，小老鼠好細隻！",
+                                              "en":  "The opposite of \u0027big\u0027 is \u0027small\u0027. An elephant is big, and a little mouse is small!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-09",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（感官詞彙）",
+                          "thinkingSkill":  "冷熱感官詞彙配對",
+                          "visualEmoji":  "🥖♨️🆚🍦❄️",
+                          "prompt":  {
+                                         "zh-Hant":  "剛出爐嘅菠蘿包熱辣辣好「熱」，雪櫃攞出嚟嘅雪條就會覺得好……",
+                                         "en":  "A freshly baked pineapple bun is warm and \u0027hot\u0027. How does an ice lolly from the freezer feel?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "剛出爐嘅菠蘿包熱辣辣好熱，雪櫃攞出嚟嘅雪條就會覺得好點樣呢？",
+                                             "en":  "A freshly baked pineapple bun is warm and hot. How does an ice lolly from the freezer feel?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "大",
+                                                          "甜",
+                                                          "冷"
+                                                      ],
+                                          "en":  [
+                                                     "Big",
+                                                     "Sweet",
+                                                     "Cold"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「熱」嘅相反係「冷」（凍）。雪條冰冰涼涼好凍㗎！",
+                                              "en":  "The opposite of \u0027hot\u0027 is \u0027cold\u0027. An ice lolly feels icy cold!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-10",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（反義詞概念）／ MO DSEDJ 幼兒基本學力（生活詞彙比較）",
+                          "thinkingSkill":  "高矮比較與相反詞",
+                          "visualEmoji":  "🦒🆚🐥",
+                          "prompt":  {
+                                         "zh-Hant":  "長頸鹿企喺度好「高」，咁隻黃色小鴨企喺草地上面就顯得好……",
+                                         "en":  "The giraffe standing there is very \u0027tall\u0027. The little yellow duckling on the grass looks very..."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "長頸鹿企喺度好高，咁隻黃色小鴨企喺草地上面就顯得好點樣呢？",
+                                             "en":  "The giraffe standing there is very tall. The little yellow duckling on the grass looks very what?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "矮",
+                                                          "重",
+                                                          "熱"
+                                                      ],
+                                          "en":  [
+                                                     "Short",
+                                                     "Heavy",
+                                                     "Hot"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「高」嘅相反係「矮」。長頸鹿高高，小鴨仔矮矮！",
+                                              "en":  "The opposite of \u0027tall\u0027 is \u0027short\u0027. A giraffe is tall, and a duckling is short!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-11",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（聆聽與動物聲音聯想）／ MO DSEDJ 幼兒基本學力（生活事物認知）",
+                          "thinkingSkill":  "聲音與詞語聯想",
+                          "visualEmoji":  "🎵「喵～喵～」",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企客廳傳嚟「喵～喵～」嘅叫聲，係邊種小動物呀？",
+                                         "en":  "You hear a \u0027meow, meow\u0027 sound in the living room. Which animal is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企客廳傳嚟喵喵嘅叫聲，係邊種小動物呀？",
+                                             "en":  "You hear a meow, meow sound in the living room. Which animal is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "狗",
+                                                          "貓",
+                                                          "魚"
+                                                      ],
+                                          "en":  [
+                                                     "Dog",
+                                                     "Cat",
+                                                     "Fish"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "小「貓」會「喵喵」叫，小狗就會「汪汪」叫！",
+                                              "en":  "A little cat says \u0027meow\u0027, while a puppy says \u0027woof\u0027!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-12",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（社區交通與聲音聯想）／ MO DSEDJ 幼兒基本學力（社區環境認知）",
+                          "thinkingSkill":  "生活聲音與社區事物辨識",
+                          "visualEmoji":  "🚨「咇咇～咇咇～」🔥",
+                          "prompt":  {
+                                         "zh-Hant":  "馬路上面響起警號聲，紅色大車開住閃燈趕去救火，呢架係咩車？",
+                                         "en":  "A siren rings on the road and a big red truck with flashing lights rushes to put out a fire. What vehicle is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "馬路上面響起警號聲，紅色大車開住閃燈趕去救火，呢架係咩車？",
+                                             "en":  "A siren rings on the road and a big red truck with flashing lights rushes to put out a fire. What vehicle is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雪糕車",
+                                                          "單車",
+                                                          "消防車"
+                                                      ],
+                                          "en":  [
+                                                     "Ice cream van",
+                                                     "Bicycle",
+                                                     "Fire engine"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "紅色去救火嘅係「消防車」，聽到佢嘅警號聲記得讓路呀！",
+                                              "en":  "The red truck that puts out fires is a fire engine. Always make way when you hear its siren!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-13",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（生活物品詞彙）／ MO DSEDJ 幼兒基本學力（生活自理認知）",
+                          "thinkingSkill":  "天氣與生活物品配對",
+                          "visualEmoji":  "🌧️☔🚶",
+                          "prompt":  {
+                                         "zh-Hant":  "出面落緊雨，媽媽叫你拎一樣嘢遮住頭先好出門口，係咩嚟㗎？",
+                                         "en":  "It is raining outside! Mom asks you to take something to cover your head before going out. What is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "出面落緊雨，媽媽叫你拎一樣嘢遮住頭先好出門口，係咩嚟㗎？",
+                                             "en":  "It is raining outside! Mom asks you to take something to cover your head before going out. What is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雨傘",
+                                                          "枕頭",
+                                                          "湯匙"
+                                                      ],
+                                          "en":  [
+                                                     "Umbrella",
+                                                     "Pillow",
+                                                     "Spoon"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "落雨要用「雨傘」（雨遮）擋住雨水，咁就唔會整濕個頭喇！",
+                                              "en":  "We use an umbrella on rainy days to keep the rain off our head!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-14",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（圖詞配對）／ MO DSEDJ 幼兒基本學力（圖像認讀）",
+                          "thinkingSkill":  "圖像與詞語聯想",
+                          "visualEmoji":  "🍌",
+                          "prompt":  {
+                                         "zh-Hant":  "睇下幅圖，呢種黃色、彎彎地又香甜嘅生果叫咩名？",
+                                         "en":  "Look at the picture. What is the name of this yellow, curved, sweet fruit?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "睇下幅圖，呢種黃色、彎彎地又香甜嘅生果叫咩名？",
+                                             "en":  "Look at the picture. What is the name of this yellow, curved, sweet fruit?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "蘋果",
+                                                          "香蕉",
+                                                          "西瓜"
+                                                      ],
+                                          "en":  [
+                                                     "Apple",
+                                                     "Banana",
+                                                     "Watermelon"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "黃色彎彎地嘅生果係「香蕉」，食之前要剝皮！",
+                                              "en":  "This yellow curved fruit is a banana. Remember to peel it before eating!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-15",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（生活自理物品圖詞配對）／ MO DSEDJ 幼兒基本學力（個人衛生詞彙）",
+                          "thinkingSkill":  "圖像與生活用途配對",
+                          "visualEmoji":  "🪥🦷",
+                          "prompt":  {
+                                         "zh-Hant":  "每朝起身同瞓覺前，我哋會用呢件有刷毛嘅物品清潔牙齒，佢叫咩名？",
+                                         "en":  "Every morning and before bedtime, we use this brush to clean our teeth. What is it called?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "每朝起身同瞓覺前，我哋會用呢件有刷毛嘅物品清潔牙齒，佢叫咩名？",
+                                             "en":  "Every morning and before bedtime, we use this brush to clean our teeth. What is it called?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "毛巾",
+                                                          "水杯",
+                                                          "牙刷"
+                                                      ],
+                                          "en":  [
+                                                     "Towel",
+                                                     "Cup",
+                                                     "Toothbrush"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "用「牙刷」刷牙，牙齒就會白雪雪又健康！",
+                                              "en":  "Using a toothbrush keeps our teeth sparkling clean and healthy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-16",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（社區交通圖詞配對）／ MO DSEDJ 幼兒基本學力（生活詞彙）",
+                          "thinkingSkill":  "圖詞配對與交通識別",
+                          "visualEmoji":  "🚌🛣️",
+                          "prompt":  {
+                                         "zh-Hant":  "呢架雙層大車喺馬路上面載住好多乘客一齊去唔同地方，佢叫咩呀？",
+                                         "en":  "This big double-decker vehicle carries many passengers along the road to different places. What is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "呢架雙層大車喺馬路上面載住好多乘客一齊去唔同地方，佢叫咩呀？",
+                                             "en":  "This big double-decker vehicle carries many passengers along the road to different places. What is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "巴士",
+                                                          "飛機",
+                                                          "輪船"
+                                                      ],
+                                          "en":  [
+                                                     "Bus",
+                                                     "Airplane",
+                                                     "Ship"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "喺香港同澳門嘅馬路上面，我哋成日會見到雙層「巴士」！",
+                                              "en":  "On the streets of Hong Kong and Macau, we often ride the double-decker bus!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-17",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（綜合禮貌情境應用）／ MO DSEDJ 幼兒基本學力（社交語言運用）",
+                          "thinkingSkill":  "社交情境禮貌判斷",
+                          "visualEmoji":  "🎂🎁👩‍🦱",
+                          "prompt":  {
+                                         "zh-Hant":  "生日會上，阿姨送咗一盒新故事書俾你做禮物。你雙手接過禮物嗰陣應該講咩？",
+                                         "en":  "At your birthday party, Auntie gives you a box of new storybooks as a gift. What should you say as you receive it with both hands?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "生日會上，阿姨送咗一盒新故事書俾你做禮物。你雙手接過禮物嗰陣應該講咩？",
+                                             "en":  "At your birthday party, Auntie gives you a box of new storybooks as a gift. What should you say as you receive it with both hands?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "對唔住，阿姨",
+                                                          "多謝阿姨",
+                                                          "早晨，阿姨"
+                                                      ],
+                                          "en":  [
+                                                     "Sorry, Auntie",
+                                                     "Thank you, Auntie",
+                                                     "Good morning, Auntie"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "收到禮物要笑住同長輩講「多謝阿姨」，阿姨見到你咁有禮貌一定好開心！",
+                                              "en":  "When you receive a gift, smile and say \u0027Thank you, Auntie!\u0027 She will be so happy to see your good manners!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-18",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（多線索物品推理）／ MO DSEDJ 幼兒基本學力（語意理解）",
+                          "thinkingSkill":  "雙重線索生活猜謎",
+                          "visualEmoji":  "🛞🛞🛞🛞📢「咇咇」",
+                          "prompt":  {
+                                         "zh-Hant":  "猜一猜：我有四個車轆，喺馬路上面行，仲會「咇咇」響！我係邊個字？",
+                                         "en":  "Guess what I am: I have four wheels, I travel on the road, and my horn goes \u0027beep beep\u0027! Which word am I?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "猜一猜：我有四個車轆，喺馬路上面行，仲會咇咇響！我係邊個字呢？",
+                                             "en":  "Guess what I am: I have four wheels, I travel on the road, and my horn goes beep beep! Which word am I?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "船",
+                                                          "飛機",
+                                                          "車"
+                                                      ],
+                                          "en":  [
+                                                     "Boat",
+                                                     "Airplane",
+                                                     "Car"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "船喺海度行、飛機喺天空飛，有四個轆又喺馬路行嘅就係「車」！",
+                                              "en":  "Boats sail on the sea and airplanes fly in the sky—the one with four wheels on the road is a car!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-19",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（情境相反詞推理）／ MO DSEDJ 幼兒基本學力（生活語意對比）",
+                          "thinkingSkill":  "季節情境與相反詞推理",
+                          "visualEmoji":  "🧥❄️🆚🏖️☀️",
+                          "prompt":  {
+                                         "zh-Hant":  "冬天去公園玩，哥哥着住厚厚嘅羽絨衫，因為天氣好「冷」；夏天去沙灘玩，太陽曬住就覺得好……",
+                                         "en":  "In winter at the park, Brother wears a thick coat because it is \u0027cold\u0027. In summer at the beach under the sun, it feels very..."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "冬天去公園玩，哥哥着住厚厚嘅羽絨衫，因為天氣好冷；夏天去沙灘玩，太陽曬住就覺得好點樣呢？",
+                                             "en":  "In winter at the park, Brother wears a thick coat because it is cold. In summer at the beach under the sun, it feels very what?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "熱",
+                                                          "細",
+                                                          "矮"
+                                                      ],
+                                          "en":  [
+                                                     "Hot",
+                                                     "Small",
+                                                     "Short"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "冬天好「冷」，夏天好「熱」，冷同熱係一對相反詞！",
+                                              "en":  "Winter is \u0027cold\u0027 and summer is \u0027hot\u0027—cold and hot are opposites!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-K1-20",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3歲）",
+                                             "en":  "K1 / Pre-K (Age 3)"
+                                         },
+                          "curriculumStandard":  "HK EDB 幼兒語文（生活處境解決與禮貌）／ MO DSEDJ 幼兒基本學力（情緒與品德表達）",
+                          "thinkingSkill":  "生活禮貌衝突解決",
+                          "visualEmoji":  "👟💥👦👧",
+                          "prompt":  {
+                                         "zh-Hant":  "排隊行路嗰陣，你唔小心踩到前面同學隻鞋，應該點做先啱呀？",
+                                         "en":  "While walking in line, you accidentally step on the shoe of the classmate in front of you. What is the right thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "排隊行路嗰陣，你唔小心踩到前面同學隻鞋，應該點做先啱呀？",
+                                             "en":  "While walking in line, you accidentally step on the shoe of the classmate in front of you. What is the right thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔出聲走開",
+                                                          "講「對唔住」，睇下佢有冇痛",
+                                                          "大聲笑佢"
+                                                      ],
+                                          "en":  [
+                                                     "Walk away quietly",
+                                                     "Say \u0027I\u0027m sorry\u0027 and check if they are okay",
+                                                     "Laugh loudly"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "真誠講「對唔住」同關心同學，同學就會原諒你，仲會同你繼續做朋友添！",
+                                              "en":  "Saying \u0027I\u0027m sorry\u0027 kindly and checking on your classmate helps you stay good friends!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

@@ -1,614 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "science",
-  "subjectName": {
-    "zh-Hant": "科學與自然",
-    "en": "Science & Nature"
-  },
-  "grade": "P1",
-  "level": 2,
-  "age": 6,
-  "curriculumScope": "香港 EDB 2025/26《小學科學科課程框架》（P1 生命與環境、物質與變化、科學探究）＆澳門 DSEDJ《小學常識基本學力要求》（自然科學・小一）",
-  "questions": [
-    {
-      "id": "SCI-P1-01",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（人體健康與護齒）/ MO DSEDJ 小一常識自然（衛生保健）",
-      "thinkingSkill": "健康習慣與口腔科學常識",
-      "visualEmoji": "🪥 😁 🌙",
-      "prompt": {
-        "zh-Hant": "小一生換牙期間想保護好乳齒同新長出嘅恆齒，早晚刷牙同睡前應該點做先最有效預防蛀牙？",
-        "en": "During Grade 1 when new permanent teeth grow in, what is the best habit besides brushing morning and night to prevent cavities?"
-      },
-      "speechText": {
-        "zh-Hant": "小一生換牙期間想保護好乳齒同新長出嘅恆齒，早晚刷牙同睡前應該點做先最有效預防蛀牙？",
-        "en": "During Grade 1 when new permanent teeth grow in, what is the best habit besides brushing morning and night to prevent cavities?"
-      },
-      "options": {
-        "zh-Hant": ["刷牙後唔再食糖果或飲甜奶，只飲清水", "睡前食一粒朱古力幫助入睡", "飲汽水當作漱口", "只刷門牙，唔刷大牙"],
-        "en": ["Only drink plain water after brushing and avoid bedtime sweets", "Eat chocolate right before sleeping", "Rinse your mouth with soda", "Brush only front teeth and skip back molars"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "夜晚口水分泌少，如果刷牙後再食甜嘢，細菌就會分解糖分產生酸性侵蝕牙齒！",
-        "en": "At night we make less saliva, so sugars left on teeth let bacteria make acid that causes cavities!"
-      }
-    },
-    {
-      "id": "SCI-P1-02",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（健康生活與睡眠）/ MO DSEDJ 小一常識自然（身體成長）",
-      "thinkingSkill": "睡眠對兒童發育的影響理解",
-      "visualEmoji": "🛏️ 😴 📏",
-      "prompt": {
-        "zh-Hant": "點解小一學生每日夜晚最好瞓夠約 9 至 11 個鐘，唔好成日睇平板電腦捱夜？",
-        "en": "Why should a Grade 1 student sleep about 9 to 11 hours each night instead of staying up late on a tablet?"
-      },
-      "speechText": {
-        "zh-Hant": "點解小一學生每日夜晚最好瞓夠約九至十一個鐘，唔好成日睇平板電腦捱夜？",
-        "en": "Why should a Grade 1 student sleep about 9 to 11 hours each night instead of staying up late on a tablet?"
-      },
-      "options": {
-        "zh-Hant": ["因為夜晚學校會關門", "充足睡眠幫大腦休息同促進身體長高", "瞓覺可以令書包變輕", "唔瞓覺會令頭髮變藍色"],
-        "en": ["Because schools lock their gates at night", "Enough sleep rests the brain and helps the body grow taller", "Sleeping makes your schoolbag lighter", "Staying awake turns hair blue"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "深層睡眠時身體會分泌生長激素幫助長高，亦讓大腦整理日間學過嘅知識！",
-        "en": "During deep sleep, your body releases growth helpers to grow taller and gives your brain time to recharge!"
-      }
-    },
-    {
-      "id": "SCI-P1-03",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（感覺器官與安全保護）/ MO DSEDJ 小一常識自然（人體感官）",
-      "thinkingSkill": "感官分工與生活觀察",
-      "visualEmoji": "🔥 🍲 🖐️ 👀 👃",
-      "prompt": {
-        "zh-Hant": "喺茶餐廳食雲吞麵時，邊幾種感官幫我哋判斷碗麵香唔香同會唔會太辣太燙？",
-        "en": "When eating wonton noodles at a cha chaan teng, which senses help you tell if it smells yummy and is not too hot?"
-      },
-      "speechText": {
-        "zh-Hant": "喺茶餐廳食雲吞麵時，邊幾種感官幫我哋判斷碗麵香唔香同會唔會太辣太燙？",
-        "en": "When eating wonton noodles at a cha chaan teng, which senses help you tell if it smells yummy and is not too hot?"
-      },
-      "options": {
-        "zh-Hant": ["只靠聽覺聽音樂", "只靠雙腳行路", "嗅覺聞香味、視覺睇熱氣、味覺同觸覺試溫度", "淨係靠睇餐牌價錢"],
-        "en": ["Only hearing background music", "Only walking with your feet", "Smell for aroma, sight for steam, and taste and touch for temperature", "Only reading the menu price"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "多種感官一齊合作，幫我哋享受美食之餘仲可以避免焫親嘴仔！",
-        "en": "Your senses work together as a team so you enjoy delicious food safely without burning your tongue!"
-      }
-    },
-    {
-      "id": "SCI-P1-04",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（認識植物各部分）/ MO DSEDJ 小一常識自然（植物結構）",
-      "thinkingSkill": "日常蔬菜與植物器官對應（根）",
-      "visualEmoji": "🥕 🌱 🍽️",
-      "prompt": {
-        "zh-Hant": "街市買返嚟煲湯嘅「紅蘿蔔」同「白蘿蔔」，係生長喺泥土入面，佢哋主要屬於植物邊個部分？",
-        "en": "Carrots and white radishes sold at the market grow underground in soil. Which part of a plant are they?"
-      },
-      "speechText": {
-        "zh-Hant": "街市買返嚟煲湯嘅紅蘿蔔同白蘿蔔，係生長喺泥土入面，佢哋主要屬於植物邊個部分？",
-        "en": "Carrots and white radishes sold at the market grow underground in soil. Which part of a plant are they?"
-      },
-      "options": {
-        "zh-Hant": ["花朵", "樹葉", "種子", "根"],
-        "en": ["Flowers", "Leaves", "Seeds", "Roots"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "紅蘿蔔同白蘿蔔都係生喺泥土下面嘅肥厚「根部」，幫植物吸收水同儲藏養分！",
-        "en": "Carrots and radishes are thick underground roots that absorb water and store food for the plant!"
-      }
-    },
-    {
-      "id": "SCI-P1-05",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（認識植物各部分）/ MO DSEDJ 小一常識自然（植物結構）",
-      "thinkingSkill": "日常食物與植物器官對應（果實與種子）",
-      "visualEmoji": "🍎 🍅 🌱",
-      "prompt": {
-        "zh-Hant": "切開紅蘋果同車厘茄，見到入面藏住一粒粒細細嘅核（種子），所以我哋食緊嘅蘋果同番茄屬於植物嘅邊部分？",
-        "en": "When you slice open an apple or cherry tomato, you find small seeds inside. Which part of the plant are we eating?"
-      },
-      "speechText": {
-        "zh-Hant": "切開紅蘋果同車厘茄，見到入面藏住一粒粒細細嘅核，所以我哋食緊嘅蘋果同番茄屬於植物嘅邊部分？",
-        "en": "When you slice open an apple or cherry tomato, you find small seeds inside. Which part of the plant are we eating?"
-      },
-      "options": {
-        "zh-Hant": ["果實", "根部", "樹皮", "葉脈"],
-        "en": ["Fruit", "Root", "Bark", "Leaf vein"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "植物嘅果實入面通常保護住種子，蘋果、橙同番茄入面都有種子，所以都屬於果實！",
-        "en": "A plant's fruit holds and protects its seeds — that is why apples, oranges, and tomatoes are all fruits!"
-      }
-    },
-    {
-      "id": "SCI-P1-06",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（植物器官功能）/ MO DSEDJ 小一常識自然（植物生長）",
-      "thinkingSkill": "植物莖部運輸功能理解",
-      "visualEmoji": "🥬 🌸 💧⬆️",
-      "prompt": {
-        "zh-Hant": "把一枝白色康乃馨插喺染咗藍色嘅清水入面，第二日花瓣變藍咗！係邊個部分將水由下向上運去花朵？",
-        "en": "Put a white carnation in blue-colored water and the next day its petals turn blue! Which part carried water up to the flower?"
-      },
-      "speechText": {
-        "zh-Hant": "把一枝白色康乃馨插喺染咗藍色嘅清水入面，第二日花瓣變藍咗！係邊個部分將水由下向上運去花朵？",
-        "en": "Put a white carnation in blue-colored water and the next day its petals turn blue! Which part carried water up to the flower?"
-      },
-      "options": {
-        "zh-Hant": ["花瓣", "莖（花梗）", "泥土", "空氣"],
-        "en": ["The petals", "The stem", "The soil", "The air"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "植物嘅「莖」裡面有好多幼細水管，負責撐起花葉同將水由下面運上去！",
-        "en": "The stem holds tiny tubes inside that support the flower and carry water upward like a bundle of straws!"
-      }
-    },
-    {
-      "id": "SCI-P1-07",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（動物棲息環境與特徵）/ MO DSEDJ 小一常識自然（動物適應）",
-      "thinkingSkill": "動物身體特徵與棲息環境關聯",
-      "visualEmoji": "🦆 🦶 💧",
-      "prompt": {
-        "zh-Hant": "去香港濕地公園見到水鴨仔喺湖面游得好快，佢哋雙腳趾之間生咗一層「蹼」，呢個特徵幫到佢哋啲咩？",
-        "en": "At the Hong Kong Wetland Park, ducks paddle fast across the lake. How does the webbed skin between their toes help them?"
-      },
-      "speechText": {
-        "zh-Hant": "去香港濕地公園見到水鴨仔喺湖面游得好快，佢哋雙腳趾之間生咗一層蹼，呢個特徵幫到佢哋啲咩？",
-        "en": "At the Hong Kong Wetland Park, ducks paddle fast across the lake. How does the webbed skin between their toes help them?"
-      },
-      "options": {
-        "zh-Hant": ["方便爬上高樹枝", "用嚟挖掘地底石頭", "好似船槳咁撥水游得更快", "用嚟喺雪地滑雪"],
-        "en": ["Climb high tree branches", "Dig hard rocks underground", "Push water like paddles to swim faster", "Ski on snow"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "水鴨腳趾之間嘅蹼增大咗撥水面積，就好似游水用嘅蛙鞋或船槳咁推動身體前進！",
-        "en": "Webbed feet act just like swim flippers or boat paddles, pushing more water so ducks glide smoothly!"
-      }
-    },
-    {
-      "id": "SCI-P1-08",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（動物運動與棲息地）/ MO DSEDJ 小一常識自然（生物多樣性）",
-      "thinkingSkill": "動物分類（運動方式與環境）",
-      "visualEmoji": "🐟 🦀 🪱 🦅",
-      "prompt": {
-        "zh-Hant": "下面邊一種動物主要生活喺泥土入面，靠身體一伸一縮咁鑽動，仲可以幫花圃鬆土？",
-        "en": "Which animal lives mainly underground in soil, moves by stretching and squeezing its body, and helps loosen garden dirt?"
-      },
-      "speechText": {
-        "zh-Hant": "下面邊一種動物主要生活喺泥土入面，靠身體一伸一縮咁鑽動，仲可以幫花圃鬆土？",
-        "en": "Which animal lives mainly underground in soil, moves by stretching and squeezing its body, and helps loosen garden dirt?"
-      },
-      "options": {
-        "zh-Hant": ["海豚", "麻雀", "蝴蝶", "蚯蚓"],
-        "en": ["A dolphin", "A sparrow", "A butterfly", "An earthworm"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "蚯蚓住喺潮濕泥土入面，雖然冇腳，但靠肌肉伸縮鑽行，幫植物泥土透氣又肥沃！",
-        "en": "Earthworms live in moist soil and wiggle through using muscles, letting air and water reach plant roots!"
-      }
-    },
-    {
-      "id": "SCI-P1-09",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（常見物質）",
-      "thinkingSkill": "材料特性與用途配對（透光性）",
-      "visualEmoji": "🪟 👓 🏙️",
-      "prompt": {
-        "zh-Hant": "屋企同課室嘅窗門通常用「玻璃」製造，主要因為玻璃有邊一個重要特性？",
-        "en": "Windows at home and in classrooms are usually made of glass mainly because of which key property?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企同課室嘅窗門通常用玻璃製造，主要因為玻璃有邊一個重要特性？",
-        "en": "Windows at home and in classrooms are usually made of glass mainly because of which key property?"
-      },
-      "options": {
-        "zh-Hant": ["透明可以透光，又擋到風雨", "軟綿綿可以摺埋", "有好強磁性會吸鐵", "可以當食物食落肚"],
-        "en": ["It is transparent to let light in while blocking wind and rain", "It is soft enough to fold", "It is magnetic and attracts iron", "It is edible like jelly"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "玻璃透明又光滑，既可以畀陽光透入課室同睇到出面風景，又擋住風雨同塵埃！",
-        "en": "Glass is transparent and smooth, so sunlight shines in and we can see outside while staying sheltered from wind and rain!"
-      }
-    },
-    {
-      "id": "SCI-P1-10",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（常見物質）",
-      "thinkingSkill": "材料特性與用途配對（彈性與防水）",
-      "visualEmoji": "🥾 💦 🎈",
-      "prompt": {
-        "zh-Hant": "落雨踩水氹著嘅水靴同橡皮筋都常用「橡膠」做，因為橡膠有邊兩種好處？",
-        "en": "Rain boots for puddles and rubber bands are often made of rubber. Which two helpful properties does rubber have?"
-      },
-      "speechText": {
-        "zh-Hant": "落雨踩水氹著嘅水靴同橡皮筋都常用橡膠做，因為橡膠有邊兩種好處？",
-        "en": "Rain boots for puddles and rubber bands are often made of rubber. Which two helpful properties does rubber have?"
-      },
-      "options": {
-        "zh-Hant": ["一撞就碎同透光", "防水又富有彈性可以屈曲", "會吸水又好容易發霉", "好重又唔可以屈曲"],
-        "en": ["Fragile and transparent", "Waterproof and flexible/elastic", "Absorbent and crumbles when wet", "Heavy and impossible to bend"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "橡膠防水唔滲水，又有彈性可以屈曲，所以無論整水靴定橡皮筋都好實用！",
-        "en": "Rubber keeps water out and bends or stretches easily, making it great for both rain boots and rubber bands!"
-      }
-    },
-    {
-      "id": "SCI-P1-11",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（材料選擇）",
-      "thinkingSkill": "按物品功能選擇合適材料",
-      "visualEmoji": "🍳 🔨 🗝️",
-      "prompt": {
-        "zh-Hant": "門鎖鎖匙、煮食鑊同剪刀都主要用「金屬」製造，主要因為金屬有咩特性？",
-        "en": "Door keys, cooking pans, and scissors are mostly made of metal. Which property makes metal right for these?"
-      },
-      "speechText": {
-        "zh-Hant": "門鎖鎖匙、煮食鑊同剪刀都主要用金屬製造，主要因為金屬有咩特性？",
-        "en": "Door keys, cooking pans, and scissors are mostly made of metal. Which property makes metal right for these?"
-      },
-      "options": {
-        "zh-Hant": ["軟綿綿好輕", "好容易撕爛", "堅固耐用又唔易折斷", "一掂水就會溶化"],
-        "en": ["Soft and fluffy", "Easy to tear by hand", "Strong, hard, and durable", "Dissolves in water"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "金屬非常堅固硬淨，唔會好似紙或布咁易斷裂，用嚟做鎖匙同工具最耐用！",
-        "en": "Metal is strong and hard so keys and tools will not snap or wear out easily!"
-      }
-    },
-    {
-      "id": "SCI-P1-12",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（材料生活比較）",
-      "thinkingSkill": "日常服裝材料觀察（吸汗透氣）",
-      "visualEmoji": "👕 🏃🏻 💦",
-      "prompt": {
-        "zh-Hant": "小學體育課著嘅運動 T 恤通常用「棉布」製造，唔用膠袋料整，點解呢？",
-        "en": "PE T-shirts are usually made of cotton fabric instead of plastic sheet. Why is cotton much better for sports?"
-      },
-      "speechText": {
-        "zh-Hant": "小學體育課著嘅運動 T 恤通常用棉布製造，唔用膠袋料整，點解呢？",
-        "en": "PE T-shirts are usually made of cotton fabric instead of plastic sheet. Why is cotton much better for sports?"
-      },
-      "options": {
-        "zh-Hant": ["因為棉布透明睇到入面", "因為棉布唔防水可以當雨衣", "因為棉布比鐵重", "因為棉布柔軟、透氣又可以吸汗"],
-        "en": ["Because cotton is see-through", "Because cotton works like a raincoat", "Because cotton is heavier than iron", "Because cotton is soft, breathable, and absorbs sweat"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "棉布透氣又吸汗，跑步流汗時皮膚會舒服好多；塑膠就焗促唔透氣！",
-        "en": "Cotton lets air pass through and soaks up sweat comfortably, whereas plastic traps heat and sweat!"
-      }
-    },
-    {
-      "id": "SCI-P1-13",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（光與光源認識）/ MO DSEDJ 小一常識自然（光現象）",
-      "thinkingSkill": "分辨天然/人造光源與反光物體",
-      "visualEmoji": "☀️ 🔦 🪞 🌙",
-      "prompt": {
-        "zh-Hant": "下面邊一組物品全部都係「自己會發光」嘅光源？",
-        "en": "Which group contains ONLY light sources that produce their own light?"
-      },
-      "speechText": {
-        "zh-Hant": "下面邊一組物品全部都係自己會發光嘅光源？",
-        "en": "Which group contains ONLY light sources that produce their own light?"
-      },
-      "options": {
-        "zh-Hant": ["太陽、開着嘅電筒、燃點嘅蠟燭", "鏡子、太陽、月亮", "白紙、檯燈、擦膠", "月亮、單車反光牌、石頭"],
-        "en": ["The Sun, a switched-on flashlight, and a lit candle", "A mirror, the Sun, and the Moon", "White paper, a lamp, and an eraser", "The Moon, a bike reflector, and a rock"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "太陽、電筒同蠟燭自己會發光！至於月亮同鏡子只係反射太陽光或燈光，自己唔會發光。",
-        "en": "The Sun, a lit flashlight, and a burning candle make their own light; mirrors and the Moon only bounce light!"
-      }
-    },
-    {
-      "id": "SCI-P1-14",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（光線穿透與影子）/ MO DSEDJ 小一常識自然（光與影）",
-      "thinkingSkill": "透光與不透光物質產生影子的差別",
-      "visualEmoji": "🔦 📦 vs 🔍",
-      "prompt": {
-        "zh-Hant": "用電筒照住兩樣擺喺白牆前面嘅物件：一塊「厚紙皮」同一塊「透明保鮮紙」，邊樣會喺牆上投出清楚嘅黑影？",
-        "en": "You shine a flashlight at two things in front of a white wall: thick cardboard and clear plastic wrap. Which casts a dark shadow?"
-      },
-      "speechText": {
-        "zh-Hant": "用電筒照住兩樣擺喺白牆前面嘅物件：一塊厚紙皮同一塊透明保鮮紙，邊樣會喺牆上投出清楚嘅黑影？",
-        "en": "You shine a flashlight at two things in front of a white wall: thick cardboard and clear plastic wrap. Which casts a dark shadow?"
-      },
-      "options": {
-        "zh-Hant": ["透明保鮮紙", "不透光嘅厚紙皮", "兩樣都完全冇影", "兩樣影子一樣深黑"],
-        "en": ["Clear plastic wrap", "Opaque thick cardboard", "Neither makes any shadow", "Both make equally dark shadows"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "厚紙皮唔透光，擋住晒光線，所以影子又實又黑；透明保鮮紙會讓大部分光線穿過！",
-        "en": "Opaque cardboard blocks the light completely to make a clear dark shadow, while clear wrap lets light pass through!"
-      }
-    },
-    {
-      "id": "SCI-P1-15",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（動物防禦與身體結構）/ MO DSEDJ 小一常識自然（動物特徵）",
-      "thinkingSkill": "動物身體構造與自我保護",
-      "visualEmoji": "🦀 🐢 🛡️",
-      "prompt": {
-        "zh-Hant": "海灘石隙入面嘅小螃蟹同池塘邊嘅烏龜，身體外面都有硬硬嘅殼，呢個殼最主要作用係咩？",
-        "en": "Crabs on rocky shores and turtles by ponds both have hard outer shells. What is the main job of their shells?"
-      },
-      "speechText": {
-        "zh-Hant": "海灘石隙入面嘅小螃蟹同池塘邊嘅烏龜，身體外面都有硬硬嘅殼，呢個殼最主要作用係咩？",
-        "en": "Crabs on rocky shores and turtles by ponds both have hard outer shells. What is the main job of their shells?"
-      },
-      "options": {
-        "zh-Hant": ["幫佢哋喺天空飛翔", "用嚟吸引蜜蜂採蜜", "保護入面柔軟嘅身體唔易受傷", "令佢哋跑得比獵豹更快"],
-        "en": ["Help them fly in the sky", "Attract bees for nectar", "Protect their soft body inside from harm", "Make them run faster than a cheetah"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "螃蟹同烏龜嘅硬殼好似盔甲咁，遇到危險或撞到石頭時可以保護柔軟嘅內臟同身體！",
-        "en": "A hard shell works like armor, keeping the animal's soft body safe from predators and bumps!"
-      }
-    },
-    {
-      "id": "SCI-P1-16",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（種子發芽與生命延續）/ MO DSEDJ 小一常識自然（植物生命週期）",
-      "thinkingSkill": "植物繁殖與種子作用",
-      "visualEmoji": "🌻 🌱 ➡️ 🌸 ➡️ 🌰",
-      "prompt": {
-        "zh-Hant": "將一粒木瓜核或者綠豆種落濕潤泥土度，細心照料之後佢會發生咩變化？",
-        "en": "If you plant a papaya seed or mung bean in moist soil and care for it, what happens next?"
-      },
-      "speechText": {
-        "zh-Hant": "將一粒木瓜核或者綠豆種落濕潤泥土度，細心照料之後佢會發生咩變化？",
-        "en": "If you plant a papaya seed or mung bean in moist soil and care for it, what happens next?"
-      },
-      "options": {
-        "zh-Hant": ["變成一隻小甲蟲", "即刻變成一嚿石頭", "永遠唔會有任何改變", "吸飽水後發芽長出幼苗，再慢慢長成新植物"],
-        "en": ["It turns into a beetle", "It turns into a rock", "Nothing ever changes", "It absorbs water, sprouts a seedling, and grows into a new plant"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "種子入面藏住小小嘅植物胚芽同養分，有水同合適溫度就會發芽長大，延續新生命！",
-        "en": "Inside a seed is a tiny baby plant with stored food; with water and warmth, it sprouts and grows!"
-      }
-    },
-    {
-      "id": "SCI-P1-17",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（公平測試入門）/ MO DSEDJ 小一常識自然（科學探究方法）",
-      "thinkingSkill": "科學探究「公平測試」控制變因概念",
-      "visualEmoji": "🌱🧪 💧 vs 🏜️",
-      "prompt": {
-        "zh-Hant": "小明想做「公平測試」睇下綠豆發芽需唔需要水。佢準備兩杯一樣嘅泥土同綠豆放喺同一張窗枱，兩杯唯一應該有咩唔同？",
-        "en": "Ming wants a fair test to check if mung beans need water to sprout. He puts two identical cups of soil and beans on the same windowsill. What is the ONLY thing he should change?"
-      },
-      "speechText": {
-        "zh-Hant": "小明想做公平測試，睇下綠豆發芽需唔需要水。佢準備兩杯一樣嘅泥土同綠豆放喺同一張窗枱，兩杯唯一應該有咩唔同？",
-        "en": "Ming wants a fair test to check if mung beans need water to sprout. He puts two identical cups of soil and beans on the same windowsill. What is the ONLY thing he should change?"
-      },
-      "options": {
-        "zh-Hant": ["一杯定時淋清水，另一杯唔淋水", "一杯放窗邊，一杯放雪櫃冰格", "一杯種綠豆，另一杯種紅豆", "一杯用泥土，另一杯用石頭"],
-        "en": ["Water one cup regularly and give the other cup no water", "Put one by the window and the other in the freezer", "Plant mung beans in one and red beans in the other", "Use soil in one cup and rocks in the other"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「公平測試」每次只改變一個條件！想知水嘅影響，就要保持陽光、豆種同泥土全部一樣，只係改變有冇水。",
-        "en": "In a fair test, we change only ONE thing at a time — keep light, beans, and soil identical, and only test water vs no water!"
-      }
-    },
-    {
-      "id": "SCI-P1-18",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（光與影子長度變化）/ MO DSEDJ 小一常識自然（科學觀察與推理）",
-      "thinkingSkill": "光源高度與影子長短關係推理",
-      "visualEmoji": "🔦⬇️ 🧸 vs 🔦➡️ 🧸",
-      "prompt": {
-        "zh-Hant": "喺科學角用電筒照住枱面嘅小熊公仔：當電筒移到公仔「正上方」向下照，同由「側面低角度」照過去比較，幾時公仔嘅影子最短？",
-        "en": "In the science corner, you shine a flashlight at a teddy bear on the table: straight down from high above vs low from the side. When is the shadow shortest?"
-      },
-      "speechText": {
-        "zh-Hant": "喺科學角用電筒照住枱面嘅小熊公仔：當電筒移到公仔正上方高處向下照，同由側面低角度照過去比較，幾時公仔嘅影子最短？",
-        "en": "In the science corner, you shine a flashlight at a teddy bear on the table: straight down from high above vs low from the side. When is the shadow shortest?"
-      },
-      "options": {
-        "zh-Hant": ["從側面低角度照過去時最短", "電筒喺正上方高處向下照時最短", "無論邊個方向照都一樣長", "電筒越低影子越短"],
-        "en": ["Shortest when shining low from the side", "Shortest when shining straight down from high above", "Always the exact same length", "Lower angles always make shorter shadows"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "光線由正上方照落嚟，影子就縮喺公仔腳底好短，就好似正午太陽喺頭頂時影子最短一樣！",
-        "en": "Light shining straight down from above keeps the shadow short right under the bear — just like the sun at noon!"
-      }
-    },
-    {
-      "id": "SCI-P1-19",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（材料性質測試與設計）/ MO DSEDJ 小一常識自然（工程設計初探）",
-      "thinkingSkill": "根據防水性與透明度選材解決問題",
-      "visualEmoji": "🏕️ 🧸 🌧️ 🔍",
-      "prompt": {
-        "zh-Hant": "小一 STEM 小任務：要幫玩具公仔整一個「落雨唔會淋濕、又可以由外面睇清入面公仔」嘅小屋窗仔，選用邊種物料最合適？",
-        "en": "For a Grade 1 STEM challenge, you must make a tiny house window for a toy that keeps rain out AND lets you see the toy inside. Which material fits best?"
-      },
-      "speechText": {
-        "zh-Hant": "小一 STEM 小任務：要幫玩具公仔整一個落雨唔會淋濕、又可以由外面睇清入面公仔嘅小屋窗仔，選用邊種物料最合適？",
-        "en": "For a Grade 1 STEM challenge, you must make a tiny house window for a toy that keeps rain out AND lets you see the toy inside. Which material fits best?"
-      },
-      "options": {
-        "zh-Hant": ["報紙", "厚紙皮", "透明硬膠片", "毛巾布"],
-        "en": ["Newspaper", "Thick cardboard", "Clear plastic sheet", "Towel cloth"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "要同時滿足「防水」同「透明」兩個條件：報紙、紙皮同毛巾都唔透光又怕濕，只有透明膠片兩個條件都做到！",
-        "en": "The window needs TWO traits: waterproof and transparent. Paper, cardboard, and cloth soak up water and block sight, so clear plastic sheet wins!"
-      }
-    },
-    {
-      "id": "SCI-P1-20",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6–7歲）",
-        "en": "P1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB 小學科學 P1（常見食用植物器官綜合分類）/ MO DSEDJ 小一常識自然（飲食與植物）",
-      "thinkingSkill": "跨食物對比植物不同可食部分",
-      "visualEmoji": "🥬 🥕 🥦 🍅",
-      "prompt": {
-        "zh-Hant": "今晚屋企食飯有「菜心（葉與莖）」、「西蘭花（花蕾）」、「紅蘿蔔（根）」同「番茄（果實）」。如果只揀我哋主要食緊植物「花蕾」嘅餸，係邊一樣？",
-        "en": "Tonight's dinner has choy sum (leaves/stems), broccoli (flower buds), carrots (roots), and tomatoes (fruit). Which dish means we are eating flower buds?"
-      },
-      "speechText": {
-        "zh-Hant": "今晚屋企食飯有菜心、西蘭花、紅蘿蔔同番茄。如果只揀我哋主要食緊植物花蕾嘅餸，係邊一樣？",
-        "en": "Tonight's dinner has choy sum, broccoli, carrots, and tomatoes. Which dish means we are eating the flower buds of a plant?"
-      },
-      "options": {
-        "zh-Hant": ["紅蘿蔔", "菜心", "番茄", "西蘭花"],
-        "en": ["Carrots", "Choy sum", "Tomatoes", "Broccoli"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "西蘭花上面一粒粒翠綠色嘅細花頭，其實係未完全綻放嘅花蕾！原來一餐飯可以食到植物咁多唔同部分！",
-        "en": "All those tiny green bumps on top of broccoli are tightly packed flower buds! One family dinner can include four different plant parts!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "science",
+    "subjectName":  {
+                        "zh-Hant":  "科學與自然",
+                        "en":  "Science \u0026 Nature"
+                    },
+    "grade":  "P1",
+    "level":  2,
+    "age":  6,
+    "curriculumScope":  "香港 EDB 2025/26《小學科學科課程框架》（P1 生命與環境、物質與變化、科學探究）＆澳門 DSEDJ《小學常識基本學力要求》（自然科學・小一）",
+    "questions":  [
+                      {
+                          "id":  "SCI-P1-01",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（人體健康與護齒）/ MO DSEDJ 小一常識自然（衛生保健）",
+                          "thinkingSkill":  "健康習慣與口腔科學常識",
+                          "visualEmoji":  "🪥 😁 🌙",
+                          "prompt":  {
+                                         "zh-Hant":  "小一生換牙期間想保護好乳齒同新長出嘅恆齒，早晚刷牙同睡前應該點做先最有效預防蛀牙？",
+                                         "en":  "During Grade 1 when new permanent teeth grow in, what is the best habit besides brushing morning and night to prevent cavities?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小一生換牙期間想保護好乳齒同新長出嘅恆齒，早晚刷牙同睡前應該點做先最有效預防蛀牙？",
+                                             "en":  "During Grade 1 when new permanent teeth grow in, what is the best habit besides brushing morning and night to prevent cavities?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "刷牙後唔再食糖果或飲甜奶，只飲清水",
+                                                          "睡前食一粒朱古力幫助入睡",
+                                                          "飲汽水當作漱口",
+                                                          "只刷門牙，唔刷大牙"
+                                                      ],
+                                          "en":  [
+                                                     "Only drink plain water after brushing and avoid bedtime sweets",
+                                                     "Eat chocolate right before sleeping",
+                                                     "Rinse your mouth with soda",
+                                                     "Brush only front teeth and skip back molars"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "夜晚口水分泌少，如果刷牙後再食甜嘢，細菌就會分解糖分產生酸性侵蝕牙齒！",
+                                              "en":  "At night we make less saliva, so sugars left on teeth let bacteria make acid that causes cavities!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-02",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（健康生活與睡眠）/ MO DSEDJ 小一常識自然（身體成長）",
+                          "thinkingSkill":  "睡眠對兒童發育的影響理解",
+                          "visualEmoji":  "🛏️ 😴 📏",
+                          "prompt":  {
+                                         "zh-Hant":  "點解小一學生每日夜晚最好瞓夠約 9 至 11 個鐘，唔好成日睇平板電腦捱夜？",
+                                         "en":  "Why should a Grade 1 student sleep about 9 to 11 hours each night instead of staying up late on a tablet?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "點解小一學生每日夜晚最好瞓夠約九至十一個鐘，唔好成日睇平板電腦捱夜？",
+                                             "en":  "Why should a Grade 1 student sleep about 9 to 11 hours each night instead of staying up late on a tablet?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為夜晚學校會關門",
+                                                          "充足睡眠幫大腦休息同促進身體長高",
+                                                          "瞓覺可以令書包變輕",
+                                                          "唔瞓覺會令頭髮變藍色"
+                                                      ],
+                                          "en":  [
+                                                     "Because schools lock their gates at night",
+                                                     "Enough sleep rests the brain and helps the body grow taller",
+                                                     "Sleeping makes your schoolbag lighter",
+                                                     "Staying awake turns hair blue"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "深層睡眠時身體會分泌生長激素幫助長高，亦讓大腦整理日間學過嘅知識！",
+                                              "en":  "During deep sleep, your body releases growth helpers to grow taller and gives your brain time to recharge!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-03",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（感覺器官與安全保護）/ MO DSEDJ 小一常識自然（人體感官）",
+                          "thinkingSkill":  "感官分工與生活觀察",
+                          "visualEmoji":  "🔥 🍲 🖐️ 👀 👃",
+                          "prompt":  {
+                                         "zh-Hant":  "喺茶餐廳食雲吞麵時，邊幾種感官幫我哋判斷碗麵香唔香同會唔會太辣太燙？",
+                                         "en":  "When eating wonton noodles at a cha chaan teng, which senses help you tell if it smells yummy and is not too hot?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺茶餐廳食雲吞麵時，邊幾種感官幫我哋判斷碗麵香唔香同會唔會太辣太燙？",
+                                             "en":  "When eating wonton noodles at a cha chaan teng, which senses help you tell if it smells yummy and is not too hot?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "只靠聽覺聽音樂",
+                                                          "只靠雙腳行路",
+                                                          "嗅覺聞香味、視覺睇熱氣、味覺同觸覺試溫度",
+                                                          "淨係靠睇餐牌價錢"
+                                                      ],
+                                          "en":  [
+                                                     "Only hearing background music",
+                                                     "Only walking with your feet",
+                                                     "Smell for aroma, sight for steam, and taste and touch for temperature",
+                                                     "Only reading the menu price"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "多種感官一齊合作，幫我哋享受美食之餘仲可以避免焫親嘴仔！",
+                                              "en":  "Your senses work together as a team so you enjoy delicious food safely without burning your tongue!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-04",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（認識植物各部分）/ MO DSEDJ 小一常識自然（植物結構）",
+                          "thinkingSkill":  "日常蔬菜與植物器官對應（根）",
+                          "visualEmoji":  "🥕 🌱 🍽️",
+                          "prompt":  {
+                                         "zh-Hant":  "街市買返嚟煲湯嘅「紅蘿蔔」同「白蘿蔔」，係生長喺泥土入面，佢哋主要屬於植物邊個部分？",
+                                         "en":  "Carrots and white radishes sold at the market grow underground in soil. Which part of a plant are they?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "街市買返嚟煲湯嘅紅蘿蔔同白蘿蔔，係生長喺泥土入面，佢哋主要屬於植物邊個部分？",
+                                             "en":  "Carrots and white radishes sold at the market grow underground in soil. Which part of a plant are they?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "花朵",
+                                                          "樹葉",
+                                                          "種子",
+                                                          "根"
+                                                      ],
+                                          "en":  [
+                                                     "Flowers",
+                                                     "Leaves",
+                                                     "Seeds",
+                                                     "Roots"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "紅蘿蔔同白蘿蔔都係生喺泥土下面嘅肥厚「根部」，幫植物吸收水同儲藏養分！",
+                                              "en":  "Carrots and radishes are thick underground roots that absorb water and store food for the plant!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-05",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（認識植物各部分）/ MO DSEDJ 小一常識自然（植物結構）",
+                          "thinkingSkill":  "日常食物與植物器官對應（果實與種子）",
+                          "visualEmoji":  "🍎 🍅 🌱",
+                          "prompt":  {
+                                         "zh-Hant":  "切開紅蘋果同車厘茄，見到入面藏住一粒粒細細嘅核（種子），所以我哋食緊嘅蘋果同番茄屬於植物嘅邊部分？",
+                                         "en":  "When you slice open an apple or cherry tomato, you find small seeds inside. Which part of the plant are we eating?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "切開紅蘋果同車厘茄，見到入面藏住一粒粒細細嘅核，所以我哋食緊嘅蘋果同番茄屬於植物嘅邊部分？",
+                                             "en":  "When you slice open an apple or cherry tomato, you find small seeds inside. Which part of the plant are we eating?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "果實",
+                                                          "根部",
+                                                          "樹皮",
+                                                          "葉脈"
+                                                      ],
+                                          "en":  [
+                                                     "Fruit",
+                                                     "Root",
+                                                     "Bark",
+                                                     "Leaf vein"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "植物嘅果實入面通常保護住種子，蘋果、橙同番茄入面都有種子，所以都屬於果實！",
+                                              "en":  "A plant\u0027s fruit holds and protects its seeds — that is why apples, oranges, and tomatoes are all fruits!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-06",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（植物器官功能）/ MO DSEDJ 小一常識自然（植物生長）",
+                          "thinkingSkill":  "植物莖部運輸功能理解",
+                          "visualEmoji":  "🥬 🌸 💧⬆️",
+                          "prompt":  {
+                                         "zh-Hant":  "把一枝白色康乃馨插喺染咗藍色嘅清水入面，第二日花瓣變藍咗！係邊個部分將水由下向上運去花朵？",
+                                         "en":  "Put a white carnation in blue-colored water and the next day its petals turn blue! Which part carried water up to the flower?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "把一枝白色康乃馨插喺染咗藍色嘅清水入面，第二日花瓣變藍咗！係邊個部分將水由下向上運去花朵？",
+                                             "en":  "Put a white carnation in blue-colored water and the next day its petals turn blue! Which part carried water up to the flower?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "花瓣",
+                                                          "莖（花梗）",
+                                                          "泥土",
+                                                          "空氣"
+                                                      ],
+                                          "en":  [
+                                                     "The petals",
+                                                     "The stem",
+                                                     "The soil",
+                                                     "The air"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "植物嘅「莖」裡面有好多幼細水管，負責撐起花葉同將水由下面運上去！",
+                                              "en":  "The stem holds tiny tubes inside that support the flower and carry water upward like a bundle of straws!"
+                                          },
+                          "visualImage":  "assets/questions/blue_carnation_stem.jpg"
+                      },
+                      {
+                          "id":  "SCI-P1-07",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（動物棲息環境與特徵）/ MO DSEDJ 小一常識自然（動物適應）",
+                          "thinkingSkill":  "動物身體特徵與棲息環境關聯",
+                          "visualEmoji":  "🦆 🦶 💧",
+                          "prompt":  {
+                                         "zh-Hant":  "去香港濕地公園見到水鴨仔喺湖面游得好快，佢哋雙腳趾之間生咗一層「蹼」，呢個特徵幫到佢哋啲咩？",
+                                         "en":  "At the Hong Kong Wetland Park, ducks paddle fast across the lake. How does the webbed skin between their toes help them?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去香港濕地公園見到水鴨仔喺湖面游得好快，佢哋雙腳趾之間生咗一層蹼，呢個特徵幫到佢哋啲咩？",
+                                             "en":  "At the Hong Kong Wetland Park, ducks paddle fast across the lake. How does the webbed skin between their toes help them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "方便爬上高樹枝",
+                                                          "用嚟挖掘地底石頭",
+                                                          "好似船槳咁撥水游得更快",
+                                                          "用嚟喺雪地滑雪"
+                                                      ],
+                                          "en":  [
+                                                     "Climb high tree branches",
+                                                     "Dig hard rocks underground",
+                                                     "Push water like paddles to swim faster",
+                                                     "Ski on snow"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "水鴨腳趾之間嘅蹼增大咗撥水面積，就好似游水用嘅蛙鞋或船槳咁推動身體前進！",
+                                              "en":  "Webbed feet act just like swim flippers or boat paddles, pushing more water so ducks glide smoothly!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-08",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（動物運動與棲息地）/ MO DSEDJ 小一常識自然（生物多樣性）",
+                          "thinkingSkill":  "動物分類（運動方式與環境）",
+                          "visualEmoji":  "🐟 🦀 🪱 🦅",
+                          "prompt":  {
+                                         "zh-Hant":  "下面邊一種動物主要生活喺泥土入面，靠身體一伸一縮咁鑽動，仲可以幫花圃鬆土？",
+                                         "en":  "Which animal lives mainly underground in soil, moves by stretching and squeezing its body, and helps loosen garden dirt?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "下面邊一種動物主要生活喺泥土入面，靠身體一伸一縮咁鑽動，仲可以幫花圃鬆土？",
+                                             "en":  "Which animal lives mainly underground in soil, moves by stretching and squeezing its body, and helps loosen garden dirt?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "海豚",
+                                                          "麻雀",
+                                                          "蝴蝶",
+                                                          "蚯蚓"
+                                                      ],
+                                          "en":  [
+                                                     "A dolphin",
+                                                     "A sparrow",
+                                                     "A butterfly",
+                                                     "An earthworm"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "蚯蚓住喺潮濕泥土入面，雖然冇腳，但靠肌肉伸縮鑽行，幫植物泥土透氣又肥沃！",
+                                              "en":  "Earthworms live in moist soil and wiggle through using muscles, letting air and water reach plant roots!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-09",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（常見物質）",
+                          "thinkingSkill":  "材料特性與用途配對（透光性）",
+                          "visualEmoji":  "🪟 👓 🏙️",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企同課室嘅窗門通常用「玻璃」製造，主要因為玻璃有邊一個重要特性？",
+                                         "en":  "Windows at home and in classrooms are usually made of glass mainly because of which key property?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企同課室嘅窗門通常用玻璃製造，主要因為玻璃有邊一個重要特性？",
+                                             "en":  "Windows at home and in classrooms are usually made of glass mainly because of which key property?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "透明可以透光，又擋到風雨",
+                                                          "軟綿綿可以摺埋",
+                                                          "有好強磁性會吸鐵",
+                                                          "可以當食物食落肚"
+                                                      ],
+                                          "en":  [
+                                                     "It is transparent to let light in while blocking wind and rain",
+                                                     "It is soft enough to fold",
+                                                     "It is magnetic and attracts iron",
+                                                     "It is edible like jelly"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "玻璃透明又光滑，既可以畀陽光透入課室同睇到出面風景，又擋住風雨同塵埃！",
+                                              "en":  "Glass is transparent and smooth, so sunlight shines in and we can see outside while staying sheltered from wind and rain!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-10",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（常見物質）",
+                          "thinkingSkill":  "材料特性與用途配對（彈性與防水）",
+                          "visualEmoji":  "🥾 💦 🎈",
+                          "prompt":  {
+                                         "zh-Hant":  "落雨踩水氹著嘅水靴同橡皮筋都常用「橡膠」做，因為橡膠有邊兩種好處？",
+                                         "en":  "Rain boots for puddles and rubber bands are often made of rubber. Which two helpful properties does rubber have?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "落雨踩水氹著嘅水靴同橡皮筋都常用橡膠做，因為橡膠有邊兩種好處？",
+                                             "en":  "Rain boots for puddles and rubber bands are often made of rubber. Which two helpful properties does rubber have?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一撞就碎同透光",
+                                                          "防水又富有彈性可以屈曲",
+                                                          "會吸水又好容易發霉",
+                                                          "好重又唔可以屈曲"
+                                                      ],
+                                          "en":  [
+                                                     "Fragile and transparent",
+                                                     "Waterproof and flexible/elastic",
+                                                     "Absorbent and crumbles when wet",
+                                                     "Heavy and impossible to bend"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "橡膠防水唔滲水，又有彈性可以屈曲，所以無論整水靴定橡皮筋都好實用！",
+                                              "en":  "Rubber keeps water out and bends or stretches easily, making it great for both rain boots and rubber bands!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-11",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（材料選擇）",
+                          "thinkingSkill":  "按物品功能選擇合適材料",
+                          "visualEmoji":  "🍳 🔨 🗝️",
+                          "prompt":  {
+                                         "zh-Hant":  "門鎖鎖匙、煮食鑊同剪刀都主要用「金屬」製造，主要因為金屬有咩特性？",
+                                         "en":  "Door keys, cooking pans, and scissors are mostly made of metal. Which property makes metal right for these?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "門鎖鎖匙、煮食鑊同剪刀都主要用金屬製造，主要因為金屬有咩特性？",
+                                             "en":  "Door keys, cooking pans, and scissors are mostly made of metal. Which property makes metal right for these?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "軟綿綿好輕",
+                                                          "好容易撕爛",
+                                                          "堅固耐用又唔易折斷",
+                                                          "一掂水就會溶化"
+                                                      ],
+                                          "en":  [
+                                                     "Soft and fluffy",
+                                                     "Easy to tear by hand",
+                                                     "Strong, hard, and durable",
+                                                     "Dissolves in water"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "金屬非常堅固硬淨，唔會好似紙或布咁易斷裂，用嚟做鎖匙同工具最耐用！",
+                                              "en":  "Metal is strong and hard so keys and tools will not snap or wear out easily!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-12",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（日常材料性質）/ MO DSEDJ 小一常識自然（材料生活比較）",
+                          "thinkingSkill":  "日常服裝材料觀察（吸汗透氣）",
+                          "visualEmoji":  "👕 🏃🏻 💦",
+                          "prompt":  {
+                                         "zh-Hant":  "小學體育課著嘅運動 T 恤通常用「棉布」製造，唔用膠袋料整，點解呢？",
+                                         "en":  "PE T-shirts are usually made of cotton fabric instead of plastic sheet. Why is cotton much better for sports?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小學體育課著嘅運動 T 恤通常用棉布製造，唔用膠袋料整，點解呢？",
+                                             "en":  "PE T-shirts are usually made of cotton fabric instead of plastic sheet. Why is cotton much better for sports?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為棉布透明睇到入面",
+                                                          "因為棉布唔防水可以當雨衣",
+                                                          "因為棉布比鐵重",
+                                                          "因為棉布柔軟、透氣又可以吸汗"
+                                                      ],
+                                          "en":  [
+                                                     "Because cotton is see-through",
+                                                     "Because cotton works like a raincoat",
+                                                     "Because cotton is heavier than iron",
+                                                     "Because cotton is soft, breathable, and absorbs sweat"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "棉布透氣又吸汗，跑步流汗時皮膚會舒服好多；塑膠就焗促唔透氣！",
+                                              "en":  "Cotton lets air pass through and soaks up sweat comfortably, whereas plastic traps heat and sweat!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-13",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（光與光源認識）/ MO DSEDJ 小一常識自然（光現象）",
+                          "thinkingSkill":  "分辨天然/人造光源與反光物體",
+                          "visualEmoji":  "☀️ 🔦 🪞 🌙",
+                          "prompt":  {
+                                         "zh-Hant":  "下面邊一組物品全部都係「自己會發光」嘅光源？",
+                                         "en":  "Which group contains ONLY light sources that produce their own light?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "下面邊一組物品全部都係自己會發光嘅光源？",
+                                             "en":  "Which group contains ONLY light sources that produce their own light?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "太陽、開着嘅電筒、燃點嘅蠟燭",
+                                                          "鏡子、太陽、月亮",
+                                                          "白紙、檯燈、擦膠",
+                                                          "月亮、單車反光牌、石頭"
+                                                      ],
+                                          "en":  [
+                                                     "The Sun, a switched-on flashlight, and a lit candle",
+                                                     "A mirror, the Sun, and the Moon",
+                                                     "White paper, a lamp, and an eraser",
+                                                     "The Moon, a bike reflector, and a rock"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "太陽、電筒同蠟燭自己會發光！至於月亮同鏡子只係反射太陽光或燈光，自己唔會發光。",
+                                              "en":  "The Sun, a lit flashlight, and a burning candle make their own light; mirrors and the Moon only bounce light!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-14",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（光線穿透與影子）/ MO DSEDJ 小一常識自然（光與影）",
+                          "thinkingSkill":  "透光與不透光物質產生影子的差別",
+                          "visualEmoji":  "🔦 📦 vs 🔍",
+                          "prompt":  {
+                                         "zh-Hant":  "用電筒照住兩樣擺喺白牆前面嘅物件：一塊「厚紙皮」同一塊「透明保鮮紙」，邊樣會喺牆上投出清楚嘅黑影？",
+                                         "en":  "You shine a flashlight at two things in front of a white wall: thick cardboard and clear plastic wrap. Which casts a dark shadow?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用電筒照住兩樣擺喺白牆前面嘅物件：一塊厚紙皮同一塊透明保鮮紙，邊樣會喺牆上投出清楚嘅黑影？",
+                                             "en":  "You shine a flashlight at two things in front of a white wall: thick cardboard and clear plastic wrap. Which casts a dark shadow?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "透明保鮮紙",
+                                                          "不透光嘅厚紙皮",
+                                                          "兩樣都完全冇影",
+                                                          "兩樣影子一樣深黑"
+                                                      ],
+                                          "en":  [
+                                                     "Clear plastic wrap",
+                                                     "Opaque thick cardboard",
+                                                     "Neither makes any shadow",
+                                                     "Both make equally dark shadows"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "厚紙皮唔透光，擋住晒光線，所以影子又實又黑；透明保鮮紙會讓大部分光線穿過！",
+                                              "en":  "Opaque cardboard blocks the light completely to make a clear dark shadow, while clear wrap lets light pass through!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-15",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（動物防禦與身體結構）/ MO DSEDJ 小一常識自然（動物特徵）",
+                          "thinkingSkill":  "動物身體構造與自我保護",
+                          "visualEmoji":  "🦀 🐢 🛡️",
+                          "prompt":  {
+                                         "zh-Hant":  "海灘石隙入面嘅小螃蟹同池塘邊嘅烏龜，身體外面都有硬硬嘅殼，呢個殼最主要作用係咩？",
+                                         "en":  "Crabs on rocky shores and turtles by ponds both have hard outer shells. What is the main job of their shells?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "海灘石隙入面嘅小螃蟹同池塘邊嘅烏龜，身體外面都有硬硬嘅殼，呢個殼最主要作用係咩？",
+                                             "en":  "Crabs on rocky shores and turtles by ponds both have hard outer shells. What is the main job of their shells?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "幫佢哋喺天空飛翔",
+                                                          "用嚟吸引蜜蜂採蜜",
+                                                          "保護入面柔軟嘅身體唔易受傷",
+                                                          "令佢哋跑得比獵豹更快"
+                                                      ],
+                                          "en":  [
+                                                     "Help them fly in the sky",
+                                                     "Attract bees for nectar",
+                                                     "Protect their soft body inside from harm",
+                                                     "Make them run faster than a cheetah"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "螃蟹同烏龜嘅硬殼好似盔甲咁，遇到危險或撞到石頭時可以保護柔軟嘅內臟同身體！",
+                                              "en":  "A hard shell works like armor, keeping the animal\u0027s soft body safe from predators and bumps!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-16",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（種子發芽與生命延續）/ MO DSEDJ 小一常識自然（植物生命週期）",
+                          "thinkingSkill":  "植物繁殖與種子作用",
+                          "visualEmoji":  "🌻 🌱 ➡️ 🌸 ➡️ 🌰",
+                          "prompt":  {
+                                         "zh-Hant":  "將一粒木瓜核或者綠豆種落濕潤泥土度，細心照料之後佢會發生咩變化？",
+                                         "en":  "If you plant a papaya seed or mung bean in moist soil and care for it, what happens next?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "將一粒木瓜核或者綠豆種落濕潤泥土度，細心照料之後佢會發生咩變化？",
+                                             "en":  "If you plant a papaya seed or mung bean in moist soil and care for it, what happens next?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "變成一隻小甲蟲",
+                                                          "即刻變成一嚿石頭",
+                                                          "永遠唔會有任何改變",
+                                                          "吸飽水後發芽長出幼苗，再慢慢長成新植物"
+                                                      ],
+                                          "en":  [
+                                                     "It turns into a beetle",
+                                                     "It turns into a rock",
+                                                     "Nothing ever changes",
+                                                     "It absorbs water, sprouts a seedling, and grows into a new plant"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "種子入面藏住小小嘅植物胚芽同養分，有水同合適溫度就會發芽長大，延續新生命！",
+                                              "en":  "Inside a seed is a tiny baby plant with stored food; with water and warmth, it sprouts and grows!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-17",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（公平測試入門）/ MO DSEDJ 小一常識自然（科學探究方法）",
+                          "thinkingSkill":  "科學探究「公平測試」控制變因概念",
+                          "visualEmoji":  "🌱🧪 💧 vs 🏜️",
+                          "prompt":  {
+                                         "zh-Hant":  "小明想做「公平測試」睇下綠豆發芽需唔需要水。佢準備兩杯一樣嘅泥土同綠豆放喺同一張窗枱，兩杯唯一應該有咩唔同？",
+                                         "en":  "Ming wants a fair test to check if mung beans need water to sprout. He puts two identical cups of soil and beans on the same windowsill. What is the ONLY thing he should change?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小明想做公平測試，睇下綠豆發芽需唔需要水。佢準備兩杯一樣嘅泥土同綠豆放喺同一張窗枱，兩杯唯一應該有咩唔同？",
+                                             "en":  "Ming wants a fair test to check if mung beans need water to sprout. He puts two identical cups of soil and beans on the same windowsill. What is the ONLY thing he should change?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一杯定時淋清水，另一杯唔淋水",
+                                                          "一杯放窗邊，一杯放雪櫃冰格",
+                                                          "一杯種綠豆，另一杯種紅豆",
+                                                          "一杯用泥土，另一杯用石頭"
+                                                      ],
+                                          "en":  [
+                                                     "Water one cup regularly and give the other cup no water",
+                                                     "Put one by the window and the other in the freezer",
+                                                     "Plant mung beans in one and red beans in the other",
+                                                     "Use soil in one cup and rocks in the other"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「公平測試」每次只改變一個條件！想知水嘅影響，就要保持陽光、豆種同泥土全部一樣，只係改變有冇水。",
+                                              "en":  "In a fair test, we change only ONE thing at a time — keep light, beans, and soil identical, and only test water vs no water!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-18",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（光與影子長度變化）/ MO DSEDJ 小一常識自然（科學觀察與推理）",
+                          "thinkingSkill":  "光源高度與影子長短關係推理",
+                          "visualEmoji":  "🔦⬇️ 🧸 vs 🔦➡️ 🧸",
+                          "prompt":  {
+                                         "zh-Hant":  "喺科學角用電筒照住枱面嘅小熊公仔：當電筒移到公仔「正上方」向下照，同由「側面低角度」照過去比較，幾時公仔嘅影子最短？",
+                                         "en":  "In the science corner, you shine a flashlight at a teddy bear on the table: straight down from high above vs low from the side. When is the shadow shortest?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺科學角用電筒照住枱面嘅小熊公仔：當電筒移到公仔正上方高處向下照，同由側面低角度照過去比較，幾時公仔嘅影子最短？",
+                                             "en":  "In the science corner, you shine a flashlight at a teddy bear on the table: straight down from high above vs low from the side. When is the shadow shortest?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "從側面低角度照過去時最短",
+                                                          "電筒喺正上方高處向下照時最短",
+                                                          "無論邊個方向照都一樣長",
+                                                          "電筒越低影子越短"
+                                                      ],
+                                          "en":  [
+                                                     "Shortest when shining low from the side",
+                                                     "Shortest when shining straight down from high above",
+                                                     "Always the exact same length",
+                                                     "Lower angles always make shorter shadows"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "光線由正上方照落嚟，影子就縮喺公仔腳底好短，就好似正午太陽喺頭頂時影子最短一樣！",
+                                              "en":  "Light shining straight down from above keeps the shadow short right under the bear — just like the sun at noon!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-19",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（材料性質測試與設計）/ MO DSEDJ 小一常識自然（工程設計初探）",
+                          "thinkingSkill":  "根據防水性與透明度選材解決問題",
+                          "visualEmoji":  "🏕️ 🧸 🌧️ 🔍",
+                          "prompt":  {
+                                         "zh-Hant":  "小一 STEM 小任務：要幫玩具公仔整一個「落雨唔會淋濕、又可以由外面睇清入面公仔」嘅小屋窗仔，選用邊種物料最合適？",
+                                         "en":  "For a Grade 1 STEM challenge, you must make a tiny house window for a toy that keeps rain out AND lets you see the toy inside. Which material fits best?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小一 STEM 小任務：要幫玩具公仔整一個落雨唔會淋濕、又可以由外面睇清入面公仔嘅小屋窗仔，選用邊種物料最合適？",
+                                             "en":  "For a Grade 1 STEM challenge, you must make a tiny house window for a toy that keeps rain out AND lets you see the toy inside. Which material fits best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "報紙",
+                                                          "厚紙皮",
+                                                          "透明硬膠片",
+                                                          "毛巾布"
+                                                      ],
+                                          "en":  [
+                                                     "Newspaper",
+                                                     "Thick cardboard",
+                                                     "Clear plastic sheet",
+                                                     "Towel cloth"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "要同時滿足「防水」同「透明」兩個條件：報紙、紙皮同毛巾都唔透光又怕濕，只有透明膠片兩個條件都做到！",
+                                              "en":  "The window needs TWO traits: waterproof and transparent. Paper, cardboard, and cloth soak up water and block sight, so clear plastic sheet wins!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P1-20",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6–7歲）",
+                                             "en":  "P1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學 P1（常見食用植物器官綜合分類）/ MO DSEDJ 小一常識自然（飲食與植物）",
+                          "thinkingSkill":  "跨食物對比植物不同可食部分",
+                          "visualEmoji":  "🥬 🥕 🥦 🍅",
+                          "prompt":  {
+                                         "zh-Hant":  "今晚屋企食飯有「菜心（葉與莖）」、「西蘭花（花蕾）」、「紅蘿蔔（根）」同「番茄（果實）」。如果只揀我哋主要食緊植物「花蕾」嘅餸，係邊一樣？",
+                                         "en":  "Tonight\u0027s dinner has choy sum (leaves/stems), broccoli (flower buds), carrots (roots), and tomatoes (fruit). Which dish means we are eating flower buds?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "今晚屋企食飯有菜心、西蘭花、紅蘿蔔同番茄。如果只揀我哋主要食緊植物花蕾嘅餸，係邊一樣？",
+                                             "en":  "Tonight\u0027s dinner has choy sum, broccoli, carrots, and tomatoes. Which dish means we are eating the flower buds of a plant?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "紅蘿蔔",
+                                                          "菜心",
+                                                          "番茄",
+                                                          "西蘭花"
+                                                      ],
+                                          "en":  [
+                                                     "Carrots",
+                                                     "Choy sum",
+                                                     "Tomatoes",
+                                                     "Broccoli"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "西蘭花上面一粒粒翠綠色嘅細花頭，其實係未完全綻放嘅花蕾！原來一餐飯可以食到植物咁多唔同部分！",
+                                              "en":  "All those tiny green bumps on top of broccoli are tightly packed flower buds! One family dinner can include four different plant parts!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

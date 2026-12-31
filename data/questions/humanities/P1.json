@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "humanities",
-  "subjectName": {
-    "zh-Hant": "人文與生活",
-    "en": "Humanities & Life"
-  },
-  "grade": "P1",
-  "level": 2,
-  "age": 6,
-  "curriculumScope": "香港 EDB《小學人文科課程指引》（小一・個人與健康、家庭與群體、社區生活、理財初階及中華文化）＆澳門 DSEDJ《小學品德與公民／常識基本學力要求》（小一）",
-  "questions": [
-    {
-      "id": "HUM-P1-01",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一理財教育：需要與想要）/ MO DSEDJ 小一生活消費判斷",
-      "thinkingSkill": "早期理財判斷（區分基本「需要」與「想要」）",
-      "visualEmoji": "✏️📒🆚🧸🤖💰",
-      "prompt": {
-        "zh-Hant": "開學前你帶住 50 元零用錢去文具店，書包仲缺一支上堂必用嘅鉛筆同橡皮擦（共 12 元），同時你又見到一個好得意但屋企已經有好幾個嘅盲盒公仔（45 元）。邊樣屬於「需要」而應該優先買？",
-        "en": "You bring $50 of pocket money to a stationery shop before school starts. You still need a pencil and eraser for class ($12), and you also spot a blind-box toy ($45) when you already have many at home. Which is a \"Need\" to buy first?"
-      },
-      "speechText": {
-        "zh-Hant": "你帶住五十元零用錢去文具店，上堂仲缺鉛筆同橡皮擦，又見到一個唔急住用嘅盲盒公仔。邊樣屬於需要而應該優先買？",
-        "en": "You have $50 at the stationery shop. You need a pencil and eraser for class, and you also want a toy. Which one is a Need to buy first?"
-      },
-      "options": {
-        "zh-Hant": [
-          "先買返學必用嘅鉛筆同橡皮擦，將剩低嘅錢儲起佢",
-          "用晒啲錢買盲盒公仔，返學再問同學借筆",
-          "兩樣都唔買，拎去買一大袋糖果",
-          "叫老闆免費送晒兩樣俾自己"
-        ],
-        "en": [
-          "Buy the pencil and eraser needed for school first, and save the rest",
-          "Spend almost everything on the toy and borrow pencils at school",
-          "Buy a big bag of candy instead",
-          "Ask the shopkeeper to give both for free"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「需要」係生活同學習必須用到嘅物品（例如鉛筆），「想要」係冇佢都唔會影響生活嘅物品（例如多一隻公仔）。先買需要、再儲錢，就係精明小理財家！",
-        "en": "\"Needs\" are essentials for learning and daily life (like pencils), while \"Wants\" are extras. Paying for needs first and saving the rest builds smart money habits!"
-      }
-    },
-    {
-      "id": "HUM-P1-02",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一儲蓄與理財習慣）/ MO DSEDJ 珍惜金錢",
-      "thinkingSkill": "延後滿足與儲蓄規劃（制定小目標）",
-      "visualEmoji": "🐷🪙📅➡️🚲",
-      "prompt": {
-        "zh-Hant": "每次爸爸媽媽俾一星期零用錢或者過年收到少少利是錢，邊個做法最幫到你實現「儲錢買一本心愛百科全書」嘅目標？",
-        "en": "Whenever you get weekly pocket money or a small Lunar New Year gift, which habit best helps you reach your goal of buying a favorite encyclopedia?"
-      },
-      "speechText": {
-        "zh-Hant": "每次收到零用錢或者少少利是錢，邊個做法最幫到你儲錢買一本心愛嘅百科全書？",
-        "en": "Which habit best helps you save up your pocket money to buy a favorite encyclopedia?"
-      },
-      "options": {
-        "zh-Hant": [
-          "一收到零用錢就即刻買晒零食食清光",
-          "每次定時撥出一部分放入錢罌儲起，並簡單記低儲咗幾多",
-          "隨便將銀仔周圍放喺梳化罅",
-          "每次見到扭蛋機就全部扭晒佢"
-        ],
-        "en": [
-          "Spend every dollar on snacks the moment you get it",
-          "Put part of it into a piggy bank regularly and track how much you saved",
-          "Leave coins scattered in sofa cushions",
-          "Use all your coins on capsule toy machines right away"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「積少成多」！每次留起一部分存入錢罌同記帳，慢慢就會達成大目標，買到真正有價值嘅圖書！",
-        "en": "Little by little adds up! Setting aside a portion in your piggy bank and tracking it helps you achieve meaningful goals."
-      }
-    },
-    {
-      "id": "HUM-P1-03",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一校園生活與守規）/ MO DSEDJ 學校規則與群體合作",
-      "thinkingSkill": "理解校規背後目的（保障課室學習秩序與安全）",
-      "visualEmoji": "🏫🔔✋🧑‍🏫🪑",
-      "prompt": {
-        "zh-Hant": "小息鐘聲響完返到課室，老師講緊重要嘅功課要求，但你想問一個問題，應該點做先符合小一課室規則？",
-        "en": "Recess is over and the teacher is explaining an important homework task in class. You have a question—what follows Primary 1 classroom rules?"
-      },
-      "speechText": {
-        "zh-Hant": "上堂時老師講緊重要嘅功課要求，如果你想問問題，應該點做先符合課室規則？",
-        "en": "During class, the teacher is explaining homework and you have a question. What follows classroom rules?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻企起身大叫打斷老師說話",
-          "拍隔離同學膊頭大聲傾偈",
-          "先安靜專心聽老師講完，再舉手等老師點名先禮貌發問",
-          "唔理老師自己攞玩具出嚟玩"
-        ],
-        "en": [
-          "Stand up and shout to interrupt the teacher",
-          "Tap your neighbor and chat loudly",
-          "Listen quietly first, then raise your hand and wait to be called on",
-          "Ignore the teacher and play with a toy"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "先舉手後發言，唔止係尊重老師同同學聽課嘅權利，亦都可以令課室保持安靜清晰，大家聽得更明白！",
-        "en": "Listening first and raising your hand respects everyone's chance to hear clearly and keeps the classroom calm!"
-      }
-    },
-    {
-      "id": "HUM-P1-04",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一團隊合作與包容）/ MO DSEDJ 群體協作精神",
-      "thinkingSkill": "團隊分工與接納不同能力同學",
-      "visualEmoji": "🎨📜👧👦👦👧🤝",
-      "prompt": {
-        "zh-Hant": "常識／人文課分組做「社區地圖壁報」，組入面小琪畫畫好靚但寫字慢，小浩寫字靚但唔太識畫畫，你最擅長剪貼。點樣合作先做到最出色嘅壁報？",
-        "en": "Your group is making a \"Neighborhood Map\" poster. Kei draws well, Ho writes neatly, and you are great at cutting and pasting. How should your team work together?"
-      },
-      "speechText": {
-        "zh-Hant": "分組做社區地圖壁報，小琪擅長畫畫，小浩擅長寫字，你擅長剪貼。點樣合作先做到最出色嘅壁報？",
-        "en": "For your group Neighborhood Map poster, Kei draws well, Ho writes neatly, and you cut and paste well. How should your team work together?"
-      },
-      "options": {
-        "zh-Hant": [
-          "嫌棄小琪寫字慢，叫佢坐喺埋一邊唔准參與",
-          "大家爭住全部只係畫畫，冇人負責寫字",
-          "自己一個人搶晒全部工作嚟做，唔俾組員掂",
-          "大家商量分工合作：各展所長又互相鼓勵，一齊完成屬於全組嘅壁報"
-        ],
-        "en": [
-          "Leave Kei out because she writes slowly",
-          "Argue because everyone only wants to draw",
-          "Grab all the work yourself and stop teammates from helping",
-          "Discuss and share roles so everyone uses their strengths and encourages each other"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "每個人都有自己嘅強項！團隊合作就係欣賞組員優點、公平分工、互相幫忙，合力做出比一個人更精彩嘅作品！",
-        "en": "Every teammate has unique strengths! Fairly sharing roles and cheering each other on creates teamwork magic."
-      }
-    },
-    {
-      "id": "HUM-P1-05",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一健康生活與護眼）/ MO DSEDJ 科學使用電子產品",
-      "thinkingSkill": "健康自覺與螢幕時間管理",
-      "visualEmoji": "📱👀⏱️🌳🚶‍♂️",
-      "prompt": {
-        "zh-Hant": "用完平板電腦做完 20 分鐘學習練習之後，為咗保護小一開始換書字變多嘅雙眼，應該點做最健康？",
-        "en": "After finishing a 20-minute learning activity on a tablet, what is the healthiest thing to do to protect your eyes?"
-      },
-      "speechText": {
-        "zh-Hant": "用平板電腦做完二十分鐘學習練習之後，為咗保護雙眼，應該點做最健康？",
-        "en": "After using a tablet for 20 minutes to learn, what is the healthiest choice for your eyes?"
-      },
-      "options": {
-        "zh-Hant": [
-          "停落嚟望遠處綠色植物休息雙眼，或者出去散步跳繩郁動身體",
-          "繼續打多兩個鐘手機遊戲唔眨眼",
-          "熄咗盞房燈匿喺被竇近距離睇平板",
-          "趴喺床上面貼近個螢幕繼續睇卡通"
-        ],
-        "en": [
-          "Take a break to look at distant green trees or go move your body outside",
-          "Play two more hours of video games without blinking",
-          "Turn off room lights and watch closely under the blanket",
-          "Lie flat on your bed holding the screen inches from your face"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "記住護眼好習慣「每用 20 分鐘螢幕，望遠處至少 20 秒休息」！保持光線充足同適當距離，再多做戶外活動，近視就唔易搵上門！",
-        "en": "Follow the 20-20-20 rule: rest your eyes by looking far away after 20 minutes of screen time, and enjoy active play in bright light!"
-      }
-    },
-    {
-      "id": "HUM-P1-06",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一作息與睡眠健康）/ MO DSEDJ 良好作息規律",
-      "thinkingSkill": "睡眠衛生與日間精神表現的因果關係",
-      "visualEmoji": "🌙🕘🛏️💤☀️🏃‍♂️",
-      "prompt": {
-        "zh-Hant": "小一生每日需要約 9 至 11 小時充足睡眠先有精神上堂同長高。如果聽朝 7 點要起身返學，夜晚大約幾點開始刷牙上床瞓覺最合適？",
-        "en": "Primary 1 students need about 9 to 11 hours of sleep to grow tall and stay alert in class. If you wake up at 7:00 a.m. for school, what is the best bedtime?"
-      },
-      "speechText": {
-        "zh-Hant": "小一生需要充足睡眠先有精神同長高。如果聽朝七點要起身返學，夜晚大約幾點刷牙上床瞓覺最合適？",
-        "en": "Primary 1 kids need plenty of sleep to grow and focus. If you wake up at 7 a.m., when is the healthiest bedtime?"
-      },
-      "options": {
-        "zh-Hant": [
-          "夜晚 11 點半睇完電視先去刷牙",
-          "夜晚 9 點左右刷好牙上床熄燈休息（唔喺床度睇手機）",
-          "半夜 1 點打完機先瞓",
-          "朝早 6 點先開始瞓一陣"
-        ],
-        "en": [
-          "Watch TV until 11:30 p.m. before brushing",
-          "Brush teeth and go to bed with lights off around 9:00 p.m. without screens",
-          "Play games until 1:00 a.m.",
-          "Stay awake all night until 6:00 a.m."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "由夜晚 9 點瞓到朝早 7 點剛剛好有 10 小時優質睡眠！早睡早起令大腦記憶力更好、心情更開朗，仲有助身體分泌生長激素長高高！",
-        "en": "Sleeping from 9 p.m. to 7 a.m. gives you 10 solid hours of rest—helping your brain remember what you learn and your body grow strong!"
-      }
-    },
-    {
-      "id": "HUM-P1-07",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一認識社區設施）/ MO DSEDJ 社區機構功能辨識",
-      "thinkingSkill": "社區機構配對（區分診所、郵局、圖書館與消防局功能）",
-      "visualEmoji": "🏥📚✉️🚒🏘️",
-      "prompt": {
-        "zh-Hant": "社區入面有唔同設施服務市民。如果你想免費借多幾本故事書返屋企睇，同時又想將畫好嘅中秋心意卡寄俾澳門嘅表哥，應該分別去邊兩個社區設施？",
-        "en": "Neighborhood facilities serve different needs. If you want to borrow storybooks for free AND mail a Mid-Autumn card to your cousin in Macau, which two facilities should you visit?"
-      },
-      "speechText": {
-        "zh-Hant": "如果你想免費借故事書返屋企睇，又想將心意卡寄俾澳門嘅表哥，應該分別去邊兩個社區設施？",
-        "en": "If you want to borrow storybooks for free and mail a card to your cousin in Macau, which two places should you visit?"
-      },
-      "options": {
-        "zh-Hant": [
-          "超級市場 同 消防局",
-          "社區診所 同 街市",
-          "公共圖書館 同 郵政局",
-          "體育館 同 銀行"
-        ],
-        "en": [
-          "Supermarket and fire station",
-          "Health clinic and wet market",
-          "Public library and post office",
-          "Sports centre and bank"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "公共圖書館俾市民免費借閱圖書知識，郵政局就幫我哋貼郵票寄信同包裹俾遠方親友，兩者都係社區好幫手！",
-        "en": "Public libraries lend out books for free, and post offices deliver stamped letters and parcels to loved ones!"
-      }
-    },
-    {
-      "id": "HUM-P1-08",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一認識本地公共交通）/ MO DSEDJ 社區交通與環保出行",
-      "thinkingSkill": "認識港澳公共交通工具與乘車常識",
-      "visualEmoji": "🚋🚇🚌⛴️💳",
-      "prompt": {
-        "zh-Hant": "在香港用「八達通」或者在澳門用「澳門通」搭公共交通工具非常方便！以下邊一項關於乘搭本地公共交通（如港鐵、巴士、電車或輕軌）嘅講法最正確？",
-        "en": "Using an Octopus card in Hong Kong or a Macau Pass in Macau makes riding transit super easy! Which statement about riding local public transport is true?"
-      },
-      "speechText": {
-        "zh-Hant": "喺香港用八達通或者澳門用澳門通搭公共交通好方便！以下邊一項乘搭公共交通嘅講法最正確？",
-        "en": "Using an Octopus card or Macau Pass makes transit easy! Which statement about riding local public transport is correct?"
-      },
-      "options": {
-        "zh-Hant": [
-          "入閘拍卡之後唔使出閘，直接跨過閘機就得",
-          "喺巴士上層站立同跑來跑去非常安全",
-          "落車唔使提早撳鐘，大叫司機即刻煞車就得",
-          "上車拍卡付費、緊握扶手或坐好扣安全帶，落巴士前預早按落車鐘通知車長"
-        ],
-        "en": [
-          "Just jump over the ticket gate without tapping your card",
-          "Standing and running on the upper deck of a double-decker bus is safe",
-          "Never press the stop bell; just shout when you want off",
-          "Tap your card to pay, hold handrails or buckle up safely, and press the stop bell before your bus stop"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "乘搭公共交通要拍卡付車資、企穩坐好確保安全，落巴士前早少少按鐘通知車長，做個守規矩又獨立嘅小學生！",
-        "en": "Tapping your transit card, staying seated or holding handrails, and pressing the bell early before your stop keeps every journey safe and smooth!"
-      }
-    },
-    {
-      "id": "HUM-P1-09",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一認識社區健康服務）/ MO DSEDJ 求醫與健康社區",
-      "thinkingSkill": "緊急與日常醫療設施分辨",
-      "visualEmoji": "🩹🌡️👩‍⚕️🏥🚑",
-      "prompt": {
-        "zh-Hant": "以下邊種情況應該帶小朋友去一般家庭醫生「診所」睇病，而唔好霸佔醫院「急症室」或者亂打 999 叫救護車？",
-        "en": "In which situation should you visit a regular family clinic rather than taking up the hospital Emergency Room or calling an ambulance?"
-      },
-      "speechText": {
-        "zh-Hant": "以下邊種情況應該去一般家庭醫生診所睇病，而唔好霸佔醫院急症室資源？",
-        "en": "Which situation belongs at a regular family clinic instead of the hospital Emergency Room?"
-      },
-      "options": {
-        "zh-Hant": [
-          "輕微流鼻水、有少少咳，精神仲好好但想醫生檢查一下",
-          "突然嚴重跌傷流好多血或者呼吸困難",
-          "發高燒抽筋昏迷不醒",
-          "唔小心誤吞危險化學清潔劑"
-        ],
-        "en": [
-          "A mild runny nose and light cough when you still feel energetic and just need a checkup",
-          "A serious fall with heavy bleeding or trouble breathing",
-          "High fever with fainting or seizures",
-          "Accidentally swallowing harmful cleaner"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "醫院急症室同救護車係留俾危急重症病人搶救生命嘅！輕微傷風感冒去普通科診所，就可以把珍貴急救資源留俾最危急嘅人。",
-        "en": "Hospital Emergency Rooms and ambulances save lives in urgent crises! Going to a neighborhood clinic for mild colds keeps emergency care free for critical patients."
-      }
-    },
-    {
-      "id": "HUM-P1-10",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一中華傳統節日與故事）/ MO DSEDJ 端午節文化意義",
-      "thinkingSkill": "傳統節日文化根源理解（端午節敬愛國詩人與習俗）",
-      "visualEmoji": "🐉🛶🍙🌊📜",
-      "prompt": {
-        "zh-Hant": "每年農曆五月初五係端午節，除咗扒龍舟同食糉子之外，大家其實係為咗紀念古代邊一位忠誠愛國嘅偉大詩人？",
-        "en": "The Dragon Boat Festival falls on the 5th day of the 5th lunar month. Besides racing dragon boats and eating zongzi, which ancient patriotic poet does this festival remember?"
-      },
-      "speechText": {
-        "zh-Hant": "每年農曆五月初五端午節，除咗扒龍舟同食糉子，仲係為咗紀念古代邊一位愛國詩人？",
-        "en": "Besides dragon boat racing and zongzi, which ancient patriotic poet is remembered during the Dragon Boat Festival?"
-      },
-      "options": {
-        "zh-Hant": [
-          "嫦娥",
-          "屈原",
-          "孫悟空",
-          "花木蘭"
-        ],
-        "en": [
-          "Chang'e",
-          "Qu Yuan",
-          "Sun Wukong (Monkey King)",
-          "Hua Mulan"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "端午節紀念愛國詩人屈原！傳說以前百姓划船落水搵佢，又掉糉子入江唔想魚蝦咬到佢，後來就變成今日嘅龍舟競渡同食糉習俗啦。",
-        "en": "Dragon Boat Festival honors the poet Qu Yuan! Legend says villagers raced boats and tossed rice dumplings into the river to protect him."
-      }
-    },
-    {
-      "id": "HUM-P1-11",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一中華傳統節慶寓意）/ MO DSEDJ 農曆新年文化",
-      "thinkingSkill": "理解傳統節慶習俗背後的象徵意義",
-      "visualEmoji": "🧧🧨🍊🐟👨‍👩‍👧‍👦",
-      "prompt": {
-        "zh-Hant": "香港同澳門家庭過農曆新年時，屋企人會一齊食團年飯、貼紅色揮春，仲會擺大桔同煮一條魚（留少少唔食晒）。呢啲習俗代表咩美好祝願？",
-        "en": "During Lunar New Year in Hong Kong and Macau, families share reunion dinner, hang red fai chun banners, display tangerines, and leave part of a whole fish uneaten. What do these traditions symbolize?"
-      },
-      "speechText": {
-        "zh-Hant": "過農曆新年時食團年飯、貼紅色揮春、擺大桔同煮魚，呢啲習俗代表咩美好祝願？",
-        "en": "Why do families eat reunion dinner, hang red fai chun, and display tangerines and fish at Lunar New Year?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為屋企多到放唔落紅色紙",
-          "為咗令屋企變得好嘈吵",
-          "象徵一家團圓、「大吉大利」同「年年有餘」嘅好意頭",
-          "代表唔可以同親戚朋友見面"
-        ],
-        "en": [
-          "Just to use up extra red paper",
-          "To make the home as noisy as possible",
-          "Good wishes for family togetherness, great luck (tangerines), and plenty every year (fish)",
-          "To avoid visiting relatives"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「桔」同「吉」同音代表大吉大利，「魚」同「餘」同音代表年年有餘，團年飯就象徵一家齊整幸福，滿滿都係祝福！",
-        "en": "In Chinese, \"tangerine\" sounds like luck and \"fish\" sounds like abundance—bringing warm blessings of family unity and plenty for the new year!"
-      }
-    },
-    {
-      "id": "HUM-P1-12",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一愛護校園與公物）/ MO DSEDJ 愛護學校環境",
-      "thinkingSkill": "公民責任實踐（愛護學校資源與課室整潔）",
-      "visualEmoji": "🏫🪑🧽🧹👦👧",
-      "prompt": {
-        "zh-Hant": "做完小息或者美勞堂後，見到自己張書枱同地下有少少紙屑，老師又準備轉下一堂，作為負責任嘅小一生應該點做？",
-        "en": "After craft time or recess, you spot tiny paper scraps on your desk and under your chair right before the next lesson. What should a responsible Primary 1 student do?"
-      },
-      "speechText": {
-        "zh-Hant": "美勞堂後見到自己書枱同地下有紙屑，作為負責任嘅小一生應該點做？",
-        "en": "After craft time, you notice paper scraps on your desk and floor. What should a responsible Primary 1 student do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "用腳踢去隔離同學位下面",
-          "等學校校工姨姨放學先掃，自己完全唔理",
-          "將紙屑塞入書枱抽屜最入面",
-          "用一分鐘即刻執起紙屑掉入回收箱或垃圾桶，擺好椅子預備上堂"
-        ],
-        "en": [
-          "Kick the scraps under your neighbor's desk",
-          "Leave them for the school janitor after school",
-          "Stuff the scraps deep inside your desk drawer",
-          "Take one minute to pick them up into the bin and push your chair in neatly"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「自己地方自己執」！唔推卸俾校工姨姨，保持課室整潔既體貼人又令大家上堂更舒服！",
-        "en": "Taking care of your own space respects the school cleaners and keeps the classroom pleasant for everyone!"
-      }
-    },
-    {
-      "id": "HUM-P1-13",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一惜食與感恩）/ MO DSEDJ 珍惜食物資源",
-      "thinkingSkill": "因果連結（明白食物得來不易與減少廚餘）",
-      "visualEmoji": "🌾👨‍🌾➡️🍚🍲👧",
-      "prompt": {
-        "zh-Hant": "學校午膳時間，姨姨分飯菜俾你。點樣做先係尊重農夫、廚師同減少浪費食物嘅「惜食小先鋒」？",
-        "en": "At school lunch, the canteen auntie serves your meal. How can you be a \"Food-Saving Champion\" who respects farmers and chefs?"
-      },
-      "speechText": {
-        "zh-Hant": "學校午膳時間，點樣做先係尊重農夫同廚師、減少浪費嘅惜食小先鋒？",
-        "en": "At school lunch, how can you be a Food-Saving Champion who respects farmers and chefs?"
-      },
-      "options": {
-        "zh-Hant": [
-          "量力而為叫啱自己食量嘅「少飯／正常份量」，唔偏食並且盡力食清光",
-          "明明食唔晒都要叫超大份，食兩啖就倒落廚餘桶",
-          "見到綠色蔬菜就全部夾出嚟掉咗去",
-          "同同學玩拋飯粒"
-        ],
-        "en": [
-          "Ask for a portion size you can finish, try veggies too, and eat cleanly without wasting",
-          "Ask for a huge portion, take two bites, and dump the rest",
-          "Throw all the green vegetables straight into the bin",
-          "Throw grains of rice at classmates for fun"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "每一粒米都要經過農夫辛苦耕種同煮食人員用心烹調！食幾多叫幾多、盡量食清光，既健康又愛護地球。",
-        "en": "Every grain of rice takes hard work from farmers and cooks! Taking only what you can finish honors their work and cuts waste."
-      }
-    },
-    {
-      "id": "HUM-P1-14",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一誠實與網購／金錢誠信）/ MO DSEDJ 誠信與公平",
-      "thinkingSkill": "金錢誠信與同理心（多找零錢時的誠實選擇）",
-      "visualEmoji": "🛒💵🪙😲➡️🙏",
-      "prompt": {
-        "zh-Hant": "你幫爸爸去屋苑士多買一支 10 元鮮奶，俾咗一張 20 元紙幣，但忙到一頭煙嘅老闆娘唔小心找多咗一個 10 元銀仔俾你（找咗 20 元）。你應該點做？",
-        "en": "You buy a $10 carton of milk at the corner shop with a $20 note, and the busy shopkeeper accidentally gives you $20 change ($10 too much). What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "你買十元鮮奶俾咗二十元，但忙碌嘅老闆娘唔小心找多咗十元俾你。你應該點做？",
-        "en": "You pay $20 for $10 milk, and the busy shopkeeper accidentally gives you $10 extra in change. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻收埋落袋好似執到寶咁走人",
-          "有禮貌即刻退返多出嘅 10 元俾老闆娘，講：「姨姨，你找多咗錢呀！」",
-          "用多出嚟嗰 10 元即刻去買糖果食",
-          "同朋友誇耀自己好好運賺咗 10 元"
-        ],
-        "en": [
-          "Pocket it fast and run off like you found treasure",
-          "Politely return the extra $10 right away and say, \"Excuse me, you gave me too much change!\"",
-          "Spend the extra $10 on candy immediately",
-          "Brag to friends that you got lucky"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「路不拾遺、不貪小便宜」係做人最可貴嘅誠實品德！士多老闆娘賺錢好辛苦，退還多找嘅錢既誠實又有同理心。",
-        "en": "Returning extra change shows true honesty and fairness! Small shopkeepers work hard, and doing the right thing feels awesome."
-      }
-    },
-    {
-      "id": "HUM-P1-15",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一多元共融與友愛）/ MO DSEDJ 尊重與關愛同學",
-      "thinkingSkill": "同理心與包容（接納新來港／新同學或不同文化朋友）",
-      "visualEmoji": "🏫👦🏽👋😊🎒",
-      "prompt": {
-        "zh-Hant": "班上面轉來一位新同學，佢啱啱從外地搬嚟香港／澳門，廣東話仲講得唔太流利，小息時一個人坐喺位好緊張。你點做最好？",
-        "en": "A new classmate just moved to Hong Kong/Macau and does not speak Cantonese fluently yet. During recess, they sit alone looking nervous. What is the kindest thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "班上面嚟咗一位新同學，佢廣東話仲講得唔太流利，小息時一個人坐喺度好緊張。你點做最好？",
-        "en": "A new classmate who is still learning the local language sits alone nervously at recess. What is the kindest choice?"
-      },
-      "options": {
-        "zh-Hant": [
-          "笑佢講嘢口音唔標準",
-          "唔理佢，只同原本熟嘅朋友玩",
-          "主動微笑行埋去介紹自己，用簡單說話或動作邀請佢一齊參觀課室同玩遊戲",
-          "叫大家唔好同佢一組"
-        ],
-        "en": [
-          "Laugh at their accent",
-          "Ignore them and only play with old friends",
-          "Walk over with a smile, introduce yourself, and kindly invite them to join a game or tour the class",
-          "Tell everyone not to pick them for groups"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "去到陌生新環境邊個都會緊張！一個友善嘅微笑同邀請，就可以幫新同學更快融入班級，學會尊重同包容不同背景嘅朋友。",
-        "en": "Being new anywhere feels scary! A warm smile and invitation helps your new classmate feel welcome and respected."
-      }
-    },
-    {
-      "id": "HUM-P1-16",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一中華傳統節慶：中秋團圓）/ MO DSEDJ 中華文化傳承",
-      "thinkingSkill": "文化故事與家庭價值連結（中秋節感恩團聚）",
-      "visualEmoji": "🌕🍵🥮🏮👨‍👩‍👧‍👦",
-      "prompt": {
-        "zh-Hant": "中秋節夜晚除咗食月餅同玩燈籠，點解大家成日將成個大圓月餅切開，每人分一舊一齊圍住賞月食？",
-        "en": "On Mid-Autumn night, besides eating mooncakes and carrying lanterns, why do families slice a big round mooncake into pieces for everyone to share together?"
-      },
-      "speechText": {
-        "zh-Hant": "中秋節點解大家成日將一個大圓月餅切開，每人分一舊一齊圍住賞月食？",
-        "en": "Why do families slice a big round mooncake into pieces to share together on Mid-Autumn Festival?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為切碎咗會變大個啲",
-          "因為月餅太硬一定要切爛先咬到",
-          "因為唔想其他人見到入面有蛋黃",
-          "象徵「分享」與「一家團圓」，亦避免一次食太多太膩"
-        ],
-        "en": [
-          "Because slicing it makes the mooncake grow bigger",
-          "Because mooncakes are too hard to bite whole",
-          "To hide the salted egg yolk inside",
-          "It symbolizes sharing and family reunion, while keeping portions healthy too"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "圓圓嘅月餅代表團圓，大家切開你一啖我一啖互相分享，既感受到家人之間嘅愛，又唔會一次食太甜膩！",
-        "en": "Sharing slices of a round mooncake symbolizes family unity and care—and keeps sweet portions just right for kids!"
-      }
-    },
-    {
-      "id": "HUM-P1-17",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一理財＋感恩綜合應用）/ MO DSEDJ 零用錢規劃與孝親",
-      "thinkingSkill": "P1 學年綜合應用：結合需要vs想要、儲蓄預算與感恩心意",
-      "visualEmoji": "💰🧮🎂👵💐💝",
-      "prompt": {
-        "zh-Hant": "【挑戰題】母親節就快到，你有 40 元儲起咗嘅零用錢。你想用 30 元買一束康乃馨或自己整張免費靚心意卡送俾媽媽，但同時同學仔約你用 35 元買最新玩具卡。邊個決定最展現理財智慧同感恩心？",
-        "en": "[Challenge] Mother's Day is coming and you have $40 saved. You think about buying a $30 carnation bouquet (or making a free handmade card) for Mom, while friends invite you to spend $35 on new trading cards. Which choice shows smart budgeting AND gratitude?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！母親節就快到，你有四十元儲蓄，又想買花或整心意卡送俾媽媽，又俾最新玩具卡吸引。邊個決定最展現理財智慧同感恩心？",
-        "en": "Challenge! You have $40 saved before Mother's Day. You want to thank Mom, yet trading cards tempt you. Which choice shows smart budgeting and gratitude?"
-      },
-      "options": {
-        "zh-Hant": [
-          "優先揀用心整一張免費手作感恩卡（或買一枝小花配手寫信）答謝媽媽辛勞，剩低嘅錢留起儲蓄或遲啲再計劃，唔盲目跟風買玩具卡",
-          "用晒 35 元買玩具卡俾自己玩，同媽媽講「冇錢買禮物」",
-          "問媽媽攞多 50 元，等自己既買玩具卡又買花",
-          "因為唔夠錢買晒兩樣，發脾氣唔慶祝母親節"
-        ],
-        "en": [
-          "Prioritize gratitude by crafting a heartfelt handmade card (or a small flower with a note) for Mom and keeping the extra savings instead of impulse-buying cards",
-          "Spend $35 on trading cards for yourself and tell Mom you ran out of money",
-          "Ask Mom for another $50 so you can buy both",
-          "Get grumpy and skip celebrating Mother's Day"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "心意唔係用價錢衡量！懂得抵住「想要」玩具嘅誘惑，將時間同零用錢優先留俾感恩行動同儲蓄，係好成熟嘅 P1 理財與孝心表現！",
-        "en": "Love isn't measured by price! Resisting impulse wants, crafting a meaningful gift, and saving wisely shows true P1 maturity and gratitude."
-      }
-    },
-    {
-      "id": "HUM-P1-18",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一生活作息與團隊責任）/ MO DSEDJ 自我管理綜合實踐",
-      "thinkingSkill": "P1 學年綜合應用：結合健康作息、螢幕控制與小隊責任",
-      "visualEmoji": "⚽🏫📺⏰💤➡️🏆",
-      "prompt": {
-        "zh-Hant": "【挑戰題】聽朝學校舉辦小一春季運動日，你係「四人接力跑」最後一棒隊員！今晚食完飯後仲有半小時自由時間，點安排最幫到明日發揮同負起團隊責任？",
-        "en": "[Challenge] Tomorrow morning is your Primary 1 Sports Day, and you are the anchor runner in the 4-person relay team! After dinner tonight, you have 30 minutes of free time. What plan best supports your team?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！聽朝學校舉辦運動日，你係四人接力跑隊員！今晚食完飯後仲有半小時自由時間，點安排最負起團隊責任？",
-        "en": "Challenge! Tomorrow is Sports Day and you run in the 4-person relay! How should you spend tonight's 30 minutes of free time to support your team?"
-      },
-      "options": {
-        "zh-Hant": [
-          "睇動畫片睇到深夜 11 點，聽朝眼瞓先算",
-          "預先擺好明日運動衫、波鞋同大水壺，輕鬆伸展筋骨後準時 9 點上床瞓足覺，養足精神為團隊全力奔跑",
-          "猛飲幾罐汽水同食一大包薯片當宵夜",
-          "唔執書包同運動衫，朝早先急急腳搵唔齊嘢"
-        ],
-        "en": [
-          "Watch cartoons until 11 p.m. and worry about being sleepy tomorrow",
-          "Lay out your PE uniform, sneakers, and water bottle, do gentle stretches, and sleep on time at 9 p.m. so you are energized for your team",
-          "Drink cans of soda and eat a big bag of chips before bed",
-          "Skip packing your gear until the morning rush"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "做一個負責任嘅隊員，前一日就已經開始準備！整理好裝備加埋早睡養足體力，明日先唔會遲到或唔精神而影響全隊！",
-        "en": "Great teammates prepare the night before! Packing your gear and getting full sleep ensures you arrive sharp, rested, and ready for the relay."
-      }
-    },
-    {
-      "id": "HUM-P1-19",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一社區設施與乘車安全）/ MO DSEDJ 社區探索與公德心",
-      "thinkingSkill": "P1 學年綜合應用：結合社區地圖路線、乘車禮儀與助人精神",
-      "visualEmoji": "📚🚇👩‍👧‍👦💺🏥🙏",
-      "prompt": {
-        "zh-Hant": "【挑戰題】星期日你同媽媽搭港鐵／巴士去完「公共圖書館」還書，回程時你手抱兩本新借嘅厚故事書，見到旁邊一位手抱小嬰兒嘅媽媽企喺度。以下邊個處理最周到？",
-        "en": "[Challenge] On Sunday after returning books at the public library, you ride the MTR/bus home holding two thick new storybooks when a mom carrying a baby stands beside you. What is the most thoughtful response?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！你搭車回程時手抱兩本新借嘅故事書，見到旁邊一位抱住嬰兒嘅媽媽企喺度。邊個處理最周到？",
-        "en": "Challenge! Riding home from the library holding two heavy storybooks, you see a mom holding a baby standing nearby. What is the best response?"
-      },
-      "options": {
-        "zh-Hant": [
-          "覺得自己本故事書好重，唔讓座俾抱嬰兒嘅媽媽",
-          "起身讓座時將圖書館啲書隨手放喺地下俾人踩",
-          "先將圖書穩妥放回書包背好騰出雙手，再禮貌起身讓座俾抱嬰兒嘅媽媽，自己用隻手扶實安全扶手",
-          "喺座位上面大聲拆書包睇書唔理周圍"
-        ],
-        "en": [
-          "Stay seated because your two books feel heavy",
-          "Stand up and drop the library books onto the dirty floor",
-          "Pack the books safely into your backpack to free your hands, politely offer your seat to the mom, and hold the handrail firmly",
-          "Stay seated and read loudly without noticing anyone"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "將書本放好入書包保護公物，空出雙手先安全扶實扶手再讓座俾有需要人士，照顧到安全、愛惜圖書同關愛他人三個方面，滿分！",
-        "en": "Packing the library books protects public property, freeing your hands to hold the handrail safely while offering your seat—three thoughtful habits in one!"
-      }
-    },
-    {
-      "id": "HUM-P1-20",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Grade 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小學人文（小一中華文化與感恩實踐）/ MO DSEDJ 傳統文化與家庭關愛",
-      "thinkingSkill": "P1 學年綜合應用：連結傳統節日精神、家庭感恩與團隊分擔",
-      "visualEmoji": "🏮🥟🍵👵👴👧🤝❤️",
-      "prompt": {
-        "zh-Hant": "【挑戰題】冬至或者農曆新年前夕，屋企大人要大掃除、買餸又煮團圓飯，忙得不可開交。以下邊一個行動最體現中華節日「敬老、團圓、感恩」嘅真正精神？",
-        "en": "[Challenge] Right before Winter Solstice or Lunar New Year, the grown-ups at home are super busy cleaning, shopping, and cooking reunion dinner. Which action best shows the true spirit of filial care, unity, and gratitude?"
-      },
-      "speechText": {
-        "zh-Hant": "挑戰題！冬至或者農曆新年前夕，屋企大人忙住大掃除同煮團圓飯。邊個行動最體現敬老、團圓同感恩嘅真正精神？",
-        "en": "Challenge! Before Winter Solstice or Lunar New Year, grown-ups are busy cleaning and cooking reunion dinner. Which action best shows family unity and gratitude?"
-      },
-      "options": {
-        "zh-Hant": [
-          "只顧住問「今晚有冇利是同新玩具收」，完全唔幫手",
-          "喺廚房門口跑嚟跑去差啲撞倒端湯嘅爸爸",
-          "只肯執自己件玩具，唔理公公婆婆需要幫手",
-          "主動清理自己書枱、幫手抹矮茶几同擺筷子，倒杯暖茶俾忙碌嘅長輩並講聲「辛苦晒，節日快樂」"
-        ],
-        "en": [
-          "Only ask about red packets and new toys without lifting a finger",
-          "Run near the kitchen doorway while Dad carries hot soup",
-          "Refuse to help Grandma and Grandpa with anything",
-          "Tidy your own desk, wipe the low table, set out chopsticks, and offer a warm cup of tea to elders with a heartfelt \"Thank you!\""
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "傳統節日最珍貴嘅唔止係美食同利是，而係一家人齊心分擔、敬愛長輩、彼此感恩嘅溫暖情誼！做到呢啲，你已經係超出色嘅小一好孩子！",
-        "en": "Traditional festivals aren't just about treats—they're about sharing chores, honoring elders, and expressing gratitude together as a family!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "humanities",
+    "subjectName":  {
+                        "zh-Hant":  "人文與生活",
+                        "en":  "Humanities \u0026 Life"
+                    },
+    "grade":  "P1",
+    "level":  2,
+    "age":  6,
+    "curriculumScope":  "香港 EDB《小學人文科課程指引》（小一・個人與健康、家庭與群體、社區生活、理財初階及中華文化）＆澳門 DSEDJ《小學品德與公民／常識基本學力要求》（小一）",
+    "questions":  [
+                      {
+                          "id":  "HUM-P1-01",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一理財教育：需要與想要）/ MO DSEDJ 小一生活消費判斷",
+                          "thinkingSkill":  "早期理財判斷（區分基本「需要」與「想要」）",
+                          "visualEmoji":  "✏️📒🆚🧸🤖💰",
+                          "prompt":  {
+                                         "zh-Hant":  "開學前你帶住 50 元零用錢去文具店，書包仲缺一支上堂必用嘅鉛筆同橡皮擦（共 12 元），同時你又見到一個好得意但屋企已經有好幾個嘅盲盒公仔（45 元）。邊樣屬於「需要」而應該優先買？",
+                                         "en":  "You bring $50 of pocket money to a stationery shop before school starts. You still need a pencil and eraser for class ($12), and you also spot a blind-box toy ($45) when you already have many at home. Which is a \"Need\" to buy first?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你帶住五十元零用錢去文具店，上堂仲缺鉛筆同橡皮擦，又見到一個唔急住用嘅盲盒公仔。邊樣屬於需要而應該優先買？",
+                                             "en":  "You have $50 at the stationery shop. You need a pencil and eraser for class, and you also want a toy. Which one is a Need to buy first?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "先買返學必用嘅鉛筆同橡皮擦，將剩低嘅錢儲起佢",
+                                                          "用晒啲錢買盲盒公仔，返學再問同學借筆",
+                                                          "兩樣都唔買，拎去買一大袋糖果",
+                                                          "叫老闆免費送晒兩樣俾自己"
+                                                      ],
+                                          "en":  [
+                                                     "Buy the pencil and eraser needed for school first, and save the rest",
+                                                     "Spend almost everything on the toy and borrow pencils at school",
+                                                     "Buy a big bag of candy instead",
+                                                     "Ask the shopkeeper to give both for free"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「需要」係生活同學習必須用到嘅物品（例如鉛筆），「想要」係冇佢都唔會影響生活嘅物品（例如多一隻公仔）。先買需要、再儲錢，就係精明小理財家！",
+                                              "en":  "\"Needs\" are essentials for learning and daily life (like pencils), while \"Wants\" are extras. Paying for needs first and saving the rest builds smart money habits!"
+                                          },
+                          "visualImage":  "assets/questions/need_vs_want_shop.jpg"
+                      },
+                      {
+                          "id":  "HUM-P1-02",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一儲蓄與理財習慣）/ MO DSEDJ 珍惜金錢",
+                          "thinkingSkill":  "延後滿足與儲蓄規劃（制定小目標）",
+                          "visualEmoji":  "🐷🪙📅➡️🚲",
+                          "prompt":  {
+                                         "zh-Hant":  "每次爸爸媽媽俾一星期零用錢或者過年收到少少利是錢，邊個做法最幫到你實現「儲錢買一本心愛百科全書」嘅目標？",
+                                         "en":  "Whenever you get weekly pocket money or a small Lunar New Year gift, which habit best helps you reach your goal of buying a favorite encyclopedia?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "每次收到零用錢或者少少利是錢，邊個做法最幫到你儲錢買一本心愛嘅百科全書？",
+                                             "en":  "Which habit best helps you save up your pocket money to buy a favorite encyclopedia?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一收到零用錢就即刻買晒零食食清光",
+                                                          "每次定時撥出一部分放入錢罌儲起，並簡單記低儲咗幾多",
+                                                          "隨便將銀仔周圍放喺梳化罅",
+                                                          "每次見到扭蛋機就全部扭晒佢"
+                                                      ],
+                                          "en":  [
+                                                     "Spend every dollar on snacks the moment you get it",
+                                                     "Put part of it into a piggy bank regularly and track how much you saved",
+                                                     "Leave coins scattered in sofa cushions",
+                                                     "Use all your coins on capsule toy machines right away"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「積少成多」！每次留起一部分存入錢罌同記帳，慢慢就會達成大目標，買到真正有價值嘅圖書！",
+                                              "en":  "Little by little adds up! Setting aside a portion in your piggy bank and tracking it helps you achieve meaningful goals."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-03",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一校園生活與守規）/ MO DSEDJ 學校規則與群體合作",
+                          "thinkingSkill":  "理解校規背後目的（保障課室學習秩序與安全）",
+                          "visualEmoji":  "🏫🔔✋🧑‍🏫🪑",
+                          "prompt":  {
+                                         "zh-Hant":  "小息鐘聲響完返到課室，老師講緊重要嘅功課要求，但你想問一個問題，應該點做先符合小一課室規則？",
+                                         "en":  "Recess is over and the teacher is explaining an important homework task in class. You have a question—what follows Primary 1 classroom rules?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "上堂時老師講緊重要嘅功課要求，如果你想問問題，應該點做先符合課室規則？",
+                                             "en":  "During class, the teacher is explaining homework and you have a question. What follows classroom rules?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻企起身大叫打斷老師說話",
+                                                          "拍隔離同學膊頭大聲傾偈",
+                                                          "先安靜專心聽老師講完，再舉手等老師點名先禮貌發問",
+                                                          "唔理老師自己攞玩具出嚟玩"
+                                                      ],
+                                          "en":  [
+                                                     "Stand up and shout to interrupt the teacher",
+                                                     "Tap your neighbor and chat loudly",
+                                                     "Listen quietly first, then raise your hand and wait to be called on",
+                                                     "Ignore the teacher and play with a toy"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "先舉手後發言，唔止係尊重老師同同學聽課嘅權利，亦都可以令課室保持安靜清晰，大家聽得更明白！",
+                                              "en":  "Listening first and raising your hand respects everyone\u0027s chance to hear clearly and keeps the classroom calm!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-04",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一團隊合作與包容）/ MO DSEDJ 群體協作精神",
+                          "thinkingSkill":  "團隊分工與接納不同能力同學",
+                          "visualEmoji":  "🎨📜👧👦👦👧🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "常識／人文課分組做「社區地圖壁報」，組入面小琪畫畫好靚但寫字慢，小浩寫字靚但唔太識畫畫，你最擅長剪貼。點樣合作先做到最出色嘅壁報？",
+                                         "en":  "Your group is making a \"Neighborhood Map\" poster. Kei draws well, Ho writes neatly, and you are great at cutting and pasting. How should your team work together?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "分組做社區地圖壁報，小琪擅長畫畫，小浩擅長寫字，你擅長剪貼。點樣合作先做到最出色嘅壁報？",
+                                             "en":  "For your group Neighborhood Map poster, Kei draws well, Ho writes neatly, and you cut and paste well. How should your team work together?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "嫌棄小琪寫字慢，叫佢坐喺埋一邊唔准參與",
+                                                          "大家爭住全部只係畫畫，冇人負責寫字",
+                                                          "自己一個人搶晒全部工作嚟做，唔俾組員掂",
+                                                          "大家商量分工合作：各展所長又互相鼓勵，一齊完成屬於全組嘅壁報"
+                                                      ],
+                                          "en":  [
+                                                     "Leave Kei out because she writes slowly",
+                                                     "Argue because everyone only wants to draw",
+                                                     "Grab all the work yourself and stop teammates from helping",
+                                                     "Discuss and share roles so everyone uses their strengths and encourages each other"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "每個人都有自己嘅強項！團隊合作就係欣賞組員優點、公平分工、互相幫忙，合力做出比一個人更精彩嘅作品！",
+                                              "en":  "Every teammate has unique strengths! Fairly sharing roles and cheering each other on creates teamwork magic."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-05",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一健康生活與護眼）/ MO DSEDJ 科學使用電子產品",
+                          "thinkingSkill":  "健康自覺與螢幕時間管理",
+                          "visualEmoji":  "📱👀⏱️🌳🚶‍♂️",
+                          "prompt":  {
+                                         "zh-Hant":  "用完平板電腦做完 20 分鐘學習練習之後，為咗保護小一開始換書字變多嘅雙眼，應該點做最健康？",
+                                         "en":  "After finishing a 20-minute learning activity on a tablet, what is the healthiest thing to do to protect your eyes?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用平板電腦做完二十分鐘學習練習之後，為咗保護雙眼，應該點做最健康？",
+                                             "en":  "After using a tablet for 20 minutes to learn, what is the healthiest choice for your eyes?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "停落嚟望遠處綠色植物休息雙眼，或者出去散步跳繩郁動身體",
+                                                          "繼續打多兩個鐘手機遊戲唔眨眼",
+                                                          "熄咗盞房燈匿喺被竇近距離睇平板",
+                                                          "趴喺床上面貼近個螢幕繼續睇卡通"
+                                                      ],
+                                          "en":  [
+                                                     "Take a break to look at distant green trees or go move your body outside",
+                                                     "Play two more hours of video games without blinking",
+                                                     "Turn off room lights and watch closely under the blanket",
+                                                     "Lie flat on your bed holding the screen inches from your face"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "記住護眼好習慣「每用 20 分鐘螢幕，望遠處至少 20 秒休息」！保持光線充足同適當距離，再多做戶外活動，近視就唔易搵上門！",
+                                              "en":  "Follow the 20-20-20 rule: rest your eyes by looking far away after 20 minutes of screen time, and enjoy active play in bright light!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-06",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一作息與睡眠健康）/ MO DSEDJ 良好作息規律",
+                          "thinkingSkill":  "睡眠衛生與日間精神表現的因果關係",
+                          "visualEmoji":  "🌙🕘🛏️💤☀️🏃‍♂️",
+                          "prompt":  {
+                                         "zh-Hant":  "小一生每日需要約 9 至 11 小時充足睡眠先有精神上堂同長高。如果聽朝 7 點要起身返學，夜晚大約幾點開始刷牙上床瞓覺最合適？",
+                                         "en":  "Primary 1 students need about 9 to 11 hours of sleep to grow tall and stay alert in class. If you wake up at 7:00 a.m. for school, what is the best bedtime?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小一生需要充足睡眠先有精神同長高。如果聽朝七點要起身返學，夜晚大約幾點刷牙上床瞓覺最合適？",
+                                             "en":  "Primary 1 kids need plenty of sleep to grow and focus. If you wake up at 7 a.m., when is the healthiest bedtime?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "夜晚 11 點半睇完電視先去刷牙",
+                                                          "夜晚 9 點左右刷好牙上床熄燈休息（唔喺床度睇手機）",
+                                                          "半夜 1 點打完機先瞓",
+                                                          "朝早 6 點先開始瞓一陣"
+                                                      ],
+                                          "en":  [
+                                                     "Watch TV until 11:30 p.m. before brushing",
+                                                     "Brush teeth and go to bed with lights off around 9:00 p.m. without screens",
+                                                     "Play games until 1:00 a.m.",
+                                                     "Stay awake all night until 6:00 a.m."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "由夜晚 9 點瞓到朝早 7 點剛剛好有 10 小時優質睡眠！早睡早起令大腦記憶力更好、心情更開朗，仲有助身體分泌生長激素長高高！",
+                                              "en":  "Sleeping from 9 p.m. to 7 a.m. gives you 10 solid hours of rest—helping your brain remember what you learn and your body grow strong!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-07",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一認識社區設施）/ MO DSEDJ 社區機構功能辨識",
+                          "thinkingSkill":  "社區機構配對（區分診所、郵局、圖書館與消防局功能）",
+                          "visualEmoji":  "🏥📚✉️🚒🏘️",
+                          "prompt":  {
+                                         "zh-Hant":  "社區入面有唔同設施服務市民。如果你想免費借多幾本故事書返屋企睇，同時又想將畫好嘅中秋心意卡寄俾澳門嘅表哥，應該分別去邊兩個社區設施？",
+                                         "en":  "Neighborhood facilities serve different needs. If you want to borrow storybooks for free AND mail a Mid-Autumn card to your cousin in Macau, which two facilities should you visit?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "如果你想免費借故事書返屋企睇，又想將心意卡寄俾澳門嘅表哥，應該分別去邊兩個社區設施？",
+                                             "en":  "If you want to borrow storybooks for free and mail a card to your cousin in Macau, which two places should you visit?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "超級市場 同 消防局",
+                                                          "社區診所 同 街市",
+                                                          "公共圖書館 同 郵政局",
+                                                          "體育館 同 銀行"
+                                                      ],
+                                          "en":  [
+                                                     "Supermarket and fire station",
+                                                     "Health clinic and wet market",
+                                                     "Public library and post office",
+                                                     "Sports centre and bank"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "公共圖書館俾市民免費借閱圖書知識，郵政局就幫我哋貼郵票寄信同包裹俾遠方親友，兩者都係社區好幫手！",
+                                              "en":  "Public libraries lend out books for free, and post offices deliver stamped letters and parcels to loved ones!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-08",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一認識本地公共交通）/ MO DSEDJ 社區交通與環保出行",
+                          "thinkingSkill":  "認識港澳公共交通工具與乘車常識",
+                          "visualEmoji":  "🚋🚇🚌⛴️💳",
+                          "prompt":  {
+                                         "zh-Hant":  "在香港用「八達通」或者在澳門用「澳門通」搭公共交通工具非常方便！以下邊一項關於乘搭本地公共交通（如港鐵、巴士、電車或輕軌）嘅講法最正確？",
+                                         "en":  "Using an Octopus card in Hong Kong or a Macau Pass in Macau makes riding transit super easy! Which statement about riding local public transport is true?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺香港用八達通或者澳門用澳門通搭公共交通好方便！以下邊一項乘搭公共交通嘅講法最正確？",
+                                             "en":  "Using an Octopus card or Macau Pass makes transit easy! Which statement about riding local public transport is correct?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "入閘拍卡之後唔使出閘，直接跨過閘機就得",
+                                                          "喺巴士上層站立同跑來跑去非常安全",
+                                                          "落車唔使提早撳鐘，大叫司機即刻煞車就得",
+                                                          "上車拍卡付費、緊握扶手或坐好扣安全帶，落巴士前預早按落車鐘通知車長"
+                                                      ],
+                                          "en":  [
+                                                     "Just jump over the ticket gate without tapping your card",
+                                                     "Standing and running on the upper deck of a double-decker bus is safe",
+                                                     "Never press the stop bell; just shout when you want off",
+                                                     "Tap your card to pay, hold handrails or buckle up safely, and press the stop bell before your bus stop"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "乘搭公共交通要拍卡付車資、企穩坐好確保安全，落巴士前早少少按鐘通知車長，做個守規矩又獨立嘅小學生！",
+                                              "en":  "Tapping your transit card, staying seated or holding handrails, and pressing the bell early before your stop keeps every journey safe and smooth!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-09",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一認識社區健康服務）/ MO DSEDJ 求醫與健康社區",
+                          "thinkingSkill":  "緊急與日常醫療設施分辨",
+                          "visualEmoji":  "🩹🌡️👩‍⚕️🏥🚑",
+                          "prompt":  {
+                                         "zh-Hant":  "以下邊種情況應該帶小朋友去一般家庭醫生「診所」睇病，而唔好霸佔醫院「急症室」或者亂打 999 叫救護車？",
+                                         "en":  "In which situation should you visit a regular family clinic rather than taking up the hospital Emergency Room or calling an ambulance?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "以下邊種情況應該去一般家庭醫生診所睇病，而唔好霸佔醫院急症室資源？",
+                                             "en":  "Which situation belongs at a regular family clinic instead of the hospital Emergency Room?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "輕微流鼻水、有少少咳，精神仲好好但想醫生檢查一下",
+                                                          "突然嚴重跌傷流好多血或者呼吸困難",
+                                                          "發高燒抽筋昏迷不醒",
+                                                          "唔小心誤吞危險化學清潔劑"
+                                                      ],
+                                          "en":  [
+                                                     "A mild runny nose and light cough when you still feel energetic and just need a checkup",
+                                                     "A serious fall with heavy bleeding or trouble breathing",
+                                                     "High fever with fainting or seizures",
+                                                     "Accidentally swallowing harmful cleaner"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "醫院急症室同救護車係留俾危急重症病人搶救生命嘅！輕微傷風感冒去普通科診所，就可以把珍貴急救資源留俾最危急嘅人。",
+                                              "en":  "Hospital Emergency Rooms and ambulances save lives in urgent crises! Going to a neighborhood clinic for mild colds keeps emergency care free for critical patients."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-10",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一中華傳統節日與故事）/ MO DSEDJ 端午節文化意義",
+                          "thinkingSkill":  "傳統節日文化根源理解（端午節敬愛國詩人與習俗）",
+                          "visualEmoji":  "🐉🛶🍙🌊📜",
+                          "prompt":  {
+                                         "zh-Hant":  "每年農曆五月初五係端午節，除咗扒龍舟同食糉子之外，大家其實係為咗紀念古代邊一位忠誠愛國嘅偉大詩人？",
+                                         "en":  "The Dragon Boat Festival falls on the 5th day of the 5th lunar month. Besides racing dragon boats and eating zongzi, which ancient patriotic poet does this festival remember?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "每年農曆五月初五端午節，除咗扒龍舟同食糉子，仲係為咗紀念古代邊一位愛國詩人？",
+                                             "en":  "Besides dragon boat racing and zongzi, which ancient patriotic poet is remembered during the Dragon Boat Festival?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "嫦娥",
+                                                          "屈原",
+                                                          "孫悟空",
+                                                          "花木蘭"
+                                                      ],
+                                          "en":  [
+                                                     "Chang\u0027e",
+                                                     "Qu Yuan",
+                                                     "Sun Wukong (Monkey King)",
+                                                     "Hua Mulan"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "端午節紀念愛國詩人屈原！傳說以前百姓划船落水搵佢，又掉糉子入江唔想魚蝦咬到佢，後來就變成今日嘅龍舟競渡同食糉習俗啦。",
+                                              "en":  "Dragon Boat Festival honors the poet Qu Yuan! Legend says villagers raced boats and tossed rice dumplings into the river to protect him."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-11",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一中華傳統節慶寓意）/ MO DSEDJ 農曆新年文化",
+                          "thinkingSkill":  "理解傳統節慶習俗背後的象徵意義",
+                          "visualEmoji":  "🧧🧨🍊🐟👨‍👩‍👧‍👦",
+                          "prompt":  {
+                                         "zh-Hant":  "香港同澳門家庭過農曆新年時，屋企人會一齊食團年飯、貼紅色揮春，仲會擺大桔同煮一條魚（留少少唔食晒）。呢啲習俗代表咩美好祝願？",
+                                         "en":  "During Lunar New Year in Hong Kong and Macau, families share reunion dinner, hang red fai chun banners, display tangerines, and leave part of a whole fish uneaten. What do these traditions symbolize?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "過農曆新年時食團年飯、貼紅色揮春、擺大桔同煮魚，呢啲習俗代表咩美好祝願？",
+                                             "en":  "Why do families eat reunion dinner, hang red fai chun, and display tangerines and fish at Lunar New Year?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為屋企多到放唔落紅色紙",
+                                                          "為咗令屋企變得好嘈吵",
+                                                          "象徵一家團圓、「大吉大利」同「年年有餘」嘅好意頭",
+                                                          "代表唔可以同親戚朋友見面"
+                                                      ],
+                                          "en":  [
+                                                     "Just to use up extra red paper",
+                                                     "To make the home as noisy as possible",
+                                                     "Good wishes for family togetherness, great luck (tangerines), and plenty every year (fish)",
+                                                     "To avoid visiting relatives"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「桔」同「吉」同音代表大吉大利，「魚」同「餘」同音代表年年有餘，團年飯就象徵一家齊整幸福，滿滿都係祝福！",
+                                              "en":  "In Chinese, \"tangerine\" sounds like luck and \"fish\" sounds like abundance—bringing warm blessings of family unity and plenty for the new year!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-12",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一愛護校園與公物）/ MO DSEDJ 愛護學校環境",
+                          "thinkingSkill":  "公民責任實踐（愛護學校資源與課室整潔）",
+                          "visualEmoji":  "🏫🪑🧽🧹👦👧",
+                          "prompt":  {
+                                         "zh-Hant":  "做完小息或者美勞堂後，見到自己張書枱同地下有少少紙屑，老師又準備轉下一堂，作為負責任嘅小一生應該點做？",
+                                         "en":  "After craft time or recess, you spot tiny paper scraps on your desk and under your chair right before the next lesson. What should a responsible Primary 1 student do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "美勞堂後見到自己書枱同地下有紙屑，作為負責任嘅小一生應該點做？",
+                                             "en":  "After craft time, you notice paper scraps on your desk and floor. What should a responsible Primary 1 student do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "用腳踢去隔離同學位下面",
+                                                          "等學校校工姨姨放學先掃，自己完全唔理",
+                                                          "將紙屑塞入書枱抽屜最入面",
+                                                          "用一分鐘即刻執起紙屑掉入回收箱或垃圾桶，擺好椅子預備上堂"
+                                                      ],
+                                          "en":  [
+                                                     "Kick the scraps under your neighbor\u0027s desk",
+                                                     "Leave them for the school janitor after school",
+                                                     "Stuff the scraps deep inside your desk drawer",
+                                                     "Take one minute to pick them up into the bin and push your chair in neatly"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「自己地方自己執」！唔推卸俾校工姨姨，保持課室整潔既體貼人又令大家上堂更舒服！",
+                                              "en":  "Taking care of your own space respects the school cleaners and keeps the classroom pleasant for everyone!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-13",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一惜食與感恩）/ MO DSEDJ 珍惜食物資源",
+                          "thinkingSkill":  "因果連結（明白食物得來不易與減少廚餘）",
+                          "visualEmoji":  "🌾👨‍🌾➡️🍚🍲👧",
+                          "prompt":  {
+                                         "zh-Hant":  "學校午膳時間，姨姨分飯菜俾你。點樣做先係尊重農夫、廚師同減少浪費食物嘅「惜食小先鋒」？",
+                                         "en":  "At school lunch, the canteen auntie serves your meal. How can you be a \"Food-Saving Champion\" who respects farmers and chefs?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校午膳時間，點樣做先係尊重農夫同廚師、減少浪費嘅惜食小先鋒？",
+                                             "en":  "At school lunch, how can you be a Food-Saving Champion who respects farmers and chefs?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "量力而為叫啱自己食量嘅「少飯／正常份量」，唔偏食並且盡力食清光",
+                                                          "明明食唔晒都要叫超大份，食兩啖就倒落廚餘桶",
+                                                          "見到綠色蔬菜就全部夾出嚟掉咗去",
+                                                          "同同學玩拋飯粒"
+                                                      ],
+                                          "en":  [
+                                                     "Ask for a portion size you can finish, try veggies too, and eat cleanly without wasting",
+                                                     "Ask for a huge portion, take two bites, and dump the rest",
+                                                     "Throw all the green vegetables straight into the bin",
+                                                     "Throw grains of rice at classmates for fun"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "每一粒米都要經過農夫辛苦耕種同煮食人員用心烹調！食幾多叫幾多、盡量食清光，既健康又愛護地球。",
+                                              "en":  "Every grain of rice takes hard work from farmers and cooks! Taking only what you can finish honors their work and cuts waste."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-14",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一誠實與網購／金錢誠信）/ MO DSEDJ 誠信與公平",
+                          "thinkingSkill":  "金錢誠信與同理心（多找零錢時的誠實選擇）",
+                          "visualEmoji":  "🛒💵🪙😲➡️🙏",
+                          "prompt":  {
+                                         "zh-Hant":  "你幫爸爸去屋苑士多買一支 10 元鮮奶，俾咗一張 20 元紙幣，但忙到一頭煙嘅老闆娘唔小心找多咗一個 10 元銀仔俾你（找咗 20 元）。你應該點做？",
+                                         "en":  "You buy a $10 carton of milk at the corner shop with a $20 note, and the busy shopkeeper accidentally gives you $20 change ($10 too much). What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你買十元鮮奶俾咗二十元，但忙碌嘅老闆娘唔小心找多咗十元俾你。你應該點做？",
+                                             "en":  "You pay $20 for $10 milk, and the busy shopkeeper accidentally gives you $10 extra in change. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻收埋落袋好似執到寶咁走人",
+                                                          "有禮貌即刻退返多出嘅 10 元俾老闆娘，講：「姨姨，你找多咗錢呀！」",
+                                                          "用多出嚟嗰 10 元即刻去買糖果食",
+                                                          "同朋友誇耀自己好好運賺咗 10 元"
+                                                      ],
+                                          "en":  [
+                                                     "Pocket it fast and run off like you found treasure",
+                                                     "Politely return the extra $10 right away and say, \"Excuse me, you gave me too much change!\"",
+                                                     "Spend the extra $10 on candy immediately",
+                                                     "Brag to friends that you got lucky"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「路不拾遺、不貪小便宜」係做人最可貴嘅誠實品德！士多老闆娘賺錢好辛苦，退還多找嘅錢既誠實又有同理心。",
+                                              "en":  "Returning extra change shows true honesty and fairness! Small shopkeepers work hard, and doing the right thing feels awesome."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-15",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一多元共融與友愛）/ MO DSEDJ 尊重與關愛同學",
+                          "thinkingSkill":  "同理心與包容（接納新來港／新同學或不同文化朋友）",
+                          "visualEmoji":  "🏫👦🏽👋😊🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "班上面轉來一位新同學，佢啱啱從外地搬嚟香港／澳門，廣東話仲講得唔太流利，小息時一個人坐喺位好緊張。你點做最好？",
+                                         "en":  "A new classmate just moved to Hong Kong/Macau and does not speak Cantonese fluently yet. During recess, they sit alone looking nervous. What is the kindest thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "班上面嚟咗一位新同學，佢廣東話仲講得唔太流利，小息時一個人坐喺度好緊張。你點做最好？",
+                                             "en":  "A new classmate who is still learning the local language sits alone nervously at recess. What is the kindest choice?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "笑佢講嘢口音唔標準",
+                                                          "唔理佢，只同原本熟嘅朋友玩",
+                                                          "主動微笑行埋去介紹自己，用簡單說話或動作邀請佢一齊參觀課室同玩遊戲",
+                                                          "叫大家唔好同佢一組"
+                                                      ],
+                                          "en":  [
+                                                     "Laugh at their accent",
+                                                     "Ignore them and only play with old friends",
+                                                     "Walk over with a smile, introduce yourself, and kindly invite them to join a game or tour the class",
+                                                     "Tell everyone not to pick them for groups"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "去到陌生新環境邊個都會緊張！一個友善嘅微笑同邀請，就可以幫新同學更快融入班級，學會尊重同包容不同背景嘅朋友。",
+                                              "en":  "Being new anywhere feels scary! A warm smile and invitation helps your new classmate feel welcome and respected."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-16",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一中華傳統節慶：中秋團圓）/ MO DSEDJ 中華文化傳承",
+                          "thinkingSkill":  "文化故事與家庭價值連結（中秋節感恩團聚）",
+                          "visualEmoji":  "🌕🍵🥮🏮👨‍👩‍👧‍👦",
+                          "prompt":  {
+                                         "zh-Hant":  "中秋節夜晚除咗食月餅同玩燈籠，點解大家成日將成個大圓月餅切開，每人分一舊一齊圍住賞月食？",
+                                         "en":  "On Mid-Autumn night, besides eating mooncakes and carrying lanterns, why do families slice a big round mooncake into pieces for everyone to share together?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "中秋節點解大家成日將一個大圓月餅切開，每人分一舊一齊圍住賞月食？",
+                                             "en":  "Why do families slice a big round mooncake into pieces to share together on Mid-Autumn Festival?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為切碎咗會變大個啲",
+                                                          "因為月餅太硬一定要切爛先咬到",
+                                                          "因為唔想其他人見到入面有蛋黃",
+                                                          "象徵「分享」與「一家團圓」，亦避免一次食太多太膩"
+                                                      ],
+                                          "en":  [
+                                                     "Because slicing it makes the mooncake grow bigger",
+                                                     "Because mooncakes are too hard to bite whole",
+                                                     "To hide the salted egg yolk inside",
+                                                     "It symbolizes sharing and family reunion, while keeping portions healthy too"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "圓圓嘅月餅代表團圓，大家切開你一啖我一啖互相分享，既感受到家人之間嘅愛，又唔會一次食太甜膩！",
+                                              "en":  "Sharing slices of a round mooncake symbolizes family unity and care—and keeps sweet portions just right for kids!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-17",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一理財＋感恩綜合應用）/ MO DSEDJ 零用錢規劃與孝親",
+                          "thinkingSkill":  "P1 學年綜合應用：結合需要vs想要、儲蓄預算與感恩心意",
+                          "visualEmoji":  "💰🧮🎂👵💐💝",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】母親節就快到，你有 40 元儲起咗嘅零用錢。你想用 30 元買一束康乃馨或自己整張免費靚心意卡送俾媽媽，但同時同學仔約你用 35 元買最新玩具卡。邊個決定最展現理財智慧同感恩心？",
+                                         "en":  "[Challenge] Mother\u0027s Day is coming and you have $40 saved. You think about buying a $30 carnation bouquet (or making a free handmade card) for Mom, while friends invite you to spend $35 on new trading cards. Which choice shows smart budgeting AND gratitude?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！母親節就快到，你有四十元儲蓄，又想買花或整心意卡送俾媽媽，又俾最新玩具卡吸引。邊個決定最展現理財智慧同感恩心？",
+                                             "en":  "Challenge! You have $40 saved before Mother\u0027s Day. You want to thank Mom, yet trading cards tempt you. Which choice shows smart budgeting and gratitude?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "優先揀用心整一張免費手作感恩卡（或買一枝小花配手寫信）答謝媽媽辛勞，剩低嘅錢留起儲蓄或遲啲再計劃，唔盲目跟風買玩具卡",
+                                                          "用晒 35 元買玩具卡俾自己玩，同媽媽講「冇錢買禮物」",
+                                                          "問媽媽攞多 50 元，等自己既買玩具卡又買花",
+                                                          "因為唔夠錢買晒兩樣，發脾氣唔慶祝母親節"
+                                                      ],
+                                          "en":  [
+                                                     "Prioritize gratitude by crafting a heartfelt handmade card (or a small flower with a note) for Mom and keeping the extra savings instead of impulse-buying cards",
+                                                     "Spend $35 on trading cards for yourself and tell Mom you ran out of money",
+                                                     "Ask Mom for another $50 so you can buy both",
+                                                     "Get grumpy and skip celebrating Mother\u0027s Day"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "心意唔係用價錢衡量！懂得抵住「想要」玩具嘅誘惑，將時間同零用錢優先留俾感恩行動同儲蓄，係好成熟嘅 P1 理財與孝心表現！",
+                                              "en":  "Love isn\u0027t measured by price! Resisting impulse wants, crafting a meaningful gift, and saving wisely shows true P1 maturity and gratitude."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-18",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一生活作息與團隊責任）/ MO DSEDJ 自我管理綜合實踐",
+                          "thinkingSkill":  "P1 學年綜合應用：結合健康作息、螢幕控制與小隊責任",
+                          "visualEmoji":  "⚽🏫📺⏰💤➡️🏆",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】聽朝學校舉辦小一春季運動日，你係「四人接力跑」最後一棒隊員！今晚食完飯後仲有半小時自由時間，點安排最幫到明日發揮同負起團隊責任？",
+                                         "en":  "[Challenge] Tomorrow morning is your Primary 1 Sports Day, and you are the anchor runner in the 4-person relay team! After dinner tonight, you have 30 minutes of free time. What plan best supports your team?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！聽朝學校舉辦運動日，你係四人接力跑隊員！今晚食完飯後仲有半小時自由時間，點安排最負起團隊責任？",
+                                             "en":  "Challenge! Tomorrow is Sports Day and you run in the 4-person relay! How should you spend tonight\u0027s 30 minutes of free time to support your team?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "睇動畫片睇到深夜 11 點，聽朝眼瞓先算",
+                                                          "預先擺好明日運動衫、波鞋同大水壺，輕鬆伸展筋骨後準時 9 點上床瞓足覺，養足精神為團隊全力奔跑",
+                                                          "猛飲幾罐汽水同食一大包薯片當宵夜",
+                                                          "唔執書包同運動衫，朝早先急急腳搵唔齊嘢"
+                                                      ],
+                                          "en":  [
+                                                     "Watch cartoons until 11 p.m. and worry about being sleepy tomorrow",
+                                                     "Lay out your PE uniform, sneakers, and water bottle, do gentle stretches, and sleep on time at 9 p.m. so you are energized for your team",
+                                                     "Drink cans of soda and eat a big bag of chips before bed",
+                                                     "Skip packing your gear until the morning rush"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "做一個負責任嘅隊員，前一日就已經開始準備！整理好裝備加埋早睡養足體力，明日先唔會遲到或唔精神而影響全隊！",
+                                              "en":  "Great teammates prepare the night before! Packing your gear and getting full sleep ensures you arrive sharp, rested, and ready for the relay."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-19",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一社區設施與乘車安全）/ MO DSEDJ 社區探索與公德心",
+                          "thinkingSkill":  "P1 學年綜合應用：結合社區地圖路線、乘車禮儀與助人精神",
+                          "visualEmoji":  "📚🚇👩‍👧‍👦💺🏥🙏",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】星期日你同媽媽搭港鐵／巴士去完「公共圖書館」還書，回程時你手抱兩本新借嘅厚故事書，見到旁邊一位手抱小嬰兒嘅媽媽企喺度。以下邊個處理最周到？",
+                                         "en":  "[Challenge] On Sunday after returning books at the public library, you ride the MTR/bus home holding two thick new storybooks when a mom carrying a baby stands beside you. What is the most thoughtful response?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！你搭車回程時手抱兩本新借嘅故事書，見到旁邊一位抱住嬰兒嘅媽媽企喺度。邊個處理最周到？",
+                                             "en":  "Challenge! Riding home from the library holding two heavy storybooks, you see a mom holding a baby standing nearby. What is the best response?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "覺得自己本故事書好重，唔讓座俾抱嬰兒嘅媽媽",
+                                                          "起身讓座時將圖書館啲書隨手放喺地下俾人踩",
+                                                          "先將圖書穩妥放回書包背好騰出雙手，再禮貌起身讓座俾抱嬰兒嘅媽媽，自己用隻手扶實安全扶手",
+                                                          "喺座位上面大聲拆書包睇書唔理周圍"
+                                                      ],
+                                          "en":  [
+                                                     "Stay seated because your two books feel heavy",
+                                                     "Stand up and drop the library books onto the dirty floor",
+                                                     "Pack the books safely into your backpack to free your hands, politely offer your seat to the mom, and hold the handrail firmly",
+                                                     "Stay seated and read loudly without noticing anyone"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "將書本放好入書包保護公物，空出雙手先安全扶實扶手再讓座俾有需要人士，照顧到安全、愛惜圖書同關愛他人三個方面，滿分！",
+                                              "en":  "Packing the library books protects public property, freeing your hands to hold the handrail safely while offering your seat—three thoughtful habits in one!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P1-20",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Grade 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文（小一中華文化與感恩實踐）/ MO DSEDJ 傳統文化與家庭關愛",
+                          "thinkingSkill":  "P1 學年綜合應用：連結傳統節日精神、家庭感恩與團隊分擔",
+                          "visualEmoji":  "🏮🥟🍵👵👴👧🤝❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "【挑戰題】冬至或者農曆新年前夕，屋企大人要大掃除、買餸又煮團圓飯，忙得不可開交。以下邊一個行動最體現中華節日「敬老、團圓、感恩」嘅真正精神？",
+                                         "en":  "[Challenge] Right before Winter Solstice or Lunar New Year, the grown-ups at home are super busy cleaning, shopping, and cooking reunion dinner. Which action best shows the true spirit of filial care, unity, and gratitude?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "挑戰題！冬至或者農曆新年前夕，屋企大人忙住大掃除同煮團圓飯。邊個行動最體現敬老、團圓同感恩嘅真正精神？",
+                                             "en":  "Challenge! Before Winter Solstice or Lunar New Year, grown-ups are busy cleaning and cooking reunion dinner. Which action best shows family unity and gratitude?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "只顧住問「今晚有冇利是同新玩具收」，完全唔幫手",
+                                                          "喺廚房門口跑嚟跑去差啲撞倒端湯嘅爸爸",
+                                                          "只肯執自己件玩具，唔理公公婆婆需要幫手",
+                                                          "主動清理自己書枱、幫手抹矮茶几同擺筷子，倒杯暖茶俾忙碌嘅長輩並講聲「辛苦晒，節日快樂」"
+                                                      ],
+                                          "en":  [
+                                                     "Only ask about red packets and new toys without lifting a finger",
+                                                     "Run near the kitchen doorway while Dad carries hot soup",
+                                                     "Refuse to help Grandma and Grandpa with anything",
+                                                     "Tidy your own desk, wipe the low table, set out chopsticks, and offer a warm cup of tea to elders with a heartfelt \"Thank you!\""
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "傳統節日最珍貴嘅唔止係美食同利是，而係一家人齊心分擔、敬愛長輩、彼此感恩嘅溫暖情誼！做到呢啲，你已經係超出色嘅小一好孩子！",
+                                              "en":  "Traditional festivals aren\u0027t just about treats—they\u0027re about sharing chores, honoring elders, and expressing gratitude together as a family!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

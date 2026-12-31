@@ -1,614 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "english",
-  "subjectName": {
-    "zh-Hant": "英文",
-    "en": "English"
-  },
-  "grade": "K1",
-  "level": 1,
-  "age": 3,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K1 英語生活啟蒙）",
-  "questions": [
-    {
-      "id": "ENG-K1-01",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（日常問候）",
-      "thinkingSkill": "社交問候與情境配對",
-      "visualEmoji": "👋😊🏫",
-      "prompt": {
-        "zh-Hant": "返到幼稚園門口見到好朋友，微笑揮手用英文應該點打招呼？",
-        "en": "You see your friend at the school gate and wave with a big smile. What do you say?"
-      },
-      "speechText": {
-        "zh-Hant": "返到幼稚園門口見到好朋友，微笑揮手用英文應該點打招呼？",
-        "en": "You see your friend at the school gate and wave with a big smile. What do you say?"
-      },
-      "options": {
-        "zh-Hant": ["Thank you!", "Hello!", "Bye-bye!"],
-        "en": ["Thank you!", "Hello!", "Bye-bye!"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "見到朋友揮手打招呼，講「Hello!」就最親切有禮貌！",
-        "en": "When we meet a friend, we smile and say Hello!"
-      }
-    },
-    {
-      "id": "ENG-K1-02",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（道別用語）",
-      "thinkingSkill": "離別情境與禮貌表達",
-      "visualEmoji": "👋👵🏠",
-      "prompt": {
-        "zh-Hant": "探完婆婆準備返屋企啦，同婆婆揮手講再見，英文應該點講？",
-        "en": "It is time to go home after visiting Grandma. What do you say as you wave?"
-      },
-      "speechText": {
-        "zh-Hant": "探完婆婆準備返屋企啦，同婆婆揮手講再見，英文應該點講？",
-        "en": "It is time to go home after visiting Grandma. What do you say as you wave?"
-      },
-      "options": {
-        "zh-Hant": ["Hello!", "Apple!", "Bye-bye!"],
-        "en": ["Hello!", "Apple!", "Bye-bye!"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "準備離開同家人講再見，講「Bye-bye!」最啱啦！",
-        "en": "When it is time to leave, we wave and say Bye-bye!"
-      }
-    },
-    {
-      "id": "ENG-K1-03",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（禮貌道謝）",
-      "thinkingSkill": "感恩表達與社交禮儀",
-      "visualEmoji": "🥧😊🙏",
-      "prompt": {
-        "zh-Hant": "媽媽買咗一個香噴噴嘅蛋撻俾你食，你應該同媽媽講邊句英文？",
-        "en": "Mom gives you a warm, yummy egg tart. What polite words do you say?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽買咗一個香噴噴嘅蛋撻俾你食，你應該同媽媽講邊句英文？",
-        "en": "Mom gives you a warm, yummy egg tart. What polite words do you say?"
-      },
-      "options": {
-        "zh-Hant": ["Thank you!", "Bye-bye!", "Red!"],
-        "en": ["Thank you!", "Bye-bye!", "Red!"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "收到媽媽嘅點心或者禮物，記得講「Thank you!」多謝佢呀！",
-        "en": "When someone gives us something nice, we say Thank you!"
-      }
-    },
-    {
-      "id": "ENG-K1-04",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "圖像觀察與動物名稱配對",
-      "visualEmoji": "🐶🌳",
-      "prompt": {
-        "zh-Hant": "喺公園草地見到一隻搖緊尾巴嘅可愛小狗，英文應該點講？",
-        "en": "Look at the cute puppy wagging its tail in the park! Which word matches it?"
-      },
-      "speechText": {
-        "zh-Hant": "喺公園草地見到一隻搖緊尾巴嘅可愛小狗，英文應該點講？",
-        "en": "Look at the cute puppy wagging its tail in the park! Which word matches it?"
-      },
-      "options": {
-        "zh-Hant": ["Cat", "Dog", "Fish"],
-        "en": ["Cat", "Dog", "Fish"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "汪汪叫、搖尾巴嘅小狗英文係「Dog」呀！",
-        "en": "A puppy that barks woof-woof is a Dog!"
-      }
-    },
-    {
-      "id": "ENG-K1-05",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "聲音線索與動物詞彙聯想",
-      "visualEmoji": "🐱🥛",
-      "prompt": {
-        "zh-Hant": "「喵～」士多門口有隻白色小貓曬太陽，小貓嘅英文係咩呀？",
-        "en": "Meow! A little white kitty is napping in the sun. What is this animal?"
-      },
-      "speechText": {
-        "zh-Hant": "喵，士多門口有隻白色小貓曬太陽，小貓嘅英文係咩呀？",
-        "en": "Meow! A little white kitty is napping in the sun. What is this animal?"
-      },
-      "options": {
-        "zh-Hant": ["Bird", "Dog", "Cat"],
-        "en": ["Bird", "Dog", "Cat"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "會「喵喵叫」嘅小貓英文就係「Cat」！",
-        "en": "The furry friend that says meow is a Cat!"
-      }
-    },
-    {
-      "id": "ENG-K1-06",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "自然觀察與詞彙配對",
-      "visualEmoji": "🐦🎶🌳",
-      "prompt": {
-        "zh-Hant": "朝早行過公園大樹，聽到樹上面有小鳥「吱吱喳喳」唱歌，小鳥英文點講？",
-        "en": "Tweet, tweet! You hear a little bird singing up in the tree. Which word is it?"
-      },
-      "speechText": {
-        "zh-Hant": "朝早行過公園大樹，聽到樹上面有小鳥吱吱喳喳唱歌，小鳥英文點講？",
-        "en": "Tweet, tweet! You hear a little bird singing up in the tree. Which word is it?"
-      },
-      "options": {
-        "zh-Hant": ["Bird", "Cat", "Fish"],
-        "en": ["Bird", "Cat", "Fish"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "有翼識飛、喺樹上唱歌嘅小鳥英文係「Bird」！",
-        "en": "A feathered friend that flies and sings in the tree is a Bird!"
-      }
-    },
-    {
-      "id": "ENG-K1-07",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "生活場景與動物辨識",
-      "visualEmoji": "🐟💧",
-      "prompt": {
-        "zh-Hant": "去茶樓或者金魚街見到水缸入面有條游嚟游去嘅小魚，英文係咩？",
-        "en": "Splash! Look at the little fish swimming in the water tank. Which word matches it?"
-      },
-      "speechText": {
-        "zh-Hant": "去茶樓或者金魚街見到水缸入面有條游嚟游去嘅小魚，英文係咩？",
-        "en": "Splash! Look at the little fish swimming in the water tank. Which word matches it?"
-      },
-      "options": {
-        "zh-Hant": ["Dog", "Fish", "Bird"],
-        "en": ["Dog", "Fish", "Bird"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "喺水入面擺尾游水嘅小魚英文叫「Fish」呀！",
-        "en": "An animal that swims in water with fins is a Fish!"
-      }
-    },
-    {
-      "id": "ENG-K1-08",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "顏色辨識與詞彙對應",
-      "visualEmoji": "🟥🍓",
-      "prompt": {
-        "zh-Hant": "士多啤梨同消防車都係鮮艷嘅紅色，「紅色」用英文應該點講？",
-        "en": "Strawberries and fire trucks are bright red! Which word means this color?"
-      },
-      "speechText": {
-        "zh-Hant": "士多啤梨同消防車都係鮮艷嘅紅色，紅色用英文應該點講？",
-        "en": "Strawberries and fire trucks are bright red! Which word means this color?"
-      },
-      "options": {
-        "zh-Hant": ["Red", "Blue", "Yellow"],
-        "en": ["Red", "Blue", "Yellow"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "紅卜卜嘅紅色英文係「Red」，好似紅蘋果同利是封咁！",
-        "en": "Red is the bright color of strawberries and fire trucks!"
-      }
-    },
-    {
-      "id": "ENG-K1-09",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "顏色視覺配對",
-      "visualEmoji": "🟨🐥",
-      "prompt": {
-        "zh-Hant": "沖涼嘅黃色小鴨仔同學校校巴都係黃色，「黃色」英文係邊個字？",
-        "en": "Look at the bright yellow rubber ducky! Which word names this color?"
-      },
-      "speechText": {
-        "zh-Hant": "沖涼嘅黃色小鴨仔同學校校巴都係黃色，黃色英文係邊個字？",
-        "en": "Look at the bright yellow rubber ducky! Which word names this color?"
-      },
-      "options": {
-        "zh-Hant": ["Red", "Blue", "Yellow"],
-        "en": ["Red", "Blue", "Yellow"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "好似太陽公公同小鴨仔咁嘅黃色，英文係「Yellow」！",
-        "en": "Yellow is the sunny color of a rubber ducky!"
-      }
-    },
-    {
-      "id": "ENG-K1-10",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "自然觀察與顏色命名",
-      "visualEmoji": "🟦🌊",
-      "prompt": {
-        "zh-Hant": "好天嘅時候望上天空同大海，係靚靚嘅藍色，「藍色」英文點講？",
-        "en": "Look up at the clear sky and the ocean! Which word means this color?"
-      },
-      "speechText": {
-        "zh-Hant": "好天嘅時候望上天空同大海，係靚靚嘅藍色，藍色英文點講？",
-        "en": "Look up at the clear sky and the ocean! Which word means this color?"
-      },
-      "options": {
-        "zh-Hant": ["Yellow", "Blue", "Red"],
-        "en": ["Yellow", "Blue", "Red"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "天空同大海嘅藍色英文係「Blue」呀！",
-        "en": "Blue is the color of the daytime sky and the deep ocean!"
-      }
-    },
-    {
-      "id": "ENG-K1-11",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "生活食物與英語詞彙聯繫",
-      "visualEmoji": "🍎😊",
-      "prompt": {
-        "zh-Hant": "小息茶點盒入面有個又脆又甜嘅紅蘋果，「蘋果」英文點講？",
-        "en": "Mom packed a crunchy red apple in your snack box! Which word matches it?"
-      },
-      "speechText": {
-        "zh-Hant": "小息茶點盒入面有個又脆又甜嘅紅蘋果，蘋果英文點講？",
-        "en": "Mom packed a crunchy red apple in your snack box! Which word matches it?"
-      },
-      "options": {
-        "zh-Hant": ["Apple", "Banana", "Orange"],
-        "en": ["Apple", "Banana", "Orange"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "紅卜卜、咬落脆卜卜嘅蘋果英文係「Apple」！",
-        "en": "A sweet crunchy fruit that is red on the outside is an Apple!"
-      }
-    },
-    {
-      "id": "ENG-K1-12",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "形狀與生果名稱配對",
-      "visualEmoji": "🍌🐒",
-      "prompt": {
-        "zh-Hant": "彎彎嘅香蕉好似一隻黃色小船，「香蕉」用英文點講？",
-        "en": "This long, curved yellow fruit is a favorite snack for monkeys. What is it?"
-      },
-      "speechText": {
-        "zh-Hant": "彎彎嘅香蕉好似一隻黃色小船，香蕉用英文點講？",
-        "en": "This long, curved yellow fruit is a favorite snack for monkeys. What is it?"
-      },
-      "options": {
-        "zh-Hant": ["Orange", "Apple", "Banana"],
-        "en": ["Orange", "Apple", "Banana"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "剝開皮就可以食嘅彎彎香蕉，英文係「Banana」！",
-        "en": "The curved yellow fruit you peel before eating is a Banana!"
-      }
-    },
-    {
-      "id": "ENG-K1-13",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "日常生果辨識",
-      "visualEmoji": "🍊🥤",
-      "prompt": {
-        "zh-Hant": "圓碌碌、好多汁嘅甜橙，英文應該點講呀？",
-        "en": "This round, juicy fruit makes yummy juice! Which word is it?"
-      },
-      "speechText": {
-        "zh-Hant": "圓碌碌、好多汁嘅甜橙，英文應該點講呀？",
-        "en": "This round, juicy fruit makes yummy juice! Which word is it?"
-      },
-      "options": {
-        "zh-Hant": ["Apple", "Orange", "Banana"],
-        "en": ["Apple", "Orange", "Banana"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "橙色圓碌碌嘅甜橙英文就係「Orange」呀！",
-        "en": "The round, juicy citrus fruit is an Orange!"
-      }
-    },
-    {
-      "id": "ENG-K1-14",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（身體部位詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "感官功能與身體部位對應",
-      "visualEmoji": "👀📖",
-      "prompt": {
-        "zh-Hant": "我哋用一雙明亮嘅眼睛睇圖書同睇媽媽，「眼睛」英文係咩？",
-        "en": "We use these to look at picture books and see our friends. What are they?"
-      },
-      "speechText": {
-        "zh-Hant": "我哋用一雙明亮嘅眼睛睇圖書同睇媽媽，眼睛英文係咩？",
-        "en": "We use these to look at picture books and see our friends. What are they?"
-      },
-      "options": {
-        "zh-Hant": ["Eyes", "Hands", "Feet"],
-        "en": ["Eyes", "Hands", "Feet"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "用嚟睇嘢嘅眼睛英文係「Eyes」！一隻係 eye，一雙係 eyes。",
-        "en": "We see the world with our Eyes!"
-      }
-    },
-    {
-      "id": "ENG-K1-15",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（身體部位詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "日常動作與身體部位對應",
-      "visualEmoji": "👏🎵",
-      "prompt": {
-        "zh-Hant": "音樂堂唱兒歌嘅時候，老師叫大家拍拍小手，「手」嘅英文係邊個字？",
-        "en": "Clap, clap! During music time, we clap these together. What are they?"
-      },
-      "speechText": {
-        "zh-Hant": "音樂堂唱兒歌嘅時候，老師叫大家拍拍小手，手嘅英文係邊個字？",
-        "en": "Clap, clap! During music time, we clap these together. What are they?"
-      },
-      "options": {
-        "zh-Hant": ["Eyes", "Ears", "Hands"],
-        "en": ["Eyes", "Ears", "Hands"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "用嚟拍手同拎玩具嘅雙手，英文係「Hands」！",
-        "en": "We clap and hold our toys with our Hands!"
-      }
-    },
-    {
-      "id": "ENG-K1-16",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（家庭成員詞彙）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "親情角色與詞彙對應",
-      "visualEmoji": "👩🤗❤️",
-      "prompt": {
-        "zh-Hant": "放學時候，媽媽張開雙手抱抱你，「媽媽」用英文點稱呼？",
-        "en": "After school, your mother gives you a warm hug! Who is she?"
-      },
-      "speechText": {
-        "zh-Hant": "放學時候，媽媽張開雙手抱抱你，媽媽用英文點稱呼？",
-        "en": "After school, your mother gives you a warm hug! Who is she?"
-      },
-      "options": {
-        "zh-Hant": ["Dad", "Mom", "Dog"],
-        "en": ["Dad", "Mom", "Dog"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "錫你、抱抱你嘅媽媽，英文可以親切叫「Mom」！",
-        "en": "We warmly call our mother Mom!"
-      }
-    },
-    {
-      "id": "ENG-K1-17",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（生活特徵推理）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "顏色＋食物雙重線索推理",
-      "visualEmoji": "🟨🍌❓",
-      "prompt": {
-        "zh-Hant": "茶點時間估謎語：佢係黃色（Yellow），彎彎長長要剝皮食。佢係咩英文生果？",
-        "en": "Snack riddle: It is yellow, curved, and you peel it to eat. What fruit is it?"
-      },
-      "speechText": {
-        "zh-Hant": "茶點時間估謎語：佢係黃色，彎彎長長要剝皮食。佢係咩英文生果？",
-        "en": "Snack riddle: It is yellow, curved, and you peel it to eat. What fruit is it?"
-      },
-      "options": {
-        "zh-Hant": ["Red apple", "Blue fish", "Banana"],
-        "en": ["Red apple", "Blue fish", "Banana"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "黃色又彎彎要剝皮食嘅生果，就係「Banana」香蕉啦！",
-        "en": "A yellow fruit that you peel before eating is a Banana!"
-      }
-    },
-    {
-      "id": "ENG-K1-18",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（家庭稱謂與禮貌）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "情境禮貌與家庭成員結合",
-      "visualEmoji": "👨🎁🚗",
-      "prompt": {
-        "zh-Hant": "爸爸買咗一架小玩具車送俾你，你要同時講多謝同叫爸爸，應該點講？",
-        "en": "Dad gives you a little toy car! How do you thank your father?"
-      },
-      "speechText": {
-        "zh-Hant": "爸爸買咗一架小玩具車送俾你，你要同時講多謝同叫爸爸，應該點講？",
-        "en": "Dad gives you a little toy car! How do you thank your father?"
-      },
-      "options": {
-        "zh-Hant": ["Thank you, Dad!", "Bye-bye, Mom!", "Hello, Cat!"],
-        "en": ["Thank you, Dad!", "Bye-bye, Mom!", "Hello, Cat!"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "多謝係「Thank you」，爸爸係「Dad」，合埋講「Thank you, Dad!」爸爸一定好開心！",
-        "en": "We put Thank you and Dad together to say Thank you, Dad!"
-      }
-    },
-    {
-      "id": "ENG-K1-19",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（顏色與自然觀察）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "觀察生物特徵與顏色配對",
-      "visualEmoji": "🐸🟩🌿",
-      "prompt": {
-        "zh-Hant": "望下池塘邊跳下跳下嘅小青蛙，佢同樹葉一樣係綠色，綠色英文係咩？",
-        "en": "Look at the little frog hopping by the pond! Just like tree leaves, what color is it?"
-      },
-      "speechText": {
-        "zh-Hant": "望下池塘邊跳下跳下嘅小青蛙，佢同樹葉一樣係綠色，綠色英文係咩？",
-        "en": "Look at the little frog hopping by the pond! Just like tree leaves, what color is it?"
-      },
-      "options": {
-        "zh-Hant": ["Red", "Green", "Blue"],
-        "en": ["Red", "Green", "Blue"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "好似青蛙同青草咁嘅綠色，英文係「Green」！",
-        "en": "Frogs and fresh leaves on trees are Green!"
-      }
-    },
-    {
-      "id": "ENG-K1-20",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "K1",
-      "gradeLabel": {
-        "zh-Hant": "K1（幼小班・3–4歲）",
-        "en": "K1 / Pre-K (Age 3–4)"
-      },
-      "curriculumStandard": "HK EDB 語文（日常綜合禮儀）/ MO DSEDJ 幼兒基本學力",
-      "thinkingSkill": "動作線索與道別情境推理",
-      "visualEmoji": "🚌👋👩‍🏫",
-      "prompt": {
-        "zh-Hant": "放學坐上黃色校巴，你舉起小手向老師微笑揮手，呢個時候應該講邊句？",
-        "en": "You step onto the yellow school bus after school and wave your hand to your teacher. What do you say?"
-      },
-      "speechText": {
-        "zh-Hant": "放學坐上黃色校巴，你舉起小手向老師微笑揮手，呢個時候應該講邊句？",
-        "en": "You step onto the yellow school bus after school and wave your hand to your teacher. What do you say?"
-      },
-      "options": {
-        "zh-Hant": ["Hello, Apple!", "Thank you, Fish!", "Bye-bye!"],
-        "en": ["Hello, Apple!", "Thank you, Fish!", "Bye-bye!"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "放學離開幼稚園同老師講再見，一邊揮手一邊講「Bye-bye!」最乖巧！",
-        "en": "When leaving school on the bus, we wave and say Bye-bye to our teacher!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "english",
+    "subjectName":  {
+                        "zh-Hant":  "英文",
+                        "en":  "English"
+                    },
+    "grade":  "K1",
+    "level":  1,
+    "age":  3,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》＆澳門 DSEDJ《幼兒教育基本學力要求》（K1 英語生活啟蒙）",
+    "questions":  [
+                      {
+                          "id":  "ENG-K1-01",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（日常問候）",
+                          "thinkingSkill":  "社交問候與情境配對",
+                          "visualEmoji":  "👋😊🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "返到幼稚園門口見到好朋友，微笑揮手用英文應該點打招呼？",
+                                         "en":  "You see your friend at the school gate and wave with a big smile. What do you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "返到幼稚園門口見到好朋友，微笑揮手用英文應該點打招呼？",
+                                             "en":  "You see your friend at the school gate and wave with a big smile. What do you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Thank you!",
+                                                          "Hello!",
+                                                          "Bye-bye!"
+                                                      ],
+                                          "en":  [
+                                                     "Thank you!",
+                                                     "Hello!",
+                                                     "Bye-bye!"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "見到朋友揮手打招呼，講「Hello!」就最親切有禮貌！",
+                                              "en":  "When we meet a friend, we smile and say Hello!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-02",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（道別用語）",
+                          "thinkingSkill":  "離別情境與禮貌表達",
+                          "visualEmoji":  "👋👵🏠",
+                          "prompt":  {
+                                         "zh-Hant":  "探完婆婆準備返屋企啦，同婆婆揮手講再見，英文應該點講？",
+                                         "en":  "It is time to go home after visiting Grandma. What do you say as you wave?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "探完婆婆準備返屋企啦，同婆婆揮手講再見，英文應該點講？",
+                                             "en":  "It is time to go home after visiting Grandma. What do you say as you wave?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Hello!",
+                                                          "Apple!",
+                                                          "Bye-bye!"
+                                                      ],
+                                          "en":  [
+                                                     "Hello!",
+                                                     "Apple!",
+                                                     "Bye-bye!"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "準備離開同家人講再見，講「Bye-bye!」最啱啦！",
+                                              "en":  "When it is time to leave, we wave and say Bye-bye!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-03",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（英語接觸）/ MO DSEDJ 幼兒基本學力（禮貌道謝）",
+                          "thinkingSkill":  "感恩表達與社交禮儀",
+                          "visualEmoji":  "🥧😊🙏",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽買咗一個香噴噴嘅蛋撻俾你食，你應該同媽媽講邊句英文？",
+                                         "en":  "Mom gives you a warm, yummy egg tart. What polite words do you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽買咗一個香噴噴嘅蛋撻俾你食，你應該同媽媽講邊句英文？",
+                                             "en":  "Mom gives you a warm, yummy egg tart. What polite words do you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Thank you!",
+                                                          "Bye-bye!",
+                                                          "Red!"
+                                                      ],
+                                          "en":  [
+                                                     "Thank you!",
+                                                     "Bye-bye!",
+                                                     "Red!"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "收到媽媽嘅點心或者禮物，記得講「Thank you!」多謝佢呀！",
+                                              "en":  "When someone gives us something nice, we say Thank you!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-04",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "圖像觀察與動物名稱配對",
+                          "visualEmoji":  "🐶🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "喺公園草地見到一隻搖緊尾巴嘅可愛小狗，英文應該點講？",
+                                         "en":  "Look at the cute puppy wagging its tail in the park! Which word matches it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺公園草地見到一隻搖緊尾巴嘅可愛小狗，英文應該點講？",
+                                             "en":  "Look at the cute puppy wagging its tail in the park! Which word matches it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Cat",
+                                                          "Dog",
+                                                          "Fish"
+                                                      ],
+                                          "en":  [
+                                                     "Cat",
+                                                     "Dog",
+                                                     "Fish"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "汪汪叫、搖尾巴嘅小狗英文係「Dog」呀！",
+                                              "en":  "A puppy that barks woof-woof is a Dog!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-05",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "聲音線索與動物詞彙聯想",
+                          "visualEmoji":  "🐱🥛",
+                          "prompt":  {
+                                         "zh-Hant":  "「喵～」士多門口有隻白色小貓曬太陽，小貓嘅英文係咩呀？",
+                                         "en":  "Meow! A little white kitty is napping in the sun. What is this animal?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喵，士多門口有隻白色小貓曬太陽，小貓嘅英文係咩呀？",
+                                             "en":  "Meow! A little white kitty is napping in the sun. What is this animal?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Bird",
+                                                          "Dog",
+                                                          "Cat"
+                                                      ],
+                                          "en":  [
+                                                     "Bird",
+                                                     "Dog",
+                                                     "Cat"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "會「喵喵叫」嘅小貓英文就係「Cat」！",
+                                              "en":  "The furry friend that says meow is a Cat!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-06",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "自然觀察與詞彙配對",
+                          "visualEmoji":  "🐦🎶🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "朝早行過公園大樹，聽到樹上面有小鳥「吱吱喳喳」唱歌，小鳥英文點講？",
+                                         "en":  "Tweet, tweet! You hear a little bird singing up in the tree. Which word is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "朝早行過公園大樹，聽到樹上面有小鳥吱吱喳喳唱歌，小鳥英文點講？",
+                                             "en":  "Tweet, tweet! You hear a little bird singing up in the tree. Which word is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Bird",
+                                                          "Cat",
+                                                          "Fish"
+                                                      ],
+                                          "en":  [
+                                                     "Bird",
+                                                     "Cat",
+                                                     "Fish"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "有翼識飛、喺樹上唱歌嘅小鳥英文係「Bird」！",
+                                              "en":  "A feathered friend that flies and sings in the tree is a Bird!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-07",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見動物詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "生活場景與動物辨識",
+                          "visualEmoji":  "🐟💧",
+                          "prompt":  {
+                                         "zh-Hant":  "去茶樓或者金魚街見到水缸入面有條游嚟游去嘅小魚，英文係咩？",
+                                         "en":  "Splash! Look at the little fish swimming in the water tank. Which word matches it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去茶樓或者金魚街見到水缸入面有條游嚟游去嘅小魚，英文係咩？",
+                                             "en":  "Splash! Look at the little fish swimming in the water tank. Which word matches it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Dog",
+                                                          "Fish",
+                                                          "Bird"
+                                                      ],
+                                          "en":  [
+                                                     "Dog",
+                                                     "Fish",
+                                                     "Bird"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "喺水入面擺尾游水嘅小魚英文叫「Fish」呀！",
+                                              "en":  "An animal that swims in water with fins is a Fish!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-08",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "顏色辨識與詞彙對應",
+                          "visualEmoji":  "🟥🍓",
+                          "prompt":  {
+                                         "zh-Hant":  "士多啤梨同消防車都係鮮艷嘅紅色，「紅色」用英文應該點講？",
+                                         "en":  "Strawberries and fire trucks are bright red! Which word means this color?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "士多啤梨同消防車都係鮮艷嘅紅色，紅色用英文應該點講？",
+                                             "en":  "Strawberries and fire trucks are bright red! Which word means this color?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Red",
+                                                          "Blue",
+                                                          "Yellow"
+                                                      ],
+                                          "en":  [
+                                                     "Red",
+                                                     "Blue",
+                                                     "Yellow"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "紅卜卜嘅紅色英文係「Red」，好似紅蘋果同利是封咁！",
+                                              "en":  "Red is the bright color of strawberries and fire trucks!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-09",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "顏色視覺配對",
+                          "visualEmoji":  "🟨🐥",
+                          "prompt":  {
+                                         "zh-Hant":  "沖涼嘅黃色小鴨仔同學校校巴都係黃色，「黃色」英文係邊個字？",
+                                         "en":  "Look at the bright yellow rubber ducky! Which word names this color?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "沖涼嘅黃色小鴨仔同學校校巴都係黃色，黃色英文係邊個字？",
+                                             "en":  "Look at the bright yellow rubber ducky! Which word names this color?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Red",
+                                                          "Blue",
+                                                          "Yellow"
+                                                      ],
+                                          "en":  [
+                                                     "Red",
+                                                     "Blue",
+                                                     "Yellow"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "好似太陽公公同小鴨仔咁嘅黃色，英文係「Yellow」！",
+                                              "en":  "Yellow is the sunny color of a rubber ducky!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-10",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（基本顏色詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "自然觀察與顏色命名",
+                          "visualEmoji":  "🟦🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "好天嘅時候望上天空同大海，係靚靚嘅藍色，「藍色」英文點講？",
+                                         "en":  "Look up at the clear sky and the ocean! Which word means this color?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "好天嘅時候望上天空同大海，係靚靚嘅藍色，藍色英文點講？",
+                                             "en":  "Look up at the clear sky and the ocean! Which word means this color?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Yellow",
+                                                          "Blue",
+                                                          "Red"
+                                                      ],
+                                          "en":  [
+                                                     "Yellow",
+                                                     "Blue",
+                                                     "Red"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "天空同大海嘅藍色英文係「Blue」呀！",
+                                              "en":  "Blue is the color of the daytime sky and the deep ocean!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-11",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "生活食物與英語詞彙聯繫",
+                          "visualEmoji":  "🍎😊",
+                          "prompt":  {
+                                         "zh-Hant":  "小息茶點盒入面有個又脆又甜嘅紅蘋果，「蘋果」英文點講？",
+                                         "en":  "Mom packed a crunchy red apple in your snack box! Which word matches it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小息茶點盒入面有個又脆又甜嘅紅蘋果，蘋果英文點講？",
+                                             "en":  "Mom packed a crunchy red apple in your snack box! Which word matches it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Apple",
+                                                          "Banana",
+                                                          "Orange"
+                                                      ],
+                                          "en":  [
+                                                     "Apple",
+                                                     "Banana",
+                                                     "Orange"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "紅卜卜、咬落脆卜卜嘅蘋果英文係「Apple」！",
+                                              "en":  "A sweet crunchy fruit that is red on the outside is an Apple!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-12",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "形狀與生果名稱配對",
+                          "visualEmoji":  "🍌🐒",
+                          "prompt":  {
+                                         "zh-Hant":  "彎彎嘅香蕉好似一隻黃色小船，「香蕉」用英文點講？",
+                                         "en":  "This long, curved yellow fruit is a favorite snack for monkeys. What is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "彎彎嘅香蕉好似一隻黃色小船，香蕉用英文點講？",
+                                             "en":  "This long, curved yellow fruit is a favorite snack for monkeys. What is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Orange",
+                                                          "Apple",
+                                                          "Banana"
+                                                      ],
+                                          "en":  [
+                                                     "Orange",
+                                                     "Apple",
+                                                     "Banana"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "剝開皮就可以食嘅彎彎香蕉，英文係「Banana」！",
+                                              "en":  "The curved yellow fruit you peel before eating is a Banana!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-13",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（常見生果詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "日常生果辨識",
+                          "visualEmoji":  "🍊🥤",
+                          "prompt":  {
+                                         "zh-Hant":  "圓碌碌、好多汁嘅甜橙，英文應該點講呀？",
+                                         "en":  "This round, juicy fruit makes yummy juice! Which word is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "圓碌碌、好多汁嘅甜橙，英文應該點講呀？",
+                                             "en":  "This round, juicy fruit makes yummy juice! Which word is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Apple",
+                                                          "Orange",
+                                                          "Banana"
+                                                      ],
+                                          "en":  [
+                                                     "Apple",
+                                                     "Orange",
+                                                     "Banana"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "橙色圓碌碌嘅甜橙英文就係「Orange」呀！",
+                                              "en":  "The round, juicy citrus fruit is an Orange!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-14",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（身體部位詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "感官功能與身體部位對應",
+                          "visualEmoji":  "👀📖",
+                          "prompt":  {
+                                         "zh-Hant":  "我哋用一雙明亮嘅眼睛睇圖書同睇媽媽，「眼睛」英文係咩？",
+                                         "en":  "We use these to look at picture books and see our friends. What are they?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "我哋用一雙明亮嘅眼睛睇圖書同睇媽媽，眼睛英文係咩？",
+                                             "en":  "We use these to look at picture books and see our friends. What are they?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Eyes",
+                                                          "Hands",
+                                                          "Feet"
+                                                      ],
+                                          "en":  [
+                                                     "Eyes",
+                                                     "Hands",
+                                                     "Feet"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "用嚟睇嘢嘅眼睛英文係「Eyes」！一隻係 eye，一雙係 eyes。",
+                                              "en":  "We see the world with our Eyes!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-15",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（身體部位詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "日常動作與身體部位對應",
+                          "visualEmoji":  "👏🎵",
+                          "prompt":  {
+                                         "zh-Hant":  "音樂堂唱兒歌嘅時候，老師叫大家拍拍小手，「手」嘅英文係邊個字？",
+                                         "en":  "Clap, clap! During music time, we clap these together. What are they?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "音樂堂唱兒歌嘅時候，老師叫大家拍拍小手，手嘅英文係邊個字？",
+                                             "en":  "Clap, clap! During music time, we clap these together. What are they?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Eyes",
+                                                          "Ears",
+                                                          "Hands"
+                                                      ],
+                                          "en":  [
+                                                     "Eyes",
+                                                     "Ears",
+                                                     "Hands"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "用嚟拍手同拎玩具嘅雙手，英文係「Hands」！",
+                                              "en":  "We clap and hold our toys with our Hands!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-16",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（家庭成員詞彙）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "親情角色與詞彙對應",
+                          "visualEmoji":  "👩🤗❤️",
+                          "prompt":  {
+                                         "zh-Hant":  "放學時候，媽媽張開雙手抱抱你，「媽媽」用英文點稱呼？",
+                                         "en":  "After school, your mother gives you a warm hug! Who is she?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學時候，媽媽張開雙手抱抱你，媽媽用英文點稱呼？",
+                                             "en":  "After school, your mother gives you a warm hug! Who is she?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Dad",
+                                                          "Mom",
+                                                          "Dog"
+                                                      ],
+                                          "en":  [
+                                                     "Dad",
+                                                     "Mom",
+                                                     "Dog"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "錫你、抱抱你嘅媽媽，英文可以親切叫「Mom」！",
+                                              "en":  "We warmly call our mother Mom!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-17",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（生活特徵推理）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "顏色＋食物雙重線索推理",
+                          "visualEmoji":  "🟨🍌❓",
+                          "prompt":  {
+                                         "zh-Hant":  "茶點時間估謎語：佢係黃色（Yellow），彎彎長長要剝皮食。佢係咩英文生果？",
+                                         "en":  "Snack riddle: It is yellow, curved, and you peel it to eat. What fruit is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "茶點時間估謎語：佢係黃色，彎彎長長要剝皮食。佢係咩英文生果？",
+                                             "en":  "Snack riddle: It is yellow, curved, and you peel it to eat. What fruit is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Red apple",
+                                                          "Blue fish",
+                                                          "Banana"
+                                                      ],
+                                          "en":  [
+                                                     "Red apple",
+                                                     "Blue fish",
+                                                     "Banana"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "黃色又彎彎要剝皮食嘅生果，就係「Banana」香蕉啦！",
+                                              "en":  "A yellow fruit that you peel before eating is a Banana!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-18",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（家庭稱謂與禮貌）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "情境禮貌與家庭成員結合",
+                          "visualEmoji":  "👨🎁🚗",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸買咗一架小玩具車送俾你，你要同時講多謝同叫爸爸，應該點講？",
+                                         "en":  "Dad gives you a little toy car! How do you thank your father?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爸爸買咗一架小玩具車送俾你，你要同時講多謝同叫爸爸，應該點講？",
+                                             "en":  "Dad gives you a little toy car! How do you thank your father?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Thank you, Dad!",
+                                                          "Bye-bye, Mom!",
+                                                          "Hello, Cat!"
+                                                      ],
+                                          "en":  [
+                                                     "Thank you, Dad!",
+                                                     "Bye-bye, Mom!",
+                                                     "Hello, Cat!"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "多謝係「Thank you」，爸爸係「Dad」，合埋講「Thank you, Dad!」爸爸一定好開心！",
+                                              "en":  "We put Thank you and Dad together to say Thank you, Dad!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-19",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（顏色與自然觀察）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "觀察生物特徵與顏色配對",
+                          "visualEmoji":  "🐸🟩🌿",
+                          "prompt":  {
+                                         "zh-Hant":  "望下池塘邊跳下跳下嘅小青蛙，佢同樹葉一樣係綠色，綠色英文係咩？",
+                                         "en":  "Look at the little frog hopping by the pond! Just like tree leaves, what color is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "望下池塘邊跳下跳下嘅小青蛙，佢同樹葉一樣係綠色，綠色英文係咩？",
+                                             "en":  "Look at the little frog hopping by the pond! Just like tree leaves, what color is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Red",
+                                                          "Green",
+                                                          "Blue"
+                                                      ],
+                                          "en":  [
+                                                     "Red",
+                                                     "Green",
+                                                     "Blue"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "好似青蛙同青草咁嘅綠色，英文係「Green」！",
+                                              "en":  "Frogs and fresh leaves on trees are Green!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-K1-20",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "K1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K1（幼小班・3–4歲）",
+                                             "en":  "K1 / Pre-K (Age 3–4)"
+                                         },
+                          "curriculumStandard":  "HK EDB 語文（日常綜合禮儀）/ MO DSEDJ 幼兒基本學力",
+                          "thinkingSkill":  "動作線索與道別情境推理",
+                          "visualEmoji":  "🚌👋👩‍🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "放學坐上黃色校巴，你舉起小手向老師微笑揮手，呢個時候應該講邊句？",
+                                         "en":  "You step onto the yellow school bus after school and wave your hand to your teacher. What do you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "放學坐上黃色校巴，你舉起小手向老師微笑揮手，呢個時候應該講邊句？",
+                                             "en":  "You step onto the yellow school bus after school and wave your hand to your teacher. What do you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Hello, Apple!",
+                                                          "Thank you, Fish!",
+                                                          "Bye-bye!"
+                                                      ],
+                                          "en":  [
+                                                     "Hello, Apple!",
+                                                     "Thank you, Fish!",
+                                                     "Bye-bye!"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "放學離開幼稚園同老師講再見，一邊揮手一邊講「Bye-bye!」最乖巧！",
+                                              "en":  "When leaving school on the bus, we wave and say Bye-bye to our teacher!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "science",
-  "subjectName": {
-    "zh-Hant": "科學與自然",
-    "en": "Science & Nature"
-  },
-  "grade": "P2",
-  "level": 2,
-  "age": 7,
-  "curriculumScope": "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小二生活科學探究）",
-  "questions": [
-    {
-      "id": "SCI-P2-01",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－動植物生長）／ MO DSEDJ 小二（動物生命週期）",
-      "thinkingSkill": "觀察生命週期變化順序",
-      "visualEmoji": "🥚 ➡️ 🐟(蝌蚪) ➡️ 🦵❓ ➡️ 🐸",
-      "prompt": {
-        "zh-Hant": "去香港濕地公園池塘觀察蝌蚪變青蛙！蝌蚪原本得條尾，請問佢會先長出邊一對腳？",
-        "en": "At Hong Kong Wetland Park, you watch a tadpole turn into a frog! Starting with only a tail, which pair of legs grows first?"
-      },
-      "speechText": {
-        "zh-Hant": "去香港濕地公園池塘觀察蝌蚪變青蛙！蝌蚪原本只有一條尾，請問牠會先長出哪一對腳呢？",
-        "en": "At Hong Kong Wetland Park, you watch a tadpole turn into a frog. Starting with only a tail, which pair of legs grows first?"
-      },
-      "options": {
-        "zh-Hant": [
-          "先長出翅膀",
-          "四隻腳同時長出來",
-          "先長出後腳，再長前腳",
-          "尾巴會先變長變大"
-        ],
-        "en": [
-          "Wings grow first",
-          "All four legs grow at once",
-          "Back legs first, then front legs",
-          "The tail grows longer and bigger first"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "青蛙成長過程係：卵 → 蝌蚪 → 先長出後腳 → 再長前腳同縮短尾巴 → 成蛙！",
-        "en": "A frog grows in order: egg, tadpole, back legs first, then front legs while the tail shrinks, and finally an adult frog!"
-      }
-    },
-    {
-      "id": "SCI-P2-02",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－昆蟲變態）／ MO DSEDJ 小二（生命特徵與成長）",
-      "thinkingSkill": "辨識完全變態的關鍵階段",
-      "visualEmoji": "🥚 ➡️ 🐛 ➡️ ❓ ➡️ 🦋",
-      "prompt": {
-        "zh-Hant": "學校自然角養咗毛蟲，過咗幾日佢包住自己唔郁唔食嘢，準備變成蝴蝶。呢個階段叫咩名？",
-        "en": "Your class raised a caterpillar. Soon it wraps itself up, stops eating, and prepares to become a butterfly. What is this stage called?"
-      },
-      "speechText": {
-        "zh-Hant": "學校自然角養了毛蟲，過了幾天牠包住自己不動也不吃東西，準備變成蝴蝶。這個階段叫什麼名字？",
-        "en": "Your class raised a caterpillar. Soon it wraps itself up, stops eating, and prepares to become a butterfly. What is this stage called?"
-      },
-      "options": {
-        "zh-Hant": [
-          "蛹（結蛹期）",
-          "種子",
-          "蝌蚪",
-          "冬眠"
-        ],
-        "en": [
-          "Pupa (chrysalis)",
-          "Seed",
-          "Tadpole",
-          "Hibernation"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "蝴蝶經過「卵 → 幼蟲（毛蟲）→ 蛹 → 成蟲（蝴蝶）」四個階段，毛蟲喺蛹入面慢慢變出翅膀！",
-        "en": "A butterfly goes through four stages: egg, caterpillar, pupa, and adult butterfly. Inside the chrysalis, its wings form!"
-      }
-    },
-    {
-      "id": "SCI-P2-03",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－植物發芽條件）／ MO DSEDJ 小二（植物生長需要）",
-      "thinkingSkill": "對比實驗觀察與因果推論",
-      "visualEmoji": "🌱 A: 乾棉花🫘 ｜ B: 濕棉花🫘💧",
-      "prompt": {
-        "zh-Hant": "小強做發芽實驗：A 碟放乾棉花同綠豆，B 碟放濕棉花同綠豆，擺喺課室窗邊。幾日後邊一碟會發芽？點解？",
-        "en": "Leo puts green beans on dry cotton in Dish A and wet cotton in Dish B by the classroom window. Which dish sprouts after a few days, and why?"
-      },
-      "speechText": {
-        "zh-Hant": "小強做發芽實驗：A 碟放乾棉花和綠豆，B 碟放濕棉花和綠豆，擺在課室窗邊。幾天後哪一碟會發芽？為什麼？",
-        "en": "Leo puts green beans on dry cotton in Dish A and wet cotton in Dish B by the classroom window. Which dish sprouts after a few days, and why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "A 碟，因為乾棉花好輕",
-          "兩碟都會一齊發芽",
-          "兩碟都唔會發芽，因為無泥土",
-          "B 碟，因為種子需要水先可以發芽"
-        ],
-        "en": [
-          "Dish A, because dry cotton is light",
-          "Both dishes sprout together",
-          "Neither sprouts because there is no soil",
-          "Dish B, because seeds need water to sprout"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "綠豆發芽首先要吸收水分先會脹大爆開，加上空氣同適合溫度就發到芽，初期唔一定要泥土㗎！",
-        "en": "Green bean seeds first need water to swell and crack open, along with air and warmth—they do not need soil just to start sprouting!"
-      }
-    },
-    {
-      "id": "SCI-P2-04",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－水的三態）／ MO DSEDJ 小二（常見物質變化）",
-      "thinkingSkill": "理解生活中蒸發現象",
-      "visualEmoji": "👕💦 + ☀️💨 ➡️ 👕✨",
-      "prompt": {
-        "zh-Hant": "媽咪洗完校服晾喺陽光同吹風嘅露台，幾個鐘頭後校服乾晒。原本件衫上面嘅水去咗邊度？",
-        "en": "Mum hangs your wet school uniform on a sunny, breezy balcony. A few hours later it is dry. Where did the water go?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽洗完校服晾在陽光和吹風的露台，幾個小時後校服乾透了。原本衣服上面的水去了哪裡？",
-        "en": "Mum hangs your wet school uniform on a sunny, breezy balcony. A few hours later it is dry. Where did the water go?"
-      },
-      "options": {
-        "zh-Hant": [
-          "跌晒落樓下地下",
-          "蒸發變成睇唔見嘅水蒸氣散入空氣",
-          "俾太陽公公飲晒",
-          "縮埋喺校服布料入面無出過嚟"
-        ],
-        "en": [
-          "It all dripped onto the ground below",
-          "It evaporated as invisible water vapour into the air",
-          "The sun drank it all up",
-          "It hid inside the cloth fibres"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "液體水受熱同吹風後會慢慢「蒸發」，變成肉眼睇唔見嘅水蒸氣飛走入空氣入面！",
-        "en": "Liquid water slowly evaporates into invisible water vapour and floats into the air, especially with warmth and wind!"
-      }
-    },
-    {
-      "id": "SCI-P2-05",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－凝結）／ MO DSEDJ 小二（水的狀態變化）",
-      "thinkingSkill": "辨析凝結水珠的來源",
-      "visualEmoji": "🧋🧊 ➡️ 💧💧(杯外)❓",
-      "prompt": {
-        "zh-Hant": "喺茶餐廳叫咗杯凍檸茶，無幾耐個玻璃杯「外面」出現好多小水珠。呢啲水珠係點嚟㗎？",
-        "en": "You order an iced lemon tea at a cafe, and soon tiny water droplets appear on the OUTSIDE of the glass. Where do they come from?"
-      },
-      "speechText": {
-        "zh-Hant": "在茶餐廳點了一杯凍檸茶，不久玻璃杯外面出現很多小水珠。這些水珠是怎樣來的？",
-        "en": "You order an iced lemon tea at a cafe, and soon tiny water droplets appear on the outside of the glass. Where do they come from?"
-      },
-      "options": {
-        "zh-Hant": [
-          "空氣入面嘅水蒸氣遇到凍杯，凝結成水珠",
-          "杯入面嘅凍檸茶透過玻璃漏出嚟",
-          "冰塊跳出杯外溶化咗",
-          "茶餐廳天花板滴落嚟嘅雨"
-        ],
-        "en": [
-          "Water vapour in the warm air hits the cold glass and condenses",
-          "The iced tea leaks right through the solid glass",
-          "Ice cubes jumped out and melted",
-          "Rain dripped from the cafe ceiling"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "玻璃唔會漏水！其實係周圍溫暖空氣入面嘅水蒸氣，撞到冰凍杯壁時遇冷「凝結」成小水珠。",
-        "en": "Glass does not leak! Water vapour in the warm air around the cup cools down when touching the cold glass and condenses into droplets."
-      }
-    },
-    {
-      "id": "SCI-P2-06",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－融化與凝固）／ MO DSEDJ 小二（熱與冷變化）",
-      "thinkingSkill": "觀察固態與液態轉換",
-      "visualEmoji": "🧊 + ☀️ ➡️ 💧",
-      "prompt": {
-        "zh-Hant": "夏天去維多利亞公園野餐，從雪袋拎出一粒冰放喺碟上面，好快變成一攤水。冰變成水係因為咩原因？",
-        "en": "At a summer picnic in Victoria Park, an ice cube placed on a plate quickly turns into a puddle of water. Why does ice turn into liquid water?"
-      },
-      "speechText": {
-        "zh-Hant": "夏天去維多利亞公園野餐，從冰袋拿出一顆冰放在碟子上，很快變成一灘水。冰變成水是因為什麼原因？",
-        "en": "At a summer picnic in Victoria Park, an ice cube placed on a plate quickly turns into a puddle of water. Why does ice turn into liquid water?"
-      },
-      "options": {
-        "zh-Hant": [
-          "冰塊遇冷收縮",
-          "空氣把冰吹成水",
-          "冰塊吸收周圍熱量而融化",
-          "碟子發出電力把冰變水"
-        ],
-        "en": [
-          "Ice shrinks when it gets colder",
-          "Wind blows the ice into water",
-          "Ice absorbs heat from the warm surroundings and melts",
-          "The plate uses electricity to melt it"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "冰係固體水，當佢從溫暖環境吸收熱量，就會「融化」變返做液體水！",
-        "en": "Ice is solid water. When it absorbs heat from the warmer air around it, it melts back into liquid water!"
-      }
-    },
-    {
-      "id": "SCI-P2-07",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－推力與拉力）／ MO DSEDJ 小二（力與運動）",
-      "thinkingSkill": "分辨日常動作中的推與拉",
-      "visualEmoji": "🛒➡️ ｜ 🧳⬅️",
-      "prompt": {
-        "zh-Hant": "幫屋企人去超級市場買餸，邊一個動作主要係用「拉力」？",
-        "en": "Helping your family shop at the supermarket, which action mainly uses a PULL force?"
-      },
-      "speechText": {
-        "zh-Hant": "幫家人去超級市場買菜，哪一個動作主要是用拉力呢？",
-        "en": "Helping your family shop at the supermarket, which action mainly uses a pull force?"
-      },
-      "options": {
-        "zh-Hant": [
-          "向前推住架手推車行",
-          "按落去自動門個開門掣",
-          "將牛奶推入雪櫃最入面",
-          "拉開雪櫃門攞樽鮮奶"
-        ],
-        "en": [
-          "Pushing the shopping trolley forward",
-          "Pressing the automatic door button",
-          "Sliding a milk carton to the back of the fridge",
-          "Opening the fridge door toward you to grab fresh milk"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「推」會令物件離開自己，「拉」會令物件向住自己移動——拉開雪櫃門向自己方向郁，就係拉力！",
-        "en": "A push moves something away from you, while a pull brings it toward you—opening the fridge door toward you is a pull!"
-      }
-    },
-    {
-      "id": "SCI-P2-08",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－摩擦力與安全）／ MO DSEDJ 小二（生活安全與科學）",
-      "thinkingSkill": "運用摩擦力解釋家居安全設計",
-      "visualEmoji": "🚿🛁 🦶💥 ➡️ 🧽凹凸防滑墊",
-      "prompt": {
-        "zh-Hant": "沖涼房地下濕水會好滑，點解屋企要喺地下鋪一塊表面凹凸不平嘅橡膠防滑墊？",
-        "en": "A wet bathroom floor is slippery. Why do families put a bumpy rubber non-slip mat on the floor?"
-      },
-      "speechText": {
-        "zh-Hant": "浴室地面濕水會很滑，為什麼家裡要在地上鋪一塊表面凹凸不平的橡膠防滑墊？",
-        "en": "A wet bathroom floor is slippery. Why do families put a bumpy rubber non-slip mat on the floor?"
-      },
-      "options": {
-        "zh-Hant": [
-          "為咗令地下變到更加滑",
-          "增加腳底同地面之間嘅摩擦力，防止滑倒",
-          "令水完全唔會流落去水渠",
-          "純粹係用嚟裝飾靚啲"
-        ],
-        "en": [
-          "To make the floor even smoother",
-          "To increase friction between your feet and the floor so you don't slip",
-          "To stop water from going down the drain",
-          "Just to make the bathroom look colourful"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "凹凸橡膠面可以增加「摩擦力」，等腳板同地面抓實啲，就唔容易跣親！",
-        "en": "Bumpy rubber increases friction so your feet grip the floor safely instead of slipping!"
-      }
-    },
-    {
-      "id": "SCI-P2-09",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－表面粗糙度與摩擦）／ MO DSEDJ 小二（力與阻力）",
-      "thinkingSkill": "比較不同表面對運動距離的影響",
-      "visualEmoji": "🏎️💨 🪵光滑木板 vs 🧶粗糙毛巾",
-      "prompt": {
-        "zh-Hant": "用同樣力度推一架玩具車，喺光滑木地板同粗糙大毛巾上面行，邊度會好快停低？",
-        "en": "You give a toy car the same gentle push on a smooth wooden floor and on a rough bath towel. Where does it stop sooner?"
-      },
-      "speechText": {
-        "zh-Hant": "用同樣力度推一輛玩具車，在光滑木地板和粗糙大毛巾上面行駛，哪裡會更快停下來？",
-        "en": "You give a toy car the same gentle push on a smooth wooden floor and on a rough bath towel. Where does it stop sooner?"
-      },
-      "options": {
-        "zh-Hant": [
-          "粗糙大毛巾，因為毛巾摩擦力比較大",
-          "光滑木地板，因為木板吸住車輪",
-          "兩邊行嘅距離完全一樣",
-          "毛巾會令玩具車越行越快"
-        ],
-        "en": [
-          "On the rough towel, because friction is greater",
-          "On the smooth wooden floor, because wood sticks to wheels",
-          "It travels the exact same distance on both",
-          "The towel makes the toy car speed up"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "表面越粗糙，阻住物件郁動嘅摩擦力越大，所以玩具車喺毛巾上行無幾遠就停低。",
-        "en": "Rougher surfaces create more friction that slows moving objects down, so the car stops much sooner on the towel."
-      }
-    },
-    {
-      "id": "SCI-P2-10",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－聲音與振動）／ MO DSEDJ 小二（聲音的產生）",
-      "thinkingSkill": "建立聲音來自物體振動的概念",
-      "visualEmoji": "🎸📦 〰️ 🎶",
-      "prompt": {
-        "zh-Hant": "用紙巾盒同橡筋整一把小結他，當你撥動橡筋聽到聲音時，望住條橡筋見到佢點樣？",
-        "en": "You make a mini guitar with a tissue box and rubber bands. When you pluck a band and hear a sound, what do you see the band doing?"
-      },
-      "speechText": {
-        "zh-Hant": "用紙巾盒和橡皮筋做一把小吉他，當你撥動橡皮筋聽到聲音時，看著那條橡皮筋會看到它怎樣？",
-        "en": "You make a mini guitar with a tissue box and rubber bands. When you pluck a band and hear a sound, what do you see the band doing?"
-      },
-      "options": {
-        "zh-Hant": [
-          "完全靜止唔郁",
-          "變成另一種顏色",
-          "好快咁來回振動",
-          "即刻斷開兩截"
-        ],
-        "en": [
-          "Staying completely still",
-          "Changing into another colour",
-          "Moving back and forth quickly (vibrating)",
-          "Snapping into two pieces right away"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "所有聲音都係由物體「振動」產生！橡筋來回快速震動發出聲音，一隻手㩒住佢停咗震，聲就會停。",
-        "en": "All sounds are made by vibrations! The rubber band vibrates quickly to make sound—touch it to stop the vibration and the sound stops too."
-      }
-    },
-    {
-      "id": "SCI-P2-11",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－聲音大小與傳播）／ MO DSEDJ 小二（聲音特質）",
-      "thinkingSkill": "推論振動幅度與音量關係",
-      "visualEmoji": "🥁🤏(細聲) vs 🥁💪(大聲)",
-      "prompt": {
-        "zh-Hant": "音樂堂打鼓時，想令鼓聲變得更加大聲，應該點樣做，而且鼓面會點變化？",
-        "en": "In music class, how can you make a drum sound louder, and what happens to the drum skin?"
-      },
-      "speechText": {
-        "zh-Hant": "音樂課打鼓時，想讓鼓聲變得更加大聲，應該怎樣做，而且鼓面會有什麼變化？",
-        "en": "In music class, how can you make a drum sound louder, and what happens to the drum skin?"
-      },
-      "options": {
-        "zh-Hant": [
-          "輕輕摸一下鼓面，鼓面完全唔震",
-          "用手㩒實鼓面唔畀佢郁",
-          "將鼓擺入棉被入面再輕敲",
-          "大力少少敲打，鼓面振動幅度變得更大"
-        ],
-        "en": [
-          "Touch it gently so the drum skin does not move",
-          "Press your hand hard onto the drum skin to stop it moving",
-          "Wrap the drum in a blanket and tap softly",
-          "Hit it harder so the drum skin vibrates more strongly"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "用力敲打令鼓面振動得更強、幅度更大，發出嚟嘅聲音就會更響亮！",
-        "en": "Hitting harder makes the drum skin vibrate bigger and stronger, which produces a louder sound!"
-      }
-    },
-    {
-      "id": "SCI-P2-12",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－香港暴雨警告）／ MO DSEDJ 小二（天氣警告與應變）",
-      "thinkingSkill": "香港及澳門惡劣天氣應變常識",
-      "visualEmoji": "⛈️⬛ 黑色暴雨警告信號",
-      "prompt": {
-        "zh-Hant": "朝早未出門口返學前，天文台或氣象局發出「黑色暴雨警告信號」，小學生應該點做最安全？",
-        "en": "Before leaving home for school in the morning, the Black Rainstorm Warning Signal is issued. What is the safest thing to do?"
-      },
-      "speechText": {
-        "zh-Hant": "早上還沒出門上學前，天文台或氣象局發出黑色暴雨警告信號，小學生應該怎樣做最安全？",
-        "en": "Before leaving home for school in the morning, the Black Rainstorm Warning Signal is issued. What is the safest thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻着雨靴落街踩水玩",
-          "留喺安全室內唔好出門，留意教育局停課公布",
-          "自己照常行去搭巴士返學",
-          "去海邊睇大浪"
-        ],
-        "en": [
-          "Put on rain boots and go splash in street puddles",
-          "Stay safely indoors and check official school announcements",
-          "Walk to the bus stop and go to school as usual",
-          "Go to the waterfront to watch big waves"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "黑色暴雨代表落緊非常大雨、街道容易水浸同山泥傾瀉，必須留喺安全室內！",
-        "en": "Black Rainstorm means extremely heavy rain with flooding and landslide risks—always stay safely indoors!"
-      }
-    },
-    {
-      "id": "SCI-P2-13",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－暴雨警告分級）／ MO DSEDJ 小二（本地天氣信號）",
-      "thinkingSkill": "排列暴雨警告由輕到重級別",
-      "visualEmoji": "🌧️🟨 ➡️ ⛈️🟥 ➡️ ⛈️⬛",
-      "prompt": {
-        "zh-Hant": "香港同澳門都有三級暴雨警告信號。由雨勢「較輕」排到「最嚴重」，正確次序係邊個？",
-        "en": "Both Hong Kong and Macau use three colour levels for rainstorm warnings. Which order goes from LIGHTER to MOST SEVERE?"
-      },
-      "speechText": {
-        "zh-Hant": "香港和澳門都有三級暴雨警告信號。由雨勢較輕排到最嚴重，正確次序是哪一個？",
-        "en": "Both Hong Kong and Macau use three colour levels for rainstorm warnings. Which order goes from lighter to most severe?"
-      },
-      "options": {
-        "zh-Hant": [
-          "黃色 → 紅色 → 黑色",
-          "紅色 → 黃色 → 黑色",
-          "黑色 → 紅色 → 黃色",
-          "黃色 → 黑色 → 紅色"
-        ],
-        "en": [
-          "Amber (Yellow) → Red → Black",
-          "Red → Amber (Yellow) → Black",
-          "Black → Red → Amber (Yellow)",
-          "Amber (Yellow) → Black → Red"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "暴雨警告由輕到重依次係「黃色（提醒注意）→ 紅色（大雨警戒）→ 黑色（極嚴重暴雨）」！",
-        "en": "From lighter to heaviest, the signals go: Amber (Yellow), then Red, and finally Black for the most extreme rain!"
-      }
-    },
-    {
-      "id": "SCI-P2-14",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－颱風與家居安全）／ MO DSEDJ 小二（颱風應變）",
-      "thinkingSkill": "分析強風對高處物品的風險",
-      "visualEmoji": "🌀8️⃣ 八號風球 🪴💨🪟",
-      "prompt": {
-        "zh-Hant": "懸掛八號風球打風前，點解爸爸媽媽要將露台嘅花盆搬入屋企，又提醒大家唔好企喺玻璃窗邊？",
-        "en": "Before a No. 8 Typhoon hits, why do parents bring balcony flowerpots indoors and tell you to stay away from glass windows?"
-      },
-      "speechText": {
-        "zh-Hant": "懸掛八號風球打風前，為什麼爸爸媽媽要把露台的花盆搬進屋裡，又提醒大家不要站在玻璃窗邊？",
-        "en": "Before a No. 8 Typhoon hits, why do parents bring balcony flowerpots indoors and tell you to stay away from glass windows?"
-      },
-      "options": {
-        "zh-Hant": [
-          "驚花盆晒黑同玻璃太熱",
-          "怕雨水太少淋唔到花",
-          "狂風吹跌花盆會傷到途人，吹爆玻璃亦好危險",
-          "想畀花盆喺屋企睇電視"
-        ],
-        "en": [
-          "So the pots don't get sunburnt",
-          "Because there isn't enough rain outside",
-          "Strong gusts can blow pots down onto people or shatter windows",
-          "So the flowerpots can watch TV indoors"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "打風時陣風非常猛烈，會吹跌露台物件變高空擲物，物件亦可能撞碎玻璃，所以要收好並遠離窗邊！",
-        "en": "Strong typhoon gusts can knock flowerpots off balconies onto streets below or smash glass windows, so bringing items inside keeps everyone safe!"
-      }
-    },
-    {
-      "id": "SCI-P2-15",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－動物結構與呼吸）／ MO DSEDJ 小二（動物特徵）",
-      "thinkingSkill": "比較水生與陸生動物呼吸器官",
-      "visualEmoji": "🐠💧 vs 🐰🌿",
-      "prompt": {
-        "zh-Hant": "金魚一直喺魚缸水入面游，兔子就喺草地跳。佢哋各自主要用咩器官呼吸？",
-        "en": "A goldfish swims underwater while a rabbit hops on grass. Which organs do they mainly use to breathe?"
-      },
-      "speechText": {
-        "zh-Hant": "金魚一直在魚缸水裡面游，兔子就在草地上跳。牠們各自主要用什麼器官呼吸？",
-        "en": "A goldfish swims underwater while a rabbit hops on grass. Which organs do they mainly use to breathe?"
-      },
-      "options": {
-        "zh-Hant": [
-          "兩隻都係用肺呼吸",
-          "金魚用耳朵，兔子用鼻子",
-          "兩隻都係用鰓呼吸",
-          "金魚用鰓喺水呼吸，兔子用肺呼吸空氣"
-        ],
-        "en": [
-          "Both use lungs",
-          "Goldfish uses ears; rabbit uses nose only",
-          "Both use gills",
-          "Goldfish uses gills in water; rabbit uses lungs for air"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "魚類用「鰓」吸收水中氧氣，哺乳動物好似兔仔同人類一樣，要用「肺」呼吸空氣！",
-        "en": "Fish use gills to take oxygen from water, while mammals like rabbits and humans use lungs to breathe air!"
-      }
-    },
-    {
-      "id": "SCI-P2-16",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－植物器官功能）／ MO DSEDJ 小二（植物部位）",
-      "thinkingSkill": "配對植物器官與日常照料",
-      "visualEmoji": "🪴🚿💧 ➡️ 🌱❓",
-      "prompt": {
-        "zh-Hant": "小美淋花時把水淋落泥土，唔係淋喺花瓣上。植物主要靠邊個部分從泥土吸收水分？",
-        "en": "Maya waters the soil around her potted plant instead of pouring water on the petals. Which plant part mainly absorbs water from the soil?"
-      },
-      "speechText": {
-        "zh-Hant": "小美澆花時把水澆在泥土上，而不是澆在花瓣上。植物主要靠哪個部分從泥土吸收水分？",
-        "en": "Maya waters the soil around her potted plant instead of pouring water on the petals. Which plant part mainly absorbs water from the soil?"
-      },
-      "options": {
-        "zh-Hant": [
-          "花瓣",
-          "根",
-          "果實",
-          "種子外殼"
-        ],
-        "en": [
-          "Petals",
-          "Roots",
-          "Fruits",
-          "Seed coat"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "植物藏喺泥土入面嘅「根」好似飲管咁吸收水同礦物質，再透過莖送到葉片！",
-        "en": "Roots underground act like little straws absorbing water and nutrients from the soil to send up the stem!"
-      }
-    },
-    {
-      "id": "SCI-P2-17",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（高階生活探究－濕度與蒸發速率）／ MO DSEDJ 小二（天氣現象推論）",
-      "thinkingSkill": "綜合香港回南天現象作多步推論",
-      "visualEmoji": "🌫️春天回南天👕💦 vs 🍂乾爽秋日👕✨",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】香港春天「回南天」好潮濕，校服晾兩日都唔乾；秋天乾燥有風時好快乾。點解回南天咁難乾？",
-        "en": "Year-end challenge! On a super humid spring day in Hong Kong, wet laundry takes two days to dry, unlike a crisp autumn day. Why?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！香港春天回南天很潮濕，校服晾兩天都不乾；秋天乾燥有風時很快乾。為什麼回南天這麼難乾？",
-        "en": "Year-end challenge! On a super humid spring day in Hong Kong, wet laundry takes two days to dry, unlike a crisp autumn day. Why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為空氣已經有好多水蒸氣，衣服上嘅水好難再蒸發出去",
-          "因為春天嘅衣物比秋天重好多",
-          "因為秋天太陽會用磁石吸走啲水",
-          "因為潮濕天氣令校服變膠袋"
-        ],
-        "en": [
-          "The air already holds lots of water vapour, so water evaporates slowly",
-          "Spring clothes weigh much more than autumn clothes",
-          "The autumn sun uses magnets to pull out water",
-          "Humid weather turns cloth into plastic"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "空氣載滿水蒸氣（濕度高）就好似海綿吸飽水，再容納唔到更多水蒸氣，所以汗同濕衣服都蒸發得好慢！",
-        "en": "When air is already packed with water vapour (high humidity), it has little room for more, so water evaporates from wet clothes much more slowly!"
-      }
-    },
-    {
-      "id": "SCI-P2-18",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命探究－種子呼吸與發芽）／ MO DSEDJ 小二（實驗推理）",
-      "thinkingSkill": "分析對照組失敗原因",
-      "visualEmoji": "🫙🔒全浸滿水🫘(爛) vs 🍽️濕紙巾🫘(🌱)",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】同學甲把綠豆放喺濕紙巾上；同學乙把綠豆放入裝滿水嘅密封玻璃樽，浸到完全掂唔到空氣。結果乙嘅豆發臭爛咗，點解？",
-        "en": "Year-end challenge! Student A puts beans on damp tissue. Student B seals beans inside a jar filled to the top with water. Student B's beans rot instead of sprouting. Why?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！同學甲把綠豆放在濕紙巾上；同學乙把綠豆放進裝滿水的密封玻璃瓶，浸到完全碰不到空氣。結果乙的豆發臭爛了，為什麼？",
-        "en": "Year-end challenge! Student A puts beans on damp tissue. Student B seals beans inside a jar filled to the top with water. Student B's beans rot instead of sprouting. Why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "玻璃樽太光亮，綠豆怕羞",
-          "綠豆唔可以掂到水",
-          "種子發芽除咗要水，仲需要空氣（氧氣）呼吸",
-          "濕紙巾有好多糖分"
-        ],
-        "en": [
-          "The glass jar was too bright for the beans",
-          "Beans should never touch water",
-          "Seeds need air (oxygen) to breathe as well as water to sprout",
-          "Tissue paper contains lots of sugar"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "好多人以為有水就得，其實種子係活嘅，發芽時一樣要呼吸空氣！浸死喺密封水入面會缺氧腐爛。",
-        "en": "Seeds are alive! Besides water and warmth, they need air to breathe while sprouting—sealing them underwater cuts off air and makes them rot."
-      }
-    },
-    {
-      "id": "SCI-P2-19",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（工程與設計思維－摩擦力應用）／ MO DSEDJ 小二（生活材料選擇）",
-      "thinkingSkill": "根據功能需求選擇合適摩擦力材料",
-      "visualEmoji": "🛝滑梯面(❓) + 🪜樓梯級(❓)",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】公園要設計一條又安全又好玩嘅滑梯：「爬上去嘅樓梯級」同「滑落嚟嘅滑道」應該分別用咩表面？",
-        "en": "Year-end challenge! You are designing a safe, fun playground slide. Which surfaces are best for the climbing steps vs the sliding chute?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！公園要設計一條又安全又好玩的滑梯：爬上去的樓梯級和滑下來的滑道應該分別用什麼表面？",
-        "en": "Year-end challenge! You are designing a safe, fun playground slide. Which surfaces are best for the climbing steps and the sliding chute?"
-      },
-      "options": {
-        "zh-Hant": [
-          "樓梯級光滑少摩擦，滑道粗糙大摩擦",
-          "樓梯級粗糙防滑（大摩擦），滑道光滑（細摩擦）",
-          "兩個位置都要越粗糙越好",
-          "兩個位置都要搽滿油令佢超滑"
-        ],
-        "en": [
-          "Smooth steps (low friction) and rough chute (high friction)",
-          "Rough grippy steps (high friction) and smooth chute (low friction)",
-          "Make both parts as rough as possible",
-          "Put oil on both parts to make everything super slippery"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "科學設計要看用途！行樓梯需要「大摩擦力」先企得穩唔跣腳；瀡滑梯就要「細摩擦力」先滑得順暢！",
-        "en": "Smart engineering matches friction to the job! Steps need high friction for safe grip, while the chute needs low friction for a smooth slide!"
-      }
-    },
-    {
-      "id": "SCI-P2-20",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7–8歲）",
-        "en": "P2 / Grade 2 (Age 7–8)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（天氣與物態變化綜合應用）／ MO DSEDJ 小二（生活科學解釋）",
-      "thinkingSkill": "把凝結原理遷移至家用電器",
-      "visualEmoji": "⛈️🪟🔒 ➡️ 🌬️抽濕機 ➡️ 💧水箱滿咗",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】落大雨兼開冷氣時，屋企窗門關晒，但抽濕機開咗兩個鐘個水箱竟然滿水！水箱入面啲水係邊度嚟？",
-        "en": "Year-end challenge! On a rainy day with all windows closed, Mum runs a dehumidifier indoors. Two hours later its tank is full of water! Where did it come from?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！下大雨時家裡窗門關緊了，但抽濕機開了兩個小時水箱竟然滿水！水箱裡面的水是哪裡來的？",
-        "en": "Year-end challenge! On a rainy day with all windows closed, Mum runs a dehumidifier indoors. Two hours later its tank is full of water. Where did it come from?"
-      },
-      "options": {
-        "zh-Hant": [
-          "抽濕機入面自己裝咗自來水管",
-          "窗外雨水穿過玻璃牆滲入抽濕機",
-          "抽濕機把電變成水",
-          "室內潮濕空氣嘅水蒸氣被抽濕機吸涼，凝結成水"
-        ],
-        "en": [
-          "There is a hidden tap pipe inside the machine",
-          "Rainwater leaked through the closed glass window",
-          "The machine turned electricity directly into water",
-          "Water vapour in the damp indoor air cooled inside and condensed into water"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "抽濕機入面有冰凍線圈，將屋企空氣入面睇唔見嘅水蒸氣吸涼，凝結變成一滴滴水流入水箱，原理同凍飲杯出汗一樣！",
-        "en": "A dehumidifier cools damp indoor air over cold coils so invisible water vapour condenses into liquid water—just like droplets forming on an iced drink cup!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "science",
+    "subjectName":  {
+                        "zh-Hant":  "科學與自然",
+                        "en":  "Science \u0026 Nature"
+                    },
+    "grade":  "P2",
+    "level":  2,
+    "age":  7,
+    "curriculumScope":  "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小二生活科學探究）",
+    "questions":  [
+                      {
+                          "id":  "SCI-P2-01",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－動植物生長）／ MO DSEDJ 小二（動物生命週期）",
+                          "thinkingSkill":  "觀察生命週期變化順序",
+                          "visualEmoji":  "🥚 ➡️ 🐟(蝌蚪) ➡️ 🦵❓ ➡️ 🐸",
+                          "prompt":  {
+                                         "zh-Hant":  "去香港濕地公園池塘觀察蝌蚪變青蛙！蝌蚪原本得條尾，請問佢會先長出邊一對腳？",
+                                         "en":  "At Hong Kong Wetland Park, you watch a tadpole turn into a frog! Starting with only a tail, which pair of legs grows first?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去香港濕地公園池塘觀察蝌蚪變青蛙！蝌蚪原本只有一條尾，請問牠會先長出哪一對腳呢？",
+                                             "en":  "At Hong Kong Wetland Park, you watch a tadpole turn into a frog. Starting with only a tail, which pair of legs grows first?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "先長出翅膀",
+                                                          "四隻腳同時長出來",
+                                                          "先長出後腳，再長前腳",
+                                                          "尾巴會先變長變大"
+                                                      ],
+                                          "en":  [
+                                                     "Wings grow first",
+                                                     "All four legs grow at once",
+                                                     "Back legs first, then front legs",
+                                                     "The tail grows longer and bigger first"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "青蛙成長過程係：卵 → 蝌蚪 → 先長出後腳 → 再長前腳同縮短尾巴 → 成蛙！",
+                                              "en":  "A frog grows in order: egg, tadpole, back legs first, then front legs while the tail shrinks, and finally an adult frog!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-02",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－昆蟲變態）／ MO DSEDJ 小二（生命特徵與成長）",
+                          "thinkingSkill":  "辨識完全變態的關鍵階段",
+                          "visualEmoji":  "🥚 ➡️ 🐛 ➡️ ❓ ➡️ 🦋",
+                          "prompt":  {
+                                         "zh-Hant":  "學校自然角養咗毛蟲，過咗幾日佢包住自己唔郁唔食嘢，準備變成蝴蝶。呢個階段叫咩名？",
+                                         "en":  "Your class raised a caterpillar. Soon it wraps itself up, stops eating, and prepares to become a butterfly. What is this stage called?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校自然角養了毛蟲，過了幾天牠包住自己不動也不吃東西，準備變成蝴蝶。這個階段叫什麼名字？",
+                                             "en":  "Your class raised a caterpillar. Soon it wraps itself up, stops eating, and prepares to become a butterfly. What is this stage called?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "蛹（結蛹期）",
+                                                          "種子",
+                                                          "蝌蚪",
+                                                          "冬眠"
+                                                      ],
+                                          "en":  [
+                                                     "Pupa (chrysalis)",
+                                                     "Seed",
+                                                     "Tadpole",
+                                                     "Hibernation"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "蝴蝶經過「卵 → 幼蟲（毛蟲）→ 蛹 → 成蟲（蝴蝶）」四個階段，毛蟲喺蛹入面慢慢變出翅膀！",
+                                              "en":  "A butterfly goes through four stages: egg, caterpillar, pupa, and adult butterfly. Inside the chrysalis, its wings form!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-03",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－植物發芽條件）／ MO DSEDJ 小二（植物生長需要）",
+                          "thinkingSkill":  "對比實驗觀察與因果推論",
+                          "visualEmoji":  "🌱 A: 乾棉花🫘 ｜ B: 濕棉花🫘💧",
+                          "prompt":  {
+                                         "zh-Hant":  "小強做發芽實驗：A 碟放乾棉花同綠豆，B 碟放濕棉花同綠豆，擺喺課室窗邊。幾日後邊一碟會發芽？點解？",
+                                         "en":  "Leo puts green beans on dry cotton in Dish A and wet cotton in Dish B by the classroom window. Which dish sprouts after a few days, and why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小強做發芽實驗：A 碟放乾棉花和綠豆，B 碟放濕棉花和綠豆，擺在課室窗邊。幾天後哪一碟會發芽？為什麼？",
+                                             "en":  "Leo puts green beans on dry cotton in Dish A and wet cotton in Dish B by the classroom window. Which dish sprouts after a few days, and why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "A 碟，因為乾棉花好輕",
+                                                          "兩碟都會一齊發芽",
+                                                          "兩碟都唔會發芽，因為無泥土",
+                                                          "B 碟，因為種子需要水先可以發芽"
+                                                      ],
+                                          "en":  [
+                                                     "Dish A, because dry cotton is light",
+                                                     "Both dishes sprout together",
+                                                     "Neither sprouts because there is no soil",
+                                                     "Dish B, because seeds need water to sprout"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "綠豆發芽首先要吸收水分先會脹大爆開，加上空氣同適合溫度就發到芽，初期唔一定要泥土㗎！",
+                                              "en":  "Green bean seeds first need water to swell and crack open, along with air and warmth—they do not need soil just to start sprouting!"
+                                          },
+                          "visualImage":  "assets/questions/bean_dry_vs_wet.jpg"
+                      },
+                      {
+                          "id":  "SCI-P2-04",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－水的三態）／ MO DSEDJ 小二（常見物質變化）",
+                          "thinkingSkill":  "理解生活中蒸發現象",
+                          "visualEmoji":  "👕💦 + ☀️💨 ➡️ 👕✨",
+                          "prompt":  {
+                                         "zh-Hant":  "媽咪洗完校服晾喺陽光同吹風嘅露台，幾個鐘頭後校服乾晒。原本件衫上面嘅水去咗邊度？",
+                                         "en":  "Mum hangs your wet school uniform on a sunny, breezy balcony. A few hours later it is dry. Where did the water go?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽洗完校服晾在陽光和吹風的露台，幾個小時後校服乾透了。原本衣服上面的水去了哪裡？",
+                                             "en":  "Mum hangs your wet school uniform on a sunny, breezy balcony. A few hours later it is dry. Where did the water go?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "跌晒落樓下地下",
+                                                          "蒸發變成睇唔見嘅水蒸氣散入空氣",
+                                                          "俾太陽公公飲晒",
+                                                          "縮埋喺校服布料入面無出過嚟"
+                                                      ],
+                                          "en":  [
+                                                     "It all dripped onto the ground below",
+                                                     "It evaporated as invisible water vapour into the air",
+                                                     "The sun drank it all up",
+                                                     "It hid inside the cloth fibres"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "液體水受熱同吹風後會慢慢「蒸發」，變成肉眼睇唔見嘅水蒸氣飛走入空氣入面！",
+                                              "en":  "Liquid water slowly evaporates into invisible water vapour and floats into the air, especially with warmth and wind!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-05",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－凝結）／ MO DSEDJ 小二（水的狀態變化）",
+                          "thinkingSkill":  "辨析凝結水珠的來源",
+                          "visualEmoji":  "🧋🧊 ➡️ 💧💧(杯外)❓",
+                          "prompt":  {
+                                         "zh-Hant":  "喺茶餐廳叫咗杯凍檸茶，無幾耐個玻璃杯「外面」出現好多小水珠。呢啲水珠係點嚟㗎？",
+                                         "en":  "You order an iced lemon tea at a cafe, and soon tiny water droplets appear on the OUTSIDE of the glass. Where do they come from?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "在茶餐廳點了一杯凍檸茶，不久玻璃杯外面出現很多小水珠。這些水珠是怎樣來的？",
+                                             "en":  "You order an iced lemon tea at a cafe, and soon tiny water droplets appear on the outside of the glass. Where do they come from?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "空氣入面嘅水蒸氣遇到凍杯，凝結成水珠",
+                                                          "杯入面嘅凍檸茶透過玻璃漏出嚟",
+                                                          "冰塊跳出杯外溶化咗",
+                                                          "茶餐廳天花板滴落嚟嘅雨"
+                                                      ],
+                                          "en":  [
+                                                     "Water vapour in the warm air hits the cold glass and condenses",
+                                                     "The iced tea leaks right through the solid glass",
+                                                     "Ice cubes jumped out and melted",
+                                                     "Rain dripped from the cafe ceiling"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "玻璃唔會漏水！其實係周圍溫暖空氣入面嘅水蒸氣，撞到冰凍杯壁時遇冷「凝結」成小水珠。",
+                                              "en":  "Glass does not leak! Water vapour in the warm air around the cup cools down when touching the cold glass and condenses into droplets."
+                                          },
+                          "visualImage":  "assets/questions/iced_lemon_tea_drops.jpg"
+                      },
+                      {
+                          "id":  "SCI-P2-06",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－融化與凝固）／ MO DSEDJ 小二（熱與冷變化）",
+                          "thinkingSkill":  "觀察固態與液態轉換",
+                          "visualEmoji":  "🧊 + ☀️ ➡️ 💧",
+                          "prompt":  {
+                                         "zh-Hant":  "夏天去維多利亞公園野餐，從雪袋拎出一粒冰放喺碟上面，好快變成一攤水。冰變成水係因為咩原因？",
+                                         "en":  "At a summer picnic in Victoria Park, an ice cube placed on a plate quickly turns into a puddle of water. Why does ice turn into liquid water?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "夏天去維多利亞公園野餐，從冰袋拿出一顆冰放在碟子上，很快變成一灘水。冰變成水是因為什麼原因？",
+                                             "en":  "At a summer picnic in Victoria Park, an ice cube placed on a plate quickly turns into a puddle of water. Why does ice turn into liquid water?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "冰塊遇冷收縮",
+                                                          "空氣把冰吹成水",
+                                                          "冰塊吸收周圍熱量而融化",
+                                                          "碟子發出電力把冰變水"
+                                                      ],
+                                          "en":  [
+                                                     "Ice shrinks when it gets colder",
+                                                     "Wind blows the ice into water",
+                                                     "Ice absorbs heat from the warm surroundings and melts",
+                                                     "The plate uses electricity to melt it"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "冰係固體水，當佢從溫暖環境吸收熱量，就會「融化」變返做液體水！",
+                                              "en":  "Ice is solid water. When it absorbs heat from the warmer air around it, it melts back into liquid water!"
+                                          },
+                          "visualImage":  "assets/questions/ice_melting_sun.jpg"
+                      },
+                      {
+                          "id":  "SCI-P2-07",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－推力與拉力）／ MO DSEDJ 小二（力與運動）",
+                          "thinkingSkill":  "分辨日常動作中的推與拉",
+                          "visualEmoji":  "🛒➡️ ｜ 🧳⬅️",
+                          "prompt":  {
+                                         "zh-Hant":  "幫屋企人去超級市場買餸，邊一個動作主要係用「拉力」？",
+                                         "en":  "Helping your family shop at the supermarket, which action mainly uses a PULL force?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "幫家人去超級市場買菜，哪一個動作主要是用拉力呢？",
+                                             "en":  "Helping your family shop at the supermarket, which action mainly uses a pull force?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "向前推住架手推車行",
+                                                          "按落去自動門個開門掣",
+                                                          "將牛奶推入雪櫃最入面",
+                                                          "拉開雪櫃門攞樽鮮奶"
+                                                      ],
+                                          "en":  [
+                                                     "Pushing the shopping trolley forward",
+                                                     "Pressing the automatic door button",
+                                                     "Sliding a milk carton to the back of the fridge",
+                                                     "Opening the fridge door toward you to grab fresh milk"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「推」會令物件離開自己，「拉」會令物件向住自己移動——拉開雪櫃門向自己方向郁，就係拉力！",
+                                              "en":  "A push moves something away from you, while a pull brings it toward you—opening the fridge door toward you is a pull!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-08",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－摩擦力與安全）／ MO DSEDJ 小二（生活安全與科學）",
+                          "thinkingSkill":  "運用摩擦力解釋家居安全設計",
+                          "visualEmoji":  "🚿🛁 🦶💥 ➡️ 🧽凹凸防滑墊",
+                          "prompt":  {
+                                         "zh-Hant":  "沖涼房地下濕水會好滑，點解屋企要喺地下鋪一塊表面凹凸不平嘅橡膠防滑墊？",
+                                         "en":  "A wet bathroom floor is slippery. Why do families put a bumpy rubber non-slip mat on the floor?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "浴室地面濕水會很滑，為什麼家裡要在地上鋪一塊表面凹凸不平的橡膠防滑墊？",
+                                             "en":  "A wet bathroom floor is slippery. Why do families put a bumpy rubber non-slip mat on the floor?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "為咗令地下變到更加滑",
+                                                          "增加腳底同地面之間嘅摩擦力，防止滑倒",
+                                                          "令水完全唔會流落去水渠",
+                                                          "純粹係用嚟裝飾靚啲"
+                                                      ],
+                                          "en":  [
+                                                     "To make the floor even smoother",
+                                                     "To increase friction between your feet and the floor so you don\u0027t slip",
+                                                     "To stop water from going down the drain",
+                                                     "Just to make the bathroom look colourful"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "凹凸橡膠面可以增加「摩擦力」，等腳板同地面抓實啲，就唔容易跣親！",
+                                              "en":  "Bumpy rubber increases friction so your feet grip the floor safely instead of slipping!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-09",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－表面粗糙度與摩擦）／ MO DSEDJ 小二（力與阻力）",
+                          "thinkingSkill":  "比較不同表面對運動距離的影響",
+                          "visualEmoji":  "🏎️💨 🪵光滑木板 vs 🧶粗糙毛巾",
+                          "prompt":  {
+                                         "zh-Hant":  "用同樣力度推一架玩具車，喺光滑木地板同粗糙大毛巾上面行，邊度會好快停低？",
+                                         "en":  "You give a toy car the same gentle push on a smooth wooden floor and on a rough bath towel. Where does it stop sooner?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用同樣力度推一輛玩具車，在光滑木地板和粗糙大毛巾上面行駛，哪裡會更快停下來？",
+                                             "en":  "You give a toy car the same gentle push on a smooth wooden floor and on a rough bath towel. Where does it stop sooner?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "粗糙大毛巾，因為毛巾摩擦力比較大",
+                                                          "光滑木地板，因為木板吸住車輪",
+                                                          "兩邊行嘅距離完全一樣",
+                                                          "毛巾會令玩具車越行越快"
+                                                      ],
+                                          "en":  [
+                                                     "On the rough towel, because friction is greater",
+                                                     "On the smooth wooden floor, because wood sticks to wheels",
+                                                     "It travels the exact same distance on both",
+                                                     "The towel makes the toy car speed up"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "表面越粗糙，阻住物件郁動嘅摩擦力越大，所以玩具車喺毛巾上行無幾遠就停低。",
+                                              "en":  "Rougher surfaces create more friction that slows moving objects down, so the car stops much sooner on the towel."
+                                          },
+                          "visualImage":  "assets/questions/car_wood_vs_towel.jpg"
+                      },
+                      {
+                          "id":  "SCI-P2-10",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－聲音與振動）／ MO DSEDJ 小二（聲音的產生）",
+                          "thinkingSkill":  "建立聲音來自物體振動的概念",
+                          "visualEmoji":  "🎸📦 〰️ 🎶",
+                          "prompt":  {
+                                         "zh-Hant":  "用紙巾盒同橡筋整一把小結他，當你撥動橡筋聽到聲音時，望住條橡筋見到佢點樣？",
+                                         "en":  "You make a mini guitar with a tissue box and rubber bands. When you pluck a band and hear a sound, what do you see the band doing?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用紙巾盒和橡皮筋做一把小吉他，當你撥動橡皮筋聽到聲音時，看著那條橡皮筋會看到它怎樣？",
+                                             "en":  "You make a mini guitar with a tissue box and rubber bands. When you pluck a band and hear a sound, what do you see the band doing?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "完全靜止唔郁",
+                                                          "變成另一種顏色",
+                                                          "好快咁來回振動",
+                                                          "即刻斷開兩截"
+                                                      ],
+                                          "en":  [
+                                                     "Staying completely still",
+                                                     "Changing into another colour",
+                                                     "Moving back and forth quickly (vibrating)",
+                                                     "Snapping into two pieces right away"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "所有聲音都係由物體「振動」產生！橡筋來回快速震動發出聲音，一隻手㩒住佢停咗震，聲就會停。",
+                                              "en":  "All sounds are made by vibrations! The rubber band vibrates quickly to make sound—touch it to stop the vibration and the sound stops too."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-11",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－聲音大小與傳播）／ MO DSEDJ 小二（聲音特質）",
+                          "thinkingSkill":  "推論振動幅度與音量關係",
+                          "visualEmoji":  "🥁🤏(細聲) vs 🥁💪(大聲)",
+                          "prompt":  {
+                                         "zh-Hant":  "音樂堂打鼓時，想令鼓聲變得更加大聲，應該點樣做，而且鼓面會點變化？",
+                                         "en":  "In music class, how can you make a drum sound louder, and what happens to the drum skin?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "音樂課打鼓時，想讓鼓聲變得更加大聲，應該怎樣做，而且鼓面會有什麼變化？",
+                                             "en":  "In music class, how can you make a drum sound louder, and what happens to the drum skin?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "輕輕摸一下鼓面，鼓面完全唔震",
+                                                          "用手㩒實鼓面唔畀佢郁",
+                                                          "將鼓擺入棉被入面再輕敲",
+                                                          "大力少少敲打，鼓面振動幅度變得更大"
+                                                      ],
+                                          "en":  [
+                                                     "Touch it gently so the drum skin does not move",
+                                                     "Press your hand hard onto the drum skin to stop it moving",
+                                                     "Wrap the drum in a blanket and tap softly",
+                                                     "Hit it harder so the drum skin vibrates more strongly"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "用力敲打令鼓面振動得更強、幅度更大，發出嚟嘅聲音就會更響亮！",
+                                              "en":  "Hitting harder makes the drum skin vibrate bigger and stronger, which produces a louder sound!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-12",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－香港暴雨警告）／ MO DSEDJ 小二（天氣警告與應變）",
+                          "thinkingSkill":  "香港及澳門惡劣天氣應變常識",
+                          "visualEmoji":  "⛈️⬛ 黑色暴雨警告信號",
+                          "prompt":  {
+                                         "zh-Hant":  "朝早未出門口返學前，天文台或氣象局發出「黑色暴雨警告信號」，小學生應該點做最安全？",
+                                         "en":  "Before leaving home for school in the morning, the Black Rainstorm Warning Signal is issued. What is the safest thing to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "早上還沒出門上學前，天文台或氣象局發出黑色暴雨警告信號，小學生應該怎樣做最安全？",
+                                             "en":  "Before leaving home for school in the morning, the Black Rainstorm Warning Signal is issued. What is the safest thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻着雨靴落街踩水玩",
+                                                          "留喺安全室內唔好出門，留意教育局停課公布",
+                                                          "自己照常行去搭巴士返學",
+                                                          "去海邊睇大浪"
+                                                      ],
+                                          "en":  [
+                                                     "Put on rain boots and go splash in street puddles",
+                                                     "Stay safely indoors and check official school announcements",
+                                                     "Walk to the bus stop and go to school as usual",
+                                                     "Go to the waterfront to watch big waves"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "黑色暴雨代表落緊非常大雨、街道容易水浸同山泥傾瀉，必須留喺安全室內！",
+                                              "en":  "Black Rainstorm means extremely heavy rain with flooding and landslide risks—always stay safely indoors!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-13",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－暴雨警告分級）／ MO DSEDJ 小二（本地天氣信號）",
+                          "thinkingSkill":  "排列暴雨警告由輕到重級別",
+                          "visualEmoji":  "🌧️🟨 ➡️ ⛈️🟥 ➡️ ⛈️⬛",
+                          "prompt":  {
+                                         "zh-Hant":  "香港同澳門都有三級暴雨警告信號。由雨勢「較輕」排到「最嚴重」，正確次序係邊個？",
+                                         "en":  "Both Hong Kong and Macau use three colour levels for rainstorm warnings. Which order goes from LIGHTER to MOST SEVERE?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港和澳門都有三級暴雨警告信號。由雨勢較輕排到最嚴重，正確次序是哪一個？",
+                                             "en":  "Both Hong Kong and Macau use three colour levels for rainstorm warnings. Which order goes from lighter to most severe?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "黃色 → 紅色 → 黑色",
+                                                          "紅色 → 黃色 → 黑色",
+                                                          "黑色 → 紅色 → 黃色",
+                                                          "黃色 → 黑色 → 紅色"
+                                                      ],
+                                          "en":  [
+                                                     "Amber (Yellow) → Red → Black",
+                                                     "Red → Amber (Yellow) → Black",
+                                                     "Black → Red → Amber (Yellow)",
+                                                     "Amber (Yellow) → Black → Red"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "暴雨警告由輕到重依次係「黃色（提醒注意）→ 紅色（大雨警戒）→ 黑色（極嚴重暴雨）」！",
+                                              "en":  "From lighter to heaviest, the signals go: Amber (Yellow), then Red, and finally Black for the most extreme rain!"
+                                          },
+                          "visualImage":  "assets/questions/rainstorm_signals.jpg"
+                      },
+                      {
+                          "id":  "SCI-P2-14",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－颱風與家居安全）／ MO DSEDJ 小二（颱風應變）",
+                          "thinkingSkill":  "分析強風對高處物品的風險",
+                          "visualEmoji":  "🌀8️⃣ 八號風球 🪴💨🪟",
+                          "prompt":  {
+                                         "zh-Hant":  "懸掛八號風球打風前，點解爸爸媽媽要將露台嘅花盆搬入屋企，又提醒大家唔好企喺玻璃窗邊？",
+                                         "en":  "Before a No. 8 Typhoon hits, why do parents bring balcony flowerpots indoors and tell you to stay away from glass windows?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "懸掛八號風球打風前，為什麼爸爸媽媽要把露台的花盆搬進屋裡，又提醒大家不要站在玻璃窗邊？",
+                                             "en":  "Before a No. 8 Typhoon hits, why do parents bring balcony flowerpots indoors and tell you to stay away from glass windows?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "驚花盆晒黑同玻璃太熱",
+                                                          "怕雨水太少淋唔到花",
+                                                          "狂風吹跌花盆會傷到途人，吹爆玻璃亦好危險",
+                                                          "想畀花盆喺屋企睇電視"
+                                                      ],
+                                          "en":  [
+                                                     "So the pots don\u0027t get sunburnt",
+                                                     "Because there isn\u0027t enough rain outside",
+                                                     "Strong gusts can blow pots down onto people or shatter windows",
+                                                     "So the flowerpots can watch TV indoors"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "打風時陣風非常猛烈，會吹跌露台物件變高空擲物，物件亦可能撞碎玻璃，所以要收好並遠離窗邊！",
+                                              "en":  "Strong typhoon gusts can knock flowerpots off balconies onto streets below or smash glass windows, so bringing items inside keeps everyone safe!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-15",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－動物結構與呼吸）／ MO DSEDJ 小二（動物特徵）",
+                          "thinkingSkill":  "比較水生與陸生動物呼吸器官",
+                          "visualEmoji":  "🐠💧 vs 🐰🌿",
+                          "prompt":  {
+                                         "zh-Hant":  "金魚一直喺魚缸水入面游，兔子就喺草地跳。佢哋各自主要用咩器官呼吸？",
+                                         "en":  "A goldfish swims underwater while a rabbit hops on grass. Which organs do they mainly use to breathe?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "金魚一直在魚缸水裡面游，兔子就在草地上跳。牠們各自主要用什麼器官呼吸？",
+                                             "en":  "A goldfish swims underwater while a rabbit hops on grass. Which organs do they mainly use to breathe?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "兩隻都係用肺呼吸",
+                                                          "金魚用耳朵，兔子用鼻子",
+                                                          "兩隻都係用鰓呼吸",
+                                                          "金魚用鰓喺水呼吸，兔子用肺呼吸空氣"
+                                                      ],
+                                          "en":  [
+                                                     "Both use lungs",
+                                                     "Goldfish uses ears; rabbit uses nose only",
+                                                     "Both use gills",
+                                                     "Goldfish uses gills in water; rabbit uses lungs for air"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "魚類用「鰓」吸收水中氧氣，哺乳動物好似兔仔同人類一樣，要用「肺」呼吸空氣！",
+                                              "en":  "Fish use gills to take oxygen from water, while mammals like rabbits and humans use lungs to breathe air!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-16",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－植物器官功能）／ MO DSEDJ 小二（植物部位）",
+                          "thinkingSkill":  "配對植物器官與日常照料",
+                          "visualEmoji":  "🪴🚿💧 ➡️ 🌱❓",
+                          "prompt":  {
+                                         "zh-Hant":  "小美淋花時把水淋落泥土，唔係淋喺花瓣上。植物主要靠邊個部分從泥土吸收水分？",
+                                         "en":  "Maya waters the soil around her potted plant instead of pouring water on the petals. Which plant part mainly absorbs water from the soil?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小美澆花時把水澆在泥土上，而不是澆在花瓣上。植物主要靠哪個部分從泥土吸收水分？",
+                                             "en":  "Maya waters the soil around her potted plant instead of pouring water on the petals. Which plant part mainly absorbs water from the soil?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "花瓣",
+                                                          "根",
+                                                          "果實",
+                                                          "種子外殼"
+                                                      ],
+                                          "en":  [
+                                                     "Petals",
+                                                     "Roots",
+                                                     "Fruits",
+                                                     "Seed coat"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "植物藏喺泥土入面嘅「根」好似飲管咁吸收水同礦物質，再透過莖送到葉片！",
+                                              "en":  "Roots underground act like little straws absorbing water and nutrients from the soil to send up the stem!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-17",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（高階生活探究－濕度與蒸發速率）／ MO DSEDJ 小二（天氣現象推論）",
+                          "thinkingSkill":  "綜合香港回南天現象作多步推論",
+                          "visualEmoji":  "🌫️春天回南天👕💦 vs 🍂乾爽秋日👕✨",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】香港春天「回南天」好潮濕，校服晾兩日都唔乾；秋天乾燥有風時好快乾。點解回南天咁難乾？",
+                                         "en":  "Year-end challenge! On a super humid spring day in Hong Kong, wet laundry takes two days to dry, unlike a crisp autumn day. Why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！香港春天回南天很潮濕，校服晾兩天都不乾；秋天乾燥有風時很快乾。為什麼回南天這麼難乾？",
+                                             "en":  "Year-end challenge! On a super humid spring day in Hong Kong, wet laundry takes two days to dry, unlike a crisp autumn day. Why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為空氣已經有好多水蒸氣，衣服上嘅水好難再蒸發出去",
+                                                          "因為春天嘅衣物比秋天重好多",
+                                                          "因為秋天太陽會用磁石吸走啲水",
+                                                          "因為潮濕天氣令校服變膠袋"
+                                                      ],
+                                          "en":  [
+                                                     "The air already holds lots of water vapour, so water evaporates slowly",
+                                                     "Spring clothes weigh much more than autumn clothes",
+                                                     "The autumn sun uses magnets to pull out water",
+                                                     "Humid weather turns cloth into plastic"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "空氣載滿水蒸氣（濕度高）就好似海綿吸飽水，再容納唔到更多水蒸氣，所以汗同濕衣服都蒸發得好慢！",
+                                              "en":  "When air is already packed with water vapour (high humidity), it has little room for more, so water evaporates from wet clothes much more slowly!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-18",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命探究－種子呼吸與發芽）／ MO DSEDJ 小二（實驗推理）",
+                          "thinkingSkill":  "分析對照組失敗原因",
+                          "visualEmoji":  "🫙🔒全浸滿水🫘(爛) vs 🍽️濕紙巾🫘(🌱)",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】同學甲把綠豆放喺濕紙巾上；同學乙把綠豆放入裝滿水嘅密封玻璃樽，浸到完全掂唔到空氣。結果乙嘅豆發臭爛咗，點解？",
+                                         "en":  "Year-end challenge! Student A puts beans on damp tissue. Student B seals beans inside a jar filled to the top with water. Student B\u0027s beans rot instead of sprouting. Why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！同學甲把綠豆放在濕紙巾上；同學乙把綠豆放進裝滿水的密封玻璃瓶，浸到完全碰不到空氣。結果乙的豆發臭爛了，為什麼？",
+                                             "en":  "Year-end challenge! Student A puts beans on damp tissue. Student B seals beans inside a jar filled to the top with water. Student B\u0027s beans rot instead of sprouting. Why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "玻璃樽太光亮，綠豆怕羞",
+                                                          "綠豆唔可以掂到水",
+                                                          "種子發芽除咗要水，仲需要空氣（氧氣）呼吸",
+                                                          "濕紙巾有好多糖分"
+                                                      ],
+                                          "en":  [
+                                                     "The glass jar was too bright for the beans",
+                                                     "Beans should never touch water",
+                                                     "Seeds need air (oxygen) to breathe as well as water to sprout",
+                                                     "Tissue paper contains lots of sugar"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "好多人以為有水就得，其實種子係活嘅，發芽時一樣要呼吸空氣！浸死喺密封水入面會缺氧腐爛。",
+                                              "en":  "Seeds are alive! Besides water and warmth, they need air to breathe while sprouting—sealing them underwater cuts off air and makes them rot."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-19",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（工程與設計思維－摩擦力應用）／ MO DSEDJ 小二（生活材料選擇）",
+                          "thinkingSkill":  "根據功能需求選擇合適摩擦力材料",
+                          "visualEmoji":  "🛝滑梯面(❓) + 🪜樓梯級(❓)",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】公園要設計一條又安全又好玩嘅滑梯：「爬上去嘅樓梯級」同「滑落嚟嘅滑道」應該分別用咩表面？",
+                                         "en":  "Year-end challenge! You are designing a safe, fun playground slide. Which surfaces are best for the climbing steps vs the sliding chute?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！公園要設計一條又安全又好玩的滑梯：爬上去的樓梯級和滑下來的滑道應該分別用什麼表面？",
+                                             "en":  "Year-end challenge! You are designing a safe, fun playground slide. Which surfaces are best for the climbing steps and the sliding chute?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "樓梯級光滑少摩擦，滑道粗糙大摩擦",
+                                                          "樓梯級粗糙防滑（大摩擦），滑道光滑（細摩擦）",
+                                                          "兩個位置都要越粗糙越好",
+                                                          "兩個位置都要搽滿油令佢超滑"
+                                                      ],
+                                          "en":  [
+                                                     "Smooth steps (low friction) and rough chute (high friction)",
+                                                     "Rough grippy steps (high friction) and smooth chute (low friction)",
+                                                     "Make both parts as rough as possible",
+                                                     "Put oil on both parts to make everything super slippery"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "科學設計要看用途！行樓梯需要「大摩擦力」先企得穩唔跣腳；瀡滑梯就要「細摩擦力」先滑得順暢！",
+                                              "en":  "Smart engineering matches friction to the job! Steps need high friction for safe grip, while the chute needs low friction for a smooth slide!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P2-20",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7–8歲）",
+                                             "en":  "P2 / Grade 2 (Age 7–8)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（天氣與物態變化綜合應用）／ MO DSEDJ 小二（生活科學解釋）",
+                          "thinkingSkill":  "把凝結原理遷移至家用電器",
+                          "visualEmoji":  "⛈️🪟🔒 ➡️ 🌬️抽濕機 ➡️ 💧水箱滿咗",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】落大雨兼開冷氣時，屋企窗門關晒，但抽濕機開咗兩個鐘個水箱竟然滿水！水箱入面啲水係邊度嚟？",
+                                         "en":  "Year-end challenge! On a rainy day with all windows closed, Mum runs a dehumidifier indoors. Two hours later its tank is full of water! Where did it come from?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！下大雨時家裡窗門關緊了，但抽濕機開了兩個小時水箱竟然滿水！水箱裡面的水是哪裡來的？",
+                                             "en":  "Year-end challenge! On a rainy day with all windows closed, Mum runs a dehumidifier indoors. Two hours later its tank is full of water. Where did it come from?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "抽濕機入面自己裝咗自來水管",
+                                                          "窗外雨水穿過玻璃牆滲入抽濕機",
+                                                          "抽濕機把電變成水",
+                                                          "室內潮濕空氣嘅水蒸氣被抽濕機吸涼，凝結成水"
+                                                      ],
+                                          "en":  [
+                                                     "There is a hidden tap pipe inside the machine",
+                                                     "Rainwater leaked through the closed glass window",
+                                                     "The machine turned electricity directly into water",
+                                                     "Water vapour in the damp indoor air cooled inside and condensed into water"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "抽濕機入面有冰凍線圈，將屋企空氣入面睇唔見嘅水蒸氣吸涼，凝結變成一滴滴水流入水箱，原理同凍飲杯出汗一樣！",
+                                              "en":  "A dehumidifier cools damp indoor air over cold coils so invisible water vapour condenses into liquid water—just like droplets forming on an iced drink cup!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

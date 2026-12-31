@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "science",
-  "subjectName": {
-    "zh-Hant": "科學與自然",
-    "en": "Science & Nature"
-  },
-  "grade": "P3",
-  "level": 2,
-  "age": 8,
-  "curriculumScope": "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小三科學探究）",
-  "questions": [
-    {
-      "id": "SCI-P3-01",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－健康飲食金字塔）／ MO DSEDJ 小三（營養與均衡飲食）",
-      "thinkingSkill": "根據飲食金字塔規劃餐單比例",
-      "visualEmoji": "🍚🍞🍜 ｜ 🥬🍎 ｜ 🐟🥚 ｜ 🍬",
-      "prompt": {
-        "zh-Hant": "睇學校健康飲食金字塔，幫小朋友每日提供主要能量、應該食得「最多」嘅係邊一類食物？",
-        "en": "Looking at the Healthy Eating Food Pyramid, which food group should make up the LARGEST share of your daily meals for main energy?"
-      },
-      "speechText": {
-        "zh-Hant": "看學校健康飲食金字塔，幫小朋友每天提供主要能量、應該吃得最多的是哪一類食物？",
-        "en": "Looking at the Healthy Eating Food Pyramid, which food group should make up the largest share of your daily meals for main energy?"
-      },
-      "options": {
-        "zh-Hant": [
-          "油、鹽、糖類（如薯片、汽水）",
-          "穀物類（如白飯、麵條、全麥麵包）",
-          "奶品類（如芝士、雪糕）",
-          "肉類與蛋類（如炸雞翼、香腸）"
-        ],
-        "en": [
-          "Fat, salt and sugar (like chips and soda)",
-          "Grains and cereals (like rice, noodles, and wholemeal bread)",
-          "Dairy products (like cheese and ice cream)",
-          "Meat and eggs (like fried chicken wings and sausages)"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "飲食金字塔最底層係穀物類，含有豐富碳水化合物，每日食得最多，先至有精神上堂同做運動！",
-        "en": "Grains sit at the wide base of the food pyramid—they give carbohydrates for steady energy to learn and play!"
-      }
-    },
-    {
-      "id": "SCI-P3-02",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－食物營養素功能）／ MO DSEDJ 小三（食物營養與身體成長）",
-      "thinkingSkill": "配對營養素與身體成長功能",
-      "visualEmoji": "🐟🥚🫘🥛 ➡️ 💪🦴",
-      "prompt": {
-        "zh-Hant": "學校午膳有蒸魚、豆腐、雞蛋同豆奶，呢類食物含有豐富「蛋白質」，主要幫身體做咩？",
-        "en": "Your school lunch includes steamed fish, tofu, egg, and soy milk. These foods are rich in protein. How does protein mainly help your body?"
-      },
-      "speechText": {
-        "zh-Hant": "學校午膳有蒸魚、豆腐、雞蛋和豆奶，這類食物含有豐富蛋白質，主要幫身體做什麼？",
-        "en": "Your school lunch includes steamed fish, tofu, egg, and soy milk. These foods are rich in protein. How does protein mainly help your body?"
-      },
-      "options": {
-        "zh-Hant": [
-          "令頭髮變成藍色",
-          "直接變出純水排出體外",
-          "只係增加脂肪令身體保暖",
-          "幫助肌肉成長同修補身體組織"
-        ],
-        "en": [
-          "Turns hair bright blue",
-          "Turns straight into pure water",
-          "Only adds fat for warmth",
-          "Helps build muscles and repair body tissues"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "蛋白質係身體嘅「建築磚塊」，幫小朋友長高、長肌肉同埋修補整傷咗嘅細胞！",
-        "en": "Protein is like building blocks for your body—it helps you grow taller, build strong muscles, and heal!"
-      }
-    },
-    {
-      "id": "SCI-P3-03",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－健康小食選擇）／ MO DSEDJ 小三（不良飲食習慣影響）",
-      "thinkingSkill": "評估高糖高油零食的健康影響",
-      "visualEmoji": "🌽🍎💧 vs 🧋🍟🍬",
-      "prompt": {
-        "zh-Hant": "小息時選擇小食：邊一樣配搭最符合「三低一高」健康原則，唔會容易蛀牙同致肥？",
-        "en": "Picking a recess snack: which choice best follows healthy eating and helps prevent tooth decay and unhealthy weight gain?"
-      },
-      "speechText": {
-        "zh-Hant": "小息時選擇零食，哪一樣配搭最健康，不會容易蛀牙和致肥？",
-        "en": "Picking a recess snack: which choice best follows healthy eating and helps prevent tooth decay and unhealthy weight gain?"
-      },
-      "options": {
-        "zh-Hant": [
-          "烚粟米粒配新鮮蘋果片同清水",
-          "全糖珍珠奶茶配炸薯條",
-          "兩包朱古力夾心餅配汽水",
-          "一大包芝士味脆片配糖果"
-        ],
-        "en": [
-          "Steamed corn kernels with fresh apple slices and plain water",
-          "Full-sugar bubble tea with French fries",
-          "Two packs of chocolate cookies with cola",
-          "A large bag of cheesy crisps with candies"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "新鮮蔬果同原味粟米低糖低油又多膳食纖維，飲清水最解渴又護齒！",
-        "en": "Fresh fruit, plain corn, and water are low in added sugar and fat while giving vitamins and fibre without hurting your teeth!"
-      }
-    },
-    {
-      "id": "SCI-P3-04",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－磁極相互作用）／ MO DSEDJ 小三（磁鐵特性）",
-      "thinkingSkill": "預測相同與不同磁極的交互作用",
-      "visualEmoji": "🧲[S|N] ➡️ ⬅️ [N|S]🧲",
-      "prompt": {
-        "zh-Hant": "科學堂桌上放咗兩條條形磁鐵，你把一條磁鐵嘅「北極（N）」慢慢靠近另一條磁鐵嘅「北極（N）」，會發生咩事？",
-        "en": "In Science class, you bring the North pole (N) of one bar magnet close to the North pole (N) of another bar magnet. What happens?"
-      },
-      "speechText": {
-        "zh-Hant": "科學課桌上放了兩條條形磁鐵，你把一條磁鐵的北極慢慢靠近另一條磁鐵的北極，會發生什麼事？",
-        "en": "In Science class, you bring the North pole of one bar magnet close to the North pole of another bar magnet. What happens?"
-      },
-      "options": {
-        "zh-Hant": [
-          "兩條緊緊吸實黐埋一齊",
-          "完全無任何反應",
-          "兩條互相推開（相斥）",
-          "磁鐵即刻發熱冒煙"
-        ],
-        "en": [
-          "They snap tightly together",
-          "Nothing happens at all",
-          "They push each other away (repel)",
-          "They heat up and smoke"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "記住磁鐵口訣：「同極相斥、異極相吸」！N 對 N 或 S 對 S 都會互相推開。",
-        "en": "Remember the magnet rule: like poles repel, opposite poles attract! Two North poles push each other away."
-      }
-    },
-    {
-      "id": "SCI-P3-05",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－磁性物質）／ MO DSEDJ 小三（磁力測試）",
-      "thinkingSkill": "分類磁性與非磁性日常物件",
-      "visualEmoji": "🧲 ❓ 📎 📏 🧽 ✏️",
-      "prompt": {
-        "zh-Hant": "用雪櫃磁石測試筆袋入面四樣文具：鋼製萬字夾、膠間尺、橡皮擦、木鉛筆。邊一樣會被磁石吸實？",
-        "en": "You test four items from your pencil case with a fridge magnet: a steel paper clip, plastic ruler, rubber eraser, and wooden pencil. Which one sticks?"
-      },
-      "speechText": {
-        "zh-Hant": "用冰箱磁鐵測試筆袋裡面四樣文具：鋼製迴紋針、塑膠尺、橡皮擦、木鉛筆。哪一樣會被磁鐵吸住？",
-        "en": "You test four items from your pencil case with a fridge magnet: a steel paper clip, plastic ruler, rubber eraser, and wooden pencil. Which one sticks?"
-      },
-      "options": {
-        "zh-Hant": [
-          "塑膠間尺",
-          "鋼製萬字夾（含鐵）",
-          "橡皮擦",
-          "木鉛筆"
-        ],
-        "en": [
-          "Plastic ruler",
-          "Steel paper clip (contains iron)",
-          "Rubber eraser",
-          "Wooden pencil"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "磁石只會吸引鐵、鋼、鎳、鈷呢類磁性金屬！塑膠、橡膠同木材都無磁性。",
-        "en": "Magnets attract magnetic metals such as iron and steel! Plastic, rubber, and wood are non-magnetic."
-      }
-    },
-    {
-      "id": "SCI-P3-06",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－指南針原理）／ MO DSEDJ 小三（磁極方向性）",
-      "thinkingSkill": "解釋指南針在郊遊辨向的科學原理",
-      "visualEmoji": "🧭 ⛰️(獅子山 / 松山)",
-      "prompt": {
-        "zh-Hant": "週末跟屋企人行獅子山或澳門松山時，平放手上嘅指南針（遠離其他金屬），磁針點解永遠指向南北方向？",
-        "en": "Hiking Lion Rock or Guia Hill with a flat pocket compass away from metal, why does the needle always point North-South?"
-      },
-      "speechText": {
-        "zh-Hant": "週末跟家人行獅子山或澳門松山時，平放手上的指南針遠離其他金屬，磁針為什麼永遠指向南北方向？",
-        "en": "Hiking Lion Rock or Guia Hill with a flat pocket compass away from metal, why does the needle always point North-South?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為地球本身就好似一塊巨大磁鐵，吸引磁針指住南北",
-          "因為山風吹住磁針轉向北邊",
-          "因為磁針入面裝咗電池同 GPS",
-          "因為太陽只係照住北方"
-        ],
-        "en": [
-          "Earth itself acts like a giant magnet guiding the magnetized needle",
-          "Mountain wind blows the needle northward",
-          "The needle holds a battery and GPS chip",
-          "Sunlight only shines from the North"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "地球有好大嘅地磁場，就似一塊超大磁鐵！指南針入面塊小磁針會受地磁吸引，永遠穩定指向南北方。",
-        "en": "Earth has its own huge magnetic field like a giant magnet, pulling the tiny compass needle to line up North-South!"
-      }
-    },
-    {
-      "id": "SCI-P3-07",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－閉合電路）／ MO DSEDJ 小三（簡單電路）",
-      "thinkingSkill": "檢查簡單電路斷路故障",
-      "visualEmoji": "🔋〰️💡 ❌ 〰️(斷開)",
-      "prompt": {
-        "zh-Hant": "阿明駁好電池同小燈泡，但其中一條電線鬆脫無掂到燈泡座，結果燈泡唔著。點解？",
-        "en": "Ming connects a battery and a small bulb, but one wire slips off the bulb holder so the bulb stays dark. Why?"
-      },
-      "speechText": {
-        "zh-Hant": "阿明接好電池和小燈泡，但其中一條電線鬆脫沒碰到燈泡座，結果燈泡不亮。為什麼？",
-        "en": "Ming connects a battery and a small bulb, but one wire slips off the bulb holder so the bulb stays dark. Why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "電線顏色唔啱，應該換紅色",
-          "電流太快衝出咗電線外面",
-          "空氣把燈泡吹熄咗",
-          "電路無連成一個完整閉合迴路（變成斷路）"
-        ],
-        "en": [
-          "The wire is the wrong colour",
-          "Electricity ran too fast and flew off the wire",
-          "Air blew out the bulb",
-          "The circuit is broken (open) instead of a complete closed loop"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "電流一定要由電池出發、經過燈泡再返返電池，形成一個無斷口嘅「閉合電路」，燈泡先至會著！",
-        "en": "Electricity only flows when there is an unbroken closed loop from the battery, through the bulb, and back to the battery!"
-      }
-    },
-    {
-      "id": "SCI-P3-08",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－導體與絕緣體）／ MO DSEDJ 小三（導電材料測試）",
-      "thinkingSkill": "辨別日常用品中邊種可導電",
-      "visualEmoji": "🔋〰️[ ❓ ]〰️💡✨",
-      "prompt": {
-        "zh-Hant": "做電路測試時，把以下物品駁入缺口，邊一樣可以令小燈泡著起嚟（屬於「導體」）？",
-        "en": "Testing materials in a gap of a simple circuit: which item lets electricity flow to light the bulb (a conductor)?"
-      },
-      "speechText": {
-        "zh-Hant": "做電路測試時，把以下物品接進缺口，哪一樣可以讓小燈泡亮起來呢？",
-        "en": "Testing materials in a gap of a simple circuit: which item lets electricity flow to light the bulb?"
-      },
-      "options": {
-        "zh-Hant": [
-          "膠湯匙",
-          "木筷子",
-          "金屬銅幣",
-          "橡皮筋"
-        ],
-        "en": [
-          "Plastic spoon",
-          "Wooden chopstick",
-          "Metal copper coin",
-          "Rubber band"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "金屬（如銅、鐵、鋁）係良好「導體」可以傳電；塑膠、木頭同橡膠係「絕緣體」，唔易導電！",
-        "en": "Metals like copper and steel are conductors that let electricity pass through; plastic, wood, and rubber are insulators!"
-      }
-    },
-    {
-      "id": "SCI-P3-09",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－絕緣體應用）／ MO DSEDJ 小三（用電安全設計）",
-      "thinkingSkill": "理解電線外皮絕緣體的保護作用",
-      "visualEmoji": "🔌⚡ 🧤(塑膠外皮)",
-      "prompt": {
-        "zh-Hant": "電熱水壺同手機充電線入面係銅線，但出面一定要包住一層厚塑膠或橡膠，點解？",
-        "en": "Kettle cords and phone charger cables have copper wire inside, wrapped in thick plastic or rubber outside. Why?"
-      },
-      "speechText": {
-        "zh-Hant": "電熱水壺和手機充電線裡面是銅線，但外面一定要包住一層厚塑膠或橡膠，為什麼？",
-        "en": "Kettle cords and phone charger cables have copper wire inside, wrapped in thick plastic or rubber outside. Why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "等條電線重啲唔會飛起",
-          "塑膠係絕緣體，可以防止電流流出嚟電親我哋",
-          "塑膠可以自己產生更多電力",
-          "為咗令電熱水壺啲水變甜"
-        ],
-        "en": [
-          "To make the cable heavier",
-          "Plastic is an insulator that stops electricity from shocking our hands",
-          "Plastic creates extra electricity by itself",
-          "To make boiled water taste sweeter"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "裡面銅線負責導電，外面包住塑膠「絕緣體」保護雙手唔會直接觸電！電線破損千祈唔好用。",
-        "en": "Copper carries electricity safely inside, while the plastic insulator outside protects our hands from electric shock! Never use damaged cords."
-      }
-    },
-    {
-      "id": "SCI-P3-10",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－濕手與用電安全）／ MO DSEDJ 小三（安全用電習慣）",
-      "thinkingSkill": "將水會導電的知識應用於家居安全",
-      "visualEmoji": "🤲💧 ❌⚡🔌",
-      "prompt": {
-        "zh-Hant": "洗完手之後，點解一定要用毛巾抹乾雙手先可以去按電燈掣或者插風筒插蘇？",
-        "en": "After washing your hands, why must you dry them completely before touching a light switch or hairdryer plug?"
-      },
-      "speechText": {
-        "zh-Hant": "洗完手之後，為什麼一定要用毛巾擦乾雙手才可以去按電燈開關或插吹風機插頭？",
-        "en": "After washing your hands, why must you dry them completely before touching a light switch or hairdryer plug?"
-      },
-      "options": {
-        "zh-Hant": [
-          "自來水可以導電，濕手掂電掣好易觸電發生危險",
-          "濕手會令電燈掣變色",
-          "水會吸走大廈所有電力",
-          "乾手按掣電費會平啲"
-        ],
-        "en": [
-          "Tap water conducts electricity, so wet hands risk a dangerous electric shock",
-          "Wet hands change the colour of the switch",
-          "Water sucks up all electricity in the building",
-          "Dry hands make electricity cheaper"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "平時生活用嘅自來水有礦物質會導電！如果濕手掂電掣或插蘇，水可能把電引落身體，非常危險！",
-        "en": "Everyday tap water contains dissolved minerals and conducts electricity! Wet hands near switches or sockets can lead electricity straight to your body."
-      }
-    },
-    {
-      "id": "SCI-P3-11",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－自然界水循環）／ MO DSEDJ 小三（水的循環）",
-      "thinkingSkill": "辨識水循環中蒸發的動力來源",
-      "visualEmoji": "🌊(維多利亞港) + ☀️ ➡️ ☁️",
-      "prompt": {
-        "zh-Hant": "晴天時太陽照住維多利亞港同珠江口海水，令水面不斷有水蒸氣升上天空。呢個過程係水循環邊一步？",
-        "en": "On a sunny day, sunlight warms Victoria Harbour and sea water turns into rising water vapour. What step of the water cycle is this?"
-      },
-      "speechText": {
-        "zh-Hant": "晴天時太陽照著維多利亞港和珠江口海水，讓水面不斷有水蒸氣升上天空。這個過程是水循環哪一步？",
-        "en": "On a sunny day, sunlight warms Victoria Harbour and sea water turns into rising water vapour. What step of the water cycle is this?"
-      },
-      "options": {
-        "zh-Hant": [
-          "凝固",
-          "降雨",
-          "過濾",
-          "蒸發"
-        ],
-        "en": [
-          "Freezing",
-          "Precipitation",
-          "Filtration",
-          "Evaporation"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "太陽熱力令海洋同水塘表面嘅水「蒸發」成水蒸氣升上高空，係大自然水循環嘅起點！",
-        "en": "Heat from the Sun warms sea and reservoir water so it evaporates into invisible vapour and rises—starting the water cycle!"
-      }
-    },
-    {
-      "id": "SCI-P3-12",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－雲的形成）／ MO DSEDJ 小三（雲與雨）",
-      "thinkingSkill": "連結高空遇冷與雲朵形成",
-      "visualEmoji": "💨(水蒸氣上升) + ❄️(高空冷空氣) ➡️ ☁️",
-      "prompt": {
-        "zh-Hant": "水蒸氣升到好高好凍嘅天空時，點樣變出我哋見到一朵朵嘅白雲？",
-        "en": "When warm water vapour rises high into the cold sky, how does it form the clouds we see?"
-      },
-      "speechText": {
-        "zh-Hant": "水蒸氣升到很高很冷的天空時，怎樣變出我們看到一朵朵的白雲？",
-        "en": "When warm water vapour rises high into the cold sky, how does it form the clouds we see?"
-      },
-      "options": {
-        "zh-Hant": [
-          "水蒸氣變成白色棉花糖",
-          "太陽把水蒸氣燒成灰塵",
-          "水蒸氣遇冷凝結成好細小嘅水點或冰晶",
-          "飛機噴出所有白雲"
-        ],
-        "en": [
-          "Water vapour turns into cotton wool",
-          "The Sun burns vapour into ash",
-          "Water vapour cools and condenses into tiny water droplets or ice crystals",
-          "Airplanes spray all the clouds"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "高空好凍，上升嘅水蒸氣遇冷「凝結」成無數極細小水珠或冰晶聚埋一齊，就係白雲！",
-        "en": "High up in the cold sky, water vapour cools and condenses into millions of tiny droplets or ice crystals—forming clouds!"
-      }
-    },
-    {
-      "id": "SCI-P3-13",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－降水與水塘儲水）／ MO DSEDJ 小三（水資源收集）",
-      "thinkingSkill": "理解雨水回流與水塘集水關係",
-      "visualEmoji": "🌧️ ➡️ 🏞️(香港水塘) ➡️ 🌊",
-      "prompt": {
-        "zh-Hant": "雲入面小水點越聚越大、重到浮唔起就會跌落嚟變成雨，流返落香港水塘同大海。呢一步叫咩？",
-        "en": "When cloud droplets grow too heavy to stay afloat, they fall as rain into Hong Kong's reservoirs and seas. What is this step called?"
-      },
-      "speechText": {
-        "zh-Hant": "雲裡面小水點越聚越大、重到浮不起來就會掉下來變成雨，流回香港水塘和大海。這一步叫什麼？",
-        "en": "When cloud droplets grow too heavy to stay afloat, they fall as rain into Hong Kong's reservoirs and seas. What is this step called?"
-      },
-      "options": {
-        "zh-Hant": [
-          "蒸發",
-          "降水（降雨）",
-          "溶解",
-          "發芽"
-        ],
-        "en": [
-          "Evaporation",
-          "Precipitation (rainfall)",
-          "Dissolving",
-          "Germination"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "雲中水點太重跌落地面變成雨、雪或冰雹，叫做「降水」，為香港水塘補充珍貴淡水！",
-        "en": "Heavy droplets falling back to Earth as rain, snow, or hail is called precipitation—refilling reservoirs and rivers!"
-      }
-    },
-    {
-      "id": "SCI-P3-14",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－土壤種類與特性）／ MO DSEDJ 小三（泥土與植物）",
-      "thinkingSkill": "比較不同土壤保水與透氣能力",
-      "visualEmoji": "🏖️沙土 vs 🪴菜園壤土 vs 🧱黏土",
-      "prompt": {
-        "zh-Hant": "喺學校園圃種小番茄：淺水灣或黑沙海灘嘅沙粒水一淋就流走；邊種泥土最啱種菜（既鎖住適中水分又透氣）？",
-        "en": "Planting cherry tomatoes in the school garden: beach sand lets water drain right through. Which soil holds just enough water and air for vegetables?"
-      },
-      "speechText": {
-        "zh-Hant": "在學校園圃種小番茄：海灘沙粒水一澆就流走；哪種泥土最適合種菜，既鎖住適中水分又透氣？",
-        "en": "Planting cherry tomatoes in the school garden: beach sand lets water drain right through. Which soil holds just enough water and air for vegetables?"
-      },
-      "options": {
-        "zh-Hant": [
-          "充滿養分同腐殖質嘅壤土（菜園土）",
-          "純粹乾爽嘅海灘粗沙",
-          "硬邦邦嘅大塊花崗岩石",
-          "塞滿塑膠碎嘅垃圾堆"
-        ],
-        "en": [
-          "Loam (garden soil rich in humus and balanced particles)",
-          "Pure dry beach sand",
-          "Solid granite boulders",
-          "Crushed plastic pieces"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「壤土」大細顆粒均勻又有腐殖質養分，唔會似沙土咁漏晒水，亦唔會似純黏土咁積水浸爛根！",
-        "en": "Loam has balanced sand, silt, clay, and rich organic humus—it holds moisture without drowning roots!"
-      }
-    },
-    {
-      "id": "SCI-P3-15",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－傳粉與植物繁殖）／ MO DSEDJ 小三（動植物互助）",
-      "thinkingSkill": "理解昆蟲在植物傳粉的角色",
-      "visualEmoji": "🐝 ✈️ 🌸🌼 ➡️ 🍎🌱",
-      "prompt": {
-        "zh-Hant": "喺公園見到蜜蜂成日飛去花朵上採蜜，點解農夫同園丁都咁歡迎蜜蜂幫花朵「傳粉」？",
-        "en": "In the park, bees fly from flower to flower sipping nectar. Why do farmers welcome bees for pollinating flowers?"
-      },
-      "speechText": {
-        "zh-Hant": "在公園看到蜜蜂常飛到花朵上採蜜，為什麼農夫和園丁都很歡迎蜜蜂幫花朵傳粉？",
-        "en": "In the park, bees fly from flower to flower sipping nectar. Why do farmers welcome bees for pollinating flowers?"
-      },
-      "options": {
-        "zh-Hant": [
-          "蜜蜂會幫花瓣塗上香味",
-          "蜜蜂會幫植物剪走枯葉",
-          "蜜蜂會把花變成泥土",
-          "蜜蜂把花粉帶去另一朵花，植物先至結出果實同種子"
-        ],
-        "en": [
-          "Bees paint perfume onto petals",
-          "Bees trim off dead leaves",
-          "Bees turn flowers into soil",
-          "Bees carry pollen between flowers so plants can make fruits and seeds"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "蜜蜂採蜜時身體黏住花粉，飛到下一朵花時幫手完成「傳粉」，植物先可以結果同留低種子繼續繁殖！",
-        "en": "Pollen sticks to fuzzy bees as they sip nectar and gets carried to the next flower—pollination lets plants grow fruits and seeds!"
-      }
-    },
-    {
-      "id": "SCI-P3-16",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（地球與太空－珍惜水資源）／ MO DSEDJ 小三（節約用水實踐）",
-      "thinkingSkill": "選擇有效家居節水行動",
-      "visualEmoji": "🚰💡 💧🌱(洗米水淋花)",
-      "prompt": {
-        "zh-Hant": "香港同澳門淡水資源好珍貴，大部分靠東江水供應。邊個日常習慣最能夠幫屋企慳水？",
-        "en": "Fresh water is precious in Hong Kong and Macau. Which everyday home habit saves the MOST water?"
-      },
-      "speechText": {
-        "zh-Hant": "香港和澳門淡水資源很珍貴，大部分靠東江水供應。哪個日常習慣最能夠幫家裡省水？",
-        "en": "Fresh water is precious in Hong Kong and Macau. Which everyday home habit saves the most water?"
-      },
-      "options": {
-        "zh-Hant": [
-          "刷牙擦肥皂時長開水龍頭等水繼續流",
-          "每次浸滿一大缸水沖涼唔用花灑",
-          "刷牙擦梘時關水龍頭，並用洗米水淋花",
-          "只放一件衫入洗衣機開全機洗"
-        ],
-        "en": [
-          "Leaving the tap running while brushing teeth or soaping hands",
-          "Taking a full deep bathtub bath every time instead of a short shower",
-          "Turning off the tap while brushing/soaping and reusing rice-wash water for plants",
-          "Running a full washing machine cycle for just one shirt"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "關掉長流嘅水龍頭，仲可以「一水多用」（例如用洗米水、洗菜水淋花），係超棒嘅環保節水好習慣！",
-        "en": "Turning off running taps and reusing greywater like rice-wash water to water plants saves huge amounts of precious fresh water!"
-      }
-    },
-    {
-      "id": "SCI-P3-17",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－磁鐵兩極磁力分布）／ MO DSEDJ 小三（科學推理實驗）",
-      "thinkingSkill": "根據磁鐵「兩端強、中間弱」推斷未知金屬棒",
-      "visualEmoji": "🔩A vs 🔩B ｜ 端頭➡️中間(🧲強vs弱)",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】有兩支外形一樣嘅金屬棒 A 同 B（一支係磁鐵，一支係普通鐵棒）。用 A 嘅端頭掂 B 嘅正中間吸力好強；用 B 嘅端頭掂 A 嘅正中間幾乎無吸力！邊支係磁鐵？",
-        "en": "Year-end challenge! Rods A and B look identical—one is a magnet and one is plain iron. Touching A's tip to the MIDDLE of B pulls strongly, while B's tip to the MIDDLE of A barely pulls! Which rod is the magnet?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！有兩支外形一樣的金屬棒 A 和 B，一支是磁鐵，一支是普通鐵棒。用 A 的端頭碰 B 的正中間吸力很強；用 B 的端頭碰 A 的正中間幾乎沒有吸力！哪一支是磁鐵？",
-        "en": "Year-end challenge! Rods A and B look identical—one is a magnet and one is plain iron. Touching A's tip to the middle of B pulls strongly, while B's tip to the middle of A barely pulls! Which rod is the magnet?"
-      },
-      "options": {
-        "zh-Hant": [
-          "B 係磁鐵，因為鐵棒中間磁力最強",
-          "A 係磁鐵，因為磁鐵磁力集中在兩端（磁極），正中間最弱",
-          "兩支都係普通鐵棒",
-          "兩支都係塑膠塗上銀漆"
-        ],
-        "en": [
-          "B is the magnet because the middle is strongest",
-          "A is the magnet because a magnet's pull is strongest at its ends (poles) and weakest in the middle",
-          "Both are plain iron rods",
-          "Both are plastic painted silver"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "太叻啦！條形磁鐵兩頭磁極磁力最強、正中間近乎無磁力；普通鐵棒全身任何部位都會被磁鐵吸住。所以端頭吸到對方中間嘅 A 先係真磁鐵！",
-        "en": "Brilliant deduction! A bar magnet is strongest at its two poles and nearly dead in the middle, whereas plain iron can be attracted anywhere along its length—so A must be the magnet!"
-      }
-    },
-    {
-      "id": "SCI-P3-18",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質、能量與變化－串聯電池方向）／ MO DSEDJ 小三（電路故障排除）",
-      "thinkingSkill": "檢查多顆電池正負極連接方向",
-      "visualEmoji": "🔋[−|+] [+ |−]🔋 〰️ 💡(唔著❓)",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】小莉用兩粒新電池、電線同新燈泡駁電路，電線全部夾實晒，但燈泡完全唔著！仔細睇，原來兩粒電池係「正極（+）頂住正極（+）」擺法。點解唔著？",
-        "en": "Year-end challenge! Lily connects two fresh batteries, tight wires, and a good bulb, yet the bulb stays off! Looking closely, the two batteries are placed '+' touching '+'. Why won't it light?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！小莉用兩顆新電池、電線和新燈泡接電路，電線全部夾緊了，但燈泡完全不亮！仔細看，原來兩顆電池是正極頂住正極擺法。為什麼不亮？",
-        "en": "Year-end challenge! Lily connects two fresh batteries, tight wires, and a good bulb, yet the bulb stays off! Looking closely, the two batteries are placed plus touching plus. Why won't it light?"
-      },
-      "options": {
-        "zh-Hant": [
-          "兩粒電池推向相反方向互相抵消，一定要「正極（+）接負極（−）」同向排列",
-          "新電池用之前要先放入雪櫃雪凍",
-          "燈泡只可以用一粒電池，唔可以用兩粒",
-          "電池外面包住膠紙阻住陽光"
-        ],
-        "en": [
-          "The two batteries push in opposite directions and cancel out—they must connect '+' to '−' facing the same way",
-          "New batteries must be frozen before use",
-          "Bulbs can never work with two batteries",
-          "Sunlight cannot pass through the battery label"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "兩粒電池面對面「+ 頂 +」會你推我、我推你互相抵消！反轉其中一粒變成「+ 接 −」順方向排好，電流就順利通過令燈泡亮起。",
-        "en": "When two batteries face '+' against '+', they push against each other and cancel out! Flip one so '+' connects to '−' and electricity flows!"
-      }
-    },
-    {
-      "id": "SCI-P3-19",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（物質變化與水循環綜合推論）／ MO DSEDJ 小三（淡水形成推理）",
-      "thinkingSkill": "連結蒸發分離概念與自然降水",
-      "visualEmoji": "🌊🧂 + ☀️ ➡️ ☁️💧 ➡️ 🌧️(唔鹹❓)",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】大海啲水又苦又鹹，但由海面蒸發升空再落返香港水塘嘅雨水竟然係「淡水」、一啲都唔鹹！點解會咁神奇？",
-        "en": "Year-end challenge! Seawater is super salty, yet rain formed from evaporated ocean water that fills Hong Kong's reservoirs is fresh water—not salty at all! Why?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！大海的水又苦又鹹，但由海面蒸發升空再落回香港水塘的雨水竟然是淡水、一點都不鹹！為什麼會這樣神奇？",
-        "en": "Year-end challenge! Seawater is super salty, yet rain formed from evaporated ocean water that fills Hong Kong's reservoirs is fresh water—not salty at all! Why?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為魚類喺海面食晒啲鹽",
-          "因為高空啲雲用紗布過濾咗啲鹽",
-          "因為大風吹走晒所有鹽粒去火星",
-          "因為海水蒸發時只有純水變成水蒸氣升起，鹽分會留返喺海入面"
-        ],
-        "en": [
-          "Because ocean fish eat up all the salt",
-          "Because clouds filter out salt with cloth",
-          "Because wind blows all the salt to Mars",
-          "Because during evaporation only pure water turns into vapour while salt stays behind in the sea"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "好似煲鹽水一樣：水會變成水蒸氣飛上天，但鹽唔會隨住水蒸氣飛起，會留低喺海度，所以大自然水循環就似一台免費淨水機！",
-        "en": "Just like boiling salty water in a pot, only water turns into vapour and rises—the salt stays behind in the sea, making the water cycle nature's giant purifier!"
-      }
-    },
-    {
-      "id": "SCI-P3-20",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "P3",
-      "gradeLabel": {
-        "zh-Hant": "P3（小三・8–9歲）",
-        "en": "P3 / Grade 3 (Age 8–9)"
-      },
-      "curriculumStandard": "HK EDB 小學科學（生命與環境－傳粉實驗推理）／ MO DSEDJ 小三（農業與自然互賴）",
-      "thinkingSkill": "分析溫室網罩對植物結果的影響",
-      "visualEmoji": "🍅🌸 🔒(密封防蟲網＋無風) ➡️ ❌🍅",
-      "prompt": {
-        "zh-Hant": "【年終挑戰】新界農夫喺溫室用超密防蟲網完全封住番茄花，裡面無風又無蜜蜂飛入去，雖然泥土肥沃、每日淋水，好多花最後都謝晒無結出番茄！最主要缺少咗咩？",
-        "en": "Year-end challenge! A New Territories farmer seals tomato flowers inside a tight mesh net with NO wind and NO bees, even though the soil is rich and watered daily. Many flowers drop without making tomatoes! What is missing?"
-      },
-      "speechText": {
-        "zh-Hant": "年終挑戰！新界農夫在溫室用超密防蟲網完全封住番茄花，裡面沒風也沒蜜蜂飛進去，雖然泥土肥沃、每天澆水，很多花最後都謝了沒結出番茄！最主要缺少了什麼？",
-        "en": "Year-end challenge! A New Territories farmer seals tomato flowers inside a tight mesh net with no wind and no bees, even though the soil is rich and watered daily. Many flowers drop without making tomatoes! What is missing?"
-      },
-      "options": {
-        "zh-Hant": [
-          "缺少咗大雨沖走花瓣",
-          "泥土入面應該落啲可樂",
-          "缺少風或蜜蜂幫手傳粉，花朵無法受粉結成果實",
-          "番茄需要夜晚睇電視先會大"
-        ],
-        "en": [
-          "Heavy rain to wash away petals",
-          "Pouring cola into the soil",
-          "Wind or bees to pollinate the flowers so they can form fruits",
-          "Watching TV at night"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "花朵要經過「傳粉」先可以發育成果實！無昆蟲又無風吹，農夫就需要打開網放蜂入去，或者用小毛筆人工幫花朵傳粉。",
-        "en": "Flowers must be pollinated to grow into tomatoes! Without wind or bees, farmers either open nets for pollinators or gently brush pollen by hand."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "science",
+    "subjectName":  {
+                        "zh-Hant":  "科學與自然",
+                        "en":  "Science \u0026 Nature"
+                    },
+    "grade":  "P3",
+    "level":  2,
+    "age":  8,
+    "curriculumScope":  "香港 EDB 2025/26《小學科學課程框架》＆澳門 DSEDJ《基本學力要求》常識－自然科學（小三科學探究）",
+    "questions":  [
+                      {
+                          "id":  "SCI-P3-01",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－健康飲食金字塔）／ MO DSEDJ 小三（營養與均衡飲食）",
+                          "thinkingSkill":  "根據飲食金字塔規劃餐單比例",
+                          "visualEmoji":  "🍚🍞🍜 ｜ 🥬🍎 ｜ 🐟🥚 ｜ 🍬",
+                          "prompt":  {
+                                         "zh-Hant":  "睇學校健康飲食金字塔，幫小朋友每日提供主要能量、應該食得「最多」嘅係邊一類食物？",
+                                         "en":  "Looking at the Healthy Eating Food Pyramid, which food group should make up the LARGEST share of your daily meals for main energy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "看學校健康飲食金字塔，幫小朋友每天提供主要能量、應該吃得最多的是哪一類食物？",
+                                             "en":  "Looking at the Healthy Eating Food Pyramid, which food group should make up the largest share of your daily meals for main energy?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "油、鹽、糖類（如薯片、汽水）",
+                                                          "穀物類（如白飯、麵條、全麥麵包）",
+                                                          "奶品類（如芝士、雪糕）",
+                                                          "肉類與蛋類（如炸雞翼、香腸）"
+                                                      ],
+                                          "en":  [
+                                                     "Fat, salt and sugar (like chips and soda)",
+                                                     "Grains and cereals (like rice, noodles, and wholemeal bread)",
+                                                     "Dairy products (like cheese and ice cream)",
+                                                     "Meat and eggs (like fried chicken wings and sausages)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "飲食金字塔最底層係穀物類，含有豐富碳水化合物，每日食得最多，先至有精神上堂同做運動！",
+                                              "en":  "Grains sit at the wide base of the food pyramid—they give carbohydrates for steady energy to learn and play!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-02",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－食物營養素功能）／ MO DSEDJ 小三（食物營養與身體成長）",
+                          "thinkingSkill":  "配對營養素與身體成長功能",
+                          "visualEmoji":  "🐟🥚🫘🥛 ➡️ 💪🦴",
+                          "prompt":  {
+                                         "zh-Hant":  "學校午膳有蒸魚、豆腐、雞蛋同豆奶，呢類食物含有豐富「蛋白質」，主要幫身體做咩？",
+                                         "en":  "Your school lunch includes steamed fish, tofu, egg, and soy milk. These foods are rich in protein. How does protein mainly help your body?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校午膳有蒸魚、豆腐、雞蛋和豆奶，這類食物含有豐富蛋白質，主要幫身體做什麼？",
+                                             "en":  "Your school lunch includes steamed fish, tofu, egg, and soy milk. These foods are rich in protein. How does protein mainly help your body?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "令頭髮變成藍色",
+                                                          "直接變出純水排出體外",
+                                                          "只係增加脂肪令身體保暖",
+                                                          "幫助肌肉成長同修補身體組織"
+                                                      ],
+                                          "en":  [
+                                                     "Turns hair bright blue",
+                                                     "Turns straight into pure water",
+                                                     "Only adds fat for warmth",
+                                                     "Helps build muscles and repair body tissues"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "蛋白質係身體嘅「建築磚塊」，幫小朋友長高、長肌肉同埋修補整傷咗嘅細胞！",
+                                              "en":  "Protein is like building blocks for your body—it helps you grow taller, build strong muscles, and heal!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-03",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－健康小食選擇）／ MO DSEDJ 小三（不良飲食習慣影響）",
+                          "thinkingSkill":  "評估高糖高油零食的健康影響",
+                          "visualEmoji":  "🌽🍎💧 vs 🧋🍟🍬",
+                          "prompt":  {
+                                         "zh-Hant":  "小息時選擇小食：邊一樣配搭最符合「三低一高」健康原則，唔會容易蛀牙同致肥？",
+                                         "en":  "Picking a recess snack: which choice best follows healthy eating and helps prevent tooth decay and unhealthy weight gain?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小息時選擇零食，哪一樣配搭最健康，不會容易蛀牙和致肥？",
+                                             "en":  "Picking a recess snack: which choice best follows healthy eating and helps prevent tooth decay and unhealthy weight gain?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "烚粟米粒配新鮮蘋果片同清水",
+                                                          "全糖珍珠奶茶配炸薯條",
+                                                          "兩包朱古力夾心餅配汽水",
+                                                          "一大包芝士味脆片配糖果"
+                                                      ],
+                                          "en":  [
+                                                     "Steamed corn kernels with fresh apple slices and plain water",
+                                                     "Full-sugar bubble tea with French fries",
+                                                     "Two packs of chocolate cookies with cola",
+                                                     "A large bag of cheesy crisps with candies"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "新鮮蔬果同原味粟米低糖低油又多膳食纖維，飲清水最解渴又護齒！",
+                                              "en":  "Fresh fruit, plain corn, and water are low in added sugar and fat while giving vitamins and fibre without hurting your teeth!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-04",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－磁極相互作用）／ MO DSEDJ 小三（磁鐵特性）",
+                          "thinkingSkill":  "預測相同與不同磁極的交互作用",
+                          "visualEmoji":  "🧲[S|N] ➡️ ⬅️ [N|S]🧲",
+                          "prompt":  {
+                                         "zh-Hant":  "科學堂桌上放咗兩條條形磁鐵，你把一條磁鐵嘅「北極（N）」慢慢靠近另一條磁鐵嘅「北極（N）」，會發生咩事？",
+                                         "en":  "In Science class, you bring the North pole (N) of one bar magnet close to the North pole (N) of another bar magnet. What happens?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "科學課桌上放了兩條條形磁鐵，你把一條磁鐵的北極慢慢靠近另一條磁鐵的北極，會發生什麼事？",
+                                             "en":  "In Science class, you bring the North pole of one bar magnet close to the North pole of another bar magnet. What happens?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "兩條緊緊吸實黐埋一齊",
+                                                          "完全無任何反應",
+                                                          "兩條互相推開（相斥）",
+                                                          "磁鐵即刻發熱冒煙"
+                                                      ],
+                                          "en":  [
+                                                     "They snap tightly together",
+                                                     "Nothing happens at all",
+                                                     "They push each other away (repel)",
+                                                     "They heat up and smoke"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "記住磁鐵口訣：「同極相斥、異極相吸」！N 對 N 或 S 對 S 都會互相推開。",
+                                              "en":  "Remember the magnet rule: like poles repel, opposite poles attract! Two North poles push each other away."
+                                          },
+                          "visualImage":  "assets/questions/magnets_repel_nn.jpg"
+                      },
+                      {
+                          "id":  "SCI-P3-05",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－磁性物質）／ MO DSEDJ 小三（磁力測試）",
+                          "thinkingSkill":  "分類磁性與非磁性日常物件",
+                          "visualEmoji":  "🧲 ❓ 📎 📏 🧽 ✏️",
+                          "prompt":  {
+                                         "zh-Hant":  "用雪櫃磁石測試筆袋入面四樣文具：鋼製萬字夾、膠間尺、橡皮擦、木鉛筆。邊一樣會被磁石吸實？",
+                                         "en":  "You test four items from your pencil case with a fridge magnet: a steel paper clip, plastic ruler, rubber eraser, and wooden pencil. Which one sticks?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用冰箱磁鐵測試筆袋裡面四樣文具：鋼製迴紋針、塑膠尺、橡皮擦、木鉛筆。哪一樣會被磁鐵吸住？",
+                                             "en":  "You test four items from your pencil case with a fridge magnet: a steel paper clip, plastic ruler, rubber eraser, and wooden pencil. Which one sticks?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "塑膠間尺",
+                                                          "鋼製萬字夾（含鐵）",
+                                                          "橡皮擦",
+                                                          "木鉛筆"
+                                                      ],
+                                          "en":  [
+                                                     "Plastic ruler",
+                                                     "Steel paper clip (contains iron)",
+                                                     "Rubber eraser",
+                                                     "Wooden pencil"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "磁石只會吸引鐵、鋼、鎳、鈷呢類磁性金屬！塑膠、橡膠同木材都無磁性。",
+                                              "en":  "Magnets attract magnetic metals such as iron and steel! Plastic, rubber, and wood are non-magnetic."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-06",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－指南針原理）／ MO DSEDJ 小三（磁極方向性）",
+                          "thinkingSkill":  "解釋指南針在郊遊辨向的科學原理",
+                          "visualEmoji":  "🧭 ⛰️(獅子山 / 松山)",
+                          "prompt":  {
+                                         "zh-Hant":  "週末跟屋企人行獅子山或澳門松山時，平放手上嘅指南針（遠離其他金屬），磁針點解永遠指向南北方向？",
+                                         "en":  "Hiking Lion Rock or Guia Hill with a flat pocket compass away from metal, why does the needle always point North-South?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "週末跟家人行獅子山或澳門松山時，平放手上的指南針遠離其他金屬，磁針為什麼永遠指向南北方向？",
+                                             "en":  "Hiking Lion Rock or Guia Hill with a flat pocket compass away from metal, why does the needle always point North-South?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為地球本身就好似一塊巨大磁鐵，吸引磁針指住南北",
+                                                          "因為山風吹住磁針轉向北邊",
+                                                          "因為磁針入面裝咗電池同 GPS",
+                                                          "因為太陽只係照住北方"
+                                                      ],
+                                          "en":  [
+                                                     "Earth itself acts like a giant magnet guiding the magnetized needle",
+                                                     "Mountain wind blows the needle northward",
+                                                     "The needle holds a battery and GPS chip",
+                                                     "Sunlight only shines from the North"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "地球有好大嘅地磁場，就似一塊超大磁鐵！指南針入面塊小磁針會受地磁吸引，永遠穩定指向南北方。",
+                                              "en":  "Earth has its own huge magnetic field like a giant magnet, pulling the tiny compass needle to line up North-South!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-07",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－閉合電路）／ MO DSEDJ 小三（簡單電路）",
+                          "thinkingSkill":  "檢查簡單電路斷路故障",
+                          "visualEmoji":  "🔋〰️💡 ❌ 〰️(斷開)",
+                          "prompt":  {
+                                         "zh-Hant":  "阿明駁好電池同小燈泡，但其中一條電線鬆脫無掂到燈泡座，結果燈泡唔著。點解？",
+                                         "en":  "Ming connects a battery and a small bulb, but one wire slips off the bulb holder so the bulb stays dark. Why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "阿明接好電池和小燈泡，但其中一條電線鬆脫沒碰到燈泡座，結果燈泡不亮。為什麼？",
+                                             "en":  "Ming connects a battery and a small bulb, but one wire slips off the bulb holder so the bulb stays dark. Why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "電線顏色唔啱，應該換紅色",
+                                                          "電流太快衝出咗電線外面",
+                                                          "空氣把燈泡吹熄咗",
+                                                          "電路無連成一個完整閉合迴路（變成斷路）"
+                                                      ],
+                                          "en":  [
+                                                     "The wire is the wrong colour",
+                                                     "Electricity ran too fast and flew off the wire",
+                                                     "Air blew out the bulb",
+                                                     "The circuit is broken (open) instead of a complete closed loop"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "電流一定要由電池出發、經過燈泡再返返電池，形成一個無斷口嘅「閉合電路」，燈泡先至會著！",
+                                              "en":  "Electricity only flows when there is an unbroken closed loop from the battery, through the bulb, and back to the battery!"
+                                          },
+                          "visualImage":  "assets/questions/open_circuit_bulb.jpg"
+                      },
+                      {
+                          "id":  "SCI-P3-08",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－導體與絕緣體）／ MO DSEDJ 小三（導電材料測試）",
+                          "thinkingSkill":  "辨別日常用品中邊種可導電",
+                          "visualEmoji":  "🔋〰️[ ❓ ]〰️💡✨",
+                          "prompt":  {
+                                         "zh-Hant":  "做電路測試時，把以下物品駁入缺口，邊一樣可以令小燈泡著起嚟（屬於「導體」）？",
+                                         "en":  "Testing materials in a gap of a simple circuit: which item lets electricity flow to light the bulb (a conductor)?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "做電路測試時，把以下物品接進缺口，哪一樣可以讓小燈泡亮起來呢？",
+                                             "en":  "Testing materials in a gap of a simple circuit: which item lets electricity flow to light the bulb?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "膠湯匙",
+                                                          "木筷子",
+                                                          "金屬銅幣",
+                                                          "橡皮筋"
+                                                      ],
+                                          "en":  [
+                                                     "Plastic spoon",
+                                                     "Wooden chopstick",
+                                                     "Metal copper coin",
+                                                     "Rubber band"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "金屬（如銅、鐵、鋁）係良好「導體」可以傳電；塑膠、木頭同橡膠係「絕緣體」，唔易導電！",
+                                              "en":  "Metals like copper and steel are conductors that let electricity pass through; plastic, wood, and rubber are insulators!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-09",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－絕緣體應用）／ MO DSEDJ 小三（用電安全設計）",
+                          "thinkingSkill":  "理解電線外皮絕緣體的保護作用",
+                          "visualEmoji":  "🔌⚡ 🧤(塑膠外皮)",
+                          "prompt":  {
+                                         "zh-Hant":  "電熱水壺同手機充電線入面係銅線，但出面一定要包住一層厚塑膠或橡膠，點解？",
+                                         "en":  "Kettle cords and phone charger cables have copper wire inside, wrapped in thick plastic or rubber outside. Why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "電熱水壺和手機充電線裡面是銅線，但外面一定要包住一層厚塑膠或橡膠，為什麼？",
+                                             "en":  "Kettle cords and phone charger cables have copper wire inside, wrapped in thick plastic or rubber outside. Why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "等條電線重啲唔會飛起",
+                                                          "塑膠係絕緣體，可以防止電流流出嚟電親我哋",
+                                                          "塑膠可以自己產生更多電力",
+                                                          "為咗令電熱水壺啲水變甜"
+                                                      ],
+                                          "en":  [
+                                                     "To make the cable heavier",
+                                                     "Plastic is an insulator that stops electricity from shocking our hands",
+                                                     "Plastic creates extra electricity by itself",
+                                                     "To make boiled water taste sweeter"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "裡面銅線負責導電，外面包住塑膠「絕緣體」保護雙手唔會直接觸電！電線破損千祈唔好用。",
+                                              "en":  "Copper carries electricity safely inside, while the plastic insulator outside protects our hands from electric shock! Never use damaged cords."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-10",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－濕手與用電安全）／ MO DSEDJ 小三（安全用電習慣）",
+                          "thinkingSkill":  "將水會導電的知識應用於家居安全",
+                          "visualEmoji":  "🤲💧 ❌⚡🔌",
+                          "prompt":  {
+                                         "zh-Hant":  "洗完手之後，點解一定要用毛巾抹乾雙手先可以去按電燈掣或者插風筒插蘇？",
+                                         "en":  "After washing your hands, why must you dry them completely before touching a light switch or hairdryer plug?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "洗完手之後，為什麼一定要用毛巾擦乾雙手才可以去按電燈開關或插吹風機插頭？",
+                                             "en":  "After washing your hands, why must you dry them completely before touching a light switch or hairdryer plug?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "自來水可以導電，濕手掂電掣好易觸電發生危險",
+                                                          "濕手會令電燈掣變色",
+                                                          "水會吸走大廈所有電力",
+                                                          "乾手按掣電費會平啲"
+                                                      ],
+                                          "en":  [
+                                                     "Tap water conducts electricity, so wet hands risk a dangerous electric shock",
+                                                     "Wet hands change the colour of the switch",
+                                                     "Water sucks up all electricity in the building",
+                                                     "Dry hands make electricity cheaper"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "平時生活用嘅自來水有礦物質會導電！如果濕手掂電掣或插蘇，水可能把電引落身體，非常危險！",
+                                              "en":  "Everyday tap water contains dissolved minerals and conducts electricity! Wet hands near switches or sockets can lead electricity straight to your body."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-11",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－自然界水循環）／ MO DSEDJ 小三（水的循環）",
+                          "thinkingSkill":  "辨識水循環中蒸發的動力來源",
+                          "visualEmoji":  "🌊(維多利亞港) + ☀️ ➡️ ☁️",
+                          "prompt":  {
+                                         "zh-Hant":  "晴天時太陽照住維多利亞港同珠江口海水，令水面不斷有水蒸氣升上天空。呢個過程係水循環邊一步？",
+                                         "en":  "On a sunny day, sunlight warms Victoria Harbour and sea water turns into rising water vapour. What step of the water cycle is this?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "晴天時太陽照著維多利亞港和珠江口海水，讓水面不斷有水蒸氣升上天空。這個過程是水循環哪一步？",
+                                             "en":  "On a sunny day, sunlight warms Victoria Harbour and sea water turns into rising water vapour. What step of the water cycle is this?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "凝固",
+                                                          "降雨",
+                                                          "過濾",
+                                                          "蒸發"
+                                                      ],
+                                          "en":  [
+                                                     "Freezing",
+                                                     "Precipitation",
+                                                     "Filtration",
+                                                     "Evaporation"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "太陽熱力令海洋同水塘表面嘅水「蒸發」成水蒸氣升上高空，係大自然水循環嘅起點！",
+                                              "en":  "Heat from the Sun warms sea and reservoir water so it evaporates into invisible vapour and rises—starting the water cycle!"
+                                          },
+                          "visualImage":  "assets/questions/water_cycle_victoria.jpg"
+                      },
+                      {
+                          "id":  "SCI-P3-12",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－雲的形成）／ MO DSEDJ 小三（雲與雨）",
+                          "thinkingSkill":  "連結高空遇冷與雲朵形成",
+                          "visualEmoji":  "💨(水蒸氣上升) + ❄️(高空冷空氣) ➡️ ☁️",
+                          "prompt":  {
+                                         "zh-Hant":  "水蒸氣升到好高好凍嘅天空時，點樣變出我哋見到一朵朵嘅白雲？",
+                                         "en":  "When warm water vapour rises high into the cold sky, how does it form the clouds we see?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "水蒸氣升到很高很冷的天空時，怎樣變出我們看到一朵朵的白雲？",
+                                             "en":  "When warm water vapour rises high into the cold sky, how does it form the clouds we see?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "水蒸氣變成白色棉花糖",
+                                                          "太陽把水蒸氣燒成灰塵",
+                                                          "水蒸氣遇冷凝結成好細小嘅水點或冰晶",
+                                                          "飛機噴出所有白雲"
+                                                      ],
+                                          "en":  [
+                                                     "Water vapour turns into cotton wool",
+                                                     "The Sun burns vapour into ash",
+                                                     "Water vapour cools and condenses into tiny water droplets or ice crystals",
+                                                     "Airplanes spray all the clouds"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "高空好凍，上升嘅水蒸氣遇冷「凝結」成無數極細小水珠或冰晶聚埋一齊，就係白雲！",
+                                              "en":  "High up in the cold sky, water vapour cools and condenses into millions of tiny droplets or ice crystals—forming clouds!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-13",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－降水與水塘儲水）／ MO DSEDJ 小三（水資源收集）",
+                          "thinkingSkill":  "理解雨水回流與水塘集水關係",
+                          "visualEmoji":  "🌧️ ➡️ 🏞️(香港水塘) ➡️ 🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "雲入面小水點越聚越大、重到浮唔起就會跌落嚟變成雨，流返落香港水塘同大海。呢一步叫咩？",
+                                         "en":  "When cloud droplets grow too heavy to stay afloat, they fall as rain into Hong Kong\u0027s reservoirs and seas. What is this step called?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "雲裡面小水點越聚越大、重到浮不起來就會掉下來變成雨，流回香港水塘和大海。這一步叫什麼？",
+                                             "en":  "When cloud droplets grow too heavy to stay afloat, they fall as rain into Hong Kong\u0027s reservoirs and seas. What is this step called?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "蒸發",
+                                                          "降水（降雨）",
+                                                          "溶解",
+                                                          "發芽"
+                                                      ],
+                                          "en":  [
+                                                     "Evaporation",
+                                                     "Precipitation (rainfall)",
+                                                     "Dissolving",
+                                                     "Germination"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "雲中水點太重跌落地面變成雨、雪或冰雹，叫做「降水」，為香港水塘補充珍貴淡水！",
+                                              "en":  "Heavy droplets falling back to Earth as rain, snow, or hail is called precipitation—refilling reservoirs and rivers!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-14",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－土壤種類與特性）／ MO DSEDJ 小三（泥土與植物）",
+                          "thinkingSkill":  "比較不同土壤保水與透氣能力",
+                          "visualEmoji":  "🏖️沙土 vs 🪴菜園壤土 vs 🧱黏土",
+                          "prompt":  {
+                                         "zh-Hant":  "喺學校園圃種小番茄：淺水灣或黑沙海灘嘅沙粒水一淋就流走；邊種泥土最啱種菜（既鎖住適中水分又透氣）？",
+                                         "en":  "Planting cherry tomatoes in the school garden: beach sand lets water drain right through. Which soil holds just enough water and air for vegetables?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "在學校園圃種小番茄：海灘沙粒水一澆就流走；哪種泥土最適合種菜，既鎖住適中水分又透氣？",
+                                             "en":  "Planting cherry tomatoes in the school garden: beach sand lets water drain right through. Which soil holds just enough water and air for vegetables?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "充滿養分同腐殖質嘅壤土（菜園土）",
+                                                          "純粹乾爽嘅海灘粗沙",
+                                                          "硬邦邦嘅大塊花崗岩石",
+                                                          "塞滿塑膠碎嘅垃圾堆"
+                                                      ],
+                                          "en":  [
+                                                     "Loam (garden soil rich in humus and balanced particles)",
+                                                     "Pure dry beach sand",
+                                                     "Solid granite boulders",
+                                                     "Crushed plastic pieces"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「壤土」大細顆粒均勻又有腐殖質養分，唔會似沙土咁漏晒水，亦唔會似純黏土咁積水浸爛根！",
+                                              "en":  "Loam has balanced sand, silt, clay, and rich organic humus—it holds moisture without drowning roots!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-15",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－傳粉與植物繁殖）／ MO DSEDJ 小三（動植物互助）",
+                          "thinkingSkill":  "理解昆蟲在植物傳粉的角色",
+                          "visualEmoji":  "🐝 ✈️ 🌸🌼 ➡️ 🍎🌱",
+                          "prompt":  {
+                                         "zh-Hant":  "喺公園見到蜜蜂成日飛去花朵上採蜜，點解農夫同園丁都咁歡迎蜜蜂幫花朵「傳粉」？",
+                                         "en":  "In the park, bees fly from flower to flower sipping nectar. Why do farmers welcome bees for pollinating flowers?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "在公園看到蜜蜂常飛到花朵上採蜜，為什麼農夫和園丁都很歡迎蜜蜂幫花朵傳粉？",
+                                             "en":  "In the park, bees fly from flower to flower sipping nectar. Why do farmers welcome bees for pollinating flowers?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "蜜蜂會幫花瓣塗上香味",
+                                                          "蜜蜂會幫植物剪走枯葉",
+                                                          "蜜蜂會把花變成泥土",
+                                                          "蜜蜂把花粉帶去另一朵花，植物先至結出果實同種子"
+                                                      ],
+                                          "en":  [
+                                                     "Bees paint perfume onto petals",
+                                                     "Bees trim off dead leaves",
+                                                     "Bees turn flowers into soil",
+                                                     "Bees carry pollen between flowers so plants can make fruits and seeds"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "蜜蜂採蜜時身體黏住花粉，飛到下一朵花時幫手完成「傳粉」，植物先可以結果同留低種子繼續繁殖！",
+                                              "en":  "Pollen sticks to fuzzy bees as they sip nectar and gets carried to the next flower—pollination lets plants grow fruits and seeds!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-16",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（地球與太空－珍惜水資源）／ MO DSEDJ 小三（節約用水實踐）",
+                          "thinkingSkill":  "選擇有效家居節水行動",
+                          "visualEmoji":  "🚰💡 💧🌱(洗米水淋花)",
+                          "prompt":  {
+                                         "zh-Hant":  "香港同澳門淡水資源好珍貴，大部分靠東江水供應。邊個日常習慣最能夠幫屋企慳水？",
+                                         "en":  "Fresh water is precious in Hong Kong and Macau. Which everyday home habit saves the MOST water?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港和澳門淡水資源很珍貴，大部分靠東江水供應。哪個日常習慣最能夠幫家裡省水？",
+                                             "en":  "Fresh water is precious in Hong Kong and Macau. Which everyday home habit saves the most water?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "刷牙擦肥皂時長開水龍頭等水繼續流",
+                                                          "每次浸滿一大缸水沖涼唔用花灑",
+                                                          "刷牙擦梘時關水龍頭，並用洗米水淋花",
+                                                          "只放一件衫入洗衣機開全機洗"
+                                                      ],
+                                          "en":  [
+                                                     "Leaving the tap running while brushing teeth or soaping hands",
+                                                     "Taking a full deep bathtub bath every time instead of a short shower",
+                                                     "Turning off the tap while brushing/soaping and reusing rice-wash water for plants",
+                                                     "Running a full washing machine cycle for just one shirt"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "關掉長流嘅水龍頭，仲可以「一水多用」（例如用洗米水、洗菜水淋花），係超棒嘅環保節水好習慣！",
+                                              "en":  "Turning off running taps and reusing greywater like rice-wash water to water plants saves huge amounts of precious fresh water!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-17",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－磁鐵兩極磁力分布）／ MO DSEDJ 小三（科學推理實驗）",
+                          "thinkingSkill":  "根據磁鐵「兩端強、中間弱」推斷未知金屬棒",
+                          "visualEmoji":  "🔩A vs 🔩B ｜ 端頭➡️中間(🧲強vs弱)",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】有兩支外形一樣嘅金屬棒 A 同 B（一支係磁鐵，一支係普通鐵棒）。用 A 嘅端頭掂 B 嘅正中間吸力好強；用 B 嘅端頭掂 A 嘅正中間幾乎無吸力！邊支係磁鐵？",
+                                         "en":  "Year-end challenge! Rods A and B look identical—one is a magnet and one is plain iron. Touching A\u0027s tip to the MIDDLE of B pulls strongly, while B\u0027s tip to the MIDDLE of A barely pulls! Which rod is the magnet?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！有兩支外形一樣的金屬棒 A 和 B，一支是磁鐵，一支是普通鐵棒。用 A 的端頭碰 B 的正中間吸力很強；用 B 的端頭碰 A 的正中間幾乎沒有吸力！哪一支是磁鐵？",
+                                             "en":  "Year-end challenge! Rods A and B look identical—one is a magnet and one is plain iron. Touching A\u0027s tip to the middle of B pulls strongly, while B\u0027s tip to the middle of A barely pulls! Which rod is the magnet?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "B 係磁鐵，因為鐵棒中間磁力最強",
+                                                          "A 係磁鐵，因為磁鐵磁力集中在兩端（磁極），正中間最弱",
+                                                          "兩支都係普通鐵棒",
+                                                          "兩支都係塑膠塗上銀漆"
+                                                      ],
+                                          "en":  [
+                                                     "B is the magnet because the middle is strongest",
+                                                     "A is the magnet because a magnet\u0027s pull is strongest at its ends (poles) and weakest in the middle",
+                                                     "Both are plain iron rods",
+                                                     "Both are plastic painted silver"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "太叻啦！條形磁鐵兩頭磁極磁力最強、正中間近乎無磁力；普通鐵棒全身任何部位都會被磁鐵吸住。所以端頭吸到對方中間嘅 A 先係真磁鐵！",
+                                              "en":  "Brilliant deduction! A bar magnet is strongest at its two poles and nearly dead in the middle, whereas plain iron can be attracted anywhere along its length—so A must be the magnet!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-18",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質、能量與變化－串聯電池方向）／ MO DSEDJ 小三（電路故障排除）",
+                          "thinkingSkill":  "檢查多顆電池正負極連接方向",
+                          "visualEmoji":  "🔋[−|+] [+ |−]🔋 〰️ 💡(唔著❓)",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】小莉用兩粒新電池、電線同新燈泡駁電路，電線全部夾實晒，但燈泡完全唔著！仔細睇，原來兩粒電池係「正極（+）頂住正極（+）」擺法。點解唔著？",
+                                         "en":  "Year-end challenge! Lily connects two fresh batteries, tight wires, and a good bulb, yet the bulb stays off! Looking closely, the two batteries are placed \u0027+\u0027 touching \u0027+\u0027. Why won\u0027t it light?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！小莉用兩顆新電池、電線和新燈泡接電路，電線全部夾緊了，但燈泡完全不亮！仔細看，原來兩顆電池是正極頂住正極擺法。為什麼不亮？",
+                                             "en":  "Year-end challenge! Lily connects two fresh batteries, tight wires, and a good bulb, yet the bulb stays off! Looking closely, the two batteries are placed plus touching plus. Why won\u0027t it light?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "兩粒電池推向相反方向互相抵消，一定要「正極（+）接負極（−）」同向排列",
+                                                          "新電池用之前要先放入雪櫃雪凍",
+                                                          "燈泡只可以用一粒電池，唔可以用兩粒",
+                                                          "電池外面包住膠紙阻住陽光"
+                                                      ],
+                                          "en":  [
+                                                     "The two batteries push in opposite directions and cancel out—they must connect \u0027+\u0027 to \u0027−\u0027 facing the same way",
+                                                     "New batteries must be frozen before use",
+                                                     "Bulbs can never work with two batteries",
+                                                     "Sunlight cannot pass through the battery label"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "兩粒電池面對面「+ 頂 +」會你推我、我推你互相抵消！反轉其中一粒變成「+ 接 −」順方向排好，電流就順利通過令燈泡亮起。",
+                                              "en":  "When two batteries face \u0027+\u0027 against \u0027+\u0027, they push against each other and cancel out! Flip one so \u0027+\u0027 connects to \u0027−\u0027 and electricity flows!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-19",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（物質變化與水循環綜合推論）／ MO DSEDJ 小三（淡水形成推理）",
+                          "thinkingSkill":  "連結蒸發分離概念與自然降水",
+                          "visualEmoji":  "🌊🧂 + ☀️ ➡️ ☁️💧 ➡️ 🌧️(唔鹹❓)",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】大海啲水又苦又鹹，但由海面蒸發升空再落返香港水塘嘅雨水竟然係「淡水」、一啲都唔鹹！點解會咁神奇？",
+                                         "en":  "Year-end challenge! Seawater is super salty, yet rain formed from evaporated ocean water that fills Hong Kong\u0027s reservoirs is fresh water—not salty at all! Why?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！大海的水又苦又鹹，但由海面蒸發升空再落回香港水塘的雨水竟然是淡水、一點都不鹹！為什麼會這樣神奇？",
+                                             "en":  "Year-end challenge! Seawater is super salty, yet rain formed from evaporated ocean water that fills Hong Kong\u0027s reservoirs is fresh water—not salty at all! Why?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為魚類喺海面食晒啲鹽",
+                                                          "因為高空啲雲用紗布過濾咗啲鹽",
+                                                          "因為大風吹走晒所有鹽粒去火星",
+                                                          "因為海水蒸發時只有純水變成水蒸氣升起，鹽分會留返喺海入面"
+                                                      ],
+                                          "en":  [
+                                                     "Because ocean fish eat up all the salt",
+                                                     "Because clouds filter out salt with cloth",
+                                                     "Because wind blows all the salt to Mars",
+                                                     "Because during evaporation only pure water turns into vapour while salt stays behind in the sea"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "好似煲鹽水一樣：水會變成水蒸氣飛上天，但鹽唔會隨住水蒸氣飛起，會留低喺海度，所以大自然水循環就似一台免費淨水機！",
+                                              "en":  "Just like boiling salty water in a pot, only water turns into vapour and rises—the salt stays behind in the sea, making the water cycle nature\u0027s giant purifier!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-P3-20",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "P3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P3（小三・8–9歲）",
+                                             "en":  "P3 / Grade 3 (Age 8–9)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學科學（生命與環境－傳粉實驗推理）／ MO DSEDJ 小三（農業與自然互賴）",
+                          "thinkingSkill":  "分析溫室網罩對植物結果的影響",
+                          "visualEmoji":  "🍅🌸 🔒(密封防蟲網＋無風) ➡️ ❌🍅",
+                          "prompt":  {
+                                         "zh-Hant":  "【年終挑戰】新界農夫喺溫室用超密防蟲網完全封住番茄花，裡面無風又無蜜蜂飛入去，雖然泥土肥沃、每日淋水，好多花最後都謝晒無結出番茄！最主要缺少咗咩？",
+                                         "en":  "Year-end challenge! A New Territories farmer seals tomato flowers inside a tight mesh net with NO wind and NO bees, even though the soil is rich and watered daily. Many flowers drop without making tomatoes! What is missing?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "年終挑戰！新界農夫在溫室用超密防蟲網完全封住番茄花，裡面沒風也沒蜜蜂飛進去，雖然泥土肥沃、每天澆水，很多花最後都謝了沒結出番茄！最主要缺少了什麼？",
+                                             "en":  "Year-end challenge! A New Territories farmer seals tomato flowers inside a tight mesh net with no wind and no bees, even though the soil is rich and watered daily. Many flowers drop without making tomatoes! What is missing?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "缺少咗大雨沖走花瓣",
+                                                          "泥土入面應該落啲可樂",
+                                                          "缺少風或蜜蜂幫手傳粉，花朵無法受粉結成果實",
+                                                          "番茄需要夜晚睇電視先會大"
+                                                      ],
+                                          "en":  [
+                                                     "Heavy rain to wash away petals",
+                                                     "Pouring cola into the soil",
+                                                     "Wind or bees to pollinate the flowers so they can form fruits",
+                                                     "Watching TV at night"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "花朵要經過「傳粉」先可以發育成果實！無昆蟲又無風吹，農夫就需要打開網放蜂入去，或者用小毛筆人工幫花朵傳粉。",
+                                              "en":  "Flowers must be pollinated to grow into tomatoes! Without wind or bees, farmers either open nets for pollinators or gently brush pollen by hand."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

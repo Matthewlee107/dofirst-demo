@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "chinese",
-  "subjectName": {
-    "zh-Hant": "中文",
-    "en": "Chinese"
-  },
-  "grade": "P4",
-  "level": 3,
-  "age": 9,
-  "curriculumScope": "香港 EDB《小學中國語文課程》＆澳門 DSEDJ《小學語文基本學力要求》（小四：深層成語與諺語應用、擬人與暗喻修辭、病句修改、實用文綜合閱讀）",
-  "questions": [
-    {
-      "id": "CHI-P4-01",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語生活實踐：集思廣益）/ MO DSEDJ 小四（團隊合作詞彙）",
-      "thinkingSkill": "從小組合作場景揀選表達「匯聚眾人智慧」嘅成語",
-      "visualEmoji": "💡👥🏫",
-      "prompt": {
-        "zh-Hant": "常識科專題研習時，組長鼓勵每位組員輪流提出想法，大家（　　），終於設計出一個既環保又實用的雨水收集器模型。",
-        "en": "During the General Studies project, the team leader invited every member to share ideas. Working together to pool wisdom (__), they designed a great rainwater collector model."
-      },
-      "speechText": {
-        "zh-Hant": "常識科專題研習時，組長鼓勵每位組員輪流提出想法，大家點點點，終於設計出一個環保又實用的模型。應該填邊個成語？",
-        "en": "During a group project, everyone shared ideas to pool their wisdom and build a rainwater model. Which idiom fits best?"
-      },
-      "options": {
-        "zh-Hant": [
-          "各執己見",
-          "集思廣益",
-          "獨斷獨行",
-          "飲水思源"
-        ],
-        "en": [
-          "各執己見 (sticking stubbornly to one's own view)",
-          "集思廣益 (pooling everyone's wisdom for better ideas)",
-          "獨斷獨行 (acting alone without consulting others)",
-          "飲水思源 (remembering the source with gratitude)"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「集思廣益」意思係集中眾人嘅意見和智慧，令事情做得更好，最配合小組討論！",
-        "en": "'集思廣益' means gathering everyone's thoughts and ideas to achieve a better outcome."
-      }
-    },
-    {
-      "id": "CHI-P4-02",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語價值觀應用：飲水思源）/ MO DSEDJ 小四（感恩美德）",
-      "thinkingSkill": "理解「飲水思源」喺感恩長輩或社會貢獻者時嘅用法",
-      "visualEmoji": "💧🙏👵",
-      "prompt": {
-        "zh-Hant": "學校舉辦敬老日活動，老師提醒我們今天能夠幸福成長，全靠長輩和前人的辛勤付出，做人應該懂得（　　）。",
-        "en": "At Respect the Elderly Day, the teacher reminded us that our happy life today owes much to our elders' hard work, so we should always (__)."
-      },
-      "speechText": {
-        "zh-Hant": "學校舉辦敬老日，老師提醒我們幸福成長全靠長輩辛勤付出，做人應該懂得邊一個成語？",
-        "en": "On Respect the Elderly Day, our teacher reminded us to remember our elders' hard work with gratitude. Which idiom fits?"
-      },
-      "options": {
-        "zh-Hant": [
-          "半途而廢",
-          "精益求精",
-          "飲水思源",
-          "不勞而獲"
-        ],
-        "en": [
-          "半途而廢 (giving up halfway)",
-          "精益求精 (striving for ever greater perfection)",
-          "飲水思源 (being grateful and remembering the source)",
-          "不勞而獲 (reaping without sowing)"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「飲水思源」比喻不忘本、懂得感恩幫助過自己同創造幸福嘅人！",
-        "en": "'飲水思源' (when drinking water, think of its source) means never forgetting to thank those who helped create what we enjoy."
-      }
-    },
-    {
-      "id": "CHI-P4-03",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（修辭手法：擬人法辨識）/ MO DSEDJ 小四（擬人句賞析）",
-      "thinkingSkill": "分辨邊一句賦予大自然事物「人嘅動作或情感」",
-      "visualEmoji": "🌻🌞😊",
-      "prompt": {
-        "zh-Hant": "以下哪一句運用了「擬人」的寫作手法，把大自然的景物寫得像有生命的朋友一樣？",
-        "en": "Which sentence uses personification ('擬人'), giving human actions or feelings to nature?"
-      },
-      "speechText": {
-        "zh-Hant": "以下邊一句運用了擬人手法，把大自然的景物寫得像有生命的朋友一樣？",
-        "en": "Which sentence uses personification to make nature act like a living friend?"
-      },
-      "options": {
-        "zh-Hant": [
-          "清晨，公園裡的向日葵抬起頭，對著初升的太陽露出微笑。",
-          "公園裡的向日葵黃澄澄的，好像一個個小圓盤。",
-          "清晨六點，太陽從東邊慢慢升起來了。",
-          "這棵向日葵的高度大約有一米高。"
-        ],
-        "en": [
-          "At dawn, the sunflowers in the park lifted their heads and smiled at the rising sun.",
-          "The yellow sunflowers look like little round plates.",
-          "At 6 a.m., the sun slowly rose in the east.",
-          "This sunflower is about one metre tall."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「抬起頭」、「露出微笑」原本係人先會做嘅動作，用來寫向日葵就係生動嘅「擬人」法！第二句「好像……小圓盤」係明喻。",
-        "en": "Lifting heads and smiling are human actions given to sunflowers—that's personification! Option B is a simile."
-      }
-    },
-    {
-      "id": "CHI-P4-04",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（修辭手法：暗喻識別）/ MO DSEDJ 小四（明喻與暗喻比較）",
-      "thinkingSkill": "分辨不用「像／好像」而用「是／成為」嘅暗喻句",
-      "visualEmoji": "📚🗝️🌟",
-      "prompt": {
-        "zh-Hant": "「閱讀是一把神奇的鑰匙，為我們打開知識寶庫的大門。」這句話運用了哪一種修辭手法？",
-        "en": "'Reading is a magical key that opens the door to the treasury of knowledge.' Which figure of speech is used here?"
-      },
-      "speechText": {
-        "zh-Hant": "「閱讀是一把神奇的鑰匙，為我們打開知識寶庫的大門。」呢句運用了邊一種修辭手法？",
-        "en": "'Reading is a magical key that opens the door to knowledge.' Which literary device does this sentence use?"
-      },
-      "options": {
-        "zh-Hant": [
-          "排比",
-          "設問",
-          "暗喻",
-          "反問"
-        ],
-        "en": [
-          "排比 (Parallelism)",
-          "設問 (Self-answered question)",
-          "暗喻 (Metaphor — directly calling A 'is' B)",
-          "反問 (Rhetorical question)"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "句子直接用「是」把「閱讀」比喻成「一把神奇的鑰匙」，無用「像／好像」，呢種直接把甲當成乙嘅比喻就係「暗喻」！",
-        "en": "Using 'is' ('是') to directly call reading a magical key—without 'like' or 'as'—is a metaphor ('暗喻')."
-      }
-    },
-    {
-      "id": "CHI-P4-05",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（病句診所：成分多餘／詞語重複）/ MO DSEDJ 小四（修改病句）",
-      "thinkingSkill": "找出句中意思重複嘅累贅詞語並改正",
-      "visualEmoji": "🩺✏️🔍",
-      "prompt": {
-        "zh-Hant": "【病句診所】「今天早上，我大約八點鐘左右就回到學校了。」這句話哪裡有毛病？應該怎樣修改？",
-        "en": "[Sentence Clinic] '今天早上，我大約八點鐘左右就回到學校了。' (This morning, I arrived at school around 8 o'clock or so.) What is wrong with this sentence?"
-      },
-      "speechText": {
-        "zh-Hant": "病句診所：「今天早上，我大約八點鐘左右就回到學校了。」呢句話邊度有語病？",
-        "en": "Sentence Clinic: 'This morning, I arrived at school at about 8 o'clock or so.' What grammatical flaw is in this Chinese sentence?"
-      },
-      "options": {
-        "zh-Hant": [
-          "沒有寫今天星期幾。",
-          "「回到學校」應該改成「返回家裡」。",
-          "「今天早上」不能放在句子開頭。",
-          "「大約」和「左右」意思重複，應該刪去其中一個。"
-        ],
-        "en": [
-          "It didn't mention the day of the week.",
-          "'回到學校' should be changed to 'going home'.",
-          "'今天早上' cannot go at the start.",
-          "'大約' (about) and '左右' (or so) repeat the same meaning; remove one."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "「大約」同「左右」都係表示估算時間，放埋一齊就重複累贅啦！留其中一個就乾淨清楚。",
-        "en": "Both '大約' and '左右' express approximation, so using both together is redundant—keep only one!"
-      }
-    },
-    {
-      "id": "CHI-P4-06",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（病句診所：邏輯矛盾）/ MO DSEDJ 小四（前後意思照應）",
-      "thinkingSkill": "察覺句子前後描述自相矛盾嘅邏輯錯誤",
-      "visualEmoji": "🧺🍎❓",
-      "prompt": {
-        "zh-Hant": "【病句診所】「桌上的果籃裡放滿了新鮮的蘋果、香蕉、橙子和黃瓜。」這句話哪裡不合邏輯？",
-        "en": "[Sentence Clinic] 'The fruit basket on the table is filled with fresh apples, bananas, oranges, and cucumbers.' What is illogical here?"
-      },
-      "speechText": {
-        "zh-Hant": "病句診所：「桌上的果籃裡放滿了新鮮的蘋果、香蕉、橙子和黃瓜。」這句話邊度唔合邏輯？",
-        "en": "Sentence Clinic: 'The fruit basket is filled with apples, bananas, oranges, and cucumbers.' What doesn't fit logically?"
-      },
-      "options": {
-        "zh-Hant": [
-          "黃瓜屬於蔬菜，不是水果，不應歸入果籃裡的「水果」類。",
-          "蘋果和香蕉不能放在一起。",
-          "「新鮮的」三個字是多餘的。",
-          "果籃不能放在桌子上。"
-        ],
-        "en": [
-          "Cucumbers are usually treated as vegetables, not fruits in a fruit basket.",
-          "Apples and bananas cannot be put together.",
-          "The word 'fresh' is redundant.",
-          "A fruit basket cannot sit on a table."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "語文分類要講邏輯！蘋果、香蕉、橙子都係水果，黃瓜日常分類係蔬菜，放喺一齊就會變成「分類不當」嘅病句。",
-        "en": "Apples, bananas, and oranges belong to fruits, whereas cucumbers are categorized as vegetables in everyday life—that's a classification mismatch."
-      }
-    },
-    {
-      "id": "CHI-P4-07",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（病句診所：動詞與賓語搭配不當）/ MO DSEDJ 小四（詞語配搭）",
-      "thinkingSkill": "識別並修正「動詞配錯名詞」嘅病句",
-      "visualEmoji": "🎶👂✅",
-      "prompt": {
-        "zh-Hant": "【病句診所】「星期天下午，我在音樂廳欣賞了美妙的音樂和五彩繽紛的煙花。」哪一個改法最合理？",
-        "en": "[Sentence Clinic] 'On Sunday afternoon, I enjoyed wonderful music and colourful fireworks inside the concert hall.' How should we fix this?"
-      },
-      "speechText": {
-        "zh-Hant": "病句診所：星期天下午，我在音樂廳欣賞了美妙的音樂和五彩繽紛的煙花。邊一個改法最合理？",
-        "en": "Sentence Clinic: 'On Sunday afternoon, I enjoyed music and colourful fireworks inside the concert hall.' What is the best correction?"
-      },
-      "options": {
-        "zh-Hant": [
-          "改成「在音樂廳裡聽了煙花」。",
-          "把「欣賞了」改成「吃了」。",
-          "刪去「和五彩繽紛的煙花」，因為音樂廳室內不會放煙花，而且下午也看不到煙花。",
-          "把「音樂廳」改成「睡房」。"
-        ],
-        "en": [
-          "Change to 'listened to fireworks in the hall'.",
-          "Change 'enjoyed' to 'ate'.",
-          "Remove 'and colourful fireworks'—concert halls don't shoot fireworks indoors, nor at afternoon.",
-          "Change 'concert hall' to 'bedroom'."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "寫文章要符合生活常識：室內音樂廳唔會放煙花，而且大晝下午亦睇唔到煙花，刪去後句子就合情合理！",
-        "en": "Writing must match real-life logic: fireworks aren't set off indoors inside a concert hall or in bright afternoon."
-      }
-    },
-    {
-      "id": "CHI-P4-08",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語與諺語應用：精益求精）/ MO DSEDJ 小四（處事態度詞語）",
-      "thinkingSkill": "在追求高質素作品嘅情境下選用「精益求精」",
-      "visualEmoji": "🖌️🏆✨",
-      "prompt": {
-        "zh-Hant": "家姐的書法已經寫得非常工整，但她為了參加全澳小學生書法比賽，依然每天反覆練習細節，力求（　　）。",
-        "en": "Big sister's calligraphy is already neat, yet for the Macao Primary Calligraphy Competition she practises fine strokes daily, striving to (__)."
-      },
-      "speechText": {
-        "zh-Hant": "家姐的書法已經寫得很工整，為了參加比賽，她依然每天反覆練習細節，力求邊一個成語？",
-        "en": "Big sister's calligraphy is already neat, yet she practises details daily to make it even better. Which idiom fits?"
-      },
-      "options": {
-        "zh-Hant": [
-          "馬馬虎虎",
-          "精益求精",
-          "自暴自棄",
-          "守株待兔"
-        ],
-        "en": [
-          "馬馬虎虎 (careless / so-so)",
-          "精益求精 (improving constantly even when already good)",
-          "自暴自棄 (giving up on oneself)",
-          "守株待兔 (waiting idly for luck)"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「精益求精」意思係已經做得好好，仲要追求做得更好，最配合精細練書法嘅態度！",
-        "en": "'精益求精' means continually refining something that is already good to make it even finer."
-      }
-    },
-    {
-      "id": "CHI-P4-09",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（修辭效果理解：擬人寫景）/ MO DSEDJ 小四（環境描寫）",
-      "thinkingSkill": "體會擬人句點樣令靜態景色變得親切有動感",
-      "visualEmoji": "🍃💃🌳",
-      "prompt": {
-        "zh-Hant": "「春風輕輕撫摸著大地，柳樹姑娘也隨風梳理著她綠色的長髮。」這句話運用擬人法，主要讓人感受到什麼？",
-        "en": "'The spring breeze gently stroked the earth, and Miss Willow combed her long green hair in the wind.' What effect does this personification create?"
-      },
-      "speechText": {
-        "zh-Hant": "「春風輕輕撫摸著大地，柳樹姑娘也隨風梳理著她綠色的長髮。」呢句擬人法主要讓人感受到什麼？",
-        "en": "'The spring breeze gently stroked the earth, and Miss Willow combed her long green hair.' What feeling does this personification bring?"
-      },
-      "options": {
-        "zh-Hant": [
-          "春風非常猛烈，把柳樹吹倒了。",
-          "春天變得冰冷無趣。",
-          "柳樹變成了一個真正會走路的人類。",
-          "春天溫柔又充滿生機，畫面生動親切。"
-        ],
-        "en": [
-          "The spring wind was fierce and knocked down the willow.",
-          "Spring became cold and dull.",
-          "The willow literally turned into a walking human.",
-          "Spring feels gentle, lively, and warm, creating a vivid image."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "用「輕輕撫摸」同「柳樹姑娘梳理長髮」，令讀者感受到春天好溫柔、充滿生命力！",
-        "en": "Words like 'gently stroked' and 'combing hair' bring out a gentle, lively, and welcoming spring scene."
-      }
-    },
-    {
-      "id": "CHI-P4-10",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語與諺語：熟能生巧）/ MO DSEDJ 小四（生活格言應用）",
-      "thinkingSkill": "將「熟能生巧」聯繫到日常技能練習",
-      "visualEmoji": "🎻⏰🌟",
-      "prompt": {
-        "zh-Hant": "小朗剛學跳繩時總是絆倒，但經過一個月每天練習十五分鐘，現在已經能連續跳一百下！這正印證了哪一句話？",
-        "en": "Siu Long kept tripping when learning rope-skipping, but after practising 15 minutes daily for a month, he can now jump 100 times in a row! Which proverb fits?"
-      },
-      "speechText": {
-        "zh-Hant": "小朗剛學跳繩時總絆倒，經過一個月每天練習，現在能連續跳一百下。呢件事印證了邊句成語或諺語？",
-        "en": "Siu Long practised rope-skipping every day for a month and can now jump 100 times without stopping. Which proverb does this prove?"
-      },
-      "options": {
-        "zh-Hant": [
-          "熟能生巧",
-          "畫蛇添足",
-          "井底之蛙",
-          "對牛彈琴"
-        ],
-        "en": [
-          "熟能生巧 (Practice makes perfect)",
-          "畫蛇添足 (Ruining by overdoing)",
-          "井底之蛙 (Narrow view)",
-          "對牛彈琴 (Talking to the wrong audience)"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「熟能生巧」意思係反覆練習到熟練，自然就會掌握技巧、做得又快又好！",
-        "en": "'熟能生巧' means practice makes perfect—repeated effort turns clumsy tries into smooth skill."
-      }
-    },
-    {
-      "id": "CHI-P4-11",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（病句診所：成分殘缺／缺主語）/ MO DSEDJ 小四（完整句子結構）",
-      "thinkingSkill": "檢查「通過……使……」連用導致缺少主語嘅常見病句",
-      "visualEmoji": "🔧📝🔍",
-      "prompt": {
-        "zh-Hant": "【病句診所】「通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。」這句話犯了哪種常見毛病？",
-        "en": "[Sentence Clinic] '通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。' (Through visiting the Macao Grand Prix Museum, made me learn a lot.) What is the grammar flaw?"
-      },
-      "speechText": {
-        "zh-Hant": "病句診所：「通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。」呢句犯了邊種常見語病？",
-        "en": "Sentence Clinic: 'Through visiting the Macao Grand Prix Museum, made me learn a lot.' What common Chinese grammar mistake is this?"
-      },
-      "options": {
-        "zh-Hant": [
-          "博物館名字寫錯了。",
-          "「通過」和「使」連用令句子沒有了主語，應刪去「通過」或「使」。",
-          "「很多」不能用來形容知識。",
-          "句尾應該用問號。"
-        ],
-        "en": [
-          "The museum name is wrong.",
-          "Using both '通過' (through) and '使' (made) leaves the sentence without a subject; delete one of them.",
-          "'很多' (a lot) cannot describe knowledge.",
-          "It needs a question mark at the end."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「通過……使我……」成句搵唔到邊個係主語！刪去「使」變成「通過這次參觀，我學到了……」，或者刪去「通過」變成「這次參觀使我學到了……」，就即刻通順！",
-        "en": "Combining '通過' and '使' traps the subject inside prepositions. Deleting either '通過' or '使' fixes the missing-subject error!"
-      }
-    },
-    {
-      "id": "CHI-P4-12",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語與生活選擇：言行一致）/ MO DSEDJ 小四（誠信品德）",
-      "thinkingSkill": "辨識表達「講得出做得到」嘅誠信成語",
-      "visualEmoji": "🤝🗣️✅",
-      "prompt": {
-        "zh-Hant": "子軒答應了班主任每天早上準時在班房派發作業，無論刮風下雨他都從不遲到，真是（　　）的好班長！",
-        "en": "Tsz Hin promised his teacher he would hand out workbooks on time every morning, and he is never late rain or shine. He is truly a class monitor who (__)."
-      },
-      "speechText": {
-        "zh-Hant": "子軒答應老師每天早上準時派作業，無論刮風下雨都從不遲到，真是邊一個成語形容嘅好班長？",
-        "en": "Tsz Hin promised to arrive on time every morning and kept his word rain or shine. Which idiom describes matching words with actions?"
-      },
-      "options": {
-        "zh-Hant": [
-          "言行一致",
-          "自相矛盾",
-          "畫蛇添足",
-          "得過且過"
-        ],
-        "en": [
-          "言行一致 (matching one's words with one's actions)",
-          "自相矛盾 (contradicting oneself)",
-          "畫蛇添足 (overdoing something)",
-          "得過且過 (muddling along without care)"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「言行一致」意思係口頭承諾同實際行動完全配合，講得出做得到！",
-        "en": "'言行一致' means your actions match your promises—being reliable and trustworthy."
-      }
-    },
-    {
-      "id": "CHI-P4-13",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（複雜關聯詞：不僅……還……／寧可……也不……）/ MO DSEDJ 小四（複句運用）",
-      "thinkingSkill": "在環保選擇情境中使用「寧可……也不……」表達堅定取捨",
-      "visualEmoji": "🛍️🌿🚫",
-      "prompt": {
-        "zh-Hant": "媽媽去超市購物時，即使忘了帶環保袋，（　　）用手抱著物品回家，（　　）隨便購買膠袋，非常重視環保。",
-        "en": "Even if Mum forgets her reusable bag at the supermarket, she (__) carry items in her arms (__) buy disposable plastic bags casually."
-      },
-      "speechText": {
-        "zh-Hant": "媽媽去超市即使忘了帶環保袋，點點點用手抱著物品回家，點點點隨便購買膠袋。應該填邊一組關聯詞？",
-        "en": "Even if Mum forgets her eco-bag, she blank carries groceries in her arms blank buys plastic bags casually. Which connecting pair fits?"
-      },
-      "options": {
-        "zh-Hant": [
-          "雖然……但是……",
-          "因為……所以……",
-          "寧可……也不……",
-          "不但……而且……"
-        ],
-        "en": [
-          "雖然……但是…… (Although... yet...)",
-          "因為……所以…… (Because... therefore...)",
-          "寧可……也不…… (Would rather... than...)",
-          "不但……而且…… (Not only... but also...)"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「寧可……也不……」表示在兩個選擇中堅決揀較辛苦但正確嗰個（寧可辛苦抱住，也唔買膠袋）。",
-        "en": "'寧可……也不……' (would rather... than...) expresses a firm choice between two options."
-      }
-    },
-    {
-      "id": "CHI-P4-14",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（書信格式與祝福語）/ MO DSEDJ 小四（書信結尾敬語）",
-      "thinkingSkill": "為寫給祖父母或老師嘅書信挑選正確結尾祝頌語",
-      "visualEmoji": "✉️👴🌸",
-      "prompt": {
-        "zh-Hant": "小恩寫信給住在澳門的爺爺，信件結尾應該寫哪一句祝福語最得體？",
-        "en": "Siu Yan is writing a letter to her Grandpa in Macau. Which closing blessing is most respectful and fitting for a grandparent?"
-      },
-      "speechText": {
-        "zh-Hant": "小恩寫信給住在澳門的爺爺，信件結尾應該寫邊一句祝福語最得體？",
-        "en": "Siu Yan is writing to Grandpa in Macau. Which closing wish is most polite and appropriate?"
-      },
-      "options": {
-        "zh-Hant": [
-          "祝　學業進步",
-          "祝　生意興隆",
-          "祝　考試滿分",
-          "祝　身體健康"
-        ],
-        "en": [
-          "Wishing you academic progress",
-          "Wishing you thriving business",
-          "Wishing you full marks in exams",
-          "Wishing you good health"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "寫信給長輩（如爺爺、婆婆）通常祝願「身體健康」、「安康」；「學業進步」係寫給同學或晚輩用嘅！",
-        "en": "For elders like grandparents, '身體健康' (good health) is the most respectful blessing, whereas 'academic progress' is for students."
-      }
-    },
-    {
-      "id": "CHI-P4-15",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（成語與待人處事：一視同仁）/ MO DSEDJ 小四（公平公正詞彙）",
-      "thinkingSkill": "理解「一視同仁」喺課室或家庭公平對待中嘅意思",
-      "visualEmoji": "⚖️👧👦",
-      "prompt": {
-        "zh-Hant": "李老師對待班上所有同學都（　　），無論成績好或暫時落後的同學，只要犯錯都會耐心教導，不會偏心。",
-        "en": "Miss Lee treats every student in class (__): whether top scorers or those struggling, she guides everyone patiently without favouritism."
-      },
-      "speechText": {
-        "zh-Hant": "李老師對待班上所有同學都點點點，不會偏心任何一位同學。應該填邊個成語？",
-        "en": "Miss Lee treats every student fairly without favouritism. Which idiom fits best?"
-      },
-      "options": {
-        "zh-Hant": [
-          "一視同仁",
-          "自私自利",
-          "雪上加霜",
-          "一舉兩得"
-        ],
-        "en": [
-          "一視同仁 (treating everyone equally without bias)",
-          "自私自利 (selfish)",
-          "雪上加霜 (making a bad situation worse)",
-          "一舉兩得 (two gains from one action)"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「一視同仁」意思係對所有人同樣看待、公平對待，絕不偏心。",
-        "en": "'一視同仁' means treating all people with equal fairness and kindness."
-      }
-    },
-    {
-      "id": "CHI-P4-16",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（分辨明喻與擬人）/ MO DSEDJ 小四（修辭綜合辨析）",
-      "thinkingSkill": "準確分辨日常閱讀中邊句係暗喻、邊句係擬人",
-      "visualEmoji": "🌙⛵🌌",
-      "prompt": {
-        "zh-Hant": "「夜空中，一輪彎月是一艘銀色的小船，載著星星在雲海裡航行。」這句話主要運用了哪兩種修辭技巧？",
-        "en": "'In the night sky, the crescent moon is a silver little boat carrying stars sailing across the sea of clouds.' Which two devices appear here?"
-      },
-      "speechText": {
-        "zh-Hant": "「夜空中，一輪彎月是一艘銀色的小船，載著星星在雲海裡航行。」主要運用了邊種比喻同描寫技巧？",
-        "en": "'The crescent moon is a silver boat carrying stars sailing across a sea of clouds.' Which pair of literary devices best describes this?"
-      },
-      "options": {
-        "zh-Hant": [
-          "只有感嘆，沒有比喻",
-          "把彎月直接當作「銀色的小船」（暗喻），又賦予它「載著星星航行」的生動想像",
-          "反問句與排比句",
-          "用「像……一樣」的明喻句"
-        ],
-        "en": [
-          "Only exclamation, no comparison",
-          "Metaphor ('彎月是……小船') combined with imaginative sailing imagery",
-          "Rhetorical question and parallelism",
-          "Simile using 'like'"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "句子用「是」把彎月直接比作「小船」（暗喻），又把天空雲朵比作「雲海」，充滿童話想像力！",
-        "en": "It uses 'is' ('是') to equate the moon with a silver boat (metaphor) sailing through a sea of clouds."
-      }
-    },
-    {
-      "id": "CHI-P4-17",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（實用文閱讀：博物館海報資訊整合）/ MO DSEDJ 小四（海報條件推理）",
-      "thinkingSkill": "結合博物館海報開放時間、門票規則同注意事項作實境判斷",
-      "visualEmoji": "🏛️🦖🎟️",
-      "prompt": {
-        "zh-Hant": "【博物館海報】「香港科學館《恐龍足跡特展》｜開放時間：星期一至三、五（10:00–19:00）；星期六及日（10:00–21:00）；星期四休館｜票價：成人 $20；全日制學生免費（須出示學生證）。展館內嚴禁飲食及使用閃光燈拍照。」九歲的小明星期四下午想帶學生證和三文治入內參觀，他會遇到什麼問題？",
-        "en": "[Museum Poster] 'HK Science Museum Dinosaur Tracks Exhibit | Mon–Wed, Fri: 10:00–19:00; Sat–Sun: 10:00–21:00; Closed Thu | Adults $20; Full-time students free (student ID required). No food/drink or flash photography inside.' Nine-year-old Siu Ming plans to go on Thursday afternoon with his student ID and a sandwich. What problems will he face?"
-      },
-      "speechText": {
-        "zh-Hant": "香港科學館海報寫住星期四休館，全日制學生免費須出示學生證，展館內嚴禁飲食。九歲的小明想星期四下午帶學生證同三文治入內參觀，會遇到咩問題？",
-        "en": "The Science Museum poster says it's closed Thursdays, free for students with ID, and no food or drink inside. If Ming goes Thursday afternoon with his student ID and a sandwich, what issues arise?"
-      },
-      "options": {
-        "zh-Hant": [
-          "星期四門票要收四十元。",
-          "小學生不能出示學生證。",
-          "星期四博物館休館無法入場，而且展館內也不准帶三文治進去吃。",
-          "只要不用閃光燈，就可以星期四入館吃三文治。"
-        ],
-        "en": [
-          "Thursday tickets cost $40.",
-          "Primary students cannot show student ID.",
-          "The museum is closed on Thursdays, AND eating sandwiches inside the gallery is prohibited.",
-          "As long as he avoids flash photography, he can eat inside on Thursday."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "睇海報要核對全部條件：第一，星期四係休館日；第二，展館內嚴禁飲食，所以唔可以入去食三文治！",
-        "en": "Checking all poster rules catches both issues: Thursday is the weekly closing day, and food/drink are banned inside."
-      }
-    },
-    {
-      "id": "CHI-P4-18",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（實用文閱讀：食譜步驟與安全邏輯）/ MO DSEDJ 小四（程序性文本理解）",
-      "thinkingSkill": "理解食譜步驟先後順序及安全提醒",
-      "visualEmoji": "🥭🍮❄️",
-      "prompt": {
-        "zh-Hant": "【簡易芒果布甸食譜】材料：熟芒果兩個、牛奶200毫升、魚膠粉15克、少許糖。步驟：(1) 把芒果肉切粒，一半攪拌成泥；(2) 用溫牛奶攪拌魚膠粉至完全溶化，待微涼；(3) 加入芒果泥和糖拌勻，再放進芒果粒；(4) 倒入杯中放入雪櫃冷藏三小時即可享用。如果小朋友在步驟(2)忘記把魚膠粉攪溶，布甸會怎樣？",
-        "en": "[Simple Mango Pudding Recipe] Step 1: Dice 2 mangoes, blend half into puree. Step 2: Dissolve 15g gelatine completely in warm milk and cool slightly. Step 3: Mix in mango puree, sugar, and diced mango. Step 4: Pour into cups and chill 3 hours. What happens if gelatine isn't dissolved properly in Step 2?"
-      },
-      "speechText": {
-        "zh-Hant": "食譜步驟一：芒果切粒同打泥；步驟二：用溫牛奶攪溶魚膠粉；步驟三：拌入芒果泥和糖；步驟四：冷藏三小時。如果步驟二忘記把魚膠粉攪溶，布甸會怎樣？",
-        "en": "Recipe: Step 2 dissolves gelatine completely in warm milk before chilling for 3 hours. What happens if a child forgets to dissolve the gelatine?"
-      },
-      "options": {
-        "zh-Hant": [
-          "布甸會變成熱辣辣的芒果湯。",
-          "雪櫃會停止製冷。",
-          "芒果粒會自己變成糖果。",
-          "魚膠粉會結成一塊塊硬粒，布甸也無法均勻凝固。"
-        ],
-        "en": [
-          "The pudding will turn into hot mango soup.",
-          "The fridge will stop cooling.",
-          "The mango cubes will turn into candy.",
-          "The gelatine will clump up and the pudding won't set evenly."
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "食譜特別寫明「用溫牛奶攪拌魚膠粉至完全溶化」，就係為咗令魚膠粉均勻分散，冷藏後先至凝結成滑溜布甸！",
-        "en": "Dissolving gelatine completely in warm milk lets it distribute evenly so the pudding sets smoothly when chilled."
-      }
-    },
-    {
-      "id": "CHI-P4-19",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（綜合病句診斷與修辭提升）/ MO DSEDJ 小四（短段語病修改）",
-      "thinkingSkill": "在真實學生習作段落中同時找出語序／邏輯毛病",
-      "visualEmoji": "✍️📑🏫",
-      "prompt": {
-        "zh-Hant": "【作文小診所】小明在週記寫道：「今天學校舉辦了歌唱比賽，同學們動聽的歌聲在禮堂裡飄蕩，大家都聽得目瞪口呆，掌聲像雷鳴一樣響亮。」哪個修改意見最準確？",
-        "en": "[Writing Clinic] Siu Ming wrote: 'At today's school singing contest, classmates' sweet voices floated in the hall, everyone listened dumbfounded (目瞪口呆), and applause roared like thunder.' What is the best fix?"
-      },
-      "speechText": {
-        "zh-Hant": "小明寫道：同學們動聽的歌聲在禮堂裡飄蕩，大家都聽得目瞪口呆，掌聲像雷鳴一樣響亮。邊一個修改意見最準確？",
-        "en": "Siu Ming wrote: 'Classmates' sweet voices floated in the hall, everyone listened dumbfounded (目瞪口呆), and applause roared like thunder.' Which correction is best?"
-      },
-      "options": {
-        "zh-Hant": [
-          "「目瞪口呆」通常形容受驚或發愣的樣子，用來形容陶醉於動聽歌聲不恰當，應改為「如癡如醉」或「津津有味」。",
-          "「掌聲像雷鳴一樣」不是比喻，應該刪去。",
-          "「歌唱比賽」應該改在泳池舉辦。",
-          "整段沒有任何詞語使用不當。"
-        ],
-        "en": [
-          "'目瞪口呆' describes shock or fright rather than enjoying lovely music; change it to '如癡如醉' (entranced).",
-          "'Applause like thunder' is wrong and should be deleted.",
-          "The singing contest should be moved to a swimming pool.",
-          "There are no word choice errors at all."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「目瞪口呆」解作受驚或呆住唔知點反應，聽到好好聽嘅歌聲應該用「如癡如醉」或「拍案叫絕」先至準確！",
-        "en": "'目瞪口呆' means stunned in shock; to show people captivated by beautiful singing, '如癡如醉' (entranced) fits much better."
-      }
-    },
-    {
-      "id": "CHI-P4-20",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P4",
-      "gradeLabel": {
-        "zh-Hant": "P4（小四・9–10歲）",
-        "en": "P4 / Grade 4 (Age 9–10)"
-      },
-      "curriculumStandard": "HK EDB 小四語文（實用文閱讀：學校暴雨應變通告）/ MO DSEDJ 小四（複雜條件判斷）",
-      "thinkingSkill": "根據學校惡劣天氣通告條款推斷正確應變安排",
-      "visualEmoji": "⛈️🚌🏫",
-      "prompt": {
-        "zh-Hant": "【學校通告】「暴雨警告應變安排：(1) 黃色暴雨警告生效時，本校照常上課；(2) 若紅色或黑色暴雨警告在早上六時至八時發出，上午班及全日制學生無須回校，已出門的學生應留在安全地方；(3) 若學生已抵校後才發出黑雨警告，學校會安排學生留在校內直至天氣安全才由家長接回。」如果早上七時十五分天文台發出黑色暴雨警告，而小美剛剛才準備出門，她應該怎樣做？",
-        "en": "[School Notice] '(1) Amber Rainstorm: classes continue as normal. (2) If Red or Black Rainstorm is issued between 6:00 and 8:00 a.m., no need to go to school; those already on the way stay in a safe place. (3) If Black Rainstorm is issued after arrival, students stay at school until parents pick them up safely.' If Black Rainstorm is issued at 7:15 a.m. as Mei is about to leave home, what should she do?"
-      },
-      "speechText": {
-        "zh-Hant": "通告寫明：若紅色或黑色暴雨警告在早上六時至八時發出，學生無須回校。如果早上七時十五分發出黑色暴雨警告，小美正準備出門，她應該點做？",
-        "en": "The school notice states if Red or Black Rainstorm is issued between 6:00 and 8:00 a.m., students need not go to school. At 7:15 a.m., Black Rainstorm is issued as Mei is about to leave home. What should she do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "照常出門趕回學校上第一堂課。",
-          "先回學校，然後立即請家長接回家。",
-          "因為黑色暴雨警告在早上六時至八時之間發出，她無須回校，應留在家中安全地方。",
-          "只有黃色暴雨才不用上學，黑雨要照常上學。"
-        ],
-        "en": [
-          "Leave home as usual to catch the first lesson.",
-          "Go to school first, then call parents to pick her up.",
-          "Since Black Rainstorm was issued between 6:00 and 8:00 a.m., she should stay safely at home and not go to school.",
-          "Only Amber Rainstorm cancels school; Black Rainstorm is normal."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "早上七時十五分正正喺「六時至八時」範圍內，而且發出嘅係黑色暴雨警告，按第(2)條無須回校，留喺屋企最安全！",
-        "en": "7:15 a.m. falls right between 6:00 and 8:00 a.m., so under rule (2) for Black Rainstorm she stays safely at home."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "chinese",
+    "subjectName":  {
+                        "zh-Hant":  "中文",
+                        "en":  "Chinese"
+                    },
+    "grade":  "P4",
+    "level":  3,
+    "age":  9,
+    "curriculumScope":  "香港 EDB《小學中國語文課程》＆澳門 DSEDJ《小學語文基本學力要求》（小四：深層成語與諺語應用、擬人與暗喻修辭、病句修改、實用文綜合閱讀）",
+    "questions":  [
+                      {
+                          "id":  "CHI-P4-01",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語生活實踐：集思廣益）/ MO DSEDJ 小四（團隊合作詞彙）",
+                          "thinkingSkill":  "從小組合作場景揀選表達「匯聚眾人智慧」嘅成語",
+                          "visualEmoji":  "💡👥🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "常識科專題研習時，組長鼓勵每位組員輪流提出想法，大家（　　），終於設計出一個既環保又實用的雨水收集器模型。",
+                                         "en":  "During the General Studies project, the team leader invited every member to share ideas. Working together to pool wisdom (__), they designed a great rainwater collector model."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "常識科專題研習時，組長鼓勵每位組員輪流提出想法，大家點點點，終於設計出一個環保又實用的模型。應該填邊個成語？",
+                                             "en":  "During a group project, everyone shared ideas to pool their wisdom and build a rainwater model. Which idiom fits best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "各執己見",
+                                                          "集思廣益",
+                                                          "獨斷獨行",
+                                                          "飲水思源"
+                                                      ],
+                                          "en":  [
+                                                     "各執己見 (sticking stubbornly to one\u0027s own view)",
+                                                     "集思廣益 (pooling everyone\u0027s wisdom for better ideas)",
+                                                     "獨斷獨行 (acting alone without consulting others)",
+                                                     "飲水思源 (remembering the source with gratitude)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「集思廣益」意思係集中眾人嘅意見和智慧，令事情做得更好，最配合小組討論！",
+                                              "en":  "\u0027集思廣益\u0027 means gathering everyone\u0027s thoughts and ideas to achieve a better outcome."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-02",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語價值觀應用：飲水思源）/ MO DSEDJ 小四（感恩美德）",
+                          "thinkingSkill":  "理解「飲水思源」喺感恩長輩或社會貢獻者時嘅用法",
+                          "visualEmoji":  "💧🙏👵",
+                          "prompt":  {
+                                         "zh-Hant":  "學校舉辦敬老日活動，老師提醒我們今天能夠幸福成長，全靠長輩和前人的辛勤付出，做人應該懂得（　　）。",
+                                         "en":  "At Respect the Elderly Day, the teacher reminded us that our happy life today owes much to our elders\u0027 hard work, so we should always (__)."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校舉辦敬老日，老師提醒我們幸福成長全靠長輩辛勤付出，做人應該懂得邊一個成語？",
+                                             "en":  "On Respect the Elderly Day, our teacher reminded us to remember our elders\u0027 hard work with gratitude. Which idiom fits?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "半途而廢",
+                                                          "精益求精",
+                                                          "飲水思源",
+                                                          "不勞而獲"
+                                                      ],
+                                          "en":  [
+                                                     "半途而廢 (giving up halfway)",
+                                                     "精益求精 (striving for ever greater perfection)",
+                                                     "飲水思源 (being grateful and remembering the source)",
+                                                     "不勞而獲 (reaping without sowing)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「飲水思源」比喻不忘本、懂得感恩幫助過自己同創造幸福嘅人！",
+                                              "en":  "\u0027飲水思源\u0027 (when drinking water, think of its source) means never forgetting to thank those who helped create what we enjoy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-03",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（修辭手法：擬人法辨識）/ MO DSEDJ 小四（擬人句賞析）",
+                          "thinkingSkill":  "分辨邊一句賦予大自然事物「人嘅動作或情感」",
+                          "visualEmoji":  "🌻🌞😊",
+                          "prompt":  {
+                                         "zh-Hant":  "以下哪一句運用了「擬人」的寫作手法，把大自然的景物寫得像有生命的朋友一樣？",
+                                         "en":  "Which sentence uses personification (\u0027擬人\u0027), giving human actions or feelings to nature?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "以下邊一句運用了擬人手法，把大自然的景物寫得像有生命的朋友一樣？",
+                                             "en":  "Which sentence uses personification to make nature act like a living friend?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "清晨，公園裡的向日葵抬起頭，對著初升的太陽露出微笑。",
+                                                          "公園裡的向日葵黃澄澄的，好像一個個小圓盤。",
+                                                          "清晨六點，太陽從東邊慢慢升起來了。",
+                                                          "這棵向日葵的高度大約有一米高。"
+                                                      ],
+                                          "en":  [
+                                                     "At dawn, the sunflowers in the park lifted their heads and smiled at the rising sun.",
+                                                     "The yellow sunflowers look like little round plates.",
+                                                     "At 6 a.m., the sun slowly rose in the east.",
+                                                     "This sunflower is about one metre tall."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「抬起頭」、「露出微笑」原本係人先會做嘅動作，用來寫向日葵就係生動嘅「擬人」法！第二句「好像……小圓盤」係明喻。",
+                                              "en":  "Lifting heads and smiling are human actions given to sunflowers—that\u0027s personification! Option B is a simile."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-04",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（修辭手法：暗喻識別）/ MO DSEDJ 小四（明喻與暗喻比較）",
+                          "thinkingSkill":  "分辨不用「像／好像」而用「是／成為」嘅暗喻句",
+                          "visualEmoji":  "📚🗝️🌟",
+                          "prompt":  {
+                                         "zh-Hant":  "「閱讀是一把神奇的鑰匙，為我們打開知識寶庫的大門。」這句話運用了哪一種修辭手法？",
+                                         "en":  "\u0027Reading is a magical key that opens the door to the treasury of knowledge.\u0027 Which figure of speech is used here?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "「閱讀是一把神奇的鑰匙，為我們打開知識寶庫的大門。」呢句運用了邊一種修辭手法？",
+                                             "en":  "\u0027Reading is a magical key that opens the door to knowledge.\u0027 Which literary device does this sentence use?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "排比",
+                                                          "設問",
+                                                          "暗喻",
+                                                          "反問"
+                                                      ],
+                                          "en":  [
+                                                     "排比 (Parallelism)",
+                                                     "設問 (Self-answered question)",
+                                                     "暗喻 (Metaphor — directly calling A \u0027is\u0027 B)",
+                                                     "反問 (Rhetorical question)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "句子直接用「是」把「閱讀」比喻成「一把神奇的鑰匙」，無用「像／好像」，呢種直接把甲當成乙嘅比喻就係「暗喻」！",
+                                              "en":  "Using \u0027is\u0027 (\u0027是\u0027) to directly call reading a magical key—without \u0027like\u0027 or \u0027as\u0027—is a metaphor (\u0027暗喻\u0027)."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-05",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（病句診所：成分多餘／詞語重複）/ MO DSEDJ 小四（修改病句）",
+                          "thinkingSkill":  "找出句中意思重複嘅累贅詞語並改正",
+                          "visualEmoji":  "🩺✏️🔍",
+                          "prompt":  {
+                                         "zh-Hant":  "【病句診所】「今天早上，我大約八點鐘左右就回到學校了。」這句話哪裡有毛病？應該怎樣修改？",
+                                         "en":  "[Sentence Clinic] \u0027今天早上，我大約八點鐘左右就回到學校了。\u0027 (This morning, I arrived at school around 8 o\u0027clock or so.) What is wrong with this sentence?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "病句診所：「今天早上，我大約八點鐘左右就回到學校了。」呢句話邊度有語病？",
+                                             "en":  "Sentence Clinic: \u0027This morning, I arrived at school at about 8 o\u0027clock or so.\u0027 What grammatical flaw is in this Chinese sentence?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "沒有寫今天星期幾。",
+                                                          "「回到學校」應該改成「返回家裡」。",
+                                                          "「今天早上」不能放在句子開頭。",
+                                                          "「大約」和「左右」意思重複，應該刪去其中一個。"
+                                                      ],
+                                          "en":  [
+                                                     "It didn\u0027t mention the day of the week.",
+                                                     "\u0027回到學校\u0027 should be changed to \u0027going home\u0027.",
+                                                     "\u0027今天早上\u0027 cannot go at the start.",
+                                                     "\u0027大約\u0027 (about) and \u0027左右\u0027 (or so) repeat the same meaning; remove one."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "「大約」同「左右」都係表示估算時間，放埋一齊就重複累贅啦！留其中一個就乾淨清楚。",
+                                              "en":  "Both \u0027大約\u0027 and \u0027左右\u0027 express approximation, so using both together is redundant—keep only one!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-06",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（病句診所：邏輯矛盾）/ MO DSEDJ 小四（前後意思照應）",
+                          "thinkingSkill":  "察覺句子前後描述自相矛盾嘅邏輯錯誤",
+                          "visualEmoji":  "🧺🍎❓",
+                          "prompt":  {
+                                         "zh-Hant":  "【病句診所】「桌上的果籃裡放滿了新鮮的蘋果、香蕉、橙子和黃瓜。」這句話哪裡不合邏輯？",
+                                         "en":  "[Sentence Clinic] \u0027The fruit basket on the table is filled with fresh apples, bananas, oranges, and cucumbers.\u0027 What is illogical here?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "病句診所：「桌上的果籃裡放滿了新鮮的蘋果、香蕉、橙子和黃瓜。」這句話邊度唔合邏輯？",
+                                             "en":  "Sentence Clinic: \u0027The fruit basket is filled with apples, bananas, oranges, and cucumbers.\u0027 What doesn\u0027t fit logically?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "黃瓜屬於蔬菜，不是水果，不應歸入果籃裡的「水果」類。",
+                                                          "蘋果和香蕉不能放在一起。",
+                                                          "「新鮮的」三個字是多餘的。",
+                                                          "果籃不能放在桌子上。"
+                                                      ],
+                                          "en":  [
+                                                     "Cucumbers are usually treated as vegetables, not fruits in a fruit basket.",
+                                                     "Apples and bananas cannot be put together.",
+                                                     "The word \u0027fresh\u0027 is redundant.",
+                                                     "A fruit basket cannot sit on a table."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "語文分類要講邏輯！蘋果、香蕉、橙子都係水果，黃瓜日常分類係蔬菜，放喺一齊就會變成「分類不當」嘅病句。",
+                                              "en":  "Apples, bananas, and oranges belong to fruits, whereas cucumbers are categorized as vegetables in everyday life—that\u0027s a classification mismatch."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-07",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（病句診所：動詞與賓語搭配不當）/ MO DSEDJ 小四（詞語配搭）",
+                          "thinkingSkill":  "識別並修正「動詞配錯名詞」嘅病句",
+                          "visualEmoji":  "🎶👂✅",
+                          "prompt":  {
+                                         "zh-Hant":  "【病句診所】「星期天下午，我在音樂廳欣賞了美妙的音樂和五彩繽紛的煙花。」哪一個改法最合理？",
+                                         "en":  "[Sentence Clinic] \u0027On Sunday afternoon, I enjoyed wonderful music and colourful fireworks inside the concert hall.\u0027 How should we fix this?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "病句診所：星期天下午，我在音樂廳欣賞了美妙的音樂和五彩繽紛的煙花。邊一個改法最合理？",
+                                             "en":  "Sentence Clinic: \u0027On Sunday afternoon, I enjoyed music and colourful fireworks inside the concert hall.\u0027 What is the best correction?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "改成「在音樂廳裡聽了煙花」。",
+                                                          "把「欣賞了」改成「吃了」。",
+                                                          "刪去「和五彩繽紛的煙花」，因為音樂廳室內不會放煙花，而且下午也看不到煙花。",
+                                                          "把「音樂廳」改成「睡房」。"
+                                                      ],
+                                          "en":  [
+                                                     "Change to \u0027listened to fireworks in the hall\u0027.",
+                                                     "Change \u0027enjoyed\u0027 to \u0027ate\u0027.",
+                                                     "Remove \u0027and colourful fireworks\u0027—concert halls don\u0027t shoot fireworks indoors, nor at afternoon.",
+                                                     "Change \u0027concert hall\u0027 to \u0027bedroom\u0027."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "寫文章要符合生活常識：室內音樂廳唔會放煙花，而且大晝下午亦睇唔到煙花，刪去後句子就合情合理！",
+                                              "en":  "Writing must match real-life logic: fireworks aren\u0027t set off indoors inside a concert hall or in bright afternoon."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-08",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語與諺語應用：精益求精）/ MO DSEDJ 小四（處事態度詞語）",
+                          "thinkingSkill":  "在追求高質素作品嘅情境下選用「精益求精」",
+                          "visualEmoji":  "🖌️🏆✨",
+                          "prompt":  {
+                                         "zh-Hant":  "家姐的書法已經寫得非常工整，但她為了參加全澳小學生書法比賽，依然每天反覆練習細節，力求（　　）。",
+                                         "en":  "Big sister\u0027s calligraphy is already neat, yet for the Macao Primary Calligraphy Competition she practises fine strokes daily, striving to (__)."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "家姐的書法已經寫得很工整，為了參加比賽，她依然每天反覆練習細節，力求邊一個成語？",
+                                             "en":  "Big sister\u0027s calligraphy is already neat, yet she practises details daily to make it even better. Which idiom fits?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "馬馬虎虎",
+                                                          "精益求精",
+                                                          "自暴自棄",
+                                                          "守株待兔"
+                                                      ],
+                                          "en":  [
+                                                     "馬馬虎虎 (careless / so-so)",
+                                                     "精益求精 (improving constantly even when already good)",
+                                                     "自暴自棄 (giving up on oneself)",
+                                                     "守株待兔 (waiting idly for luck)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「精益求精」意思係已經做得好好，仲要追求做得更好，最配合精細練書法嘅態度！",
+                                              "en":  "\u0027精益求精\u0027 means continually refining something that is already good to make it even finer."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-09",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（修辭效果理解：擬人寫景）/ MO DSEDJ 小四（環境描寫）",
+                          "thinkingSkill":  "體會擬人句點樣令靜態景色變得親切有動感",
+                          "visualEmoji":  "🍃💃🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "「春風輕輕撫摸著大地，柳樹姑娘也隨風梳理著她綠色的長髮。」這句話運用擬人法，主要讓人感受到什麼？",
+                                         "en":  "\u0027The spring breeze gently stroked the earth, and Miss Willow combed her long green hair in the wind.\u0027 What effect does this personification create?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "「春風輕輕撫摸著大地，柳樹姑娘也隨風梳理著她綠色的長髮。」呢句擬人法主要讓人感受到什麼？",
+                                             "en":  "\u0027The spring breeze gently stroked the earth, and Miss Willow combed her long green hair.\u0027 What feeling does this personification bring?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "春風非常猛烈，把柳樹吹倒了。",
+                                                          "春天變得冰冷無趣。",
+                                                          "柳樹變成了一個真正會走路的人類。",
+                                                          "春天溫柔又充滿生機，畫面生動親切。"
+                                                      ],
+                                          "en":  [
+                                                     "The spring wind was fierce and knocked down the willow.",
+                                                     "Spring became cold and dull.",
+                                                     "The willow literally turned into a walking human.",
+                                                     "Spring feels gentle, lively, and warm, creating a vivid image."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "用「輕輕撫摸」同「柳樹姑娘梳理長髮」，令讀者感受到春天好溫柔、充滿生命力！",
+                                              "en":  "Words like \u0027gently stroked\u0027 and \u0027combing hair\u0027 bring out a gentle, lively, and welcoming spring scene."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-10",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語與諺語：熟能生巧）/ MO DSEDJ 小四（生活格言應用）",
+                          "thinkingSkill":  "將「熟能生巧」聯繫到日常技能練習",
+                          "visualEmoji":  "🎻⏰🌟",
+                          "prompt":  {
+                                         "zh-Hant":  "小朗剛學跳繩時總是絆倒，但經過一個月每天練習十五分鐘，現在已經能連續跳一百下！這正印證了哪一句話？",
+                                         "en":  "Siu Long kept tripping when learning rope-skipping, but after practising 15 minutes daily for a month, he can now jump 100 times in a row! Which proverb fits?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小朗剛學跳繩時總絆倒，經過一個月每天練習，現在能連續跳一百下。呢件事印證了邊句成語或諺語？",
+                                             "en":  "Siu Long practised rope-skipping every day for a month and can now jump 100 times without stopping. Which proverb does this prove?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "熟能生巧",
+                                                          "畫蛇添足",
+                                                          "井底之蛙",
+                                                          "對牛彈琴"
+                                                      ],
+                                          "en":  [
+                                                     "熟能生巧 (Practice makes perfect)",
+                                                     "畫蛇添足 (Ruining by overdoing)",
+                                                     "井底之蛙 (Narrow view)",
+                                                     "對牛彈琴 (Talking to the wrong audience)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「熟能生巧」意思係反覆練習到熟練，自然就會掌握技巧、做得又快又好！",
+                                              "en":  "\u0027熟能生巧\u0027 means practice makes perfect—repeated effort turns clumsy tries into smooth skill."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-11",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（病句診所：成分殘缺／缺主語）/ MO DSEDJ 小四（完整句子結構）",
+                          "thinkingSkill":  "檢查「通過……使……」連用導致缺少主語嘅常見病句",
+                          "visualEmoji":  "🔧📝🔍",
+                          "prompt":  {
+                                         "zh-Hant":  "【病句診所】「通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。」這句話犯了哪種常見毛病？",
+                                         "en":  "[Sentence Clinic] \u0027通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。\u0027 (Through visiting the Macao Grand Prix Museum, made me learn a lot.) What is the grammar flaw?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "病句診所：「通過這次參觀澳門大賽車博物館，使我學到了很多賽車安全知識。」呢句犯了邊種常見語病？",
+                                             "en":  "Sentence Clinic: \u0027Through visiting the Macao Grand Prix Museum, made me learn a lot.\u0027 What common Chinese grammar mistake is this?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "博物館名字寫錯了。",
+                                                          "「通過」和「使」連用令句子沒有了主語，應刪去「通過」或「使」。",
+                                                          "「很多」不能用來形容知識。",
+                                                          "句尾應該用問號。"
+                                                      ],
+                                          "en":  [
+                                                     "The museum name is wrong.",
+                                                     "Using both \u0027通過\u0027 (through) and \u0027使\u0027 (made) leaves the sentence without a subject; delete one of them.",
+                                                     "\u0027很多\u0027 (a lot) cannot describe knowledge.",
+                                                     "It needs a question mark at the end."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「通過……使我……」成句搵唔到邊個係主語！刪去「使」變成「通過這次參觀，我學到了……」，或者刪去「通過」變成「這次參觀使我學到了……」，就即刻通順！",
+                                              "en":  "Combining \u0027通過\u0027 and \u0027使\u0027 traps the subject inside prepositions. Deleting either \u0027通過\u0027 or \u0027使\u0027 fixes the missing-subject error!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-12",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語與生活選擇：言行一致）/ MO DSEDJ 小四（誠信品德）",
+                          "thinkingSkill":  "辨識表達「講得出做得到」嘅誠信成語",
+                          "visualEmoji":  "🤝🗣️✅",
+                          "prompt":  {
+                                         "zh-Hant":  "子軒答應了班主任每天早上準時在班房派發作業，無論刮風下雨他都從不遲到，真是（　　）的好班長！",
+                                         "en":  "Tsz Hin promised his teacher he would hand out workbooks on time every morning, and he is never late rain or shine. He is truly a class monitor who (__)."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "子軒答應老師每天早上準時派作業，無論刮風下雨都從不遲到，真是邊一個成語形容嘅好班長？",
+                                             "en":  "Tsz Hin promised to arrive on time every morning and kept his word rain or shine. Which idiom describes matching words with actions?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "言行一致",
+                                                          "自相矛盾",
+                                                          "畫蛇添足",
+                                                          "得過且過"
+                                                      ],
+                                          "en":  [
+                                                     "言行一致 (matching one\u0027s words with one\u0027s actions)",
+                                                     "自相矛盾 (contradicting oneself)",
+                                                     "畫蛇添足 (overdoing something)",
+                                                     "得過且過 (muddling along without care)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「言行一致」意思係口頭承諾同實際行動完全配合，講得出做得到！",
+                                              "en":  "\u0027言行一致\u0027 means your actions match your promises—being reliable and trustworthy."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-13",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（複雜關聯詞：不僅……還……／寧可……也不……）/ MO DSEDJ 小四（複句運用）",
+                          "thinkingSkill":  "在環保選擇情境中使用「寧可……也不……」表達堅定取捨",
+                          "visualEmoji":  "🛍️🌿🚫",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽去超市購物時，即使忘了帶環保袋，（　　）用手抱著物品回家，（　　）隨便購買膠袋，非常重視環保。",
+                                         "en":  "Even if Mum forgets her reusable bag at the supermarket, she (__) carry items in her arms (__) buy disposable plastic bags casually."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽去超市即使忘了帶環保袋，點點點用手抱著物品回家，點點點隨便購買膠袋。應該填邊一組關聯詞？",
+                                             "en":  "Even if Mum forgets her eco-bag, she blank carries groceries in her arms blank buys plastic bags casually. Which connecting pair fits?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "雖然……但是……",
+                                                          "因為……所以……",
+                                                          "寧可……也不……",
+                                                          "不但……而且……"
+                                                      ],
+                                          "en":  [
+                                                     "雖然……但是…… (Although... yet...)",
+                                                     "因為……所以…… (Because... therefore...)",
+                                                     "寧可……也不…… (Would rather... than...)",
+                                                     "不但……而且…… (Not only... but also...)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「寧可……也不……」表示在兩個選擇中堅決揀較辛苦但正確嗰個（寧可辛苦抱住，也唔買膠袋）。",
+                                              "en":  "\u0027寧可……也不……\u0027 (would rather... than...) expresses a firm choice between two options."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-14",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（書信格式與祝福語）/ MO DSEDJ 小四（書信結尾敬語）",
+                          "thinkingSkill":  "為寫給祖父母或老師嘅書信挑選正確結尾祝頌語",
+                          "visualEmoji":  "✉️👴🌸",
+                          "prompt":  {
+                                         "zh-Hant":  "小恩寫信給住在澳門的爺爺，信件結尾應該寫哪一句祝福語最得體？",
+                                         "en":  "Siu Yan is writing a letter to her Grandpa in Macau. Which closing blessing is most respectful and fitting for a grandparent?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小恩寫信給住在澳門的爺爺，信件結尾應該寫邊一句祝福語最得體？",
+                                             "en":  "Siu Yan is writing to Grandpa in Macau. Which closing wish is most polite and appropriate?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "祝　學業進步",
+                                                          "祝　生意興隆",
+                                                          "祝　考試滿分",
+                                                          "祝　身體健康"
+                                                      ],
+                                          "en":  [
+                                                     "Wishing you academic progress",
+                                                     "Wishing you thriving business",
+                                                     "Wishing you full marks in exams",
+                                                     "Wishing you good health"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "寫信給長輩（如爺爺、婆婆）通常祝願「身體健康」、「安康」；「學業進步」係寫給同學或晚輩用嘅！",
+                                              "en":  "For elders like grandparents, \u0027身體健康\u0027 (good health) is the most respectful blessing, whereas \u0027academic progress\u0027 is for students."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-15",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（成語與待人處事：一視同仁）/ MO DSEDJ 小四（公平公正詞彙）",
+                          "thinkingSkill":  "理解「一視同仁」喺課室或家庭公平對待中嘅意思",
+                          "visualEmoji":  "⚖️👧👦",
+                          "prompt":  {
+                                         "zh-Hant":  "李老師對待班上所有同學都（　　），無論成績好或暫時落後的同學，只要犯錯都會耐心教導，不會偏心。",
+                                         "en":  "Miss Lee treats every student in class (__): whether top scorers or those struggling, she guides everyone patiently without favouritism."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "李老師對待班上所有同學都點點點，不會偏心任何一位同學。應該填邊個成語？",
+                                             "en":  "Miss Lee treats every student fairly without favouritism. Which idiom fits best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一視同仁",
+                                                          "自私自利",
+                                                          "雪上加霜",
+                                                          "一舉兩得"
+                                                      ],
+                                          "en":  [
+                                                     "一視同仁 (treating everyone equally without bias)",
+                                                     "自私自利 (selfish)",
+                                                     "雪上加霜 (making a bad situation worse)",
+                                                     "一舉兩得 (two gains from one action)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「一視同仁」意思係對所有人同樣看待、公平對待，絕不偏心。",
+                                              "en":  "\u0027一視同仁\u0027 means treating all people with equal fairness and kindness."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-16",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（分辨明喻與擬人）/ MO DSEDJ 小四（修辭綜合辨析）",
+                          "thinkingSkill":  "準確分辨日常閱讀中邊句係暗喻、邊句係擬人",
+                          "visualEmoji":  "🌙⛵🌌",
+                          "prompt":  {
+                                         "zh-Hant":  "「夜空中，一輪彎月是一艘銀色的小船，載著星星在雲海裡航行。」這句話主要運用了哪兩種修辭技巧？",
+                                         "en":  "\u0027In the night sky, the crescent moon is a silver little boat carrying stars sailing across the sea of clouds.\u0027 Which two devices appear here?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "「夜空中，一輪彎月是一艘銀色的小船，載著星星在雲海裡航行。」主要運用了邊種比喻同描寫技巧？",
+                                             "en":  "\u0027The crescent moon is a silver boat carrying stars sailing across a sea of clouds.\u0027 Which pair of literary devices best describes this?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "只有感嘆，沒有比喻",
+                                                          "把彎月直接當作「銀色的小船」（暗喻），又賦予它「載著星星航行」的生動想像",
+                                                          "反問句與排比句",
+                                                          "用「像……一樣」的明喻句"
+                                                      ],
+                                          "en":  [
+                                                     "Only exclamation, no comparison",
+                                                     "Metaphor (\u0027彎月是……小船\u0027) combined with imaginative sailing imagery",
+                                                     "Rhetorical question and parallelism",
+                                                     "Simile using \u0027like\u0027"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "句子用「是」把彎月直接比作「小船」（暗喻），又把天空雲朵比作「雲海」，充滿童話想像力！",
+                                              "en":  "It uses \u0027is\u0027 (\u0027是\u0027) to equate the moon with a silver boat (metaphor) sailing through a sea of clouds."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-17",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（實用文閱讀：博物館海報資訊整合）/ MO DSEDJ 小四（海報條件推理）",
+                          "thinkingSkill":  "結合博物館海報開放時間、門票規則同注意事項作實境判斷",
+                          "visualEmoji":  "🏛️🦖🎟️",
+                          "prompt":  {
+                                         "zh-Hant":  "【博物館海報】「香港科學館《恐龍足跡特展》｜開放時間：星期一至三、五（10:00–19:00）；星期六及日（10:00–21:00）；星期四休館｜票價：成人 $20；全日制學生免費（須出示學生證）。展館內嚴禁飲食及使用閃光燈拍照。」九歲的小明星期四下午想帶學生證和三文治入內參觀，他會遇到什麼問題？",
+                                         "en":  "[Museum Poster] \u0027HK Science Museum Dinosaur Tracks Exhibit | Mon–Wed, Fri: 10:00–19:00; Sat–Sun: 10:00–21:00; Closed Thu | Adults $20; Full-time students free (student ID required). No food/drink or flash photography inside.\u0027 Nine-year-old Siu Ming plans to go on Thursday afternoon with his student ID and a sandwich. What problems will he face?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港科學館海報寫住星期四休館，全日制學生免費須出示學生證，展館內嚴禁飲食。九歲的小明想星期四下午帶學生證同三文治入內參觀，會遇到咩問題？",
+                                             "en":  "The Science Museum poster says it\u0027s closed Thursdays, free for students with ID, and no food or drink inside. If Ming goes Thursday afternoon with his student ID and a sandwich, what issues arise?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "星期四門票要收四十元。",
+                                                          "小學生不能出示學生證。",
+                                                          "星期四博物館休館無法入場，而且展館內也不准帶三文治進去吃。",
+                                                          "只要不用閃光燈，就可以星期四入館吃三文治。"
+                                                      ],
+                                          "en":  [
+                                                     "Thursday tickets cost $40.",
+                                                     "Primary students cannot show student ID.",
+                                                     "The museum is closed on Thursdays, AND eating sandwiches inside the gallery is prohibited.",
+                                                     "As long as he avoids flash photography, he can eat inside on Thursday."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "睇海報要核對全部條件：第一，星期四係休館日；第二，展館內嚴禁飲食，所以唔可以入去食三文治！",
+                                              "en":  "Checking all poster rules catches both issues: Thursday is the weekly closing day, and food/drink are banned inside."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-18",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（實用文閱讀：食譜步驟與安全邏輯）/ MO DSEDJ 小四（程序性文本理解）",
+                          "thinkingSkill":  "理解食譜步驟先後順序及安全提醒",
+                          "visualEmoji":  "🥭🍮❄️",
+                          "prompt":  {
+                                         "zh-Hant":  "【簡易芒果布甸食譜】材料：熟芒果兩個、牛奶200毫升、魚膠粉15克、少許糖。步驟：(1) 把芒果肉切粒，一半攪拌成泥；(2) 用溫牛奶攪拌魚膠粉至完全溶化，待微涼；(3) 加入芒果泥和糖拌勻，再放進芒果粒；(4) 倒入杯中放入雪櫃冷藏三小時即可享用。如果小朋友在步驟(2)忘記把魚膠粉攪溶，布甸會怎樣？",
+                                         "en":  "[Simple Mango Pudding Recipe] Step 1: Dice 2 mangoes, blend half into puree. Step 2: Dissolve 15g gelatine completely in warm milk and cool slightly. Step 3: Mix in mango puree, sugar, and diced mango. Step 4: Pour into cups and chill 3 hours. What happens if gelatine isn\u0027t dissolved properly in Step 2?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "食譜步驟一：芒果切粒同打泥；步驟二：用溫牛奶攪溶魚膠粉；步驟三：拌入芒果泥和糖；步驟四：冷藏三小時。如果步驟二忘記把魚膠粉攪溶，布甸會怎樣？",
+                                             "en":  "Recipe: Step 2 dissolves gelatine completely in warm milk before chilling for 3 hours. What happens if a child forgets to dissolve the gelatine?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "布甸會變成熱辣辣的芒果湯。",
+                                                          "雪櫃會停止製冷。",
+                                                          "芒果粒會自己變成糖果。",
+                                                          "魚膠粉會結成一塊塊硬粒，布甸也無法均勻凝固。"
+                                                      ],
+                                          "en":  [
+                                                     "The pudding will turn into hot mango soup.",
+                                                     "The fridge will stop cooling.",
+                                                     "The mango cubes will turn into candy.",
+                                                     "The gelatine will clump up and the pudding won\u0027t set evenly."
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "食譜特別寫明「用溫牛奶攪拌魚膠粉至完全溶化」，就係為咗令魚膠粉均勻分散，冷藏後先至凝結成滑溜布甸！",
+                                              "en":  "Dissolving gelatine completely in warm milk lets it distribute evenly so the pudding sets smoothly when chilled."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-19",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（綜合病句診斷與修辭提升）/ MO DSEDJ 小四（短段語病修改）",
+                          "thinkingSkill":  "在真實學生習作段落中同時找出語序／邏輯毛病",
+                          "visualEmoji":  "✍️📑🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "【作文小診所】小明在週記寫道：「今天學校舉辦了歌唱比賽，同學們動聽的歌聲在禮堂裡飄蕩，大家都聽得目瞪口呆，掌聲像雷鳴一樣響亮。」哪個修改意見最準確？",
+                                         "en":  "[Writing Clinic] Siu Ming wrote: \u0027At today\u0027s school singing contest, classmates\u0027 sweet voices floated in the hall, everyone listened dumbfounded (目瞪口呆), and applause roared like thunder.\u0027 What is the best fix?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小明寫道：同學們動聽的歌聲在禮堂裡飄蕩，大家都聽得目瞪口呆，掌聲像雷鳴一樣響亮。邊一個修改意見最準確？",
+                                             "en":  "Siu Ming wrote: \u0027Classmates\u0027 sweet voices floated in the hall, everyone listened dumbfounded (目瞪口呆), and applause roared like thunder.\u0027 Which correction is best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "「目瞪口呆」通常形容受驚或發愣的樣子，用來形容陶醉於動聽歌聲不恰當，應改為「如癡如醉」或「津津有味」。",
+                                                          "「掌聲像雷鳴一樣」不是比喻，應該刪去。",
+                                                          "「歌唱比賽」應該改在泳池舉辦。",
+                                                          "整段沒有任何詞語使用不當。"
+                                                      ],
+                                          "en":  [
+                                                     "\u0027目瞪口呆\u0027 describes shock or fright rather than enjoying lovely music; change it to \u0027如癡如醉\u0027 (entranced).",
+                                                     "\u0027Applause like thunder\u0027 is wrong and should be deleted.",
+                                                     "The singing contest should be moved to a swimming pool.",
+                                                     "There are no word choice errors at all."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「目瞪口呆」解作受驚或呆住唔知點反應，聽到好好聽嘅歌聲應該用「如癡如醉」或「拍案叫絕」先至準確！",
+                                              "en":  "\u0027目瞪口呆\u0027 means stunned in shock; to show people captivated by beautiful singing, \u0027如癡如醉\u0027 (entranced) fits much better."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P4-20",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P4",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P4（小四・9–10歲）",
+                                             "en":  "P4 / Grade 4 (Age 9–10)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小四語文（實用文閱讀：學校暴雨應變通告）/ MO DSEDJ 小四（複雜條件判斷）",
+                          "thinkingSkill":  "根據學校惡劣天氣通告條款推斷正確應變安排",
+                          "visualEmoji":  "⛈️🚌🏫",
+                          "prompt":  {
+                                         "zh-Hant":  "【學校通告】「暴雨警告應變安排：(1) 黃色暴雨警告生效時，本校照常上課；(2) 若紅色或黑色暴雨警告在早上六時至八時發出，上午班及全日制學生無須回校，已出門的學生應留在安全地方；(3) 若學生已抵校後才發出黑雨警告，學校會安排學生留在校內直至天氣安全才由家長接回。」如果早上七時十五分天文台發出黑色暴雨警告，而小美剛剛才準備出門，她應該怎樣做？",
+                                         "en":  "[School Notice] \u0027(1) Amber Rainstorm: classes continue as normal. (2) If Red or Black Rainstorm is issued between 6:00 and 8:00 a.m., no need to go to school; those already on the way stay in a safe place. (3) If Black Rainstorm is issued after arrival, students stay at school until parents pick them up safely.\u0027 If Black Rainstorm is issued at 7:15 a.m. as Mei is about to leave home, what should she do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "通告寫明：若紅色或黑色暴雨警告在早上六時至八時發出，學生無須回校。如果早上七時十五分發出黑色暴雨警告，小美正準備出門，她應該點做？",
+                                             "en":  "The school notice states if Red or Black Rainstorm is issued between 6:00 and 8:00 a.m., students need not go to school. At 7:15 a.m., Black Rainstorm is issued as Mei is about to leave home. What should she do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "照常出門趕回學校上第一堂課。",
+                                                          "先回學校，然後立即請家長接回家。",
+                                                          "因為黑色暴雨警告在早上六時至八時之間發出，她無須回校，應留在家中安全地方。",
+                                                          "只有黃色暴雨才不用上學，黑雨要照常上學。"
+                                                      ],
+                                          "en":  [
+                                                     "Leave home as usual to catch the first lesson.",
+                                                     "Go to school first, then call parents to pick her up.",
+                                                     "Since Black Rainstorm was issued between 6:00 and 8:00 a.m., she should stay safely at home and not go to school.",
+                                                     "Only Amber Rainstorm cancels school; Black Rainstorm is normal."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "早上七時十五分正正喺「六時至八時」範圍內，而且發出嘅係黑色暴雨警告，按第(2)條無須回校，留喺屋企最安全！",
+                                              "en":  "7:15 a.m. falls right between 6:00 and 8:00 a.m., so under rule (2) for Black Rainstorm she stays safely at home."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

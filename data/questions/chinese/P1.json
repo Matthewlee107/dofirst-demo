@@ -1,614 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "chinese",
-  "subjectName": {
-    "zh-Hant": "中文",
-    "en": "Chinese"
-  },
-  "grade": "P1",
-  "level": 2,
-  "age": 6,
-  "curriculumScope": "香港 EDB《中國語文課程指引（小一至小六）》＆澳門 DSEDJ《小學教育基本學力要求》（小一中文：部首表意、標點、同音字辨析與實用閱讀）",
-  "questions": [
-    {
-      "id": "CHI-P1-01",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（部首表意規律：水字旁）／ MO DSEDJ 小一基本學力（漢字構字認知）",
-      "thinkingSkill": "部首字義歸類",
-      "visualEmoji": "🌊💧🏖️",
-      "prompt": {
-        "zh-Hant": "夏天去沙灘玩水，邊一個字帶有三點水「氵」部首，意思同水有關呢？",
-        "en": "When playing by the beach in summer, which Chinese character has the water radical '氵' and relates to water?"
-      },
-      "speechText": {
-        "zh-Hant": "夏天去沙灘玩水，邊一個字帶有三點水部首，意思同水有關呢？",
-        "en": "When playing by the beach in summer, which Chinese character has the three-dot water radical and relates to water?"
-      },
-      "options": {
-        "zh-Hant": ["海", "樹", "跑", "唱"],
-        "en": ["海 (Sea)", "樹 (Tree)", "跑 (Run)", "唱 (Sing)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「海」字左邊係「氵」（水字旁），代表大海入面有好多水；「樹」係木字旁，「跑」係足字旁，「唱」係口字旁。",
-        "en": "'海' (Sea) has the '氵' water radical on the left because the sea is full of water!"
-      }
-    },
-    {
-      "id": "CHI-P1-02",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（部首表意規律：木字旁）／ MO DSEDJ 小一基本學力（漢字部件聯想）",
-      "thinkingSkill": "部首共性推理",
-      "visualEmoji": "🌳🌲🌉",
-      "prompt": {
-        "zh-Hant": "喺郊野公園見到「樹、林、橋」呢三個字，佢哋左邊都有「木」字旁，原本都同咩有關？",
-        "en": "In a country park we see the characters '樹' (tree), '林' (woods), and '橋' (bridge). They all have the '木' radical because originally they relate to..."
-      },
-      "speechText": {
-        "zh-Hant": "喺郊野公園見到樹、林、橋呢三個字，佢哋左邊都有木字旁，原本都同咩有關？",
-        "en": "In a country park we see the characters tree, woods, and bridge. They all have the wood radical because originally they relate to what?"
-      },
-      "options": {
-        "zh-Hant": ["火焰同煮食", "樹木同木頭", "金屬同工具", "雨水同河流"],
-        "en": ["Fire and cooking", "Trees and wood", "Metal and tools", "Rain and rivers"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「木」字旁嘅字多數同植物、樹木或者木頭製成品有關，古代嘅橋都係用木頭起㗎！",
-        "en": "Characters with the '木' radical relate to trees or wooden things—ancient bridges were built with wood too!"
-      }
-    },
-    {
-      "id": "CHI-P1-03",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（部首表意規律：口字旁）／ MO DSEDJ 小一基本學力（識字方法）",
-      "thinkingSkill": "動作與部首聯繫",
-      "visualEmoji": "👄🥤",
-      "prompt": {
-        "zh-Hant": "跑完步好口渴，我哋會「喝」水。邊個選項同「喝」一樣，有「口」字旁代表同嘴巴動作有關？",
-        "en": "After running we feel thirsty and drink ('喝') water. Which character also has the mouth '口' radical for a mouth action?"
-      },
-      "speechText": {
-        "zh-Hant": "跑完步好口渴，我哋會喝水。邊個選項同喝一樣，有口字旁代表同嘴巴動作有關？",
-        "en": "After running we feel thirsty and drink water. Which character also has the mouth radical for a mouth action?"
-      },
-      "options": {
-        "zh-Hant": ["洗", "跳", "吃", "寫"],
-        "en": ["洗 (Wash)", "跳 (Jump)", "吃 (Eat)", "寫 (Write)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「吃」飯同「喝」水都要用嘴巴，所以「吃」同「喝」都係「口」字旁！",
-        "en": "Both eating ('吃') and drinking ('喝') use the mouth, so both share the '口' (mouth) radical!"
-      }
-    },
-    {
-      "id": "CHI-P1-04",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（部首表意規律：足字旁）／ MO DSEDJ 小一基本學力（識字規律）",
-      "thinkingSkill": "部首字義辨識",
-      "visualEmoji": "⚽🦶",
-      "prompt": {
-        "zh-Hant": "上體育課同同學一齊踢足球，邊一個字帶有「⻊」（足字旁），代表用腳做嘅動作？",
-        "en": "Playing football in PE class uses our feet. Which character has the foot radical '⻊' for a foot action?"
-      },
-      "speechText": {
-        "zh-Hant": "上體育課同同學一齊踢足球，邊一個字帶有足字旁，代表用腳做嘅動作？",
-        "en": "Playing football in PE class uses our feet. Which character has the foot radical for a foot action?"
-      },
-      "options": {
-        "zh-Hant": ["拍", "寫", "吹", "踢"],
-        "en": ["拍 (Clap/Pat)", "寫 (Write)", "吹 (Blow)", "踢 (Kick)"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "踢波、跑步、跳高都係用腳做嘅動作，所以「踢、跑、跳」全部都有足字旁！",
-        "en": "Kicking ('踢'), running ('跑'), and jumping ('跳') all use the feet, so they have the foot radical!"
-      }
-    },
-    {
-      "id": "CHI-P1-05",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（量詞規範）",
-      "thinkingSkill": "生活書面量詞搭配",
-      "visualEmoji": "🥢🍚",
-      "prompt": {
-        "zh-Hant": "喺茶樓飲茶食點心，媽媽請侍應哥哥多拿「______」筷子。括號內填哪個最恰當？",
-        "en": "Having dim sum at a restaurant, Mom asks the waiter for one pair of chopsticks. Which measure word fits best?"
-      },
-      "speechText": {
-        "zh-Hant": "喺茶樓飲茶食點心，媽媽請侍應哥哥多拿一咩筷子最恰當呢？",
-        "en": "Having dim sum at a restaurant, Mom asks the waiter for one pair of chopsticks. Which measure word fits best?"
-      },
-      "options": {
-        "zh-Hant": ["一雙", "一本", "一條", "一張"],
-        "en": ["一雙 (a pair)", "一本 (for books)", "一條 (for long single things)", "一張 (for flat things)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "兩支筷子一齊用先夾到點心，書面語會講「一雙筷子」（口語亦常講「一對筷子」）。",
-        "en": "Chopsticks are used in twos, so in standard Chinese writing we say '一雙筷子' (a pair of chopsticks)!"
-      }
-    },
-    {
-      "id": "CHI-P1-06",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（量詞搭配）",
-      "thinkingSkill": "交通工具量詞準確度",
-      "visualEmoji": "⛴️🌊",
-      "prompt": {
-        "zh-Hant": "喺尖沙咀碼頭望向維多利亞港，見到「______」天星小輪慢慢靠岸。",
-        "en": "Looking out at Victoria Harbour from Tsim Sha Tsui Pier, we see one Star Ferry slowly docking. Which measure word fits 'ferry'?"
-      },
-      "speechText": {
-        "zh-Hant": "喺尖沙咀碼頭望向維多利亞港，見到邊個量詞配天星小輪慢慢靠岸最啱？",
-        "en": "Looking out at Victoria Harbour from Tsim Sha Tsui Pier, which measure word fits one Star Ferry slowly docking?"
-      },
-      "options": {
-        "zh-Hant": ["一塊", "一艘", "一粒", "一封"],
-        "en": ["一塊 (a piece)", "一艘 (for large ships/ferries)", "一粒 (for tiny grains)", "一封 (for letters)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "大型嘅船隻例如渡輪、輪船，規範書面語通常用量詞「艘」，即係「一艘天星小輪」！",
-        "en": "Large boats and ferries use the measure word '艘' (sou) in standard Chinese: 一艘天星小輪!"
-      }
-    },
-    {
-      "id": "CHI-P1-07",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（生活詞彙）",
-      "thinkingSkill": "郵寄物品量詞搭配",
-      "visualEmoji": "✉️📮",
-      "prompt": {
-        "zh-Hant": "你寫好感謝卡放入信封寄給外婆，我們會說寄出「______」信。",
-        "en": "You wrote a thank-you card, put it in an envelope, and mailed it to Grandma. Which measure word matches 'one letter'?"
-      },
-      "speechText": {
-        "zh-Hant": "你寫好感謝卡放入信封寄給外婆，我們會說寄出一咩信？",
-        "en": "You wrote a thank-you card, put it in an envelope, and mailed it to Grandma. Which measure word matches one letter?"
-      },
-      "options": {
-        "zh-Hant": ["一棵", "一把", "一封", "一雙"],
-        "en": ["一棵 (for trees)", "一把 (for handles)", "一封 (for sealed letters)", "一雙 (for pairs)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "裝入信封封好口嘅信件，用量詞「封」——「一封信」！",
-        "en": "Letters sealed in an envelope use the measure word '封' (fung): 一封信!"
-      }
-    },
-    {
-      "id": "CHI-P1-08",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（標點符號運用：問號）／ MO DSEDJ 小一基本學力（標點認識）",
-      "thinkingSkill": "疑問句語氣與標點",
-      "visualEmoji": "❓🗺️",
-      "prompt": {
-        "zh-Hant": "「請問公園的洗手間在哪裡（　）」句子最後應該用邊個標點符號？",
-        "en": "Which punctuation mark should go at the end of this question: 'Excuse me, where is the park washroom (  )'?"
-      },
-      "speechText": {
-        "zh-Hant": "請問公園的洗手間在哪裡？呢句話最後應該用邊個標點符號？",
-        "en": "Excuse me, where is the park washroom? Which punctuation mark belongs at the end of this sentence?"
-      },
-      "options": {
-        "zh-Hant": ["。", "、", "！", "？"],
-        "en": ["。 (Full stop)", "、 (Enumeration comma)", "！ (Exclamation mark)", "？ (Question mark)"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "呢句係向人提問「在哪裡」，詢問問題嘅句子結尾要用問號「？」！",
-        "en": "Since the sentence asks a question ('where is it'), we end it with a question mark '？'!"
-      }
-    },
-    {
-      "id": "CHI-P1-09",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（標點符號運用：句號）／ MO DSEDJ 小一基本學力（標點認識）",
-      "thinkingSkill": "陳述句語氣與標點",
-      "visualEmoji": "🚶‍♀️🌳。",
-      "prompt": {
-        "zh-Hant": "「今天天氣很好，我和媽媽去公園散步（　）」這是一句講完事情的話，最後要用哪個標點？",
-        "en": "'The weather is nice today, and Mom and I go for a walk in the park (  )' Which punctuation ends a complete statement?"
-      },
-      "speechText": {
-        "zh-Hant": "今天天氣很好，我和媽媽去公園散步。這是一句講完事情的話，最後要用哪個標點？",
-        "en": "The weather is nice today, and Mom and I go for a walk in the park. Which punctuation ends a complete statement?"
-      },
-      "options": {
-        "zh-Hant": ["。", "？", "！", "、"],
-        "en": ["。 (Full stop)", "？ (Question mark)", "！ (Exclamation mark)", "、 (Enumeration comma)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "平平靜靜講完一件完整嘅事情（陳述句），句子結尾要用圓圈句號「。」！",
-        "en": "A calm, complete statement ends with a Chinese full stop '。'!"
-      }
-    },
-    {
-      "id": "CHI-P1-10",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（標點符號運用：感歎號）／ MO DSEDJ 小一基本學力（語氣與標點）",
-      "thinkingSkill": "感歎語氣辨識",
-      "visualEmoji": "🎉🐼❗",
-      "prompt": {
-        "zh-Hant": "「太棒了！下星期學校旅行要去動物園看大熊貓（　）」表達好興奮嘅心情，最後要用邊個標點？",
-        "en": "'Hooray! Next week our school picnic is going to the zoo to see giant pandas (  )' Which punctuation shows strong excitement?"
-      },
-      "speechText": {
-        "zh-Hant": "太棒了！下星期學校旅行要去動物園看大熊貓！表達好興奮嘅心情，最後要用邊個標點？",
-        "en": "Hooray! Next week our school picnic is going to the zoo to see giant pandas! Which punctuation shows strong excitement?"
-      },
-      "options": {
-        "zh-Hant": ["？", "！", "，", "、"],
-        "en": ["？ (Question mark)", "！ (Exclamation mark)", "， (Comma)", "、 (Enumeration comma)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "表達興奮、驚訝或者好強烈嘅感情時，句尾要用感歎號「！」！",
-        "en": "When expressing excitement, surprise, or strong feelings, we use an exclamation mark '！'!"
-      }
-    },
-    {
-      "id": "CHI-P1-11",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（同音字語境辨析：在／再）／ MO DSEDJ 小一基本學力（詞義分辨）",
-      "thinkingSkill": "同音字語境判斷",
-      "visualEmoji": "🛋️📖",
-      "prompt": {
-        "zh-Hant": "揀啱嘅字完成句子：「妹妹（　）客廳看故事書。」",
-        "en": "Choose the right Chinese homophone to complete: 'Little sister is reading a storybook ___ (at) the living room.'"
-      },
-      "speechText": {
-        "zh-Hant": "揀啱嘅字完成句子：妹妹喺邊個字客廳看故事書，表示地點呢？",
-        "en": "Choose the right character for 'at' to complete: Little sister is reading a storybook at the living room."
-      },
-      "options": {
-        "zh-Hant": ["再", "左", "在", "早"],
-        "en": ["再 (again)", "左 (left)", "在 (at / in)", "早 (early)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「在」表示地點或位置（喺邊度），「在客廳」即係喺客廳入面；「再」就係再一次嘅意思。",
-        "en": "'在' indicates location ('at/in the living room'), whereas '再' means 'again'!"
-      }
-    },
-    {
-      "id": "CHI-P1-12",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（同音字語境辨析：在／再）／ MO DSEDJ 小一基本學力（詞義分辨）",
-      "thinkingSkill": "同音字語境判斷",
-      "visualEmoji": "🥧😋➕1️⃣",
-      "prompt": {
-        "zh-Hant": "揀啱嘅字完成句子：「這家餅店的葡撻真好吃，我下次還想（　）吃一個！」",
-        "en": "Choose the right homophone: 'The Portuguese egg tarts from this bakery are delicious; I want to eat one ___ (again) next time!'"
-      },
-      "speechText": {
-        "zh-Hant": "揀啱嘅字完成句子：這家餅店的葡撻真好吃，我下次還想食多一個，應該用邊個字？",
-        "en": "Choose the right character for 'again' to complete: The Portuguese egg tarts are delicious, I want to eat one again next time!"
-      },
-      "options": {
-        "zh-Hant": ["在", "右", "有", "再"],
-        "en": ["在 (at/in)", "右 (right)", "有 (have)", "再 (again)"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "表示重複、多一次（再吃一個、再見），就要用「再」！",
-        "en": "'再' means 'again' or 'one more time' (like 再吃一個 or 再見)!"
-      }
-    },
-    {
-      "id": "CHI-P1-13",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（同音字語境辨析：玩／完）／ MO DSEDJ 小一基本學力（語境用字）",
-      "thinkingSkill": "同音字意義分辨",
-      "visualEmoji": "✏️✅➡️⚽",
-      "prompt": {
-        "zh-Hant": "「我每天都先做（　）功課，然後才出去踢足球。」括號應該填哪個字？",
-        "en": "'Every day I finish (___) my homework first, and then go out to play football.' Which character means 'finish'?"
-      },
-      "speechText": {
-        "zh-Hant": "我每天都先做完功課，然後才出去踢足球。表示完成嘅字係邊一個？",
-        "en": "Every day I finish my homework first, and then go out to play football. Which character means finish?"
-      },
-      "options": {
-        "zh-Hant": ["完", "玩", "圓", "園"],
-        "en": ["完 (finish)", "玩 (play)", "圓 (round)", "園 (garden/park)"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「完」代表完成、完結（做完功課）；「玩」先係遊戲玩耍，兩字讀音相同但意思唔同！",
-        "en": "'完' means finish (做完功課), while '玩' means play—they sound alike but have different meanings!"
-      }
-    },
-    {
-      "id": "CHI-P1-14",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（同音字語境辨析：玩／完）／ MO DSEDJ 小一基本學力（語境用字）",
-      "thinkingSkill": "同音字與部首提示",
-      "visualEmoji": "🛝👧👦",
-      "prompt": {
-        "zh-Hant": "「星期六，我和表弟一起去公園（　）滑梯。」括號應該填哪個字？",
-        "en": "'On Saturday, my cousin and I go to the park to ___ (play on) the slide.' Which character fits?"
-      },
-      "speechText": {
-        "zh-Hant": "星期六，我和表弟一起去公園玩滑梯。呢個字應該係邊個寫法？",
-        "en": "On Saturday, my cousin and I go to the park to play on the slide. Which character is the right one for play?"
-      },
-      "options": {
-        "zh-Hant": ["完", "玩", "晚", "碗"],
-        "en": ["完 (finish)", "玩 (play)", "晚 (evening)", "碗 (bowl)"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "去遊樂場玩遊戲、玩滑梯，要用「玩」（王字旁，古代玉器用嚟把玩）！",
-        "en": "Going to the playground to play uses '玩' (play)!"
-      }
-    },
-    {
-      "id": "CHI-P1-15",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（同音字語境辨析：坐／座）／ MO DSEDJ 小一基本學力（社區禮儀詞彙）",
-      "thinkingSkill": "同音字詞性分辨",
-      "visualEmoji": "🚇💺🤝",
-      "prompt": {
-        "zh-Hant": "搭港鐵或者巴士時，見到有需要嘅婆婆上車，我哋會禮貌咁讓（　）給她。",
-        "en": "On the MTR or bus, when an elderly grandma gets on, we politely give up our ___ (seat) to her."
-      },
-      "speechText": {
-        "zh-Hant": "搭港鐵或者巴士時，見到有需要嘅婆婆上車，我哋會禮貌咁讓座給她。讓座嘅座係邊一個字？",
-        "en": "On the MTR or bus, when an elderly grandma gets on, we politely give up our seat to her. Which character is 'seat'?"
-      },
-      "options": {
-        "zh-Hant": ["坐", "作", "座", "做"],
-        "en": ["坐 (sit - verb)", "作 (make/write)", "座 (seat - noun)", "做 (do)"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「讓座」嘅「座」（廣字旁）代表座位；「坐低」嘅「坐」先係動作！",
-        "en": "'座' (in 讓座) means a seat (noun), while '坐' means the action to sit down!"
-      }
-    },
-    {
-      "id": "CHI-P1-16",
-      "tier": "basic",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（形近字與部首分辨：晴／清）／ MO DSEDJ 小一基本學力（漢字部件應用）",
-      "thinkingSkill": "形近字部件辨析",
-      "visualEmoji": "☀️🌤️",
-      "prompt": {
-        "zh-Hant": "「今天太陽出來了，是一個（　）朗的好天氣。」應該用「日」字旁定「氵」字旁？",
-        "en": "'The sun is out today; it is a ___ (sunny/clear) day.' Which character has the sun '日' radical for sunny weather?"
-      },
-      "speechText": {
-        "zh-Hant": "今天太陽出來了，是一個晴朗的好天氣。呢個字應該用邊個寫法呢？",
-        "en": "The sun is out today; it is a sunny and clear day. Which character is the right one for sunny?"
-      },
-      "options": {
-        "zh-Hant": ["清", "請", "情", "晴"],
-        "en": ["清 (clear water)", "請 (please/invite)", "情 (feeling)", "晴 (sunny/clear sky)"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "太陽「日」出嚟天色好，所以「晴朗」嘅「晴」左邊係「日」字旁；「清」潔嘅「清」先係三點水！",
-        "en": "Sunny weather has the sun '日', so '晴' (sunny) uses the '日' radical, while '清' (clean water) uses the water radical!"
-      }
-    },
-    {
-      "id": "CHI-P1-17",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（實用文：學校通告閱讀理解）／ MO DSEDJ 小一基本學力（閱讀訊息提取）",
-      "thinkingSkill": "通告關鍵訊息檢索",
-      "visualEmoji": "📋👟🍶",
-      "prompt": {
-        "zh-Hant": "學校通告：「下星期五為親子運動日，請同學穿整齊體育服及運動鞋回校，並自備水壺。」根據通告，同學當日要自己帶什麼？",
-        "en": "School Notice: 'Next Friday is Parent-Child Sports Day. Please wear neat PE uniform and sports shoes to school, and bring your own water bottle.' What must students bring themselves?"
-      },
-      "speechText": {
-        "zh-Hant": "學校通告話：下星期五為親子運動日，請同學穿整齊體育服及運動鞋回校，並自備水壺。根據通告，同學當日要自己帶什麼？",
-        "en": "The school notice says: Next Friday is Parent-Child Sports Day. Please wear neat PE uniform and sports shoes to school, and bring your own water bottle. What must students bring themselves?"
-      },
-      "options": {
-        "zh-Hant": ["水壺", "校服領帶", "圖畫書", "雨衣"],
-        "en": ["Water bottle", "School tie", "Picture book", "Raincoat"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "通告寫住「並自備水壺」，「自備」即係自己準備帶返學校，仲記得要着體育服同運動鞋！",
-        "en": "The notice says 'bring your own water bottle' ('自備水壺'), alongside wearing your PE uniform and sports shoes!"
-      }
-    },
-    {
-      "id": "CHI-P1-18",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（對話閱讀理解）／ MO DSEDJ 小一基本學力（因果與意圖理解）",
-      "thinkingSkill": "對話原因推論",
-      "visualEmoji": "🍰🥭👵🎂",
-      "prompt": {
-        "zh-Hant": "爸爸：「今天是奶奶的生日，我們去餅店買一個芒果蛋糕吧！」小明：「好呀！我還要畫一張生日卡送給奶奶！」點解爸爸同小明要買蛋糕？",
-        "en": "Dad: 'Today is Grandma's birthday, let's buy a mango cake at the bakery!' Siu Ming: 'Great! I'll also draw a birthday card for Grandma!' Why are they buying a cake?"
-      },
-      "speechText": {
-        "zh-Hant": "爸爸話：今天是奶奶的生日，我們去餅店買一個芒果蛋糕吧！小明話：好呀！我還要畫一張生日卡送給奶奶！點解爸爸同小明要買蛋糕呢？",
-        "en": "Dad says: Today is Grandma's birthday, let's buy a mango cake at the bakery! Siu Ming says: Great! I'll also draw a birthday card for Grandma! Why are they buying a cake?"
-      },
-      "options": {
-        "zh-Hant": ["因為小明明天要交功課", "因為今天是奶奶的生日", "因為餅店開張大減價", "因為他們經過餅店口渴"],
-        "en": ["Because Siu Ming has homework due tomorrow", "Because today is Grandma's birthday", "Because the bakery is having a sale", "Because they felt thirsty walking past"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "爸爸一開頭就講明「今天是奶奶的生日」，所以買蛋糕同畫生日卡係為奶奶慶祝生日！",
-        "en": "Dad explained right at the start that today is Grandma's birthday, so the cake and card are to celebrate with her!"
-      }
-    },
-    {
-      "id": "CHI-P1-19",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（告示規則理解）／ MO DSEDJ 小一基本學力（規則判斷與推理）",
-      "thinkingSkill": "多條規則綜合判斷",
-      "visualEmoji": "📚📜1️⃣2️⃣3️⃣",
-      "prompt": {
-        "zh-Hant": "兒童圖書館守則：「1. 保持安靜，輕聲說話。2. 愛護圖書，切勿摺頁或塗鴉。3. 館內禁止飲食。」以下哪個行為在圖書館內是正確的？",
-        "en": "Children's Library Rules: '1. Keep quiet and speak softly. 2. Take care of books; do not fold pages or scribble. 3. No eating or drinking inside.' Which behaviour is allowed?"
-      },
-      "speechText": {
-        "zh-Hant": "兒童圖書館守則寫住：一，保持安靜，輕聲說話。二，愛護圖書，切勿摺頁或塗鴉。三，館內禁止飲食。以下哪個行為在圖書館內是正確的？",
-        "en": "The Children's Library Rules say: 1. Keep quiet and speak softly. 2. Take care of books; do not fold pages or scribble. 3. No eating or drinking inside. Which behaviour is allowed?"
-      },
-      "options": {
-        "zh-Hant": ["一邊吃餅乾一邊看漫畫", "用顏色筆在故事書上畫花", "輕聲跟媽媽討論故事書內容", "把看完的那一頁摺起來作記號"],
-        "en": ["Eating biscuits while reading comics", "Drawing flowers on the storybook with crayons", "Speaking softly with Mom about the storybook", "Folding the page corner as a bookmark"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "守則禁止飲食、摺頁同塗鴉，但可以「輕聲說話」討論故事，做個有公德心嘅小讀者！",
-        "en": "The rules forbid eating, folding pages, or scribbling, while speaking softly with Mom about the book follows the rules!"
-      }
-    },
-    {
-      "id": "CHI-P1-20",
-      "tier": "bonus",
-      "subject": "chinese",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "P1（小一・6歲）",
-        "en": "P1 / Primary 1 (Age 6)"
-      },
-      "curriculumStandard": "HK EDB 小一中文（校園指令順序理解）／ MO DSEDJ 小一基本學力（步驟與自理閱讀）",
-      "thinkingSkill": "多步驟指令理解",
-      "visualEmoji": "📄✍️🎒",
-      "prompt": {
-        "zh-Hant": "老師：「明天學校會派發郊遊回條，請交給家長簽名後，後天再帶回學校交給班主任。」收到回條後，小美應該點做？",
-        "en": "Teacher: 'Tomorrow the school will hand out the picnic reply slip. Please have your parents sign it and bring it back to your class teacher the day after tomorrow.' What should Siu Mei do after getting the slip?"
-      },
-      "speechText": {
-        "zh-Hant": "老師話：明天學校會派發郊遊回條，請交給家長簽名後，後天再帶回學校交給班主任。收到回條後，小美應該點做？",
-        "en": "Teacher says: Tomorrow the school will hand out the picnic reply slip. Please have your parents sign it and bring it back to your class teacher the day after tomorrow. What should Siu Mei do after getting the slip?"
-      },
-      "options": {
-        "zh-Hant": ["自己簽名然後放進書桌", "放在家裡不用帶回學校", "馬上摺成紙飛機去玩", "請爸爸或媽媽簽名，再放進書包帶回學校交給班主任"],
-        "en": ["Sign it herself and leave it in her desk", "Leave it at home without bringing it back", "Fold it into a paper airplane right away", "Ask Dad or Mom to sign it, then put it in her schoolbag to hand to the class teacher"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "校園回條一定要先交給「家長」簽名，再放好喺書包帶返學校交給班主任，先算完成任務！",
-        "en": "School reply slips must be signed by a parent first, then packed safely into the schoolbag to return to the class teacher!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "chinese",
+    "subjectName":  {
+                        "zh-Hant":  "中文",
+                        "en":  "Chinese"
+                    },
+    "grade":  "P1",
+    "level":  2,
+    "age":  6,
+    "curriculumScope":  "香港 EDB《中國語文課程指引（小一至小六）》＆澳門 DSEDJ《小學教育基本學力要求》（小一中文：部首表意、標點、同音字辨析與實用閱讀）",
+    "questions":  [
+                      {
+                          "id":  "CHI-P1-01",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（部首表意規律：水字旁）／ MO DSEDJ 小一基本學力（漢字構字認知）",
+                          "thinkingSkill":  "部首字義歸類",
+                          "visualEmoji":  "🌊💧🏖️",
+                          "prompt":  {
+                                         "zh-Hant":  "夏天去沙灘玩水，邊一個字帶有三點水「氵」部首，意思同水有關呢？",
+                                         "en":  "When playing by the beach in summer, which Chinese character has the water radical \u0027氵\u0027 and relates to water?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "夏天去沙灘玩水，邊一個字帶有三點水部首，意思同水有關呢？",
+                                             "en":  "When playing by the beach in summer, which Chinese character has the three-dot water radical and relates to water?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "海",
+                                                          "樹",
+                                                          "跑",
+                                                          "唱"
+                                                      ],
+                                          "en":  [
+                                                     "海 (Sea)",
+                                                     "樹 (Tree)",
+                                                     "跑 (Run)",
+                                                     "唱 (Sing)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「海」字左邊係「氵」（水字旁），代表大海入面有好多水；「樹」係木字旁，「跑」係足字旁，「唱」係口字旁。",
+                                              "en":  "\u0027海\u0027 (Sea) has the \u0027氵\u0027 water radical on the left because the sea is full of water!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-02",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（部首表意規律：木字旁）／ MO DSEDJ 小一基本學力（漢字部件聯想）",
+                          "thinkingSkill":  "部首共性推理",
+                          "visualEmoji":  "🌳🌲🌉",
+                          "prompt":  {
+                                         "zh-Hant":  "喺郊野公園見到「樹、林、橋」呢三個字，佢哋左邊都有「木」字旁，原本都同咩有關？",
+                                         "en":  "In a country park we see the characters \u0027樹\u0027 (tree), \u0027林\u0027 (woods), and \u0027橋\u0027 (bridge). They all have the \u0027木\u0027 radical because originally they relate to..."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺郊野公園見到樹、林、橋呢三個字，佢哋左邊都有木字旁，原本都同咩有關？",
+                                             "en":  "In a country park we see the characters tree, woods, and bridge. They all have the wood radical because originally they relate to what?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "火焰同煮食",
+                                                          "樹木同木頭",
+                                                          "金屬同工具",
+                                                          "雨水同河流"
+                                                      ],
+                                          "en":  [
+                                                     "Fire and cooking",
+                                                     "Trees and wood",
+                                                     "Metal and tools",
+                                                     "Rain and rivers"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「木」字旁嘅字多數同植物、樹木或者木頭製成品有關，古代嘅橋都係用木頭起㗎！",
+                                              "en":  "Characters with the \u0027木\u0027 radical relate to trees or wooden things—ancient bridges were built with wood too!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-03",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（部首表意規律：口字旁）／ MO DSEDJ 小一基本學力（識字方法）",
+                          "thinkingSkill":  "動作與部首聯繫",
+                          "visualEmoji":  "👄🥤",
+                          "prompt":  {
+                                         "zh-Hant":  "跑完步好口渴，我哋會「喝」水。邊個選項同「喝」一樣，有「口」字旁代表同嘴巴動作有關？",
+                                         "en":  "After running we feel thirsty and drink (\u0027喝\u0027) water. Which character also has the mouth \u0027口\u0027 radical for a mouth action?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "跑完步好口渴，我哋會喝水。邊個選項同喝一樣，有口字旁代表同嘴巴動作有關？",
+                                             "en":  "After running we feel thirsty and drink water. Which character also has the mouth radical for a mouth action?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "洗",
+                                                          "跳",
+                                                          "吃",
+                                                          "寫"
+                                                      ],
+                                          "en":  [
+                                                     "洗 (Wash)",
+                                                     "跳 (Jump)",
+                                                     "吃 (Eat)",
+                                                     "寫 (Write)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「吃」飯同「喝」水都要用嘴巴，所以「吃」同「喝」都係「口」字旁！",
+                                              "en":  "Both eating (\u0027吃\u0027) and drinking (\u0027喝\u0027) use the mouth, so both share the \u0027口\u0027 (mouth) radical!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-04",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（部首表意規律：足字旁）／ MO DSEDJ 小一基本學力（識字規律）",
+                          "thinkingSkill":  "部首字義辨識",
+                          "visualEmoji":  "⚽🦶",
+                          "prompt":  {
+                                         "zh-Hant":  "上體育課同同學一齊踢足球，邊一個字帶有「⻊」（足字旁），代表用腳做嘅動作？",
+                                         "en":  "Playing football in PE class uses our feet. Which character has the foot radical \u0027⻊\u0027 for a foot action?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "上體育課同同學一齊踢足球，邊一個字帶有足字旁，代表用腳做嘅動作？",
+                                             "en":  "Playing football in PE class uses our feet. Which character has the foot radical for a foot action?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "拍",
+                                                          "寫",
+                                                          "吹",
+                                                          "踢"
+                                                      ],
+                                          "en":  [
+                                                     "拍 (Clap/Pat)",
+                                                     "寫 (Write)",
+                                                     "吹 (Blow)",
+                                                     "踢 (Kick)"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "踢波、跑步、跳高都係用腳做嘅動作，所以「踢、跑、跳」全部都有足字旁！",
+                                              "en":  "Kicking (\u0027踢\u0027), running (\u0027跑\u0027), and jumping (\u0027跳\u0027) all use the feet, so they have the foot radical!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-05",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（量詞規範）",
+                          "thinkingSkill":  "生活書面量詞搭配",
+                          "visualEmoji":  "🥢🍚",
+                          "prompt":  {
+                                         "zh-Hant":  "喺茶樓飲茶食點心，媽媽請侍應哥哥多拿「______」筷子。括號內填哪個最恰當？",
+                                         "en":  "Having dim sum at a restaurant, Mom asks the waiter for one pair of chopsticks. Which measure word fits best?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺茶樓飲茶食點心，媽媽請侍應哥哥多拿一咩筷子最恰當呢？",
+                                             "en":  "Having dim sum at a restaurant, Mom asks the waiter for one pair of chopsticks. Which measure word fits best?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一雙",
+                                                          "一本",
+                                                          "一條",
+                                                          "一張"
+                                                      ],
+                                          "en":  [
+                                                     "一雙 (a pair)",
+                                                     "一本 (for books)",
+                                                     "一條 (for long single things)",
+                                                     "一張 (for flat things)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "兩支筷子一齊用先夾到點心，書面語會講「一雙筷子」（口語亦常講「一對筷子」）。",
+                                              "en":  "Chopsticks are used in twos, so in standard Chinese writing we say \u0027一雙筷子\u0027 (a pair of chopsticks)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-06",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（量詞搭配）",
+                          "thinkingSkill":  "交通工具量詞準確度",
+                          "visualEmoji":  "⛴️🌊",
+                          "prompt":  {
+                                         "zh-Hant":  "喺尖沙咀碼頭望向維多利亞港，見到「______」天星小輪慢慢靠岸。",
+                                         "en":  "Looking out at Victoria Harbour from Tsim Sha Tsui Pier, we see one Star Ferry slowly docking. Which measure word fits \u0027ferry\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺尖沙咀碼頭望向維多利亞港，見到邊個量詞配天星小輪慢慢靠岸最啱？",
+                                             "en":  "Looking out at Victoria Harbour from Tsim Sha Tsui Pier, which measure word fits one Star Ferry slowly docking?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一塊",
+                                                          "一艘",
+                                                          "一粒",
+                                                          "一封"
+                                                      ],
+                                          "en":  [
+                                                     "一塊 (a piece)",
+                                                     "一艘 (for large ships/ferries)",
+                                                     "一粒 (for tiny grains)",
+                                                     "一封 (for letters)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "大型嘅船隻例如渡輪、輪船，規範書面語通常用量詞「艘」，即係「一艘天星小輪」！",
+                                              "en":  "Large boats and ferries use the measure word \u0027艘\u0027 (sou) in standard Chinese: 一艘天星小輪!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-07",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（書面語量詞運用）／ MO DSEDJ 小一基本學力（生活詞彙）",
+                          "thinkingSkill":  "郵寄物品量詞搭配",
+                          "visualEmoji":  "✉️📮",
+                          "prompt":  {
+                                         "zh-Hant":  "你寫好感謝卡放入信封寄給外婆，我們會說寄出「______」信。",
+                                         "en":  "You wrote a thank-you card, put it in an envelope, and mailed it to Grandma. Which measure word matches \u0027one letter\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你寫好感謝卡放入信封寄給外婆，我們會說寄出一咩信？",
+                                             "en":  "You wrote a thank-you card, put it in an envelope, and mailed it to Grandma. Which measure word matches one letter?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一棵",
+                                                          "一把",
+                                                          "一封",
+                                                          "一雙"
+                                                      ],
+                                          "en":  [
+                                                     "一棵 (for trees)",
+                                                     "一把 (for handles)",
+                                                     "一封 (for sealed letters)",
+                                                     "一雙 (for pairs)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "裝入信封封好口嘅信件，用量詞「封」——「一封信」！",
+                                              "en":  "Letters sealed in an envelope use the measure word \u0027封\u0027 (fung): 一封信!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-08",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（標點符號運用：問號）／ MO DSEDJ 小一基本學力（標點認識）",
+                          "thinkingSkill":  "疑問句語氣與標點",
+                          "visualEmoji":  "❓🗺️",
+                          "prompt":  {
+                                         "zh-Hant":  "「請問公園的洗手間在哪裡（　）」句子最後應該用邊個標點符號？",
+                                         "en":  "Which punctuation mark should go at the end of this question: \u0027Excuse me, where is the park washroom (  )\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "請問公園的洗手間在哪裡？呢句話最後應該用邊個標點符號？",
+                                             "en":  "Excuse me, where is the park washroom? Which punctuation mark belongs at the end of this sentence?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "。",
+                                                          "、",
+                                                          "！",
+                                                          "？"
+                                                      ],
+                                          "en":  [
+                                                     "。 (Full stop)",
+                                                     "、 (Enumeration comma)",
+                                                     "！ (Exclamation mark)",
+                                                     "？ (Question mark)"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "呢句係向人提問「在哪裡」，詢問問題嘅句子結尾要用問號「？」！",
+                                              "en":  "Since the sentence asks a question (\u0027where is it\u0027), we end it with a question mark \u0027？\u0027!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-09",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（標點符號運用：句號）／ MO DSEDJ 小一基本學力（標點認識）",
+                          "thinkingSkill":  "陳述句語氣與標點",
+                          "visualEmoji":  "🚶‍♀️🌳。",
+                          "prompt":  {
+                                         "zh-Hant":  "「今天天氣很好，我和媽媽去公園散步（　）」這是一句講完事情的話，最後要用哪個標點？",
+                                         "en":  "\u0027The weather is nice today, and Mom and I go for a walk in the park (  )\u0027 Which punctuation ends a complete statement?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "今天天氣很好，我和媽媽去公園散步。這是一句講完事情的話，最後要用哪個標點？",
+                                             "en":  "The weather is nice today, and Mom and I go for a walk in the park. Which punctuation ends a complete statement?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "。",
+                                                          "？",
+                                                          "！",
+                                                          "、"
+                                                      ],
+                                          "en":  [
+                                                     "。 (Full stop)",
+                                                     "？ (Question mark)",
+                                                     "！ (Exclamation mark)",
+                                                     "、 (Enumeration comma)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "平平靜靜講完一件完整嘅事情（陳述句），句子結尾要用圓圈句號「。」！",
+                                              "en":  "A calm, complete statement ends with a Chinese full stop \u0027。\u0027!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-10",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（標點符號運用：感歎號）／ MO DSEDJ 小一基本學力（語氣與標點）",
+                          "thinkingSkill":  "感歎語氣辨識",
+                          "visualEmoji":  "🎉🐼❗",
+                          "prompt":  {
+                                         "zh-Hant":  "「太棒了！下星期學校旅行要去動物園看大熊貓（　）」表達好興奮嘅心情，最後要用邊個標點？",
+                                         "en":  "\u0027Hooray! Next week our school picnic is going to the zoo to see giant pandas (  )\u0027 Which punctuation shows strong excitement?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "太棒了！下星期學校旅行要去動物園看大熊貓！表達好興奮嘅心情，最後要用邊個標點？",
+                                             "en":  "Hooray! Next week our school picnic is going to the zoo to see giant pandas! Which punctuation shows strong excitement?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "？",
+                                                          "！",
+                                                          "，",
+                                                          "、"
+                                                      ],
+                                          "en":  [
+                                                     "？ (Question mark)",
+                                                     "！ (Exclamation mark)",
+                                                     "， (Comma)",
+                                                     "、 (Enumeration comma)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "表達興奮、驚訝或者好強烈嘅感情時，句尾要用感歎號「！」！",
+                                              "en":  "When expressing excitement, surprise, or strong feelings, we use an exclamation mark \u0027！\u0027!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-11",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（同音字語境辨析：在／再）／ MO DSEDJ 小一基本學力（詞義分辨）",
+                          "thinkingSkill":  "同音字語境判斷",
+                          "visualEmoji":  "🛋️📖",
+                          "prompt":  {
+                                         "zh-Hant":  "揀啱嘅字完成句子：「妹妹（　）客廳看故事書。」",
+                                         "en":  "Choose the right Chinese homophone to complete: \u0027Little sister is reading a storybook ___ (at) the living room.\u0027"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "揀啱嘅字完成句子：妹妹喺邊個字客廳看故事書，表示地點呢？",
+                                             "en":  "Choose the right character for \u0027at\u0027 to complete: Little sister is reading a storybook at the living room."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "再",
+                                                          "左",
+                                                          "在",
+                                                          "早"
+                                                      ],
+                                          "en":  [
+                                                     "再 (again)",
+                                                     "左 (left)",
+                                                     "在 (at / in)",
+                                                     "早 (early)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「在」表示地點或位置（喺邊度），「在客廳」即係喺客廳入面；「再」就係再一次嘅意思。",
+                                              "en":  "\u0027在\u0027 indicates location (\u0027at/in the living room\u0027), whereas \u0027再\u0027 means \u0027again\u0027!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-12",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（同音字語境辨析：在／再）／ MO DSEDJ 小一基本學力（詞義分辨）",
+                          "thinkingSkill":  "同音字語境判斷",
+                          "visualEmoji":  "🥧😋➕1️⃣",
+                          "prompt":  {
+                                         "zh-Hant":  "揀啱嘅字完成句子：「這家餅店的葡撻真好吃，我下次還想（　）吃一個！」",
+                                         "en":  "Choose the right homophone: \u0027The Portuguese egg tarts from this bakery are delicious; I want to eat one ___ (again) next time!\u0027"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "揀啱嘅字完成句子：這家餅店的葡撻真好吃，我下次還想食多一個，應該用邊個字？",
+                                             "en":  "Choose the right character for \u0027again\u0027 to complete: The Portuguese egg tarts are delicious, I want to eat one again next time!"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "在",
+                                                          "右",
+                                                          "有",
+                                                          "再"
+                                                      ],
+                                          "en":  [
+                                                     "在 (at/in)",
+                                                     "右 (right)",
+                                                     "有 (have)",
+                                                     "再 (again)"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "表示重複、多一次（再吃一個、再見），就要用「再」！",
+                                              "en":  "\u0027再\u0027 means \u0027again\u0027 or \u0027one more time\u0027 (like 再吃一個 or 再見)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-13",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（同音字語境辨析：玩／完）／ MO DSEDJ 小一基本學力（語境用字）",
+                          "thinkingSkill":  "同音字意義分辨",
+                          "visualEmoji":  "✏️✅➡️⚽",
+                          "prompt":  {
+                                         "zh-Hant":  "「我每天都先做（　）功課，然後才出去踢足球。」括號應該填哪個字？",
+                                         "en":  "\u0027Every day I finish (___) my homework first, and then go out to play football.\u0027 Which character means \u0027finish\u0027?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "我每天都先做完功課，然後才出去踢足球。表示完成嘅字係邊一個？",
+                                             "en":  "Every day I finish my homework first, and then go out to play football. Which character means finish?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "完",
+                                                          "玩",
+                                                          "圓",
+                                                          "園"
+                                                      ],
+                                          "en":  [
+                                                     "完 (finish)",
+                                                     "玩 (play)",
+                                                     "圓 (round)",
+                                                     "園 (garden/park)"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「完」代表完成、完結（做完功課）；「玩」先係遊戲玩耍，兩字讀音相同但意思唔同！",
+                                              "en":  "\u0027完\u0027 means finish (做完功課), while \u0027玩\u0027 means play—they sound alike but have different meanings!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-14",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（同音字語境辨析：玩／完）／ MO DSEDJ 小一基本學力（語境用字）",
+                          "thinkingSkill":  "同音字與部首提示",
+                          "visualEmoji":  "🛝👧👦",
+                          "prompt":  {
+                                         "zh-Hant":  "「星期六，我和表弟一起去公園（　）滑梯。」括號應該填哪個字？",
+                                         "en":  "\u0027On Saturday, my cousin and I go to the park to ___ (play on) the slide.\u0027 Which character fits?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期六，我和表弟一起去公園玩滑梯。呢個字應該係邊個寫法？",
+                                             "en":  "On Saturday, my cousin and I go to the park to play on the slide. Which character is the right one for play?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "完",
+                                                          "玩",
+                                                          "晚",
+                                                          "碗"
+                                                      ],
+                                          "en":  [
+                                                     "完 (finish)",
+                                                     "玩 (play)",
+                                                     "晚 (evening)",
+                                                     "碗 (bowl)"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "去遊樂場玩遊戲、玩滑梯，要用「玩」（王字旁，古代玉器用嚟把玩）！",
+                                              "en":  "Going to the playground to play uses \u0027玩\u0027 (play)!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-15",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（同音字語境辨析：坐／座）／ MO DSEDJ 小一基本學力（社區禮儀詞彙）",
+                          "thinkingSkill":  "同音字詞性分辨",
+                          "visualEmoji":  "🚇💺🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "搭港鐵或者巴士時，見到有需要嘅婆婆上車，我哋會禮貌咁讓（　）給她。",
+                                         "en":  "On the MTR or bus, when an elderly grandma gets on, we politely give up our ___ (seat) to her."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "搭港鐵或者巴士時，見到有需要嘅婆婆上車，我哋會禮貌咁讓座給她。讓座嘅座係邊一個字？",
+                                             "en":  "On the MTR or bus, when an elderly grandma gets on, we politely give up our seat to her. Which character is \u0027seat\u0027?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "坐",
+                                                          "作",
+                                                          "座",
+                                                          "做"
+                                                      ],
+                                          "en":  [
+                                                     "坐 (sit - verb)",
+                                                     "作 (make/write)",
+                                                     "座 (seat - noun)",
+                                                     "做 (do)"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「讓座」嘅「座」（廣字旁）代表座位；「坐低」嘅「坐」先係動作！",
+                                              "en":  "\u0027座\u0027 (in 讓座) means a seat (noun), while \u0027坐\u0027 means the action to sit down!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-16",
+                          "tier":  "basic",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（形近字與部首分辨：晴／清）／ MO DSEDJ 小一基本學力（漢字部件應用）",
+                          "thinkingSkill":  "形近字部件辨析",
+                          "visualEmoji":  "☀️🌤️",
+                          "prompt":  {
+                                         "zh-Hant":  "「今天太陽出來了，是一個（　）朗的好天氣。」應該用「日」字旁定「氵」字旁？",
+                                         "en":  "\u0027The sun is out today; it is a ___ (sunny/clear) day.\u0027 Which character has the sun \u0027日\u0027 radical for sunny weather?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "今天太陽出來了，是一個晴朗的好天氣。呢個字應該用邊個寫法呢？",
+                                             "en":  "The sun is out today; it is a sunny and clear day. Which character is the right one for sunny?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "清",
+                                                          "請",
+                                                          "情",
+                                                          "晴"
+                                                      ],
+                                          "en":  [
+                                                     "清 (clear water)",
+                                                     "請 (please/invite)",
+                                                     "情 (feeling)",
+                                                     "晴 (sunny/clear sky)"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "太陽「日」出嚟天色好，所以「晴朗」嘅「晴」左邊係「日」字旁；「清」潔嘅「清」先係三點水！",
+                                              "en":  "Sunny weather has the sun \u0027日\u0027, so \u0027晴\u0027 (sunny) uses the \u0027日\u0027 radical, while \u0027清\u0027 (clean water) uses the water radical!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-17",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（實用文：學校通告閱讀理解）／ MO DSEDJ 小一基本學力（閱讀訊息提取）",
+                          "thinkingSkill":  "通告關鍵訊息檢索",
+                          "visualEmoji":  "📋👟🍶",
+                          "prompt":  {
+                                         "zh-Hant":  "學校通告：「下星期五為親子運動日，請同學穿整齊體育服及運動鞋回校，並自備水壺。」根據通告，同學當日要自己帶什麼？",
+                                         "en":  "School Notice: \u0027Next Friday is Parent-Child Sports Day. Please wear neat PE uniform and sports shoes to school, and bring your own water bottle.\u0027 What must students bring themselves?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校通告話：下星期五為親子運動日，請同學穿整齊體育服及運動鞋回校，並自備水壺。根據通告，同學當日要自己帶什麼？",
+                                             "en":  "The school notice says: Next Friday is Parent-Child Sports Day. Please wear neat PE uniform and sports shoes to school, and bring your own water bottle. What must students bring themselves?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "水壺",
+                                                          "校服領帶",
+                                                          "圖畫書",
+                                                          "雨衣"
+                                                      ],
+                                          "en":  [
+                                                     "Water bottle",
+                                                     "School tie",
+                                                     "Picture book",
+                                                     "Raincoat"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "通告寫住「並自備水壺」，「自備」即係自己準備帶返學校，仲記得要着體育服同運動鞋！",
+                                              "en":  "The notice says \u0027bring your own water bottle\u0027 (\u0027自備水壺\u0027), alongside wearing your PE uniform and sports shoes!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-18",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（對話閱讀理解）／ MO DSEDJ 小一基本學力（因果與意圖理解）",
+                          "thinkingSkill":  "對話原因推論",
+                          "visualEmoji":  "🍰🥭👵🎂",
+                          "prompt":  {
+                                         "zh-Hant":  "爸爸：「今天是奶奶的生日，我們去餅店買一個芒果蛋糕吧！」小明：「好呀！我還要畫一張生日卡送給奶奶！」點解爸爸同小明要買蛋糕？",
+                                         "en":  "Dad: \u0027Today is Grandma\u0027s birthday, let\u0027s buy a mango cake at the bakery!\u0027 Siu Ming: \u0027Great! I\u0027ll also draw a birthday card for Grandma!\u0027 Why are they buying a cake?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "爸爸話：今天是奶奶的生日，我們去餅店買一個芒果蛋糕吧！小明話：好呀！我還要畫一張生日卡送給奶奶！點解爸爸同小明要買蛋糕呢？",
+                                             "en":  "Dad says: Today is Grandma\u0027s birthday, let\u0027s buy a mango cake at the bakery! Siu Ming says: Great! I\u0027ll also draw a birthday card for Grandma! Why are they buying a cake?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為小明明天要交功課",
+                                                          "因為今天是奶奶的生日",
+                                                          "因為餅店開張大減價",
+                                                          "因為他們經過餅店口渴"
+                                                      ],
+                                          "en":  [
+                                                     "Because Siu Ming has homework due tomorrow",
+                                                     "Because today is Grandma\u0027s birthday",
+                                                     "Because the bakery is having a sale",
+                                                     "Because they felt thirsty walking past"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "爸爸一開頭就講明「今天是奶奶的生日」，所以買蛋糕同畫生日卡係為奶奶慶祝生日！",
+                                              "en":  "Dad explained right at the start that today is Grandma\u0027s birthday, so the cake and card are to celebrate with her!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-19",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（告示規則理解）／ MO DSEDJ 小一基本學力（規則判斷與推理）",
+                          "thinkingSkill":  "多條規則綜合判斷",
+                          "visualEmoji":  "📚📜1️⃣2️⃣3️⃣",
+                          "prompt":  {
+                                         "zh-Hant":  "兒童圖書館守則：「1. 保持安靜，輕聲說話。2. 愛護圖書，切勿摺頁或塗鴉。3. 館內禁止飲食。」以下哪個行為在圖書館內是正確的？",
+                                         "en":  "Children\u0027s Library Rules: \u00271. Keep quiet and speak softly. 2. Take care of books; do not fold pages or scribble. 3. No eating or drinking inside.\u0027 Which behaviour is allowed?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "兒童圖書館守則寫住：一，保持安靜，輕聲說話。二，愛護圖書，切勿摺頁或塗鴉。三，館內禁止飲食。以下哪個行為在圖書館內是正確的？",
+                                             "en":  "The Children\u0027s Library Rules say: 1. Keep quiet and speak softly. 2. Take care of books; do not fold pages or scribble. 3. No eating or drinking inside. Which behaviour is allowed?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "一邊吃餅乾一邊看漫畫",
+                                                          "用顏色筆在故事書上畫花",
+                                                          "輕聲跟媽媽討論故事書內容",
+                                                          "把看完的那一頁摺起來作記號"
+                                                      ],
+                                          "en":  [
+                                                     "Eating biscuits while reading comics",
+                                                     "Drawing flowers on the storybook with crayons",
+                                                     "Speaking softly with Mom about the storybook",
+                                                     "Folding the page corner as a bookmark"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "守則禁止飲食、摺頁同塗鴉，但可以「輕聲說話」討論故事，做個有公德心嘅小讀者！",
+                                              "en":  "The rules forbid eating, folding pages, or scribbling, while speaking softly with Mom about the book follows the rules!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "CHI-P1-20",
+                          "tier":  "bonus",
+                          "subject":  "chinese",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P1（小一・6歲）",
+                                             "en":  "P1 / Primary 1 (Age 6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小一中文（校園指令順序理解）／ MO DSEDJ 小一基本學力（步驟與自理閱讀）",
+                          "thinkingSkill":  "多步驟指令理解",
+                          "visualEmoji":  "📄✍️🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "老師：「明天學校會派發郊遊回條，請交給家長簽名後，後天再帶回學校交給班主任。」收到回條後，小美應該點做？",
+                                         "en":  "Teacher: \u0027Tomorrow the school will hand out the picnic reply slip. Please have your parents sign it and bring it back to your class teacher the day after tomorrow.\u0027 What should Siu Mei do after getting the slip?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "老師話：明天學校會派發郊遊回條，請交給家長簽名後，後天再帶回學校交給班主任。收到回條後，小美應該點做？",
+                                             "en":  "Teacher says: Tomorrow the school will hand out the picnic reply slip. Please have your parents sign it and bring it back to your class teacher the day after tomorrow. What should Siu Mei do after getting the slip?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "自己簽名然後放進書桌",
+                                                          "放在家裡不用帶回學校",
+                                                          "馬上摺成紙飛機去玩",
+                                                          "請爸爸或媽媽簽名，再放進書包帶回學校交給班主任"
+                                                      ],
+                                          "en":  [
+                                                     "Sign it herself and leave it in her desk",
+                                                     "Leave it at home without bringing it back",
+                                                     "Fold it into a paper airplane right away",
+                                                     "Ask Dad or Mom to sign it, then put it in her schoolbag to hand to the class teacher"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "校園回條一定要先交給「家長」簽名，再放好喺書包帶返學校交給班主任，先算完成任務！",
+                                              "en":  "School reply slips must be signed by a parent first, then packed safely into the schoolbag to return to the class teacher!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

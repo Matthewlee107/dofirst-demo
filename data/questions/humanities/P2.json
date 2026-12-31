@@ -1,814 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "humanities",
-  "subjectName": {
-    "zh-Hant": "人文與生活",
-    "en": "Humanities & Life"
-  },
-  "grade": "P2",
-  "level": 2,
-  "age": 7,
-  "curriculumScope": "香港 EDB 2025/26《小學人文》課程（小二）＆ 澳門 DSEDJ《基本學力要求》品德與公民／常識（小二）",
-  "questions": [
-    {
-      "id": "HUM-P2-01",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（理財與需要／想要）／ MO DSEDJ 品德與公民小二（節儉與消費選擇）",
-      "thinkingSkill": "分辨生活「需要」與「想要」，作出精明消費決定",
-      "visualEmoji": "✏️📐 🆚 🎁🧸",
-      "prompt": {
-        "zh-Hant": "聽日要測驗，你嘅鉛筆全部斷晒，但經過文具店時見到好靚嘅限量版盲盒。零用錢只夠買一樣，你應該點揀？",
-        "en": "You have a test tomorrow and all your pencils are broken, but you spot a cute blind-box toy at the shop. You only have enough pocket money for one item. What should you buy?"
-      },
-      "speechText": {
-        "zh-Hant": "聽日要測驗，你嘅鉛筆全部斷晒，但經過文具店時見到好靚嘅盲盒。零用錢只夠買一樣，你應該點揀？",
-        "en": "You have a test tomorrow and all your pencils are broken, but you see a cute blind-box toy. With enough money for just one item, what should you choose?"
-      },
-      "options": {
-        "zh-Hant": [
-          "買盲盒先，測驗再問同學借鉛筆",
-          "優先買鉛筆，因為鉛筆係學習「需要」，盲盒只係「想要」",
-          "兩樣都唔買，留喺屋企唔返學",
-          "喊住叫店員送一個盲盒畀自己"
-        ],
-        "en": [
-          "Buy the blind box and borrow a pencil tomorrow",
-          "Buy pencils first, because pencils are a need while the toy is a want",
-          "Buy neither and skip the test at home",
-          "Cry until the shopkeeper gives you the toy for free"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "鉛筆係上堂同測驗必需嘅「需要」，而盲盒係令我哋開心但唔急住用嘅「想要」。學識先買「需要」，係精明小理財家嘅第一步！",
-        "en": "Pencils are a need for your test, while the toy is a want. Choosing needs before wants is the smart first step in managing money!"
-      }
-    },
-    {
-      "id": "HUM-P2-02",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（儲蓄習慣）／ MO DSEDJ 品德與公民小二（養成儲蓄美德）",
-      "thinkingSkill": "制定儲蓄目標與延遲滿足",
-      "visualEmoji": "🐷🪙 ➡️ 📚✨",
-      "prompt": {
-        "zh-Hant": "小樂好想買一本 $40 嘅恐龍百科全書，但佢而家只有 $15 零用錢。點做先可以最健康又順利買到心愛嘅書？",
-        "en": "Lok wants a $40 dinosaur book, but he only has $15 right now. What is the healthiest and smartest way to get the book?"
-      },
-      "speechText": {
-        "zh-Hant": "小樂好想買一本四十元嘅恐龍書，但而家只有十五元零用錢。點做先可以順利買到心愛嘅書？",
-        "en": "Lok wants a forty-dollar dinosaur book, but he only has fifteen dollars now. What is the smartest way for him to get it?"
-      },
-      "options": {
-        "zh-Hant": [
-          "每日問唔同親戚拎錢湊數",
-          "立即買一堆 $5 嘅零食安慰自己",
-          "將每星期剩低嘅零用錢放入錢罌儲起，忍住唔買唔必要嘅零食",
-          "趁同學唔為意拎佢本故事書返屋企"
-        ],
-        "en": [
-          "Ask different relatives for money every day",
-          "Spend the $15 right away on snacks to feel better",
-          "Save leftover weekly pocket money in a piggy bank and skip extra snacks",
-          "Take a classmate's book home without asking"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "慢慢將零用錢儲入錢罌、忍住少買零食，好快就會儲夠 $40！靠自己儲錢買到心愛嘅書，仲會特別有成功感添！",
-        "en": "Saving your allowance step by step in a piggy bank helps you reach $40 soon, and earning it yourself feels extra proud!"
-      }
-    },
-    {
-      "id": "HUM-P2-03",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（合理消費）／ MO DSEDJ 常識小二（日常生活與購物）",
-      "thinkingSkill": "避免重複購買與評估物品實用性",
-      "visualEmoji": "🧴🎒 🛒 💸",
-      "prompt": {
-        "zh-Hant": "你屋企已經有 3 個好新淨又用到嘅水壺，行街時見到另一個印有卡通人物嘅水壺做減價，點樣做最唔會浪費金錢同資源？",
-        "en": "You already have three clean, working water bottles at home. At a shop, you see another cartoon water bottle on sale. What is the wisest choice?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企已經有三個好新淨嘅水壺，行街時見到另一個卡通水壺做減價，點樣做最唔會浪費金錢同資源？",
-        "en": "You already have three good water bottles at home, and you see a cartoon bottle on sale. What is the wisest choice so you do not waste money or things?"
-      },
-      "options": {
-        "zh-Hant": [
-          "唔買啦！雖然平咗，但屋企已經夠用，買多一個只會擺喺度浪費",
-          "既然有減價就一定要買，唔買就蝕底",
-          "買返嚟掉咗屋企舊嗰三個",
-          "買完返去再問媽媽攞錢補返"
-        ],
-        "en": [
-          "Skip buying it—even on sale, you already have enough at home",
-          "Buy it immediately because anything on sale is a must-buy",
-          "Buy it and throw away the three good ones at home",
-          "Buy it and ask Mum to pay you back later"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "「減價」唔代表「需要」。屋企已經有夠用嘅水壺，唔買多餘嘅嘢既可以慳錢，又可以減少浪費地球資源！",
-        "en": "Being on sale does not make something a need. Skipping things you already have saves money and protects the Earth!"
-      }
-    },
-    {
-      "id": "HUM-P2-04",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（關愛傷健人士）／ MO DSEDJ 品德與公民小二（尊重與關懷不同需要的人）",
-      "thinkingSkill": "認識無障礙設施並尊重視障人士",
-      "visualEmoji": "🛗🔘 ⠿ 🦯",
-      "prompt": {
-        "zh-Hant": "搭港鐵或者商場升降機時，會見到樓層掣旁邊有一粒粒凸起嘅「點字」。呢啲點字有咩用途，我哋應該點對待？",
-        "en": "In MTR stations or mall lifts, you can see raised dots called Braille next to the buttons. Who are they for, and how should we treat them?"
-      },
-      "speechText": {
-        "zh-Hant": "搭港鐵或者商場升降機時，會見到樓層掣旁邊有一粒粒凸起嘅點字。呢啲點字有咩用途，我哋應該點對待？",
-        "en": "In lifts at MTR stations or malls, there are raised Braille dots beside the buttons. What are they for, and how should we treat them?"
-      },
-      "options": {
-        "zh-Hant": [
-          "係裝飾圖案，可以用手指刮走佢",
-          "係畀小朋友玩估數字遊戲嘅",
-          "係防止大人按錯掣嘅防滑膠",
-          "係幫助視障人士用手指摸到樓層數字，絕對唔可以貼貼紙或刮花"
-        ],
-        "en": [
-          "They are decorations you can scratch off",
-          "They are a guessing game for children",
-          "They are anti-slip bumps for adults",
-          "They help people with visual impairment read floors by touch, so never stick anything over or damage them"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "凸字點字係視障人士獨立生活好重要嘅幫手，佢哋靠雙手觸摸分辨樓層，所以我哋要好好愛護呢啲無障礙設施！",
-        "en": "Braille dots help people with visual impairment read buttons independently by touch, so we must protect and never cover or damage them."
-      }
-    },
-    {
-      "id": "HUM-P2-05",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（社區無障礙設施）／ MO DSEDJ 品德與公民小二（愛護公共設施）",
-      "thinkingSkill": "理解觸覺引路徑功能並實踐同理心",
-      "visualEmoji": "🟨🦶🦯 🚫🚲",
-      "prompt": {
-        "zh-Hant": "香港同澳門行人路上有黃色一條條或者一粒粒凸起嘅「觸覺引路徑」。點解我哋唔可以將單車或者雜物擺喺上面？",
-        "en": "Pavements in Hong Kong and Macau have yellow bumpy tactile paving strips. Why must we never park bikes or leave bags on them?"
-      },
-      "speechText": {
-        "zh-Hant": "香港同澳門行人路上有黃色凸起嘅觸覺引路徑。點解我哋唔可以將單車或者雜物擺喺上面？",
-        "en": "Pavements in Hong Kong and Macau have yellow bumpy tactile paving paths. Why should we never leave bikes or bags on top of them?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為黃色磚好易整污糟鞋底",
-          "因為視障人士靠腳底同盲杖跟住引路徑行，擺雜物會令佢哋撞親受傷",
-          "因為嗰度係專為滑板車設計嘅賽道",
-          "因為行上去會令磚塊即刻裂開"
-        ],
-        "en": [
-          "Because yellow tiles make your shoes dirty",
-          "Because people with visual impairment follow them with their feet and white canes, and obstacles can make them trip",
-          "Because they are special lanes for scooters",
-          "Because standing on them breaks the tiles"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "觸覺引路徑就好似視障人士嘅「隱形導盲線」，保持路徑暢通，先至可以令每位街坊都安全出行！",
-        "en": "Tactile paving acts like a guiding line for people with visual impairment. Keeping it clear helps everyone walk safely!"
-      }
-    },
-    {
-      "id": "HUM-P2-06",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（接納與共融）／ MO DSEDJ 品德與公民小二（友善對待不同同學）",
-      "thinkingSkill": "包容多元文化與身體差異，實踐友善共融",
-      "visualEmoji": "🏫👦🏽👧🏻🦻 🤝",
-      "prompt": {
-        "zh-Hant": "班上面新嚟咗一位戴住助聽器嘅同學，有時聽得唔太清楚大家講嘢。小息時見到佢自己一個坐喺度，你會點做？",
-        "en": "A new classmate wears a hearing aid and sometimes misses fast speech. At recess, you see them sitting alone. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "班上面新嚟咗一位戴住助聽器嘅同學，有時聽唔太清楚大家講嘢。小息見到佢自己坐喺度，你會點做？",
-        "en": "A new classmate wears a hearing aid and sometimes misses fast talking. At recess, they are sitting alone. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "行埋去面對面微笑同佢打招呼，講嘢慢少少清楚啲，邀請佢一齊玩",
-          "企喺遠處大聲叫佢，睇下佢聽唔聽得到",
-          "因為怕麻煩，當見唔到走去另一邊玩",
-          "盯住佢問點解耳朵有個奇怪嘅機仔"
-        ],
-        "en": [
-          "Walk over, face them with a smile, speak clearly, and invite them to play together",
-          "Shout loudly from far away to test their hearing",
-          "Walk away so you don't have to slow down",
-          "Stare and ask why they have a strange device on their ear"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "面對面、放慢語速清楚講嘢，可以令戴助聽器嘅同學更容易明白同融入！每個人都有唔同需要，友善嘅邀請會令新同學好溫暖。",
-        "en": "Facing someone and speaking clearly helps a classmate with a hearing aid join in easily. A warm invitation makes everyone feel welcome!"
-      }
-    },
-    {
-      "id": "HUM-P2-07",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（緊急求助與社區安全）／ MO DSEDJ 常識小二（認識緊急救援電話）",
-      "thinkingSkill": "辨識緊急情況及正確使用 999 求助電話",
-      "visualEmoji": "📞9️⃣9️⃣9️⃣ 🚓🚒🚑",
-      "prompt": {
-        "zh-Hant": "喺香港同澳門，遇到火警、有人暈倒或者嚴重意外，應該打邊個緊急求助電話？同時要注意咩？",
-        "en": "In Hong Kong and Macau, which emergency phone number should you call for police, fire, or an ambulance, and what rule must we remember?"
-      },
-      "speechText": {
-        "zh-Hant": "喺香港同澳門，遇到火警、有人暈倒或者嚴重意外，應該打邊個緊急求助電話？同時要注意咩？",
-        "en": "In Hong Kong and Macau, what emergency number do we call for fire, police, or an ambulance, and what rule must we follow?"
-      },
-      "options": {
-        "zh-Hant": [
-          "打 123，講完即刻收線",
-          "打 999，得閒可以打去試下有人聽唔聽",
-          "打 999，並且只可以喺真正緊急情況先打，唔可以貪玩虛報",
-          "打 000，講錯地址都唔緊要"
-        ],
-        "en": [
-          "Call 123 and hang up right away",
-          "Call 999 anytime just to test if someone answers",
-          "Call 999 only in real emergencies, never as a prank",
-          "Call 000 and guess the address"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "香港同澳門嘅緊急求助電話都係 999！每一秒都關乎生命安全，所以絕對唔可以貪玩亂打，阻住真正需要救命嘅人。",
-        "en": "Both Hong Kong and Macau use 999 for emergencies. Never make prank calls, because every second matters for people in real danger!"
-      }
-    },
-    {
-      "id": "HUM-P2-08",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（防火與逃生常識）／ MO DSEDJ 常識小二（居家與大廈安全）",
-      "thinkingSkill": "掌握高樓火警逃生核心安全原則",
-      "visualEmoji": "🔥🚨 🏃‍♂️🪜 🚫🛗",
-      "prompt": {
-        "zh-Hant": "住喺大廈高層，突然火警鐘大響，走廊仲有少少煙。你跟住大人逃生時，點解絕對唔可以搭升降機（𨋢）？",
-        "en": "You live in a high-rise flat and the fire alarm rings. When escaping with an adult, why must you NEVER take the lift?"
-      },
-      "speechText": {
-        "zh-Hant": "住喺大廈高層，突然火警鐘大響，跟住大人逃生時，點解絕對唔可以搭升降機？",
-        "en": "When escaping a high-rise building during a fire alarm with an adult, why must you never take the lift?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為搭升降機會罰錢",
-          "因為消防員要用升降機上嚟搬家具",
-          "因為行樓梯可以順便做運動比賽",
-          "因為火警時可能會停電困住人，而且升降機井好易積聚濃煙"
-        ],
-        "en": [
-          "Because riding the lift costs extra money",
-          "Because firefighters use lifts to move furniture",
-          "Because stairs are meant for a running race",
-          "Because fire can cut power and trap people inside, and smoke fills the lift shaft"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "火警時好易停電令升降機困住人，而且升降機井好似煙囪咁容易吸滿濃煙！所以火警逃生一定要跟大人行防煙樓梯。",
-        "en": "A fire can cut electricity and trap you inside a lift, and thick smoke quickly fills lift shafts. Always use the fire stairs with an adult!"
-      }
-    },
-    {
-      "id": "HUM-P2-09",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（火警應變）／ MO DSEDJ 常識小二（火災自救常識）",
-      "thinkingSkill": "認識濃煙向上升嘅特性並採取低姿勢逃生",
-      "visualEmoji": "💨⬆️ 🙇‍♂️💦🧣",
-      "prompt": {
-        "zh-Hant": "如果走廊有濃煙需要穿過逃生，點樣保護自己呼吸同安全離開？",
-        "en": "If there is smoke in a hallway you need to cross to escape, how should you protect your breathing and move safely?"
-      },
-      "speechText": {
-        "zh-Hant": "如果走廊有濃煙需要穿過逃生，點樣保護自己呼吸同安全離開？",
-        "en": "If there is smoke in a hallway when escaping, how should you protect your breathing and move safely?"
-      },
-      "options": {
-        "zh-Hant": [
-          "挺直企高高大力吸氣跑出去",
-          "用濕毛巾掩住口鼻，彎低身靠近地面爬行逃生",
-          "跳起嚟揮動雙手撥開啲煙",
-          "返入房攞齊玩具同書包先走"
-        ],
-        "en": [
-          "Stand tall, take deep breaths, and sprint",
-          "Cover your nose and mouth with a wet cloth and stay low near the floor",
-          "Jump up and wave your hands to push the smoke away",
-          "Go back inside to pack all your toys and schoolbag first"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "熱空氣同濃煙會向上升，靠近地面嘅空氣比較清新少啲毒煙！用濕毛巾掩口鼻、彎低身快速離開，最安全有效。",
-        "en": "Hot smoke rises toward the ceiling, leaving cleaner air near the floor. Staying low with a wet cloth over your nose and mouth keeps you safer!"
-      }
-    },
-    {
-      "id": "HUM-P2-10",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（珍惜食物與綠色生活）／ MO DSEDJ 品德與公民小二（愛惜糧食）",
-      "thinkingSkill": "實踐「惜食」文化，按食量點餐不浪費",
-      "visualEmoji": "🍚🥢 😋👍 🚫🗑️",
-      "prompt": {
-        "zh-Hant": "同家人去茶餐廳或者酒樓食飯，你覺得自己今日唔係好肚餓，點餐時點做最惜食？",
-        "en": "At a local restaurant with your family, you are not very hungry today. What is the best way to avoid food waste?"
-      },
-      "speechText": {
-        "zh-Hant": "同家人去茶餐廳或者酒樓食飯，你今日唔係好肚餓，點餐時點做最惜食？",
-        "en": "At a restaurant with your family, you are not very hungry today. What is the best way to avoid wasting food?"
-      },
-      "options": {
-        "zh-Hant": [
-          "同家人講聲叫「少飯」或者一齊分嚟食，食幾多叫幾多",
-          "照叫一大碟，食剩就倒落垃圾桶",
-          "每款食物都叫晒返嚟影相先",
-          "專登將唔鍾意食嘅菜撥去檯底"
-        ],
-        "en": [
-          "Ask for less rice or share dishes with family, ordering only what you can finish",
-          "Order a huge plate anyway and throw away the rest",
-          "Order every dish on the menu just to take photos",
-          "Hide the vegetables you dislike under the table"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "每一粒米同每一道菜都係農夫同廚師辛苦種出嚟、煮出嚟！叫「少飯」或者同家人分食，食得晒就最環保惜食。",
-        "en": "Every grain of rice takes hard work to grow and cook. Asking for less rice or sharing dishes prevents unnecessary food waste!"
-      }
-    },
-    {
-      "id": "HUM-P2-11",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（減廢與環保生活）／ MO DSEDJ 常識小二（愛護環境）",
-      "thinkingSkill": "在日常生活中減少使用即棄塑膠",
-      "visualEmoji": "🛍️🌿 🥤♻️ 🆚 🛍️🧴",
-      "prompt": {
-        "zh-Hant": "週末同媽媽去超市買餸，點樣做可以支持香港同澳門減少塑膠垃圾嘅綠色生活？",
-        "en": "When going to the supermarket with Mum on the weekend, how can you support green living and reduce plastic waste?"
-      },
-      "speechText": {
-        "zh-Hant": "週末同媽媽去超市買餸，點樣做可以減少塑膠垃圾，支持綠色生活？",
-        "en": "When shopping at the supermarket with Mum, how can you cut down on plastic waste and live green?"
-      },
-      "options": {
-        "zh-Hant": [
-          "每買一個蘋果就用一個膠袋分開裝",
-          "每次都問收銀員攞多幾個膠袋返屋企",
-          "出門口前自備環保購物袋同水壺，減少用即棄膠袋同膠樽",
-          "將買返嚟嘅膠袋全部扔出街"
-        ],
-        "en": [
-          "Put each apple into a separate plastic bag",
-          "Ask the cashier for extra plastic bags every time",
-          "Bring reusable shopping bags and your own water bottle from home",
-          "Throw plastic bags onto the street outside"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "膠袋同膠樽好難喺大自然分解，會污染海洋同堆填區。自備環保袋同水壺，每日少用一個膠袋已經幫到地球好多！",
-        "en": "Plastic bags and bottles take centuries to break down and pollute our oceans. Bringing reusable bags and bottles makes a big difference!"
-      }
-    },
-    {
-      "id": "HUM-P2-12",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（節約資源）／ MO DSEDJ 品德與公民小二（節約水電）",
-      "thinkingSkill": "在家庭日常中養成節約水電習慣",
-      "visualEmoji": "🚿🧼 💡🔌 🌍💚",
-      "prompt": {
-        "zh-Hant": "喺屋企做邊一個小習慣，最能幫爸爸媽媽慳水慳電又愛護地球？",
-        "en": "Which daily habit at home best helps your family save water and electricity for the planet?"
-      },
-      "speechText": {
-        "zh-Hant": "喺屋企做邊一個小習慣，最能幫爸爸媽媽慳水慳電又愛護地球？",
-        "en": "Which daily habit at home best helps save water and electricity for our planet?"
-      },
-      "options": {
-        "zh-Hant": [
-          "抹完番梘洗手時一直長開水喉沖水",
-          "離開客廳成個鐘都唔關燈同風扇",
-          "大熱天時開住冷氣再打開全部窗戶",
-          "搽番梘搓手時暫時關水喉，離開無人嘅房間順手熄燈"
-        ],
-        "en": [
-          "Leave the tap running full blast while lathering soap",
-          "Leave lights and fans on when leaving a room for an hour",
-          "Turn on the air conditioner with all windows wide open",
-          "Turn off the tap while soaping your hands and switch off lights when leaving an empty room"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "搓手 20 秒嗰陣先關水喉、無人用房間就熄燈，呢兩個簡單動作每日都可以慳返好多清潔食水同電力！",
-        "en": "Turning off the tap while scrubbing with soap and switching off lights in empty rooms saves huge amounts of clean water and energy every day!"
-      }
-    },
-    {
-      "id": "HUM-P2-13",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（交通安全）／ MO DSEDJ 常識小二（遵守交通規則）",
-      "thinkingSkill": "準確判斷行人過路燈號並做安全決定",
-      "visualEmoji": "🚦🟢💨 ✋👀🚗",
-      "prompt": {
-        "zh-Hant": "返學行到斑馬線交通燈前，綠色公仔已經開始一閃一閃，對面馬路校巴仲等緊你。呢個時候應該點做？",
-        "en": "At a pedestrian crossing on the way to school, the green man starts flashing while your school bus waits across the road. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "返學行到交通燈前，綠色公仔開始一閃一閃，但未開始過馬路。呢個時候應該點做？",
-        "en": "At a traffic crossing, the green man starts flashing before you step off the pavement. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "用盡全力跑過馬路趕上綠燈尾",
-          "企喺行人路安全位置停低，等下一個穩定綠色公仔先過馬路",
-          "唔理紅綠燈，跟住前面大人衝過去",
-          "行出馬路揮手叫全部車停低"
-        ],
-        "en": [
-          "Sprint as fast as you can to beat the light",
-          "Stop safely on the pavement and wait for the next steady green man",
-          "Ignore the signal and follow any rushing adult",
-          "Step onto the road and wave at cars to stop"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「閃動綠燈」代表就快轉紅燈，如果未開始過馬路就千祈唔好衝！安全比快幾秒鐘重要得多，等下一輪綠燈先最穩陣。",
-        "en": "A flashing green man means red is coming soon. Never start crossing on a flashing light—waiting safely for the next cycle protects your life!"
-      }
-    },
-    {
-      "id": "HUM-P2-14",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（乘搭公共交通工具禮儀）／ MO DSEDJ 品德與公民小二（公德心與禮讓）",
-      "thinkingSkill": "在公共交通工具實踐讓座與體諒他人",
-      "visualEmoji": "🚇💺 👵🤰🩼 🤝",
-      "prompt": {
-        "zh-Hant": "搭港鐵或者澳門巴士時，你坐喺關愛座，見到一位撐住拐杖嘅公公上車。以下邊個做法最有禮貌又有同理心？",
-        "en": "You are sitting in a priority seat on the MTR or Macau bus when an elderly grandfather using a walking stick boards. What is the kindest response?"
-      },
-      "speechText": {
-        "zh-Hant": "搭港鐵或者澳門巴士時，你坐喺關愛座，見到一位撐住拐杖嘅公公上車，點做最有禮貌？",
-        "en": "On the MTR or bus, you are in a priority seat when a grandfather with a walking stick gets on. What is the kindest thing to do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "即刻起身微笑讓座，並扶實扶手企穩",
-          "合埋雙眼扮瞓覺唔使起身",
-          "叫公公行去車尾睇下有無位",
-          "同公公講小朋友都要坐位"
-        ],
-        "en": [
-          "Stand up right away, offer the seat with a smile, and hold the handrail",
-          "Close your eyes and pretend to be asleep",
-          "Tell him to walk to the back of the bus to look",
-          "Tell him kids need seats too"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "關愛座係留畀長者、孕婦、傷健人士同有需要嘅乘客。主動讓座比公公，同時自己扶穩扶手，係一個又安全又有愛心嘅小公民表現！",
-        "en": "Priority seats are for elderly, pregnant, injured, or needy passengers. Offering your seat politely while holding a handrail is kind and safe!"
-      }
-    },
-    {
-      "id": "HUM-P2-15",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（愛護社區環境與動物）／ MO DSEDJ 常識小二（與自然和諧相處）",
-      "thinkingSkill": "理解為何不應餵飼野生動物以保護生態安全",
-      "visualEmoji": "🐒🕊️ 🚫🍞 🌳",
-      "prompt": {
-        "zh-Hant": "去香港郊野公園或者澳門公園行山時，見到有告示牌寫住「切勿餵飼野生動物」。點解唔可以餵麵包畀野鴿或者馬騮食？",
-        "en": "In Hong Kong country parks or Macau parks, signs say 'Do Not Feed Wild Animals'. Why shouldn't we feed bread to wild pigeons or monkeys?"
-      },
-      "speechText": {
-        "zh-Hant": "去公園或者郊野公園見到告示牌寫住切勿餵飼野生動物。點解唔可以餵麵包畀野鴿或者馬騮食？",
-        "en": "At parks, signs say do not feed wild animals. Why shouldn't we feed bread to wild pigeons or monkeys?"
-      },
-      "options": {
-        "zh-Hant": [
-          "因為野生動物唔鍾意食麵包",
-          "因為公園想自己留返啲麵包賣",
-          "因為人類食物會令野生動物病倒，亦會令佢哋唔再自己搵食甚至搶人食物",
-          "因為餵動物會令公園啲樹枯死"
-        ],
-        "en": [
-          "Because wild animals hate the taste of bread",
-          "Because parks want to sell the bread instead",
-          "Because human food can make them sick and cause them to lose natural foraging skills or snatch food from people",
-          "Because feeding animals dries up the park trees"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "真正愛護野生動物，係由遠處欣賞、唔好打擾！人類食物高油高鹽會令動物生病，仲會令佢哋習慣向遊客搶食物而發生危險。",
-        "en": "True care for wildlife means admiring them from a safe distance. Human food makes them sick and teaches them to snatch bags from visitors!"
-      }
-    },
-    {
-      "id": "HUM-P2-16",
-      "tier": "basic",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（誠實與承擔）／ MO DSEDJ 品德與公民小二（誠實認錯）",
-      "thinkingSkill": "做錯事後勇於承擔責任與真誠道歉",
-      "visualEmoji": "💦📖 🙇‍♂️🧻 🤝",
-      "prompt": {
-        "zh-Hant": "課室行路時你唔小心撞跌咗同學嘅水樽，整濕晒佢張手工紙。同學轉身望過嚟，你應該點做？",
-        "en": "While walking in class, you accidentally knock over a classmate's water bottle and soak their craft paper. They turn around. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "課室行路時你唔小心撞跌咗同學嘅水樽，整濕晒佢張手工紙。你應該點做？",
-        "en": "You accidentally knock over a classmate's water bottle and wet their craft paper. What should you do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "話係個水樽擺得唔好唔關我事",
-          "即刻跑返座位扮做功課",
-          "大聲笑佢張手工紙變咗地圖",
-          "真誠講「對唔住，我唔小心撞跌咗」，即刻攞紙巾幫佢抹乾同搵老師幫手"
-        ],
-        "en": [
-          "Blame them for putting the bottle near the edge",
-          "Run back to your seat and pretend nothing happened",
-          "Laugh loudly that their paper looks funny",
-          "Say 'Sorry, it was an accident,' help wipe it dry with tissues, and ask the teacher for new paper"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "人人都會有唔小心犯錯嘅時候，勇於認錯講「對唔住」，再主動幫手補救，先至係負責任同受人歡迎嘅好同學！",
-        "en": "Everyone makes mistakes by accident. Owning up honestly, saying sorry, and helping fix the mess shows true responsibility!"
-      }
-    },
-    {
-      "id": "HUM-P2-17",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（期末綜合應用：消費計劃與儲蓄）／ MO DSEDJ 品德與公民小二（合理分配零用錢）",
-      "thinkingSkill": "多步理財規劃：優先滿足需要並計算剩餘儲蓄",
-      "visualEmoji": "💵2️⃣0️⃣ ➡️ 📐1️⃣2️⃣ + 🐷8️⃣",
-      "prompt": {
-        "zh-Hant": "你今個星期有 $20 零用錢。聽日數學堂一定要帶一套 $12 嘅間尺，而你同時好想買一本 $15 嘅貼紙簿。以下邊個計劃最聰明又合理？",
-        "en": "You have $20 pocket money this week. You need a $12 ruler set for maths class tomorrow, and you also want a $15 sticker book. Which plan is smartest?"
-      },
-      "speechText": {
-        "zh-Hant": "你今個星期有二十元零用錢。聽日數學堂一定要買一套十二元嘅間尺，同時好想買一本十五元嘅貼紙簿。邊個計劃最聰明？",
-        "en": "You have twenty dollars this week. You need a twelve-dollar ruler set for class tomorrow, and you also want a fifteen-dollar sticker book. Which plan is smartest?"
-      },
-      "options": {
-        "zh-Hant": [
-          "買咗 $15 貼紙簿先，叫老師聽日借尺畀你",
-          "用晒 $20 買零食，兩樣都唔買",
-          "先買 $12 嘅間尺解決上堂「需要」，將剩低嘅 $8 儲入錢罌，儲多一星期就買到貼紙簿",
-          "問朋友借 $7 即刻買晒兩樣"
-        ],
-        "en": [
-          "Buy the $15 sticker book first and ask the teacher for a spare ruler",
-          "Spend all $20 on snacks instead of either item",
-          "Buy the $12 ruler set first to meet your need, and save the remaining $8 toward the sticker book next week",
-          "Borrow $7 from a friend to buy both right away"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "有 $20 唔夠同時買 $12 加 $15（共 $27），所以先解決急用嘅「需要」$12 間尺，再將剩餘 $8 儲起，唔使借錢好快就可以擁有貼紙簿！",
-        "en": "$12 plus $15 is $27, which is more than $20. Meeting your urgent need first ($12) and saving the $8 left over lets you buy the sticker book soon without borrowing!"
-      }
-    },
-    {
-      "id": "HUM-P2-18",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（期末綜合應用：同理心與共融難題）／ MO DSEDJ 品德與公民小二（互助關愛）",
-      "thinkingSkill": "面對同伴行動不便時主動調適規則達致共融",
-      "visualEmoji": "🩹🦵 🏀🏃‍♀️ 🆚 🤝🎲",
-      "prompt": {
-        "zh-Hant": "小息時你同一班朋友想玩追逐捉人遊戲，但好朋友子晴腳部整傷打緊石膏唔跑得，睇住大家玩好似好失落。點做先可以令每個人都開心參與？",
-        "en": "At recess, your friends want to play fast tag, but your close friend Tsz-ching has a cast on her leg and cannot run. She looks left out. How can everyone enjoy recess together?"
-      },
-      "speechText": {
-        "zh-Hant": "小息時大家想玩捉人遊戲，但好朋友子晴隻腳打緊石膏唔跑得，睇起上嚟好失落。點做先可以令每個人都開心參與？",
-        "en": "At recess, friends want to play tag, but Tsz-ching has a leg cast and cannot run. She looks sad watching alone. How can everyone be included?"
-      },
-      "options": {
-        "zh-Hant": [
-          "提議一齊玩輪流做「裁判／計時員」或者改玩坐喺度都玩到嘅傳球、估謎語遊戲，等子晴一齊開心玩",
-          "叫子晴自己返課室睇書，我哋照跑照玩",
-          "逼子晴行快少少一齊追人",
-          "全班都唔玩，齊齊坐喺操場發呆"
-        ],
-        "en": [
-          "Suggest adding a fun referee/timer role or switching to a seated group game like pass-the-ball or riddles so Tsz-ching can join in",
-          "Tell Tsz-ching to go back to the classroom alone",
-          "Tell Tsz-ching to hop faster and chase people anyway",
-          "Make everyone sit quietly and play nothing at all"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "真正嘅同理心係諗辦法「一齊玩」！改少少遊戲玩法或者設特別角色，就可以令受傷嘅朋友唔覺得孤單，大家一齊享受到小息樂趣。",
-        "en": "Real empathy means finding a way to include everyone! Adjusting the game or adding a special role keeps your injured friend happy and part of the team."
-      }
-    },
-    {
-      "id": "HUM-P2-19",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（期末綜合應用：火警逃生與求助順序）／ MO DSEDJ 常識小二（安全應變判斷）",
-      "thinkingSkill": "綜合分析火警情境並排列正確逃生步驟",
-      "visualEmoji": "🔥👃💨 🗣️👨👩 ➡️ 🪜🏃 ➡️ 📞999",
-      "prompt": {
-        "zh-Hant": "喺屋企突然聞到廚房有好大陣焦味仲見到冒煙，爸爸喺客廳睇唔到。你應該點樣按順序應變先至最安全？",
-        "en": "At home, you suddenly smell burning and see smoke coming from the kitchen while Dad is in the living room. What is the safest sequence of actions?"
-      },
-      "speechText": {
-        "zh-Hant": "喺屋企突然聞到廚房有焦味仲冒煙，爸爸喺客廳睇唔到。你應該點樣按順序應變先最安全？",
-        "en": "At home, you smell burning and see smoke from the kitchen while Dad is in the living room. What is the safest order of actions?"
-      },
-      "options": {
-        "zh-Hant": [
-          "自己搵杯水淋落去，然後搭升降機落樓下公園玩",
-          "即刻匿入衣櫃入面等煙散",
-          "返入房攞齊玩具先再叫爸爸",
-          "即刻大聲通知爸爸，跟住大人行防煙樓梯逃生（絕不搭𨋢），去到安全空曠地方先打 999 求助"
-        ],
-        "en": [
-          "Throw a cup of water yourself and take the lift down to the park",
-          "Hide inside a wardrobe until the smoke disappears",
-          "Pack your toys in your bedroom before telling Dad",
-          "Alert Dad right away, escape via the stairs with him (never the lift), and call 999 once safely outside"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "遇到火警一定要即刻通知大人，千祈唔好自己處理或返房執嘢；同大人行樓梯離開大廈去到安全地點先再打 999 報警，每一秒都以性命安全為先！",
-        "en": "Always alert an adult immediately, never try to fight a fire alone or stop for toys. Leave via the stairs—never the lift—and call 999 from a safe spot outside!"
-      }
-    },
-    {
-      "id": "HUM-P2-20",
-      "tier": "bonus",
-      "subject": "humanities",
-      "grade": "P2",
-      "gradeLabel": {
-        "zh-Hant": "P2（小二・7歲）",
-        "en": "P2 / Grade 2 (Age 7)"
-      },
-      "curriculumStandard": "HK EDB 小學人文 P2（期末綜合應用：惜食環保與關懷）／ MO DSEDJ 品德與公民小二（綠色生活實踐）",
-      "thinkingSkill": "面對未食用食物時作出衛生、環保且關愛他人的決定",
-      "visualEmoji": "🍎🍎🍪📦 🤔 🆚 🗑️",
-      "prompt": {
-        "zh-Hant": "學校旅行結束準備返校巴，你書包仲剩低兩個完全未咬過、洗乾淨嘅蘋果同一包未開封餅乾。有同學話「掉晒入垃圾桶啦，書包輕啲！」，你會點處理？",
-        "en": "After a school picnic, you still have two clean untouched apples and an unopened packet of biscuits. A friend says, 'Throw them in the bin so your bag is lighter!' What is the best choice?"
-      },
-      "speechText": {
-        "zh-Hant": "學校旅行結束準備上校巴，你仲剩低兩個完全未咬過嘅蘋果同一包未開封餅乾。同學叫你掉晒落垃圾桶，你會點處理？",
-        "en": "After a school picnic, you have two untouched apples and an unopened biscuit pack left. A friend tells you to bin them. What is the best choice?"
-      },
-      "options": {
-        "zh-Hant": [
-          "照掉入垃圾桶，反正老師睇唔到",
-          "保留好食物，問下有冇未食飽嘅同學想一齊分享，或者帶返屋企留待聽日食，避免浪費食物",
-          "將蘋果扔去草叢話當做肥料",
-          "明知食唔落都強迫自己一啖吞晒佢"
-        ],
-        "en": [
-          "Throw them in the bin when the teacher isn't looking",
-          "Keep the clean, sealed food to share with hungry classmates or bring home for tomorrow so nothing is wasted",
-          "Toss the apples into the bushes as 'fertilizer'",
-          "Force yourself to stuff everything down even when full"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "未食過又包裝好嘅食物非常寶貴！唔好為咗輕少少就掉入垃圾桶，分享畀有需要嘅同學或者帶返屋企第二日食，先係愛惜食物、愛護地球嘅好榜樣。",
-        "en": "Clean, untouched food is precious! Never bin good food just to carry less—sharing it safely or saving it at home for tomorrow respects both farmers and the Earth."
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "humanities",
+    "subjectName":  {
+                        "zh-Hant":  "人文與生活",
+                        "en":  "Humanities \u0026 Life"
+                    },
+    "grade":  "P2",
+    "level":  2,
+    "age":  7,
+    "curriculumScope":  "香港 EDB 2025/26《小學人文》課程（小二）＆ 澳門 DSEDJ《基本學力要求》品德與公民／常識（小二）",
+    "questions":  [
+                      {
+                          "id":  "HUM-P2-01",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（理財與需要／想要）／ MO DSEDJ 品德與公民小二（節儉與消費選擇）",
+                          "thinkingSkill":  "分辨生活「需要」與「想要」，作出精明消費決定",
+                          "visualEmoji":  "✏️📐 🆚 🎁🧸",
+                          "prompt":  {
+                                         "zh-Hant":  "聽日要測驗，你嘅鉛筆全部斷晒，但經過文具店時見到好靚嘅限量版盲盒。零用錢只夠買一樣，你應該點揀？",
+                                         "en":  "You have a test tomorrow and all your pencils are broken, but you spot a cute blind-box toy at the shop. You only have enough pocket money for one item. What should you buy?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "聽日要測驗，你嘅鉛筆全部斷晒，但經過文具店時見到好靚嘅盲盒。零用錢只夠買一樣，你應該點揀？",
+                                             "en":  "You have a test tomorrow and all your pencils are broken, but you see a cute blind-box toy. With enough money for just one item, what should you choose?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "買盲盒先，測驗再問同學借鉛筆",
+                                                          "優先買鉛筆，因為鉛筆係學習「需要」，盲盒只係「想要」",
+                                                          "兩樣都唔買，留喺屋企唔返學",
+                                                          "喊住叫店員送一個盲盒畀自己"
+                                                      ],
+                                          "en":  [
+                                                     "Buy the blind box and borrow a pencil tomorrow",
+                                                     "Buy pencils first, because pencils are a need while the toy is a want",
+                                                     "Buy neither and skip the test at home",
+                                                     "Cry until the shopkeeper gives you the toy for free"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "鉛筆係上堂同測驗必需嘅「需要」，而盲盒係令我哋開心但唔急住用嘅「想要」。學識先買「需要」，係精明小理財家嘅第一步！",
+                                              "en":  "Pencils are a need for your test, while the toy is a want. Choosing needs before wants is the smart first step in managing money!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-02",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（儲蓄習慣）／ MO DSEDJ 品德與公民小二（養成儲蓄美德）",
+                          "thinkingSkill":  "制定儲蓄目標與延遲滿足",
+                          "visualEmoji":  "🐷🪙 ➡️ 📚✨",
+                          "prompt":  {
+                                         "zh-Hant":  "小樂好想買一本 $40 嘅恐龍百科全書，但佢而家只有 $15 零用錢。點做先可以最健康又順利買到心愛嘅書？",
+                                         "en":  "Lok wants a $40 dinosaur book, but he only has $15 right now. What is the healthiest and smartest way to get the book?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小樂好想買一本四十元嘅恐龍書，但而家只有十五元零用錢。點做先可以順利買到心愛嘅書？",
+                                             "en":  "Lok wants a forty-dollar dinosaur book, but he only has fifteen dollars now. What is the smartest way for him to get it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "每日問唔同親戚拎錢湊數",
+                                                          "立即買一堆 $5 嘅零食安慰自己",
+                                                          "將每星期剩低嘅零用錢放入錢罌儲起，忍住唔買唔必要嘅零食",
+                                                          "趁同學唔為意拎佢本故事書返屋企"
+                                                      ],
+                                          "en":  [
+                                                     "Ask different relatives for money every day",
+                                                     "Spend the $15 right away on snacks to feel better",
+                                                     "Save leftover weekly pocket money in a piggy bank and skip extra snacks",
+                                                     "Take a classmate\u0027s book home without asking"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "慢慢將零用錢儲入錢罌、忍住少買零食，好快就會儲夠 $40！靠自己儲錢買到心愛嘅書，仲會特別有成功感添！",
+                                              "en":  "Saving your allowance step by step in a piggy bank helps you reach $40 soon, and earning it yourself feels extra proud!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-03",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（合理消費）／ MO DSEDJ 常識小二（日常生活與購物）",
+                          "thinkingSkill":  "避免重複購買與評估物品實用性",
+                          "visualEmoji":  "🧴🎒 🛒 💸",
+                          "prompt":  {
+                                         "zh-Hant":  "你屋企已經有 3 個好新淨又用到嘅水壺，行街時見到另一個印有卡通人物嘅水壺做減價，點樣做最唔會浪費金錢同資源？",
+                                         "en":  "You already have three clean, working water bottles at home. At a shop, you see another cartoon water bottle on sale. What is the wisest choice?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企已經有三個好新淨嘅水壺，行街時見到另一個卡通水壺做減價，點樣做最唔會浪費金錢同資源？",
+                                             "en":  "You already have three good water bottles at home, and you see a cartoon bottle on sale. What is the wisest choice so you do not waste money or things?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "唔買啦！雖然平咗，但屋企已經夠用，買多一個只會擺喺度浪費",
+                                                          "既然有減價就一定要買，唔買就蝕底",
+                                                          "買返嚟掉咗屋企舊嗰三個",
+                                                          "買完返去再問媽媽攞錢補返"
+                                                      ],
+                                          "en":  [
+                                                     "Skip buying it—even on sale, you already have enough at home",
+                                                     "Buy it immediately because anything on sale is a must-buy",
+                                                     "Buy it and throw away the three good ones at home",
+                                                     "Buy it and ask Mum to pay you back later"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "「減價」唔代表「需要」。屋企已經有夠用嘅水壺，唔買多餘嘅嘢既可以慳錢，又可以減少浪費地球資源！",
+                                              "en":  "Being on sale does not make something a need. Skipping things you already have saves money and protects the Earth!"
+                                          },
+                          "visualImage":  "assets/questions/supermarket_sale.jpg"
+                      },
+                      {
+                          "id":  "HUM-P2-04",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（關愛傷健人士）／ MO DSEDJ 品德與公民小二（尊重與關懷不同需要的人）",
+                          "thinkingSkill":  "認識無障礙設施並尊重視障人士",
+                          "visualEmoji":  "🛗🔘 ⠿ 🦯",
+                          "prompt":  {
+                                         "zh-Hant":  "搭港鐵或者商場升降機時，會見到樓層掣旁邊有一粒粒凸起嘅「點字」。呢啲點字有咩用途，我哋應該點對待？",
+                                         "en":  "In MTR stations or mall lifts, you can see raised dots called Braille next to the buttons. Who are they for, and how should we treat them?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "搭港鐵或者商場升降機時，會見到樓層掣旁邊有一粒粒凸起嘅點字。呢啲點字有咩用途，我哋應該點對待？",
+                                             "en":  "In lifts at MTR stations or malls, there are raised Braille dots beside the buttons. What are they for, and how should we treat them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "係裝飾圖案，可以用手指刮走佢",
+                                                          "係畀小朋友玩估數字遊戲嘅",
+                                                          "係防止大人按錯掣嘅防滑膠",
+                                                          "係幫助視障人士用手指摸到樓層數字，絕對唔可以貼貼紙或刮花"
+                                                      ],
+                                          "en":  [
+                                                     "They are decorations you can scratch off",
+                                                     "They are a guessing game for children",
+                                                     "They are anti-slip bumps for adults",
+                                                     "They help people with visual impairment read floors by touch, so never stick anything over or damage them"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "凸字點字係視障人士獨立生活好重要嘅幫手，佢哋靠雙手觸摸分辨樓層，所以我哋要好好愛護呢啲無障礙設施！",
+                                              "en":  "Braille dots help people with visual impairment read buttons independently by touch, so we must protect and never cover or damage them."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-05",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（社區無障礙設施）／ MO DSEDJ 品德與公民小二（愛護公共設施）",
+                          "thinkingSkill":  "理解觸覺引路徑功能並實踐同理心",
+                          "visualEmoji":  "🟨🦶🦯 🚫🚲",
+                          "prompt":  {
+                                         "zh-Hant":  "香港同澳門行人路上有黃色一條條或者一粒粒凸起嘅「觸覺引路徑」。點解我哋唔可以將單車或者雜物擺喺上面？",
+                                         "en":  "Pavements in Hong Kong and Macau have yellow bumpy tactile paving strips. Why must we never park bikes or leave bags on them?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港同澳門行人路上有黃色凸起嘅觸覺引路徑。點解我哋唔可以將單車或者雜物擺喺上面？",
+                                             "en":  "Pavements in Hong Kong and Macau have yellow bumpy tactile paving paths. Why should we never leave bikes or bags on top of them?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為黃色磚好易整污糟鞋底",
+                                                          "因為視障人士靠腳底同盲杖跟住引路徑行，擺雜物會令佢哋撞親受傷",
+                                                          "因為嗰度係專為滑板車設計嘅賽道",
+                                                          "因為行上去會令磚塊即刻裂開"
+                                                      ],
+                                          "en":  [
+                                                     "Because yellow tiles make your shoes dirty",
+                                                     "Because people with visual impairment follow them with their feet and white canes, and obstacles can make them trip",
+                                                     "Because they are special lanes for scooters",
+                                                     "Because standing on them breaks the tiles"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "觸覺引路徑就好似視障人士嘅「隱形導盲線」，保持路徑暢通，先至可以令每位街坊都安全出行！",
+                                              "en":  "Tactile paving acts like a guiding line for people with visual impairment. Keeping it clear helps everyone walk safely!"
+                                          },
+                          "visualImage":  "assets/questions/tactile_paving.jpg"
+                      },
+                      {
+                          "id":  "HUM-P2-06",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（接納與共融）／ MO DSEDJ 品德與公民小二（友善對待不同同學）",
+                          "thinkingSkill":  "包容多元文化與身體差異，實踐友善共融",
+                          "visualEmoji":  "🏫👦🏽👧🏻🦻 🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "班上面新嚟咗一位戴住助聽器嘅同學，有時聽得唔太清楚大家講嘢。小息時見到佢自己一個坐喺度，你會點做？",
+                                         "en":  "A new classmate wears a hearing aid and sometimes misses fast speech. At recess, you see them sitting alone. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "班上面新嚟咗一位戴住助聽器嘅同學，有時聽唔太清楚大家講嘢。小息見到佢自己坐喺度，你會點做？",
+                                             "en":  "A new classmate wears a hearing aid and sometimes misses fast talking. At recess, they are sitting alone. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "行埋去面對面微笑同佢打招呼，講嘢慢少少清楚啲，邀請佢一齊玩",
+                                                          "企喺遠處大聲叫佢，睇下佢聽唔聽得到",
+                                                          "因為怕麻煩，當見唔到走去另一邊玩",
+                                                          "盯住佢問點解耳朵有個奇怪嘅機仔"
+                                                      ],
+                                          "en":  [
+                                                     "Walk over, face them with a smile, speak clearly, and invite them to play together",
+                                                     "Shout loudly from far away to test their hearing",
+                                                     "Walk away so you don\u0027t have to slow down",
+                                                     "Stare and ask why they have a strange device on their ear"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "面對面、放慢語速清楚講嘢，可以令戴助聽器嘅同學更容易明白同融入！每個人都有唔同需要，友善嘅邀請會令新同學好溫暖。",
+                                              "en":  "Facing someone and speaking clearly helps a classmate with a hearing aid join in easily. A warm invitation makes everyone feel welcome!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-07",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（緊急求助與社區安全）／ MO DSEDJ 常識小二（認識緊急救援電話）",
+                          "thinkingSkill":  "辨識緊急情況及正確使用 999 求助電話",
+                          "visualEmoji":  "📞9️⃣9️⃣9️⃣ 🚓🚒🚑",
+                          "prompt":  {
+                                         "zh-Hant":  "喺香港同澳門，遇到火警、有人暈倒或者嚴重意外，應該打邊個緊急求助電話？同時要注意咩？",
+                                         "en":  "In Hong Kong and Macau, which emergency phone number should you call for police, fire, or an ambulance, and what rule must we remember?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺香港同澳門，遇到火警、有人暈倒或者嚴重意外，應該打邊個緊急求助電話？同時要注意咩？",
+                                             "en":  "In Hong Kong and Macau, what emergency number do we call for fire, police, or an ambulance, and what rule must we follow?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "打 123，講完即刻收線",
+                                                          "打 999，得閒可以打去試下有人聽唔聽",
+                                                          "打 999，並且只可以喺真正緊急情況先打，唔可以貪玩虛報",
+                                                          "打 000，講錯地址都唔緊要"
+                                                      ],
+                                          "en":  [
+                                                     "Call 123 and hang up right away",
+                                                     "Call 999 anytime just to test if someone answers",
+                                                     "Call 999 only in real emergencies, never as a prank",
+                                                     "Call 000 and guess the address"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "香港同澳門嘅緊急求助電話都係 999！每一秒都關乎生命安全，所以絕對唔可以貪玩亂打，阻住真正需要救命嘅人。",
+                                              "en":  "Both Hong Kong and Macau use 999 for emergencies. Never make prank calls, because every second matters for people in real danger!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-08",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（防火與逃生常識）／ MO DSEDJ 常識小二（居家與大廈安全）",
+                          "thinkingSkill":  "掌握高樓火警逃生核心安全原則",
+                          "visualEmoji":  "🔥🚨 🏃‍♂️🪜 🚫🛗",
+                          "prompt":  {
+                                         "zh-Hant":  "住喺大廈高層，突然火警鐘大響，走廊仲有少少煙。你跟住大人逃生時，點解絕對唔可以搭升降機（𨋢）？",
+                                         "en":  "You live in a high-rise flat and the fire alarm rings. When escaping with an adult, why must you NEVER take the lift?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "住喺大廈高層，突然火警鐘大響，跟住大人逃生時，點解絕對唔可以搭升降機？",
+                                             "en":  "When escaping a high-rise building during a fire alarm with an adult, why must you never take the lift?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為搭升降機會罰錢",
+                                                          "因為消防員要用升降機上嚟搬家具",
+                                                          "因為行樓梯可以順便做運動比賽",
+                                                          "因為火警時可能會停電困住人，而且升降機井好易積聚濃煙"
+                                                      ],
+                                          "en":  [
+                                                     "Because riding the lift costs extra money",
+                                                     "Because firefighters use lifts to move furniture",
+                                                     "Because stairs are meant for a running race",
+                                                     "Because fire can cut power and trap people inside, and smoke fills the lift shaft"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "火警時好易停電令升降機困住人，而且升降機井好似煙囪咁容易吸滿濃煙！所以火警逃生一定要跟大人行防煙樓梯。",
+                                              "en":  "A fire can cut electricity and trap you inside a lift, and thick smoke quickly fills lift shafts. Always use the fire stairs with an adult!"
+                                          },
+                          "visualImage":  "assets/questions/fire_stairs_not_lift.jpg"
+                      },
+                      {
+                          "id":  "HUM-P2-09",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（火警應變）／ MO DSEDJ 常識小二（火災自救常識）",
+                          "thinkingSkill":  "認識濃煙向上升嘅特性並採取低姿勢逃生",
+                          "visualEmoji":  "💨⬆️ 🙇‍♂️💦🧣",
+                          "prompt":  {
+                                         "zh-Hant":  "如果走廊有濃煙需要穿過逃生，點樣保護自己呼吸同安全離開？",
+                                         "en":  "If there is smoke in a hallway you need to cross to escape, how should you protect your breathing and move safely?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "如果走廊有濃煙需要穿過逃生，點樣保護自己呼吸同安全離開？",
+                                             "en":  "If there is smoke in a hallway when escaping, how should you protect your breathing and move safely?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "挺直企高高大力吸氣跑出去",
+                                                          "用濕毛巾掩住口鼻，彎低身靠近地面爬行逃生",
+                                                          "跳起嚟揮動雙手撥開啲煙",
+                                                          "返入房攞齊玩具同書包先走"
+                                                      ],
+                                          "en":  [
+                                                     "Stand tall, take deep breaths, and sprint",
+                                                     "Cover your nose and mouth with a wet cloth and stay low near the floor",
+                                                     "Jump up and wave your hands to push the smoke away",
+                                                     "Go back inside to pack all your toys and schoolbag first"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "熱空氣同濃煙會向上升，靠近地面嘅空氣比較清新少啲毒煙！用濕毛巾掩口鼻、彎低身快速離開，最安全有效。",
+                                              "en":  "Hot smoke rises toward the ceiling, leaving cleaner air near the floor. Staying low with a wet cloth over your nose and mouth keeps you safer!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-10",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（珍惜食物與綠色生活）／ MO DSEDJ 品德與公民小二（愛惜糧食）",
+                          "thinkingSkill":  "實踐「惜食」文化，按食量點餐不浪費",
+                          "visualEmoji":  "🍚🥢 😋👍 🚫🗑️",
+                          "prompt":  {
+                                         "zh-Hant":  "同家人去茶餐廳或者酒樓食飯，你覺得自己今日唔係好肚餓，點餐時點做最惜食？",
+                                         "en":  "At a local restaurant with your family, you are not very hungry today. What is the best way to avoid food waste?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "同家人去茶餐廳或者酒樓食飯，你今日唔係好肚餓，點餐時點做最惜食？",
+                                             "en":  "At a restaurant with your family, you are not very hungry today. What is the best way to avoid wasting food?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "同家人講聲叫「少飯」或者一齊分嚟食，食幾多叫幾多",
+                                                          "照叫一大碟，食剩就倒落垃圾桶",
+                                                          "每款食物都叫晒返嚟影相先",
+                                                          "專登將唔鍾意食嘅菜撥去檯底"
+                                                      ],
+                                          "en":  [
+                                                     "Ask for less rice or share dishes with family, ordering only what you can finish",
+                                                     "Order a huge plate anyway and throw away the rest",
+                                                     "Order every dish on the menu just to take photos",
+                                                     "Hide the vegetables you dislike under the table"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "每一粒米同每一道菜都係農夫同廚師辛苦種出嚟、煮出嚟！叫「少飯」或者同家人分食，食得晒就最環保惜食。",
+                                              "en":  "Every grain of rice takes hard work to grow and cook. Asking for less rice or sharing dishes prevents unnecessary food waste!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-11",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（減廢與環保生活）／ MO DSEDJ 常識小二（愛護環境）",
+                          "thinkingSkill":  "在日常生活中減少使用即棄塑膠",
+                          "visualEmoji":  "🛍️🌿 🥤♻️ 🆚 🛍️🧴",
+                          "prompt":  {
+                                         "zh-Hant":  "週末同媽媽去超市買餸，點樣做可以支持香港同澳門減少塑膠垃圾嘅綠色生活？",
+                                         "en":  "When going to the supermarket with Mum on the weekend, how can you support green living and reduce plastic waste?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "週末同媽媽去超市買餸，點樣做可以減少塑膠垃圾，支持綠色生活？",
+                                             "en":  "When shopping at the supermarket with Mum, how can you cut down on plastic waste and live green?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "每買一個蘋果就用一個膠袋分開裝",
+                                                          "每次都問收銀員攞多幾個膠袋返屋企",
+                                                          "出門口前自備環保購物袋同水壺，減少用即棄膠袋同膠樽",
+                                                          "將買返嚟嘅膠袋全部扔出街"
+                                                      ],
+                                          "en":  [
+                                                     "Put each apple into a separate plastic bag",
+                                                     "Ask the cashier for extra plastic bags every time",
+                                                     "Bring reusable shopping bags and your own water bottle from home",
+                                                     "Throw plastic bags onto the street outside"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "膠袋同膠樽好難喺大自然分解，會污染海洋同堆填區。自備環保袋同水壺，每日少用一個膠袋已經幫到地球好多！",
+                                              "en":  "Plastic bags and bottles take centuries to break down and pollute our oceans. Bringing reusable bags and bottles makes a big difference!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-12",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（節約資源）／ MO DSEDJ 品德與公民小二（節約水電）",
+                          "thinkingSkill":  "在家庭日常中養成節約水電習慣",
+                          "visualEmoji":  "🚿🧼 💡🔌 🌍💚",
+                          "prompt":  {
+                                         "zh-Hant":  "喺屋企做邊一個小習慣，最能幫爸爸媽媽慳水慳電又愛護地球？",
+                                         "en":  "Which daily habit at home best helps your family save water and electricity for the planet?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺屋企做邊一個小習慣，最能幫爸爸媽媽慳水慳電又愛護地球？",
+                                             "en":  "Which daily habit at home best helps save water and electricity for our planet?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "抹完番梘洗手時一直長開水喉沖水",
+                                                          "離開客廳成個鐘都唔關燈同風扇",
+                                                          "大熱天時開住冷氣再打開全部窗戶",
+                                                          "搽番梘搓手時暫時關水喉，離開無人嘅房間順手熄燈"
+                                                      ],
+                                          "en":  [
+                                                     "Leave the tap running full blast while lathering soap",
+                                                     "Leave lights and fans on when leaving a room for an hour",
+                                                     "Turn on the air conditioner with all windows wide open",
+                                                     "Turn off the tap while soaping your hands and switch off lights when leaving an empty room"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "搓手 20 秒嗰陣先關水喉、無人用房間就熄燈，呢兩個簡單動作每日都可以慳返好多清潔食水同電力！",
+                                              "en":  "Turning off the tap while scrubbing with soap and switching off lights in empty rooms saves huge amounts of clean water and energy every day!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-13",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（交通安全）／ MO DSEDJ 常識小二（遵守交通規則）",
+                          "thinkingSkill":  "準確判斷行人過路燈號並做安全決定",
+                          "visualEmoji":  "🚦🟢💨 ✋👀🚗",
+                          "prompt":  {
+                                         "zh-Hant":  "返學行到斑馬線交通燈前，綠色公仔已經開始一閃一閃，對面馬路校巴仲等緊你。呢個時候應該點做？",
+                                         "en":  "At a pedestrian crossing on the way to school, the green man starts flashing while your school bus waits across the road. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "返學行到交通燈前，綠色公仔開始一閃一閃，但未開始過馬路。呢個時候應該點做？",
+                                             "en":  "At a traffic crossing, the green man starts flashing before you step off the pavement. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "用盡全力跑過馬路趕上綠燈尾",
+                                                          "企喺行人路安全位置停低，等下一個穩定綠色公仔先過馬路",
+                                                          "唔理紅綠燈，跟住前面大人衝過去",
+                                                          "行出馬路揮手叫全部車停低"
+                                                      ],
+                                          "en":  [
+                                                     "Sprint as fast as you can to beat the light",
+                                                     "Stop safely on the pavement and wait for the next steady green man",
+                                                     "Ignore the signal and follow any rushing adult",
+                                                     "Step onto the road and wave at cars to stop"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「閃動綠燈」代表就快轉紅燈，如果未開始過馬路就千祈唔好衝！安全比快幾秒鐘重要得多，等下一輪綠燈先最穩陣。",
+                                              "en":  "A flashing green man means red is coming soon. Never start crossing on a flashing light—waiting safely for the next cycle protects your life!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-14",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（乘搭公共交通工具禮儀）／ MO DSEDJ 品德與公民小二（公德心與禮讓）",
+                          "thinkingSkill":  "在公共交通工具實踐讓座與體諒他人",
+                          "visualEmoji":  "🚇💺 👵🤰🩼 🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "搭港鐵或者澳門巴士時，你坐喺關愛座，見到一位撐住拐杖嘅公公上車。以下邊個做法最有禮貌又有同理心？",
+                                         "en":  "You are sitting in a priority seat on the MTR or Macau bus when an elderly grandfather using a walking stick boards. What is the kindest response?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "搭港鐵或者澳門巴士時，你坐喺關愛座，見到一位撐住拐杖嘅公公上車，點做最有禮貌？",
+                                             "en":  "On the MTR or bus, you are in a priority seat when a grandfather with a walking stick gets on. What is the kindest thing to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻起身微笑讓座，並扶實扶手企穩",
+                                                          "合埋雙眼扮瞓覺唔使起身",
+                                                          "叫公公行去車尾睇下有無位",
+                                                          "同公公講小朋友都要坐位"
+                                                      ],
+                                          "en":  [
+                                                     "Stand up right away, offer the seat with a smile, and hold the handrail",
+                                                     "Close your eyes and pretend to be asleep",
+                                                     "Tell him to walk to the back of the bus to look",
+                                                     "Tell him kids need seats too"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "關愛座係留畀長者、孕婦、傷健人士同有需要嘅乘客。主動讓座比公公，同時自己扶穩扶手，係一個又安全又有愛心嘅小公民表現！",
+                                              "en":  "Priority seats are for elderly, pregnant, injured, or needy passengers. Offering your seat politely while holding a handrail is kind and safe!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-15",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（愛護社區環境與動物）／ MO DSEDJ 常識小二（與自然和諧相處）",
+                          "thinkingSkill":  "理解為何不應餵飼野生動物以保護生態安全",
+                          "visualEmoji":  "🐒🕊️ 🚫🍞 🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "去香港郊野公園或者澳門公園行山時，見到有告示牌寫住「切勿餵飼野生動物」。點解唔可以餵麵包畀野鴿或者馬騮食？",
+                                         "en":  "In Hong Kong country parks or Macau parks, signs say \u0027Do Not Feed Wild Animals\u0027. Why shouldn\u0027t we feed bread to wild pigeons or monkeys?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "去公園或者郊野公園見到告示牌寫住切勿餵飼野生動物。點解唔可以餵麵包畀野鴿或者馬騮食？",
+                                             "en":  "At parks, signs say do not feed wild animals. Why shouldn\u0027t we feed bread to wild pigeons or monkeys?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為野生動物唔鍾意食麵包",
+                                                          "因為公園想自己留返啲麵包賣",
+                                                          "因為人類食物會令野生動物病倒，亦會令佢哋唔再自己搵食甚至搶人食物",
+                                                          "因為餵動物會令公園啲樹枯死"
+                                                      ],
+                                          "en":  [
+                                                     "Because wild animals hate the taste of bread",
+                                                     "Because parks want to sell the bread instead",
+                                                     "Because human food can make them sick and cause them to lose natural foraging skills or snatch food from people",
+                                                     "Because feeding animals dries up the park trees"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "真正愛護野生動物，係由遠處欣賞、唔好打擾！人類食物高油高鹽會令動物生病，仲會令佢哋習慣向遊客搶食物而發生危險。",
+                                              "en":  "True care for wildlife means admiring them from a safe distance. Human food makes them sick and teaches them to snatch bags from visitors!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-16",
+                          "tier":  "basic",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（誠實與承擔）／ MO DSEDJ 品德與公民小二（誠實認錯）",
+                          "thinkingSkill":  "做錯事後勇於承擔責任與真誠道歉",
+                          "visualEmoji":  "💦📖 🙇‍♂️🧻 🤝",
+                          "prompt":  {
+                                         "zh-Hant":  "課室行路時你唔小心撞跌咗同學嘅水樽，整濕晒佢張手工紙。同學轉身望過嚟，你應該點做？",
+                                         "en":  "While walking in class, you accidentally knock over a classmate\u0027s water bottle and soak their craft paper. They turn around. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "課室行路時你唔小心撞跌咗同學嘅水樽，整濕晒佢張手工紙。你應該點做？",
+                                             "en":  "You accidentally knock over a classmate\u0027s water bottle and wet their craft paper. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "話係個水樽擺得唔好唔關我事",
+                                                          "即刻跑返座位扮做功課",
+                                                          "大聲笑佢張手工紙變咗地圖",
+                                                          "真誠講「對唔住，我唔小心撞跌咗」，即刻攞紙巾幫佢抹乾同搵老師幫手"
+                                                      ],
+                                          "en":  [
+                                                     "Blame them for putting the bottle near the edge",
+                                                     "Run back to your seat and pretend nothing happened",
+                                                     "Laugh loudly that their paper looks funny",
+                                                     "Say \u0027Sorry, it was an accident,\u0027 help wipe it dry with tissues, and ask the teacher for new paper"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "人人都會有唔小心犯錯嘅時候，勇於認錯講「對唔住」，再主動幫手補救，先至係負責任同受人歡迎嘅好同學！",
+                                              "en":  "Everyone makes mistakes by accident. Owning up honestly, saying sorry, and helping fix the mess shows true responsibility!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-17",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（期末綜合應用：消費計劃與儲蓄）／ MO DSEDJ 品德與公民小二（合理分配零用錢）",
+                          "thinkingSkill":  "多步理財規劃：優先滿足需要並計算剩餘儲蓄",
+                          "visualEmoji":  "💵2️⃣0️⃣ ➡️ 📐1️⃣2️⃣ + 🐷8️⃣",
+                          "prompt":  {
+                                         "zh-Hant":  "你今個星期有 $20 零用錢。聽日數學堂一定要帶一套 $12 嘅間尺，而你同時好想買一本 $15 嘅貼紙簿。以下邊個計劃最聰明又合理？",
+                                         "en":  "You have $20 pocket money this week. You need a $12 ruler set for maths class tomorrow, and you also want a $15 sticker book. Which plan is smartest?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你今個星期有二十元零用錢。聽日數學堂一定要買一套十二元嘅間尺，同時好想買一本十五元嘅貼紙簿。邊個計劃最聰明？",
+                                             "en":  "You have twenty dollars this week. You need a twelve-dollar ruler set for class tomorrow, and you also want a fifteen-dollar sticker book. Which plan is smartest?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "買咗 $15 貼紙簿先，叫老師聽日借尺畀你",
+                                                          "用晒 $20 買零食，兩樣都唔買",
+                                                          "先買 $12 嘅間尺解決上堂「需要」，將剩低嘅 $8 儲入錢罌，儲多一星期就買到貼紙簿",
+                                                          "問朋友借 $7 即刻買晒兩樣"
+                                                      ],
+                                          "en":  [
+                                                     "Buy the $15 sticker book first and ask the teacher for a spare ruler",
+                                                     "Spend all $20 on snacks instead of either item",
+                                                     "Buy the $12 ruler set first to meet your need, and save the remaining $8 toward the sticker book next week",
+                                                     "Borrow $7 from a friend to buy both right away"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "有 $20 唔夠同時買 $12 加 $15（共 $27），所以先解決急用嘅「需要」$12 間尺，再將剩餘 $8 儲起，唔使借錢好快就可以擁有貼紙簿！",
+                                              "en":  "$12 plus $15 is $27, which is more than $20. Meeting your urgent need first ($12) and saving the $8 left over lets you buy the sticker book soon without borrowing!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-18",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（期末綜合應用：同理心與共融難題）／ MO DSEDJ 品德與公民小二（互助關愛）",
+                          "thinkingSkill":  "面對同伴行動不便時主動調適規則達致共融",
+                          "visualEmoji":  "🩹🦵 🏀🏃‍♀️ 🆚 🤝🎲",
+                          "prompt":  {
+                                         "zh-Hant":  "小息時你同一班朋友想玩追逐捉人遊戲，但好朋友子晴腳部整傷打緊石膏唔跑得，睇住大家玩好似好失落。點做先可以令每個人都開心參與？",
+                                         "en":  "At recess, your friends want to play fast tag, but your close friend Tsz-ching has a cast on her leg and cannot run. She looks left out. How can everyone enjoy recess together?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "小息時大家想玩捉人遊戲，但好朋友子晴隻腳打緊石膏唔跑得，睇起上嚟好失落。點做先可以令每個人都開心參與？",
+                                             "en":  "At recess, friends want to play tag, but Tsz-ching has a leg cast and cannot run. She looks sad watching alone. How can everyone be included?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "提議一齊玩輪流做「裁判／計時員」或者改玩坐喺度都玩到嘅傳球、估謎語遊戲，等子晴一齊開心玩",
+                                                          "叫子晴自己返課室睇書，我哋照跑照玩",
+                                                          "逼子晴行快少少一齊追人",
+                                                          "全班都唔玩，齊齊坐喺操場發呆"
+                                                      ],
+                                          "en":  [
+                                                     "Suggest adding a fun referee/timer role or switching to a seated group game like pass-the-ball or riddles so Tsz-ching can join in",
+                                                     "Tell Tsz-ching to go back to the classroom alone",
+                                                     "Tell Tsz-ching to hop faster and chase people anyway",
+                                                     "Make everyone sit quietly and play nothing at all"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "真正嘅同理心係諗辦法「一齊玩」！改少少遊戲玩法或者設特別角色，就可以令受傷嘅朋友唔覺得孤單，大家一齊享受到小息樂趣。",
+                                              "en":  "Real empathy means finding a way to include everyone! Adjusting the game or adding a special role keeps your injured friend happy and part of the team."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-19",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（期末綜合應用：火警逃生與求助順序）／ MO DSEDJ 常識小二（安全應變判斷）",
+                          "thinkingSkill":  "綜合分析火警情境並排列正確逃生步驟",
+                          "visualEmoji":  "🔥👃💨 🗣️👨👩 ➡️ 🪜🏃 ➡️ 📞999",
+                          "prompt":  {
+                                         "zh-Hant":  "喺屋企突然聞到廚房有好大陣焦味仲見到冒煙，爸爸喺客廳睇唔到。你應該點樣按順序應變先至最安全？",
+                                         "en":  "At home, you suddenly smell burning and see smoke coming from the kitchen while Dad is in the living room. What is the safest sequence of actions?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺屋企突然聞到廚房有焦味仲冒煙，爸爸喺客廳睇唔到。你應該點樣按順序應變先最安全？",
+                                             "en":  "At home, you smell burning and see smoke from the kitchen while Dad is in the living room. What is the safest order of actions?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "自己搵杯水淋落去，然後搭升降機落樓下公園玩",
+                                                          "即刻匿入衣櫃入面等煙散",
+                                                          "返入房攞齊玩具先再叫爸爸",
+                                                          "即刻大聲通知爸爸，跟住大人行防煙樓梯逃生（絕不搭𨋢），去到安全空曠地方先打 999 求助"
+                                                      ],
+                                          "en":  [
+                                                     "Throw a cup of water yourself and take the lift down to the park",
+                                                     "Hide inside a wardrobe until the smoke disappears",
+                                                     "Pack your toys in your bedroom before telling Dad",
+                                                     "Alert Dad right away, escape via the stairs with him (never the lift), and call 999 once safely outside"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "遇到火警一定要即刻通知大人，千祈唔好自己處理或返房執嘢；同大人行樓梯離開大廈去到安全地點先再打 999 報警，每一秒都以性命安全為先！",
+                                              "en":  "Always alert an adult immediately, never try to fight a fire alone or stop for toys. Leave via the stairs—never the lift—and call 999 from a safe spot outside!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "HUM-P2-20",
+                          "tier":  "bonus",
+                          "subject":  "humanities",
+                          "grade":  "P2",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "P2（小二・7歲）",
+                                             "en":  "P2 / Grade 2 (Age 7)"
+                                         },
+                          "curriculumStandard":  "HK EDB 小學人文 P2（期末綜合應用：惜食環保與關懷）／ MO DSEDJ 品德與公民小二（綠色生活實踐）",
+                          "thinkingSkill":  "面對未食用食物時作出衛生、環保且關愛他人的決定",
+                          "visualEmoji":  "🍎🍎🍪📦 🤔 🆚 🗑️",
+                          "prompt":  {
+                                         "zh-Hant":  "學校旅行結束準備返校巴，你書包仲剩低兩個完全未咬過、洗乾淨嘅蘋果同一包未開封餅乾。有同學話「掉晒入垃圾桶啦，書包輕啲！」，你會點處理？",
+                                         "en":  "After a school picnic, you still have two clean untouched apples and an unopened packet of biscuits. A friend says, \u0027Throw them in the bin so your bag is lighter!\u0027 What is the best choice?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校旅行結束準備上校巴，你仲剩低兩個完全未咬過嘅蘋果同一包未開封餅乾。同學叫你掉晒落垃圾桶，你會點處理？",
+                                             "en":  "After a school picnic, you have two untouched apples and an unopened biscuit pack left. A friend tells you to bin them. What is the best choice?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "照掉入垃圾桶，反正老師睇唔到",
+                                                          "保留好食物，問下有冇未食飽嘅同學想一齊分享，或者帶返屋企留待聽日食，避免浪費食物",
+                                                          "將蘋果扔去草叢話當做肥料",
+                                                          "明知食唔落都強迫自己一啖吞晒佢"
+                                                      ],
+                                          "en":  [
+                                                     "Throw them in the bin when the teacher isn\u0027t looking",
+                                                     "Keep the clean, sealed food to share with hungry classmates or bring home for tomorrow so nothing is wasted",
+                                                     "Toss the apples into the bushes as \u0027fertilizer\u0027",
+                                                     "Force yourself to stuff everything down even when full"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "未食過又包裝好嘅食物非常寶貴！唔好為咗輕少少就掉入垃圾桶，分享畀有需要嘅同學或者帶返屋企第二日食，先係愛惜食物、愛護地球嘅好榜樣。",
+                                              "en":  "Clean, untouched food is precious! Never bin good food just to carry less—sharing it safely or saving it at home for tomorrow respects both farmers and the Earth."
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

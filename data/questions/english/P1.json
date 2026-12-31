@@ -1,734 +1,834 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "english",
-  "subjectName": {
-    "zh-Hant": "英文",
-    "en": "English"
-  },
-  "grade": "P1",
-  "level": 2,
-  "age": 6,
-  "curriculumScope": "香港 EDB《小學英國語文課程指引》＆澳門 DSEDJ《小學英語基本學力要求》（P1 日常對答、單複數、介詞、日子食物衣物及短告示閱讀）",
-  "questions": [
-    {
-      "id": "ENG-P1-01",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Asking and answering personal questions) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "日常個人資料對答",
-      "visualEmoji": "🎂6️⃣🕯️",
-      "prompt": {
-        "zh-Hant": "小學面試或認識新朋友時，對方問：「How old are you?」今年六歲嘅你應該點答？",
-        "en": "A new friend asks, How old are you? If you are six today, how should you reply?"
-      },
-      "speechText": {
-        "zh-Hant": "認識新朋友時，對方問：How old are you? 今年六歲嘅你應該點答？",
-        "en": "A new friend asks, How old are you? If you are six today, how should you reply?"
-      },
-      "options": {
-        "zh-Hant": [
-          "My name is six.",
-          "It is Monday today.",
-          "I am six years old.",
-          "I like apples."
-        ],
-        "en": [
-          "My name is six.",
-          "It is Monday today.",
-          "I am six years old.",
-          "I like apples."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「How old are you?」問你幾多歲，用「I am six years old.」回答最標準清晰！",
-        "en": "When someone asks How old are you, we answer with our age: I am six years old."
-      }
-    },
-    {
-      "id": "ENG-P1-02",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Personal introductions) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "問句關鍵詞辨識與對應",
-      "visualEmoji": "👧📛🎒",
-      "prompt": {
-        "zh-Hant": "開學第一日，班主任問你：「What is your name?」假設你叫 Emma，應該點回答？",
-        "en": "On the first day of Primary 1, your teacher asks, What is your name? If you are Emma, what do you say?"
-      },
-      "speechText": {
-        "zh-Hant": "開學第一日，班主任問你：What is your name? 假設你叫 Emma，應該點回答？",
-        "en": "On the first day of Primary 1, your teacher asks, What is your name? If you are Emma, what do you say?"
-      },
-      "options": {
-        "zh-Hant": [
-          "My name is Emma.",
-          "I am six years old.",
-          "Yes, please.",
-          "I live in Hong Kong."
-        ],
-        "en": [
-          "My name is Emma.",
-          "I am six years old.",
-          "Yes, please.",
-          "I live in Hong Kong."
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "聽到「What is your name?」就知問緊你個名，用「My name is Emma.」介紹自己最啱！",
-        "en": "What is your name asks for your name, so we reply My name is Emma."
-      }
-    },
-    {
-      "id": "ENG-P1-03",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Making polite requests) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "禮貌購物請求句式",
-      "visualEmoji": "🥧🏪😊",
-      "prompt": {
-        "zh-Hant": "喺餅店想有禮貌咁買一個蛋撻，用「May I have...?」點講最好？",
-        "en": "At the bakery, you want to politely ask for one egg tart. Which sentence should you use?"
-      },
-      "speechText": {
-        "zh-Hant": "喺餅店想有禮貌咁買一個蛋撻，用 May I have 點講最好？",
-        "en": "At the bakery, you want to politely ask for one egg tart. Which sentence should you use?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Give me tart now.",
-          "What is an egg tart?",
-          "The tart is under the chair.",
-          "May I have an egg tart, please?"
-        ],
-        "en": [
-          "Give me tart now.",
-          "What is an egg tart?",
-          "The tart is under the chair.",
-          "May I have an egg tart, please?"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "買嘢或者借嘢用「May I have..., please?」最有禮貌，店員哥哥姐姐實讚你乖！",
-        "en": "Using May I have..., please is a super polite way to ask for something!"
-      }
-    },
-    {
-      "id": "ENG-P1-04",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Identifying classroom objects) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "物件提問與單數句構",
-      "visualEmoji": "✏️❓",
-      "prompt": {
-        "zh-Hant": "同學指住枱面一支鉛筆問你：「What is this?」點答先啱英文句式？",
-        "en": "Your classmate points to a pencil on the desk and asks, What is this? How do you answer?"
-      },
-      "speechText": {
-        "zh-Hant": "同學指住枱面一支鉛筆問你：What is this? 點答先啱英文句式？",
-        "en": "Your classmate points to a pencil on the desk and asks, What is this? How do you answer?"
-      },
-      "options": {
-        "zh-Hant": [
-          "They are pencils.",
-          "It is a pencil.",
-          "I am a pencil.",
-          "Yes, it is blue."
-        ],
-        "en": [
-          "They are pencils.",
-          "It is a pencil.",
-          "I am a pencil.",
-          "Yes, it is blue."
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "一支鉛筆係單數一件物件，所以用「It is a pencil.」回答！",
-        "en": "Since there is one pencil, we answer with singular It is a pencil."
-      }
-    },
-    {
-      "id": "ENG-P1-05",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "單數與複數名詞直覺（+s）",
-      "visualEmoji": "🍌🍌🍌",
-      "prompt": {
-        "zh-Hant": "一條香蕉係「one banana」，而家果籃入面有三條香蕉，英文應該點講？",
-        "en": "One piece is one banana. Look at the fruit basket with 3 bananas — how do we say it?"
-      },
-      "speechText": {
-        "zh-Hant": "一條香蕉係 one banana，而家果籃入面有三條香蕉，英文應該點講？",
-        "en": "One piece is one banana. Look at the fruit basket with 3 bananas — how do we say it?"
-      },
-      "options": {
-        "zh-Hant": [
-          "three banana",
-          "a bananas",
-          "three bananas",
-          "one bananas"
-        ],
-        "en": [
-          "three banana",
-          "a bananas",
-          "three bananas",
-          "one bananas"
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "數量多過一個（例如 3 條）係複數，名詞後面要加「s」，所以係「three bananas」！",
-        "en": "When there is more than one, we add s to the end: three bananas!"
-      }
-    },
-    {
-      "id": "ENG-P1-06",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "動物名詞單複數辨析",
-      "visualEmoji": "🐱🐱",
-      "prompt": {
-        "zh-Hant": "屋企有兩隻可愛小貓喺梳化瞓覺，「兩隻貓」嘅正確英文係咩？",
-        "en": "There are 2 cute kittens napping on the sofa! Which phrase is written correctly?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企有兩隻可愛小貓喺梳化瞓覺，兩隻貓嘅正確英文係咩？",
-        "en": "There are 2 cute kittens napping on the sofa! Which phrase is written correctly?"
-      },
-      "options": {
-        "zh-Hant": [
-          "two cats",
-          "two cat",
-          "a cats",
-          "one cats"
-        ],
-        "en": [
-          "two cats",
-          "two cat",
-          "a cats",
-          "one cats"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "有 2 隻貓咪多過一隻，要喺 cat 後面加 s 變成「two cats」！",
-        "en": "Two is more than one, so cat becomes plural: two cats!"
-      }
-    },
-    {
-      "id": "ENG-P1-07",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "學習用品複數表達",
-      "visualEmoji": "📚📚📚📚",
-      "prompt": {
-        "zh-Hant": "你喺公共圖書館借咗四本圖書，「四本書」正確英文應該點寫？",
-        "en": "You borrowed 4 picture books from the library! Which phrase matches 4 books?"
-      },
-      "speechText": {
-        "zh-Hant": "你喺公共圖書館借咗四本圖書，四本書正確英文應該點寫？",
-        "en": "You borrowed 4 picture books from the library! Which phrase matches 4 books?"
-      },
-      "options": {
-        "zh-Hant": [
-          "four book",
-          "one books",
-          "a book",
-          "four books"
-        ],
-        "en": [
-          "four book",
-          "one books",
-          "a book",
-          "four books"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "四本書係複數，book 後面記得加 s，寫成「four books」！",
-        "en": "For 4 books, we use the plural form with an s: four books!"
-      }
-    },
-    {
-      "id": "ENG-P1-08",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "空間位置介詞（in）",
-      "visualEmoji": "🍎➡️🍱",
-      "prompt": {
-        "zh-Hant": "媽媽將紅蘋果放咗入去便當盒「裡面」，句子「The apple is ___ the lunchbox.」應該填邊個字？",
-        "en": "Mom placed the red apple inside the lunchbox. Fill in the blank: The apple is ___ the lunchbox."
-      },
-      "speechText": {
-        "zh-Hant": "媽媽將紅蘋果放咗入去便當盒裡面，句子 The apple is 空格 the lunchbox，應該填邊個字？",
-        "en": "Mom placed the red apple inside the lunchbox. Fill in the blank: The apple is blank the lunchbox."
-      },
-      "options": {
-        "zh-Hant": ["on", "in", "under", "to"],
-        "en": ["on", "in", "under", "to"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "物件放喺容器「裡面」，用方位介詞「in」！",
-        "en": "When something is inside a box or bag, we use the preposition in!"
-      }
-    },
-    {
-      "id": "ENG-P1-09",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "空間位置介詞（on）",
-      "visualEmoji": "📖⬆️🪵",
-      "prompt": {
-        "zh-Hant": "故事書擺咗喺書枱「上面」，「The book is ___ the desk.」要填邊個方位字？",
-        "en": "The storybook sits right on top of the desk. Complete the sentence: The book is ___ the desk."
-      },
-      "speechText": {
-        "zh-Hant": "故事書擺咗喺書枱上面，The book is 空格 the desk，要填邊個方位字？",
-        "en": "The storybook sits right on top of the desk. Complete the sentence: The book is blank the desk."
-      },
-      "options": {
-        "zh-Hant": ["in", "under", "on", "at"],
-        "en": ["in", "under", "on", "at"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "放喺枱面表面「上面」，用介詞「on」！（on the desk）",
-        "en": "When something rests on top of a surface like a desk, we use on!"
-      }
-    },
-    {
-      "id": "ENG-P1-10",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "空間位置介詞（under）",
-      "visualEmoji": "⚽⬇️🪑",
-      "prompt": {
-        "zh-Hant": "黃色皮球碌咗去椅子「下面」，「The ball is ___ the chair.」應該揀邊個字？",
-        "en": "The yellow ball rolled beneath the chair! Fill in the blank: The ball is ___ the chair."
-      },
-      "speechText": {
-        "zh-Hant": "黃色皮球碌咗去椅子下面，The ball is 空格 the chair，應該揀邊個字？",
-        "en": "The yellow ball rolled beneath the chair! Fill in the blank: The ball is blank the chair."
-      },
-      "options": {
-        "zh-Hant": ["under", "on", "in", "by"],
-        "en": ["under", "on", "in", "by"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "喺物品「下面／底下」，英文用「under」！（under the chair）",
-        "en": "When something is beneath or below a chair, we use under!"
-      }
-    },
-    {
-      "id": "ENG-P1-11",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Days of the week) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "時間順序與星期詞彙",
-      "visualEmoji": "📅➡️🗓️",
-      "prompt": {
-        "zh-Hant": "今日係星期一（Monday），聽日就係星期二啦！「星期二」英文係邊個？",
-        "en": "Today is Monday! What day comes right after Monday tomorrow?"
-      },
-      "speechText": {
-        "zh-Hant": "今日係星期一，Monday，聽日就係星期二啦！星期二英文係邊個？",
-        "en": "Today is Monday! What day comes right after Monday tomorrow?"
-      },
-      "options": {
-        "zh-Hant": ["Friday", "Sunday", "Saturday", "Tuesday"],
-        "en": ["Friday", "Sunday", "Saturday", "Tuesday"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "星期一 Monday 之後就係星期二「Tuesday」！",
-        "en": "Tuesday comes right after Monday every week!"
-      }
-    },
-    {
-      "id": "ENG-P1-12",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Days of the week) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "週末生活與星期規律",
-      "visualEmoji": "🎉👨‍👩‍👧🗓️",
-      "prompt": {
-        "zh-Hant": "週末唔使返學，可以同家人去飲茶或郊遊！除咗星期六（Saturday），仲有邊日？",
-        "en": "Weekends mean no school! Besides Saturday, which day is the other weekend day?"
-      },
-      "speechText": {
-        "zh-Hant": "週末唔使返學，可以同家人去飲茶或郊遊！除咗星期六，仲有邊日？",
-        "en": "Weekends mean no school! Besides Saturday, which day is the other weekend day?"
-      },
-      "options": {
-        "zh-Hant": ["Wednesday", "Sunday", "Tuesday", "Thursday"],
-        "en": ["Wednesday", "Sunday", "Tuesday", "Thursday"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "週末係星期六 Saturday 同星期日「Sunday」！",
-        "en": "Saturday and Sunday together make up the weekend!"
-      }
-    },
-    {
-      "id": "ENG-P1-13",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Food and drinks) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "飲食詞彙配對",
-      "visualEmoji": "🍞🥛☀️",
-      "prompt": {
-        "zh-Hant": "朝早喺茶餐廳或屋企食豐富早餐，碟上有麵包同一杯牛奶，英文係咩？",
-        "en": "Look at this healthy breakfast plate: a slice of bread and a glass of milk. Which matches?"
-      },
-      "speechText": {
-        "zh-Hant": "朝早喺屋企食豐富早餐，碟上有麵包同一杯牛奶，英文係咩？",
-        "en": "Look at this healthy breakfast plate: a slice of bread and a glass of milk. Which matches?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Bread and milk",
-          "Rice and fish",
-          "Cake and juice",
-          "Noodles and tea"
-        ],
-        "en": [
-          "Bread and milk",
-          "Rice and fish",
-          "Cake and juice",
-          "Noodles and tea"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "麵包係 bread，牛奶係 milk，合埋就係「Bread and milk」！",
-        "en": "Bread and milk are a classic, nutritious breakfast pair!"
-      }
-    },
-    {
-      "id": "ENG-P1-14",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Clothes and weather) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "天氣與衣物搭配",
-      "visualEmoji": "🧥❄️🌬️",
-      "prompt": {
-        "zh-Hant": "冬天吹起涼風好凍呀，出門口返學要著一件暖笠笠嘅大衣外套，「大衣／外套」英文係咩？",
-        "en": "It is chilly outside this winter morning! You put on a warm outer layer to stay cozy. What is it?"
-      },
-      "speechText": {
-        "zh-Hant": "冬天吹起涼風好凍呀，出門口返學要著一件暖笠笠嘅大衣外套，英文係咩？",
-        "en": "It is chilly outside this winter morning! You put on a warm outer layer to stay cozy. What is it?"
-      },
-      "options": {
-        "zh-Hant": ["Shorts", "T-shirt", "Coat", "Sandals"],
-        "en": ["Shorts", "T-shirt", "Coat", "Sandals"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "天冷著嚟保暖嘅大衣外套英文係「Coat」！",
-        "en": "We wear a warm Coat over our clothes when the weather is cold!"
-      }
-    },
-    {
-      "id": "ENG-P1-15",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Clothes and daily routine) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "衣物配搭與詞彙辨識",
-      "visualEmoji": "🧦👟🚪",
-      "prompt": {
-        "zh-Hant": "出門口返學前，著好白襪（socks）之後，跟住一對套喺腳上嘅返學鞋英文係咩？",
-        "en": "After putting on your white socks by the door, you put a pair of these on your feet. What are they?"
-      },
-      "speechText": {
-        "zh-Hant": "出門口返學前，著好白襪之後，跟住一對套喺腳上嘅返學鞋英文係咩？",
-        "en": "After putting on your white socks by the door, you put a pair of these on your feet. What are they?"
-      },
-      "options": {
-        "zh-Hant": ["Hats", "Gloves", "Shirts", "Shoes"],
-        "en": ["Hats", "Gloves", "Shirts", "Shoes"]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "著完襪之後套上腳嘅一對鞋，英文係「Shoes」！",
-        "en": "After socks, we wear a pair of Shoes on our feet before walking outside!"
-      }
-    },
-    {
-      "id": "ENG-P1-16",
-      "tier": "basic",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Personal pronouns: He/She) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "人稱代詞性別配對",
-      "visualEmoji": "👦🎒🔵",
-      "prompt": {
-        "zh-Hant": "班上有位男同學 Tom 揹住藍色書包，句子「___ has a blue bag.」開頭應該用邊個代詞？",
-        "en": "Your classmate Tom is a boy carrying a blue bag. Which word completes: ___ has a blue bag?"
-      },
-      "speechText": {
-        "zh-Hant": "班上有位男同學 Tom 揹住藍色書包，句子空格 has a blue bag，開頭應該用邊個代詞？",
-        "en": "Your classmate Tom is a boy carrying a blue bag. Which word completes: blank has a blue bag?"
-      },
-      "options": {
-        "zh-Hant": ["She", "He", "It", "We"],
-        "en": ["She", "He", "It", "We"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "Tom 係男仔，講男仔「他」用英文「He」！（女仔先用 She）",
-        "en": "For a boy like Tom, we use the pronoun He!"
-      }
-    },
-    {
-      "id": "ENG-P1-17",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Reading short signs & notices) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "兩行公共告示閱讀與行為推論",
-      "visualEmoji": "📚🪧🤫",
-      "prompt": {
-        "zh-Hant": "學校圖書館門口貼住張兩行告示：「Library Rules / Please keep quiet.」入到去你應該點做？",
-        "en": "You read a 2-line sign on the school library door: Library Rules — Please keep quiet. What should you do inside?"
-      },
-      "speechText": {
-        "zh-Hant": "學校圖書館門口貼住張兩行告示：Library Rules, Please keep quiet. 入到去你應該點做？",
-        "en": "You read a 2-line sign on the school library door: Library Rules, Please keep quiet. What should you do inside?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Run and jump loudly.",
-          "Eat ice cream.",
-          "Speak softly or stay quiet.",
-          "Sing a loud song."
-        ],
-        "en": [
-          "Run and jump loudly.",
-          "Eat ice cream.",
-          "Speak softly or stay quiet.",
-          "Sing a loud song."
-        ]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "「Please keep quiet.」意思係請保持安靜，咁樣大家先可以專心睇圖書！",
-        "en": "Please keep quiet means we should speak very softly or stay silent so everyone can read."
-      }
-    },
-    {
-      "id": "ENG-P1-18",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Reading short personal notes) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "便條閱讀理解＋介詞定位",
-      "visualEmoji": "📝🍱🪑",
-      "prompt": {
-        "zh-Hant": "媽媽留低一張兩行便條俾 Leo：「Dear Leo, / Your snack box is under the table.」Leo 應該去邊搵茶點盒？",
-        "en": "Mom left a short note: Dear Leo, Your snack box is under the table. Where should Leo look?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽留低一張兩行便條俾 Leo：Dear Leo, Your snack box is under the table. Leo 應該去邊搵茶點盒？",
-        "en": "Mom left a short note: Dear Leo, Your snack box is under the table. Where should Leo look?"
-      },
-      "options": {
-        "zh-Hant": [
-          "On the bed",
-          "In the school bag",
-          "On top of the desk",
-          "Under the table"
-        ],
-        "en": [
-          "On the bed",
-          "In the school bag",
-          "On top of the desk",
-          "Under the table"
-        ]
-      },
-      "correctIndex": 3,
-      "explanation": {
-        "zh-Hant": "便條寫住「under the table」，即係喺餐枱下面呀，望下枱底就搵到！",
-        "en": "The note clearly says under the table, so Leo should look beneath the table!"
-      }
-    },
-    {
-      "id": "ENG-P1-19",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Integrating quantity, singular/plural & food) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "數量與單複數雙重核對",
-      "visualEmoji": "🥭🍊🍊🛍️",
-      "prompt": {
-        "zh-Hant": "喺街市生果檔，媽媽買咗 1 個芒果同 2 個橙。邊句英文最準確描述媽媽個購物袋？",
-        "en": "At the fruit stall, Mom buys 1 mango and 2 oranges. Which phrase accurately matches her bag?"
-      },
-      "speechText": {
-        "zh-Hant": "喺街市生果檔，媽媽買咗 1 個芒果同 2 個橙。邊句英文最準確描述媽媽個購物袋？",
-        "en": "At the fruit stall, Mom buys 1 mango and 2 oranges. Which phrase accurately matches her bag?"
-      },
-      "options": {
-        "zh-Hant": [
-          "one mango and two oranges",
-          "one mangoes and two orange",
-          "two mangoes and one orange",
-          "one mango and two orange"
-        ],
-        "en": [
-          "one mango and two oranges",
-          "one mangoes and two orange",
-          "two mangoes and one orange",
-          "one mango and two orange"
-        ]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "1 個芒果係單數「one mango」，2 個橙係複數要加 s 變成「two oranges」！",
-        "en": "One mango stays singular, while two oranges takes an s because there are two!"
-      }
-    },
-    {
-      "id": "ENG-P1-20",
-      "tier": "bonus",
-      "subject": "english",
-      "grade": "P1",
-      "gradeLabel": {
-        "zh-Hant": "小一（P1・6–7歲）",
-        "en": "Primary 1 / Grade 1 (Age 6–7)"
-      },
-      "curriculumStandard": "HK EDB KS1 (Understanding park signs & rules) / MO DSEDJ P1 英語基本學力",
-      "thinkingSkill": "否定告示閱讀與公民意識",
-      "visualEmoji": "🌸🚫🌳",
-      "prompt": {
-        "zh-Hant": "行入維多利亞公園見到塊兩行牌寫住：「Grass Area / Please do not pick the flowers.」告示叫我哋唔好做咩？",
-        "en": "In the park, you see a 2-line sign: Grass Area — Please do not pick the flowers. What must you NOT do?"
-      },
-      "speechText": {
-        "zh-Hant": "行入公園見到塊兩行牌寫住：Grass Area, Please do not pick the flowers. 告示叫我哋唔好做咩？",
-        "en": "In the park, you see a 2-line sign: Grass Area, Please do not pick the flowers. What must you NOT do?"
-      },
-      "options": {
-        "zh-Hant": [
-          "Look at the flowers",
-          "Pick the flowers",
-          "Walk on the path",
-          "Take a photo"
-        ],
-        "en": [
-          "Look at the flowers",
-          "Pick the flowers",
-          "Walk on the path",
-          "Take a photo"
-        ]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "「do not pick the flowers」意思係唔好摘花，等其他遊人都可以欣賞靚花！",
-        "en": "Do not pick the flowers tells visitors to leave the flowers growing so everyone can enjoy them!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "english",
+    "subjectName":  {
+                        "zh-Hant":  "英文",
+                        "en":  "English"
+                    },
+    "grade":  "P1",
+    "level":  2,
+    "age":  6,
+    "curriculumScope":  "香港 EDB《小學英國語文課程指引》＆澳門 DSEDJ《小學英語基本學力要求》（P1 日常對答、單複數、介詞、日子食物衣物及短告示閱讀）",
+    "questions":  [
+                      {
+                          "id":  "ENG-P1-01",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Asking and answering personal questions) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "日常個人資料對答",
+                          "visualEmoji":  "🎂6️⃣🕯️",
+                          "prompt":  {
+                                         "zh-Hant":  "小學面試或認識新朋友時，對方問：「How old are you?」今年六歲嘅你應該點答？",
+                                         "en":  "A new friend asks, How old are you? If you are six today, how should you reply?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "認識新朋友時，對方問：How old are you? 今年六歲嘅你應該點答？",
+                                             "en":  "A new friend asks, How old are you? If you are six today, how should you reply?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "My name is six.",
+                                                          "It is Monday today.",
+                                                          "I am six years old.",
+                                                          "I like apples."
+                                                      ],
+                                          "en":  [
+                                                     "My name is six.",
+                                                     "It is Monday today.",
+                                                     "I am six years old.",
+                                                     "I like apples."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「How old are you?」問你幾多歲，用「I am six years old.」回答最標準清晰！",
+                                              "en":  "When someone asks How old are you, we answer with our age: I am six years old."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-02",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Personal introductions) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "問句關鍵詞辨識與對應",
+                          "visualEmoji":  "👧📛🎒",
+                          "prompt":  {
+                                         "zh-Hant":  "開學第一日，班主任問你：「What is your name?」假設你叫 Emma，應該點回答？",
+                                         "en":  "On the first day of Primary 1, your teacher asks, What is your name? If you are Emma, what do you say?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "開學第一日，班主任問你：What is your name? 假設你叫 Emma，應該點回答？",
+                                             "en":  "On the first day of Primary 1, your teacher asks, What is your name? If you are Emma, what do you say?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "My name is Emma.",
+                                                          "I am six years old.",
+                                                          "Yes, please.",
+                                                          "I live in Hong Kong."
+                                                      ],
+                                          "en":  [
+                                                     "My name is Emma.",
+                                                     "I am six years old.",
+                                                     "Yes, please.",
+                                                     "I live in Hong Kong."
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "聽到「What is your name?」就知問緊你個名，用「My name is Emma.」介紹自己最啱！",
+                                              "en":  "What is your name asks for your name, so we reply My name is Emma."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-03",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Making polite requests) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "禮貌購物請求句式",
+                          "visualEmoji":  "🥧🏪😊",
+                          "prompt":  {
+                                         "zh-Hant":  "喺餅店想有禮貌咁買一個蛋撻，用「May I have...?」點講最好？",
+                                         "en":  "At the bakery, you want to politely ask for one egg tart. Which sentence should you use?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺餅店想有禮貌咁買一個蛋撻，用 May I have 點講最好？",
+                                             "en":  "At the bakery, you want to politely ask for one egg tart. Which sentence should you use?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Give me tart now.",
+                                                          "What is an egg tart?",
+                                                          "The tart is under the chair.",
+                                                          "May I have an egg tart, please?"
+                                                      ],
+                                          "en":  [
+                                                     "Give me tart now.",
+                                                     "What is an egg tart?",
+                                                     "The tart is under the chair.",
+                                                     "May I have an egg tart, please?"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "買嘢或者借嘢用「May I have..., please?」最有禮貌，店員哥哥姐姐實讚你乖！",
+                                              "en":  "Using May I have..., please is a super polite way to ask for something!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-04",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Identifying classroom objects) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "物件提問與單數句構",
+                          "visualEmoji":  "✏️❓",
+                          "prompt":  {
+                                         "zh-Hant":  "同學指住枱面一支鉛筆問你：「What is this?」點答先啱英文句式？",
+                                         "en":  "Your classmate points to a pencil on the desk and asks, What is this? How do you answer?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "同學指住枱面一支鉛筆問你：What is this? 點答先啱英文句式？",
+                                             "en":  "Your classmate points to a pencil on the desk and asks, What is this? How do you answer?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "They are pencils.",
+                                                          "It is a pencil.",
+                                                          "I am a pencil.",
+                                                          "Yes, it is blue."
+                                                      ],
+                                          "en":  [
+                                                     "They are pencils.",
+                                                     "It is a pencil.",
+                                                     "I am a pencil.",
+                                                     "Yes, it is blue."
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "一支鉛筆係單數一件物件，所以用「It is a pencil.」回答！",
+                                              "en":  "Since there is one pencil, we answer with singular It is a pencil."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-05",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "單數與複數名詞直覺（+s）",
+                          "visualEmoji":  "🍌🍌🍌",
+                          "prompt":  {
+                                         "zh-Hant":  "一條香蕉係「one banana」，而家果籃入面有三條香蕉，英文應該點講？",
+                                         "en":  "One piece is one banana. Look at the fruit basket with 3 bananas — how do we say it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "一條香蕉係 one banana，而家果籃入面有三條香蕉，英文應該點講？",
+                                             "en":  "One piece is one banana. Look at the fruit basket with 3 bananas — how do we say it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "three banana",
+                                                          "a bananas",
+                                                          "three bananas",
+                                                          "one bananas"
+                                                      ],
+                                          "en":  [
+                                                     "three banana",
+                                                     "a bananas",
+                                                     "three bananas",
+                                                     "one bananas"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "數量多過一個（例如 3 條）係複數，名詞後面要加「s」，所以係「three bananas」！",
+                                              "en":  "When there is more than one, we add s to the end: three bananas!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-06",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "動物名詞單複數辨析",
+                          "visualEmoji":  "🐱🐱",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企有兩隻可愛小貓喺梳化瞓覺，「兩隻貓」嘅正確英文係咩？",
+                                         "en":  "There are 2 cute kittens napping on the sofa! Which phrase is written correctly?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企有兩隻可愛小貓喺梳化瞓覺，兩隻貓嘅正確英文係咩？",
+                                             "en":  "There are 2 cute kittens napping on the sofa! Which phrase is written correctly?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "two cats",
+                                                          "two cat",
+                                                          "a cats",
+                                                          "one cats"
+                                                      ],
+                                          "en":  [
+                                                     "two cats",
+                                                     "two cat",
+                                                     "a cats",
+                                                     "one cats"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "有 2 隻貓咪多過一隻，要喺 cat 後面加 s 變成「two cats」！",
+                                              "en":  "Two is more than one, so cat becomes plural: two cats!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-07",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Singular and plural nouns) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "學習用品複數表達",
+                          "visualEmoji":  "📚📚📚📚",
+                          "prompt":  {
+                                         "zh-Hant":  "你喺公共圖書館借咗四本圖書，「四本書」正確英文應該點寫？",
+                                         "en":  "You borrowed 4 picture books from the library! Which phrase matches 4 books?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "你喺公共圖書館借咗四本圖書，四本書正確英文應該點寫？",
+                                             "en":  "You borrowed 4 picture books from the library! Which phrase matches 4 books?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "four book",
+                                                          "one books",
+                                                          "a book",
+                                                          "four books"
+                                                      ],
+                                          "en":  [
+                                                     "four book",
+                                                     "one books",
+                                                     "a book",
+                                                     "four books"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "四本書係複數，book 後面記得加 s，寫成「four books」！",
+                                              "en":  "For 4 books, we use the plural form with an s: four books!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-08",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "空間位置介詞（in）",
+                          "visualEmoji":  "🍎➡️🍱",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽將紅蘋果放咗入去便當盒「裡面」，句子「The apple is ___ the lunchbox.」應該填邊個字？",
+                                         "en":  "Mom placed the red apple inside the lunchbox. Fill in the blank: The apple is ___ the lunchbox."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽將紅蘋果放咗入去便當盒裡面，句子 The apple is 空格 the lunchbox，應該填邊個字？",
+                                             "en":  "Mom placed the red apple inside the lunchbox. Fill in the blank: The apple is blank the lunchbox."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "on",
+                                                          "in",
+                                                          "under",
+                                                          "to"
+                                                      ],
+                                          "en":  [
+                                                     "on",
+                                                     "in",
+                                                     "under",
+                                                     "to"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "物件放喺容器「裡面」，用方位介詞「in」！",
+                                              "en":  "When something is inside a box or bag, we use the preposition in!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-09",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "空間位置介詞（on）",
+                          "visualEmoji":  "📖⬆️🪵",
+                          "prompt":  {
+                                         "zh-Hant":  "故事書擺咗喺書枱「上面」，「The book is ___ the desk.」要填邊個方位字？",
+                                         "en":  "The storybook sits right on top of the desk. Complete the sentence: The book is ___ the desk."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "故事書擺咗喺書枱上面，The book is 空格 the desk，要填邊個方位字？",
+                                             "en":  "The storybook sits right on top of the desk. Complete the sentence: The book is blank the desk."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "in",
+                                                          "under",
+                                                          "on",
+                                                          "at"
+                                                      ],
+                                          "en":  [
+                                                     "in",
+                                                     "under",
+                                                     "on",
+                                                     "at"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "放喺枱面表面「上面」，用介詞「on」！（on the desk）",
+                                              "en":  "When something rests on top of a surface like a desk, we use on!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-10",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Prepositions of place: in/on/under) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "空間位置介詞（under）",
+                          "visualEmoji":  "⚽⬇️🪑",
+                          "prompt":  {
+                                         "zh-Hant":  "黃色皮球碌咗去椅子「下面」，「The ball is ___ the chair.」應該揀邊個字？",
+                                         "en":  "The yellow ball rolled beneath the chair! Fill in the blank: The ball is ___ the chair."
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "黃色皮球碌咗去椅子下面，The ball is 空格 the chair，應該揀邊個字？",
+                                             "en":  "The yellow ball rolled beneath the chair! Fill in the blank: The ball is blank the chair."
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "under",
+                                                          "on",
+                                                          "in",
+                                                          "by"
+                                                      ],
+                                          "en":  [
+                                                     "under",
+                                                     "on",
+                                                     "in",
+                                                     "by"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "喺物品「下面／底下」，英文用「under」！（under the chair）",
+                                              "en":  "When something is beneath or below a chair, we use under!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-11",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Days of the week) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "時間順序與星期詞彙",
+                          "visualEmoji":  "📅➡️🗓️",
+                          "prompt":  {
+                                         "zh-Hant":  "今日係星期一（Monday），聽日就係星期二啦！「星期二」英文係邊個？",
+                                         "en":  "Today is Monday! What day comes right after Monday tomorrow?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "今日係星期一，Monday，聽日就係星期二啦！星期二英文係邊個？",
+                                             "en":  "Today is Monday! What day comes right after Monday tomorrow?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Friday",
+                                                          "Sunday",
+                                                          "Saturday",
+                                                          "Tuesday"
+                                                      ],
+                                          "en":  [
+                                                     "Friday",
+                                                     "Sunday",
+                                                     "Saturday",
+                                                     "Tuesday"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "星期一 Monday 之後就係星期二「Tuesday」！",
+                                              "en":  "Tuesday comes right after Monday every week!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-12",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Days of the week) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "週末生活與星期規律",
+                          "visualEmoji":  "🎉👨‍👩‍👧🗓️",
+                          "prompt":  {
+                                         "zh-Hant":  "週末唔使返學，可以同家人去飲茶或郊遊！除咗星期六（Saturday），仲有邊日？",
+                                         "en":  "Weekends mean no school! Besides Saturday, which day is the other weekend day?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "週末唔使返學，可以同家人去飲茶或郊遊！除咗星期六，仲有邊日？",
+                                             "en":  "Weekends mean no school! Besides Saturday, which day is the other weekend day?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Wednesday",
+                                                          "Sunday",
+                                                          "Tuesday",
+                                                          "Thursday"
+                                                      ],
+                                          "en":  [
+                                                     "Wednesday",
+                                                     "Sunday",
+                                                     "Tuesday",
+                                                     "Thursday"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "週末係星期六 Saturday 同星期日「Sunday」！",
+                                              "en":  "Saturday and Sunday together make up the weekend!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-13",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Food and drinks) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "飲食詞彙配對",
+                          "visualEmoji":  "🍞🥛☀️",
+                          "prompt":  {
+                                         "zh-Hant":  "朝早喺茶餐廳或屋企食豐富早餐，碟上有麵包同一杯牛奶，英文係咩？",
+                                         "en":  "Look at this healthy breakfast plate: a slice of bread and a glass of milk. Which matches?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "朝早喺屋企食豐富早餐，碟上有麵包同一杯牛奶，英文係咩？",
+                                             "en":  "Look at this healthy breakfast plate: a slice of bread and a glass of milk. Which matches?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Bread and milk",
+                                                          "Rice and fish",
+                                                          "Cake and juice",
+                                                          "Noodles and tea"
+                                                      ],
+                                          "en":  [
+                                                     "Bread and milk",
+                                                     "Rice and fish",
+                                                     "Cake and juice",
+                                                     "Noodles and tea"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "麵包係 bread，牛奶係 milk，合埋就係「Bread and milk」！",
+                                              "en":  "Bread and milk are a classic, nutritious breakfast pair!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-14",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Clothes and weather) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "天氣與衣物搭配",
+                          "visualEmoji":  "🧥❄️🌬️",
+                          "prompt":  {
+                                         "zh-Hant":  "冬天吹起涼風好凍呀，出門口返學要著一件暖笠笠嘅大衣外套，「大衣／外套」英文係咩？",
+                                         "en":  "It is chilly outside this winter morning! You put on a warm outer layer to stay cozy. What is it?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "冬天吹起涼風好凍呀，出門口返學要著一件暖笠笠嘅大衣外套，英文係咩？",
+                                             "en":  "It is chilly outside this winter morning! You put on a warm outer layer to stay cozy. What is it?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Shorts",
+                                                          "T-shirt",
+                                                          "Coat",
+                                                          "Sandals"
+                                                      ],
+                                          "en":  [
+                                                     "Shorts",
+                                                     "T-shirt",
+                                                     "Coat",
+                                                     "Sandals"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "天冷著嚟保暖嘅大衣外套英文係「Coat」！",
+                                              "en":  "We wear a warm Coat over our clothes when the weather is cold!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-15",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Clothes and daily routine) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "衣物配搭與詞彙辨識",
+                          "visualEmoji":  "🧦👟🚪",
+                          "prompt":  {
+                                         "zh-Hant":  "出門口返學前，著好白襪（socks）之後，跟住一對套喺腳上嘅返學鞋英文係咩？",
+                                         "en":  "After putting on your white socks by the door, you put a pair of these on your feet. What are they?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "出門口返學前，著好白襪之後，跟住一對套喺腳上嘅返學鞋英文係咩？",
+                                             "en":  "After putting on your white socks by the door, you put a pair of these on your feet. What are they?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Hats",
+                                                          "Gloves",
+                                                          "Shirts",
+                                                          "Shoes"
+                                                      ],
+                                          "en":  [
+                                                     "Hats",
+                                                     "Gloves",
+                                                     "Shirts",
+                                                     "Shoes"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "著完襪之後套上腳嘅一對鞋，英文係「Shoes」！",
+                                              "en":  "After socks, we wear a pair of Shoes on our feet before walking outside!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-16",
+                          "tier":  "basic",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Personal pronouns: He/She) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "人稱代詞性別配對",
+                          "visualEmoji":  "👦🎒🔵",
+                          "prompt":  {
+                                         "zh-Hant":  "班上有位男同學 Tom 揹住藍色書包，句子「___ has a blue bag.」開頭應該用邊個代詞？",
+                                         "en":  "Your classmate Tom is a boy carrying a blue bag. Which word completes: ___ has a blue bag?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "班上有位男同學 Tom 揹住藍色書包，句子空格 has a blue bag，開頭應該用邊個代詞？",
+                                             "en":  "Your classmate Tom is a boy carrying a blue bag. Which word completes: blank has a blue bag?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "She",
+                                                          "He",
+                                                          "It",
+                                                          "We"
+                                                      ],
+                                          "en":  [
+                                                     "She",
+                                                     "He",
+                                                     "It",
+                                                     "We"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "Tom 係男仔，講男仔「他」用英文「He」！（女仔先用 She）",
+                                              "en":  "For a boy like Tom, we use the pronoun He!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-17",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Reading short signs \u0026 notices) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "兩行公共告示閱讀與行為推論",
+                          "visualEmoji":  "📚🪧🤫",
+                          "prompt":  {
+                                         "zh-Hant":  "學校圖書館門口貼住張兩行告示：「Library Rules / Please keep quiet.」入到去你應該點做？",
+                                         "en":  "You read a 2-line sign on the school library door: Library Rules — Please keep quiet. What should you do inside?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "學校圖書館門口貼住張兩行告示：Library Rules, Please keep quiet. 入到去你應該點做？",
+                                             "en":  "You read a 2-line sign on the school library door: Library Rules, Please keep quiet. What should you do inside?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Run and jump loudly.",
+                                                          "Eat ice cream.",
+                                                          "Speak softly or stay quiet.",
+                                                          "Sing a loud song."
+                                                      ],
+                                          "en":  [
+                                                     "Run and jump loudly.",
+                                                     "Eat ice cream.",
+                                                     "Speak softly or stay quiet.",
+                                                     "Sing a loud song."
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "「Please keep quiet.」意思係請保持安靜，咁樣大家先可以專心睇圖書！",
+                                              "en":  "Please keep quiet means we should speak very softly or stay silent so everyone can read."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-18",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Reading short personal notes) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "便條閱讀理解＋介詞定位",
+                          "visualEmoji":  "📝🍱🪑",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽留低一張兩行便條俾 Leo：「Dear Leo, / Your snack box is under the table.」Leo 應該去邊搵茶點盒？",
+                                         "en":  "Mom left a short note: Dear Leo, Your snack box is under the table. Where should Leo look?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽留低一張兩行便條俾 Leo：Dear Leo, Your snack box is under the table. Leo 應該去邊搵茶點盒？",
+                                             "en":  "Mom left a short note: Dear Leo, Your snack box is under the table. Where should Leo look?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "On the bed",
+                                                          "In the school bag",
+                                                          "On top of the desk",
+                                                          "Under the table"
+                                                      ],
+                                          "en":  [
+                                                     "On the bed",
+                                                     "In the school bag",
+                                                     "On top of the desk",
+                                                     "Under the table"
+                                                 ]
+                                      },
+                          "correctIndex":  3,
+                          "explanation":  {
+                                              "zh-Hant":  "便條寫住「under the table」，即係喺餐枱下面呀，望下枱底就搵到！",
+                                              "en":  "The note clearly says under the table, so Leo should look beneath the table!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-19",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Integrating quantity, singular/plural \u0026 food) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "數量與單複數雙重核對",
+                          "visualEmoji":  "🥭🍊🍊🛍️",
+                          "prompt":  {
+                                         "zh-Hant":  "喺街市生果檔，媽媽買咗 1 個芒果同 2 個橙。邊句英文最準確描述媽媽個購物袋？",
+                                         "en":  "At the fruit stall, Mom buys 1 mango and 2 oranges. Which phrase accurately matches her bag?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺街市生果檔，媽媽買咗 1 個芒果同 2 個橙。邊句英文最準確描述媽媽個購物袋？",
+                                             "en":  "At the fruit stall, Mom buys 1 mango and 2 oranges. Which phrase accurately matches her bag?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "one mango and two oranges",
+                                                          "one mangoes and two orange",
+                                                          "two mangoes and one orange",
+                                                          "one mango and two orange"
+                                                      ],
+                                          "en":  [
+                                                     "one mango and two oranges",
+                                                     "one mangoes and two orange",
+                                                     "two mangoes and one orange",
+                                                     "one mango and two orange"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "1 個芒果係單數「one mango」，2 個橙係複數要加 s 變成「two oranges」！",
+                                              "en":  "One mango stays singular, while two oranges takes an s because there are two!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "ENG-P1-20",
+                          "tier":  "bonus",
+                          "subject":  "english",
+                          "grade":  "P1",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "小一（P1・6–7歲）",
+                                             "en":  "Primary 1 / Grade 1 (Age 6–7)"
+                                         },
+                          "curriculumStandard":  "HK EDB KS1 (Understanding park signs \u0026 rules) / MO DSEDJ P1 英語基本學力",
+                          "thinkingSkill":  "否定告示閱讀與公民意識",
+                          "visualEmoji":  "🌸🚫🌳",
+                          "prompt":  {
+                                         "zh-Hant":  "行入維多利亞公園見到塊兩行牌寫住：「Grass Area / Please do not pick the flowers.」告示叫我哋唔好做咩？",
+                                         "en":  "In the park, you see a 2-line sign: Grass Area — Please do not pick the flowers. What must you NOT do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "行入公園見到塊兩行牌寫住：Grass Area, Please do not pick the flowers. 告示叫我哋唔好做咩？",
+                                             "en":  "In the park, you see a 2-line sign: Grass Area, Please do not pick the flowers. What must you NOT do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "Look at the flowers",
+                                                          "Pick the flowers",
+                                                          "Walk on the path",
+                                                          "Take a photo"
+                                                      ],
+                                          "en":  [
+                                                     "Look at the flowers",
+                                                     "Pick the flowers",
+                                                     "Walk on the path",
+                                                     "Take a photo"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "「do not pick the flowers」意思係唔好摘花，等其他遊人都可以欣賞靚花！",
+                                              "en":  "Do not pick the flowers tells visitors to leave the flowers growing so everyone can enjoy them!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

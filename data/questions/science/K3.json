@@ -1,614 +1,794 @@
 {
-  "schemaVersion": "2.0",
-  "subject": "science",
-  "subjectName": {
-    "zh-Hant": "科學與自然",
-    "en": "Science & Nature"
-  },
-  "grade": "K3",
-  "level": 1,
-  "age": 5,
-  "curriculumScope": "香港 EDB《幼稚園教育課程指引》（大自然與生活）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與科學領域・K3 四季、物質變化與環保）",
-  "questions": [
-    {
-      "id": "SCI-K3-01",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季變化與衣著）",
-      "thinkingSkill": "季節特徵與生活穿搭判斷",
-      "visualEmoji": "❄️ 🌬️ 🧥",
-      "prompt": {
-        "zh-Hant": "香港同澳門嘅冬天吹冷風、氣溫跌到好凍，返學前著邊種衫最保暖？",
-        "en": "In winter, cold winds blow and temperatures drop in Hong Kong and Macau. Which outfit keeps you warmest for school?"
-      },
-      "speechText": {
-        "zh-Hant": "香港同澳門嘅冬天吹冷風、氣溫跌到好凍，返學前著邊種衫最保暖？",
-        "en": "In winter, cold winds blow and temperatures drop in Hong Kong and Macau. Which outfit keeps you warmest for school?"
-      },
-      "options": {
-        "zh-Hant": ["厚羽絨外套同長袖衫", "無袖背心同短褲", "沙灘泳衣"],
-        "en": ["A warm jacket and long sleeves", "A sleeveless vest and shorts", "A beach swimsuit"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "冬天凍冰冰，厚外套同長袖衫可以鎖住身體嘅熱力，唔會咁易冷親！",
-        "en": "In cold winter weather, a thick jacket and long sleeves trap body heat so you stay cozy and warm!"
-      }
-    },
-    {
-      "id": "SCI-K3-02",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季氣候特徵）",
-      "thinkingSkill": "季節與自然現象配對",
-      "visualEmoji": "🍂 🪁 🌬️",
-      "prompt": {
-        "zh-Hant": "邊個季節天氣爽朗唔太熱又唔太凍，最啱去郊野公園行山同放風箏？",
-        "en": "Which season has cool, dry breezes that are neither too hot nor too cold — great for hiking and flying kites?"
-      },
-      "speechText": {
-        "zh-Hant": "邊個季節天氣爽朗唔太熱又唔太凍，最啱去郊野公園行山同放風箏？",
-        "en": "Which season has cool, dry breezes that are neither too hot nor too cold — great for hiking and flying kites?"
-      },
-      "options": {
-        "zh-Hant": ["酷熱嘅夏天", "秋高氣爽嘅秋天", "寒風刺骨嘅冬天"],
-        "en": ["Scorching summer", "Crisp, breezy autumn", "Freezing winter"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "秋天乾燥又涼爽，微風吹過，去大帽山或者黑沙海灘放風箏就最舒服！",
-        "en": "Autumn brings crisp air and gentle winds, making it the most comfortable time for hiking and kite-flying!"
-      }
-    },
-    {
-      "id": "SCI-K3-03",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季與身體散熱）",
-      "thinkingSkill": "夏季天氣特徵與保健",
-      "visualEmoji": "☀️ 🥵 💦",
-      "prompt": {
-        "zh-Hant": "炎炎夏日太陽好猛，小朋友喺操場玩完流晒大汗，最好做邊樣嘢？",
-        "en": "On a hot summer day, after playing hard in the sunshine and sweating, what is best to do?"
-      },
-      "speechText": {
-        "zh-Hant": "炎炎夏日太陽好猛，小朋友喺操場玩完流晒大汗，最好做邊樣嘢？",
-        "en": "On a hot summer day, after playing hard in the sunshine and sweating, what is best to do?"
-      },
-      "options": {
-        "zh-Hant": ["著多兩件厚冷衫", "繼續喺太陽底下唔飲水", "去陰涼處休息同飲清水"],
-        "en": ["Put on two heavy sweaters", "Stay in direct sun without water", "Rest in the shade and drink water"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "夏天流汗會流失好多水分，去陰涼地方抹乾汗同飲清水先唔會中暑！",
-        "en": "Sweating makes your body lose water, so resting in the shade and drinking water keeps you cool and healthy!"
-      }
-    },
-    {
-      "id": "SCI-K3-04",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵特性探索）",
-      "thinkingSkill": "磁性物質分類預測",
-      "visualEmoji": "🧲 📎 🧱 ✏️",
-      "prompt": {
-        "zh-Hant": "用一塊小磁鐵分別行近萬字夾、木積木同膠擦，磁鐵可以吸起邊一樣？",
-        "en": "You hold a magnet near a metal paperclip, a wooden block, and a rubber eraser. Which one sticks to the magnet?"
-      },
-      "speechText": {
-        "zh-Hant": "用一塊小磁鐵分別行近萬字夾、木積木同膠擦，磁鐵可以吸起邊一樣？",
-        "en": "You hold a magnet near a metal paperclip, a wooden block, and a rubber eraser. Which one sticks to the magnet?"
-      },
-      "options": {
-        "zh-Hant": ["鐵製萬字夾", "木積木", "橡皮膠擦"],
-        "en": ["The steel paperclip", "The wooden block", "The rubber eraser"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "磁鐵會吸引鐵、鋼做嘅物品，好似萬字夾同鐵釘；木頭同橡膠就唔會被吸起！",
-        "en": "Magnets attract objects made of iron or steel, like paperclips, while wood and rubber do not stick!"
-      }
-    },
-    {
-      "id": "SCI-K3-05",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵日常應用）",
-      "thinkingSkill": "日常物體材質與磁性聯繫",
-      "visualEmoji": "🧲 🚪 🧸",
-      "prompt": {
-        "zh-Hant": "點解可愛嘅磁貼公仔可以「啪」一聲貼實喺屋企雪櫃門上面，但貼唔到喺木門上面？",
-        "en": "Why does a cute fridge magnet stick firmly to the refrigerator door, yet fall right off a wooden bedroom door?"
-      },
-      "speechText": {
-        "zh-Hant": "點解可愛嘅磁貼公仔可以啪一聲貼實喺屋企雪櫃門上面，但貼唔到喺木門上面？",
-        "en": "Why does a cute fridge magnet stick firmly to the refrigerator door, yet fall right off a wooden bedroom door?"
-      },
-      "options": {
-        "zh-Hant": ["因為雪櫃入面有雪糕", "因為雪櫃門入面有鐵金屬，木門冇", "因為木門太高"],
-        "en": ["Because there is ice cream inside", "Because the fridge door has steel/iron inside, while wood does not", "Because the wooden door is too tall"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "雪櫃門入面有鐵板，所以磁貼可以吸得實實；木門冇鐵，磁貼就吸唔住會跌落嚟！",
-        "en": "Refrigerator doors contain steel that magnets attract, whereas wooden doors have no magnetic metal!"
-      }
-    },
-    {
-      "id": "SCI-K3-06",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵非接觸特性）",
-      "thinkingSkill": "隔物磁力觀察",
-      "visualEmoji": "🧲 📄 📎",
-      "prompt": {
-        "zh-Hant": "將一個鐵萬字夾放喺一張薄薄嘅畫紙上面，用磁鐵貼住畫紙底慢慢移動，萬字夾會點樣？",
-        "en": "Put a steel paperclip on top of a thin sheet of paper and slide a magnet underneath. What happens to the paperclip?"
-      },
-      "speechText": {
-        "zh-Hant": "將一個鐵萬字夾放喺一張薄薄嘅畫紙上面，用磁鐵貼住畫紙底慢慢移動，萬字夾會點樣？",
-        "en": "Put a steel paperclip on top of a thin sheet of paper and slide a magnet underneath. What happens to the paperclip?"
-      },
-      "options": {
-        "zh-Hant": ["即刻融化", "完全唔會郁", "隔住張紙跟住磁鐵一齊郁"],
-        "en": ["It melts right away", "It stays completely still", "It follows the magnet right through the paper"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "磁鐵嘅磁力可以穿過薄薄嘅紙張同膠片，所以萬字夾好似跳舞咁跟住郁！",
-        "en": "Magnetic force can pass right through thin paper, pulling the paperclip along like magic!"
-      }
-    },
-    {
-      "id": "SCI-K3-07",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（水的三態變化：凝固）",
-      "thinkingSkill": "冷熱使水改變形態的觀察",
-      "visualEmoji": "💧 ➡️ ❄️ 🧊",
-      "prompt": {
-        "zh-Hant": "將裝滿清水嘅冰格放落雪櫃最凍嘅「冰格」入面幾個鐘，啲水會變成咩？",
-        "en": "If you put an ice tray filled with water into the freezer for a few hours, what happens to the water?"
-      },
-      "speechText": {
-        "zh-Hant": "將裝滿清水嘅冰格放落雪櫃最凍嘅冰格入面幾個鐘，啲水會變成咩？",
-        "en": "If you put an ice tray filled with water into the freezer for a few hours, what happens to the water?"
-      },
-      "options": {
-        "zh-Hant": ["結成硬邦邦嘅冰塊", "變成白飯", "變成熱氣蒸發晒"],
-        "en": ["It freezes into solid ice cubes", "It turns into cooked rice", "It boils into hot steam"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "水遇冷降到結冰點以下，就會由會流動嘅液體變成硬邦邦嘅冰塊！",
-        "en": "When water gets cold enough in the freezer, liquid water freezes into solid ice cubes!"
-      }
-    },
-    {
-      "id": "SCI-K3-08",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（水的變化：蒸發乾衣）",
-      "thinkingSkill": "日常蒸發現象觀察",
-      "visualEmoji": "👕 💦 ☀️ ➡️ 👕✨",
-      "prompt": {
-        "zh-Hant": "媽媽洗完濕漉漉嘅校服晾喺太陽曬到又通風嘅露台，過一陣衫乾咗，啲水去咗邊？",
-        "en": "Mom hangs a wet school uniform on a sunny, breezy balcony. Later the shirt is dry! Where did the water go?"
-      },
-      "speechText": {
-        "zh-Hant": "媽媽洗完濕漉漉嘅校服晾喺太陽曬到又通風嘅露台，過一陣衫乾咗，啲水去咗邊？",
-        "en": "Mom hangs a wet school uniform on a sunny, breezy balcony. Later the shirt is dry! Where did the water go?"
-      },
-      "options": {
-        "zh-Hant": ["變成石頭跌咗落樓", "變成睇唔到嘅水氣飛入空氣", "俾螞蟻搬走晒"],
-        "en": ["It turned into rocks", "It turned into invisible water vapor in the air", "Ants carried it away"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "水受暖又遇到風吹，會慢慢蒸發變成睇唔到嘅水氣飄去空氣入面，衫就乾爽啦！",
-        "en": "Warmth and wind help liquid water evaporate into invisible water vapor in the air, leaving clothes dry!"
-      }
-    },
-    {
-      "id": "SCI-K3-09",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（三色分類回收）",
-      "thinkingSkill": "廢物分類與環保實踐",
-      "visualEmoji": "📰 📦 ➡️ ♻️🟦",
-      "prompt": {
-        "zh-Hant": "屋企睇完嘅舊報紙同乾淨嘅紙皮盒，應該拎去屋苑邊個顏色嘅三色回收箱？",
-        "en": "Where should old newspapers and clean cardboard boxes go at the Hong Kong or Macau three-color recycling bins?"
-      },
-      "speechText": {
-        "zh-Hant": "屋企睇完嘅舊報紙同乾淨嘅紙皮盒，應該拎去屋苑邊個顏色嘅三色回收箱？",
-        "en": "Where should old newspapers and clean cardboard boxes go at the Hong Kong or Macau three-color recycling bins?"
-      },
-      "options": {
-        "zh-Hant": ["啡色膠樽箱", "黃色鋁罐箱", "藍色廢紙回收箱"],
-        "en": ["The brown plastics bin", "The yellow metals bin", "The blue paper recycling bin"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "記住三色回收口訣：「藍廢紙、黃鋁罐、啡膠樽」！紙皮同報紙放藍色箱就可以再造紙張。",
-        "en": "In Hong Kong and Macau, the blue bin is for paper, yellow is for metals, and brown is for plastics!"
-      }
-    },
-    {
-      "id": "SCI-K3-10",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（三色分類回收）",
-      "thinkingSkill": "塑膠與金屬分類環保意識",
-      "visualEmoji": "🥤 🧴 ➡️ ♻️🟫",
-      "prompt": {
-        "zh-Hant": "飲完水嘅乾淨塑膠水樽，洗乾淨晾乾後應該放入邊個顏色嘅回收箱？",
-        "en": "After rinsing and drying an empty plastic drink bottle, which color recycling bin does it belong in?"
-      },
-      "speechText": {
-        "zh-Hant": "飲完水嘅乾淨塑膠水樽，洗乾淨晾乾後應該放入邊個顏色嘅回收箱？",
-        "en": "After rinsing and drying an empty plastic drink bottle, which color recycling bin does it belong in?"
-      },
-      "options": {
-        "zh-Hant": ["啡色塑膠回收箱", "藍色廢紙回收箱", "一般垃圾桶"],
-        "en": ["The brown plastic recycling bin", "The blue paper recycling bin", "The general rubbish bin"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "塑膠樽乾淨回收要放「啡色」回收箱，等佢有機會循環再造成有用物品！",
-        "en": "Clean plastic bottles go into the brown recycling bin so they can be recycled instead of filling landfills!"
-      }
-    },
-    {
-      "id": "SCI-K3-11",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（節約用水與資源愛護）",
-      "thinkingSkill": "日常節水好習慣",
-      "visualEmoji": "🚰 🧼 🖐️",
-      "prompt": {
-        "zh-Hant": "喺洗手間捽番梘洗手果陣，點樣做先係愛護地球又慳水嘅好寶寶？",
-        "en": "When you are lathering soap on your hands in the bathroom, how can you be a water-saving eco-kid?"
-      },
-      "speechText": {
-        "zh-Hant": "喺洗手間捽番梘洗手果陣，點樣做先係愛護地球又慳水嘅好寶寶？",
-        "en": "When you are lathering soap on your hands in the bathroom, how can you be a water-saving eco-kid?"
-      },
-      "options": {
-        "zh-Hant": ["開到水喉最大慢慢捽", "捽番梘時先關水喉，沖水時再開", "用兩支樽裝水淋手"],
-        "en": ["Leave the tap running full blast", "Turn off the tap while scrubbing, then rinse", "Pour out two bottled waters to wash"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "捽番梘嘅廿秒先關埋水喉，唔會白白流走清水，係最棒嘅節水習慣！",
-        "en": "Turning off the tap while scrubbing for 20 seconds saves lots of clean water every single day!"
-      }
-    },
-    {
-      "id": "SCI-K3-12",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（愛護大自然環境）",
-      "thinkingSkill": "郊野環保行為判斷",
-      "visualEmoji": "🦋 🌸 🏞️",
-      "prompt": {
-        "zh-Hant": "星期日跟爸爸媽媽去郊野公園行山，見到好靚嘅野花同蝴蝶，應該點做？",
-        "en": "On a Sunday family hike in a country park, you see lovely wildflowers and butterflies. What should you do?"
-      },
-      "speechText": {
-        "zh-Hant": "星期日跟爸爸媽媽去郊野公園行山，見到好靚嘅野花同蝴蝶，應該點做？",
-        "en": "On a Sunday family hike in a country park, you see lovely wildflowers and butterflies. What should you do?"
-      },
-      "options": {
-        "zh-Hant": ["摘晒啲花返屋企", "用網捉走隻蝴蝶", "靜靜欣賞同影相，唔亂摘花亦唔捉小動物"],
-        "en": ["Pick all the flowers to take home", "Catch the butterflies in a jar", "Admire them gently without picking flowers or harming animals"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "花朵留喺郊野，大家同蜜蜂蝴蝶先可以繼續欣賞到；我哋只帶走自己嘅垃圾就最好！",
-        "en": "Leaving wildflowers for everyone and for bees and butterflies helps keep nature thriving!"
-      }
-    },
-    {
-      "id": "SCI-K3-13",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（材料與防水概念）",
-      "thinkingSkill": "常見物料性質觀察",
-      "visualEmoji": "☔ 🧥 vs 🧻",
-      "prompt": {
-        "zh-Hant": "邊一種物料整雨衣最好，因為水滴落去會滑走而唔會滲入去整濕件衫？",
-        "en": "Which material is best for making a raincoat so raindrops slide right off without soaking your clothes?"
-      },
-      "speechText": {
-        "zh-Hant": "邊一種物料整雨衣最好，因為水滴落去會滑走而唔會滲入去整濕件衫？",
-        "en": "Which material is best for making a raincoat so raindrops slide right off without soaking your clothes?"
-      },
-      "options": {
-        "zh-Hant": ["防水塑膠布料", "廁紙", "厚棉花"],
-        "en": ["Waterproof plastic fabric", "Tissue paper", "Fluffy cotton"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "塑膠防水布料唔會吸水，雨水會順住滑落嚟；紙巾同棉花就一遇水即刻濕透！",
-        "en": "Waterproof plastic stops water from soaking through, whereas tissue paper and cotton absorb water right away!"
-      }
-    },
-    {
-      "id": "SCI-K3-14",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（節約能源好習慣）",
-      "thinkingSkill": "生活環保與節能行動",
-      "visualEmoji": "💡 📺 🚪",
-      "prompt": {
-        "zh-Hant": "全家人準備出街去茶樓飲茶，離開屋企前應該留意邊樣環保習慣？",
-        "en": "Your whole family is heading out for dim sum. Which eco-friendly habit should you check before leaving home?"
-      },
-      "speechText": {
-        "zh-Hant": "全家人準備出街去茶樓飲茶，離開屋企前應該留意邊樣環保習慣？",
-        "en": "Your whole family is heading out for dim sum. Which eco-friendly habit should you check before leaving home?"
-      },
-      "options": {
-        "zh-Hant": ["開大部冷氣吹住空房", "隨手熄晒冇人用嘅燈同冷氣", "長開水喉滴水"],
-        "en": ["Leave the air-con running for the empty room", "Switch off lights and air-con no one is using", "Leave the tap dripping"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "無人喺屋企時熄燈同熄冷氣，既慳電費又可以減少浪費能源，幫地球降溫！",
-        "en": "Turning off unused lights and air-conditioning saves electricity and helps protect our planet!"
-      }
-    },
-    {
-      "id": "SCI-K3-15",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（金屬回收分類）",
-      "thinkingSkill": "日常垃圾材質辨別",
-      "visualEmoji": "🥫 🥤 ➡️ ♻️🟨",
-      "prompt": {
-        "zh-Hant": "野餐飲完罐裝檸檬茶，洗乾淨個鋁罐之後，應該放入邊個顏色嘅回收箱？",
-        "en": "After finishing a canned lemon tea at a picnic and rinsing the aluminum can, which recycling bin does it go into?"
-      },
-      "speechText": {
-        "zh-Hant": "野餐飲完罐裝檸檬茶，洗乾淨個鋁罐之後，應該放入邊個顏色嘅回收箱？",
-        "en": "After finishing a canned lemon tea at a picnic and rinsing the aluminum can, which recycling bin does it go into?"
-      },
-      "options": {
-        "zh-Hant": ["藍色箱", "啡色箱", "黃色鋁罐回收箱"],
-        "en": ["The blue bin", "The brown bin", "The yellow metal/cans bin"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "飲品鋁罐屬於金屬，要放入「黃色」鋁罐回收箱，唔好同膠樽或廢紙撈埋！",
-        "en": "Aluminum drink cans are metal, so they go into the yellow bin for recycling!"
-      }
-    },
-    {
-      "id": "SCI-K3-16",
-      "tier": "basic",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季變化：春天）",
-      "thinkingSkill": "季節觀察（春天萬物生長與潮濕）",
-      "visualEmoji": "🌱 🌸 🌫️",
-      "prompt": {
-        "zh-Hant": "春天嚟到香港同澳門，天氣回暖又帶啲潮濕，公園嘅花草樹木會點樣呀？",
-        "en": "When spring arrives in Hong Kong and Macau, the weather turns warmer and a bit damp. What happens to park trees and plants?"
-      },
-      "speechText": {
-        "zh-Hant": "春天嚟到香港同澳門，天氣回暖又帶啲潮濕，公園嘅花草樹木會點樣呀？",
-        "en": "When spring arrives in Hong Kong and Macau, the weather turns warmer and a bit damp. What happens to park trees and plants?"
-      },
-      "options": {
-        "zh-Hant": ["抽出新芽同開出五顏六色嘅花", "樹葉全部凍到落晒雪", "所有草木即刻枯萎"],
-        "en": ["They sprout new green leaves and bloom with flowers", "They freeze under deep snow", "All plants dry up at once"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "春天溫暖又濕潤，最啱植物發芽生長，成個公園都生氣勃勃！",
-        "en": "Warm, damp spring weather helps plants sprout fresh leaves and bright blossoms!"
-      }
-    },
-    {
-      "id": "SCI-K3-17",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（因果觀察：空氣水氣凝結）",
-      "thinkingSkill": "生活因果觀察與推理",
-      "visualEmoji": "🥤 🧊 💦",
-      "prompt": {
-        "zh-Hant": "夏天喺便利店買咗支凍冰冰嘅樽裝水，擺喺枱面一陣，樽外面多咗好多細水珠，啲水珠係邊度嚟？",
-        "en": "In summer, you place an ice-cold water bottle on the table and tiny water drops soon form on the outside. Where do they come from?"
-      },
-      "speechText": {
-        "zh-Hant": "夏天喺便利店買咗支凍冰冰嘅樽裝水，擺喺枱面一陣，樽外面多咗好多細水珠，啲水珠係邊度嚟？",
-        "en": "In summer, you place an ice-cold water bottle on the table and tiny water drops soon form on the outside. Where do they come from?"
-      },
-      "options": {
-        "zh-Hant": ["個膠樽穿咗窿漏水", "空氣入面睇唔到嘅水氣遇到凍樽身變返做小水珠", "冷氣機噴出嚟嘅口水"],
-        "en": ["The plastic bottle has tiny holes leaking water", "Invisible water vapor in warm air cooled on the cold bottle into drops", "Water jumped out of the bottle cap"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "空氣入面其實有睇唔到嘅水氣，當暖水氣撞到凍冰冰嘅水樽外面，就會變返一粒粒小水珠！",
-        "en": "Warm air holds invisible water vapor! When it touches the cold bottle surface, it cools into tiny water droplets."
-      }
-    },
-    {
-      "id": "SCI-K3-18",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁力解難應用）",
-      "thinkingSkill": "運用科學工具解決生活問題",
-      "visualEmoji": "🍚 📎 🧲",
-      "prompt": {
-        "zh-Hant": "一盒鐵萬字夾唔小心倒瀉落一碗乾白米同木鈕扣入面，用咩方法可以最快又唔整污糟咁揀晒啲萬字夾出嚟？",
-        "en": "A box of steel paperclips spilled into a bowl of dry rice and wooden buttons! What is the quickest way to pick out all the paperclips cleanly?"
-      },
-      "speechText": {
-        "zh-Hant": "一盒鐵萬字夾唔小心倒瀉落一碗乾白米同木鈕扣入面，用咩方法可以最快又唔整污糟咁揀晒啲萬字夾出嚟？",
-        "en": "A box of steel paperclips spilled into a bowl of dry rice and wooden buttons! What is the quickest way to pick out all the paperclips cleanly?"
-      },
-      "options": {
-        "zh-Hant": ["倒水落碗度洗", "用風筒吹走白米", "用一塊磁鐵喺上面掃一掃吸起萬字夾"],
-        "en": ["Pour water into the bowl", "Blow the rice away with a hairdryer", "Sweep a magnet over the bowl to lift the paperclips"]
-      },
-      "correctIndex": 2,
-      "explanation": {
-        "zh-Hant": "磁鐵只會吸鐵製嘅萬字夾，唔會吸白米同木鈕扣，一掃就輕鬆分開晒！",
-        "en": "A magnet attracts only the steel paperclips while leaving the rice and wooden buttons behind — super smart and clean!"
-      }
-    },
-    {
-      "id": "SCI-K3-19",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（影響蒸發快慢條件）",
-      "thinkingSkill": "簡單因果對比推論",
-      "visualEmoji": "🧺 ☀️💨 vs 🧺 🚪",
-      "prompt": {
-        "zh-Hant": "兩條一樣濕嘅手巾：一條攤開晾喺有太陽又有風嘅窗邊，另一條摺埋放喺冇風嘅陰暗角落。邊條會乾得快好多？",
-        "en": "Two equally wet towels: one is spread out by a sunny, breezy window, and the other is folded in a dark, still corner. Which dries much faster?"
-      },
-      "speechText": {
-        "zh-Hant": "兩條一樣濕嘅手巾：一條攤開晾喺有太陽又有風嘅窗邊，另一條摺埋放喺冇風嘅陰暗角落。邊條會乾得快好多？",
-        "en": "Two equally wet towels: one is spread out by a sunny, breezy window, and the other is folded in a dark, still corner. Which dries much faster?"
-      },
-      "options": {
-        "zh-Hant": ["攤開喺陽光同微風窗邊果條", "摺埋喺陰暗角落果條", "兩條乾得一樣快"],
-        "en": ["The one spread out in the sun and breeze", "The folded one in the dark corner", "Both dry at the exact same speed"]
-      },
-      "correctIndex": 0,
-      "explanation": {
-        "zh-Hant": "攤大啲、有陽光加熱加上有風吹，會令水分更快變成水氣走入空氣，所以乾得快好多！",
-        "en": "Spreading the towel out in warm sunshine and moving air helps water evaporate much faster!"
-      }
-    },
-    {
-      "id": "SCI-K3-20",
-      "tier": "bonus",
-      "subject": "science",
-      "grade": "K3",
-      "gradeLabel": {
-        "zh-Hant": "K3（幼高班・5–6歲）",
-        "en": "K3 / Kindergarten (Age 5–6)"
-      },
-      "curriculumStandard": "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（環保減廢實踐）",
-      "thinkingSkill": "源頭減廢與重複使用比較",
-      "visualEmoji": "🍼 🥤 vs 🚮",
-      "prompt": {
-        "zh-Hant": "為咗減少塑膠垃圾保護海洋生物，每日返幼稚園帶水飲，邊個做法最環保？",
-        "en": "To cut down plastic waste and protect sea animals, which habit is most eco-friendly for bringing water to school?"
-      },
-      "speechText": {
-        "zh-Hant": "為咗減少塑膠垃圾保護海洋生物，每日返幼稚園帶水飲，邊個做法最環保？",
-        "en": "To cut down plastic waste and protect sea animals, which habit is most eco-friendly for bringing water to school?"
-      },
-      "options": {
-        "zh-Hant": ["每日買兩支即棄膠樽水飲完即掉", "自己帶可重用水壺裝水", "日日用新膠袋裝膠樽"],
-        "en": ["Buy two disposable plastic bottles daily", "Bring your own reusable water bottle", "Wrap bottles in a new plastic bag every day"]
-      },
-      "correctIndex": 1,
-      "explanation": {
-        "zh-Hant": "自備水壺「源頭減廢」，每日都唔使製造新膠樽垃圾，比回收仲更環保呀！",
-        "en": "Using your own reusable bottle stops plastic waste before it even starts — even better than recycling!"
-      }
-    }
-  ]
+    "schemaVersion":  "2.0",
+    "subject":  "science",
+    "subjectName":  {
+                        "zh-Hant":  "科學與自然",
+                        "en":  "Science \u0026 Nature"
+                    },
+    "grade":  "K3",
+    "level":  1,
+    "age":  5,
+    "curriculumScope":  "香港 EDB《幼稚園教育課程指引》（大自然與生活）＆澳門 DSEDJ《幼兒教育基本學力要求》（健康與科學領域・K3 四季、物質變化與環保）",
+    "questions":  [
+                      {
+                          "id":  "SCI-K3-01",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季變化與衣著）",
+                          "thinkingSkill":  "季節特徵與生活穿搭判斷",
+                          "visualEmoji":  "❄️ 🌬️ 🧥",
+                          "prompt":  {
+                                         "zh-Hant":  "香港同澳門嘅冬天吹冷風、氣溫跌到好凍，返學前著邊種衫最保暖？",
+                                         "en":  "In winter, cold winds blow and temperatures drop in Hong Kong and Macau. Which outfit keeps you warmest for school?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "香港同澳門嘅冬天吹冷風、氣溫跌到好凍，返學前著邊種衫最保暖？",
+                                             "en":  "In winter, cold winds blow and temperatures drop in Hong Kong and Macau. Which outfit keeps you warmest for school?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "厚羽絨外套同長袖衫",
+                                                          "無袖背心同短褲",
+                                                          "沙灘泳衣"
+                                                      ],
+                                          "en":  [
+                                                     "A warm jacket and long sleeves",
+                                                     "A sleeveless vest and shorts",
+                                                     "A beach swimsuit"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "冬天凍冰冰，厚外套同長袖衫可以鎖住身體嘅熱力，唔會咁易冷親！",
+                                              "en":  "In cold winter weather, a thick jacket and long sleeves trap body heat so you stay cozy and warm!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-02",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季氣候特徵）",
+                          "thinkingSkill":  "季節與自然現象配對",
+                          "visualEmoji":  "🍂 🪁 🌬️",
+                          "prompt":  {
+                                         "zh-Hant":  "邊個季節天氣爽朗唔太熱又唔太凍，最啱去郊野公園行山同放風箏？",
+                                         "en":  "Which season has cool, dry breezes that are neither too hot nor too cold — great for hiking and flying kites?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "邊個季節天氣爽朗唔太熱又唔太凍，最啱去郊野公園行山同放風箏？",
+                                             "en":  "Which season has cool, dry breezes that are neither too hot nor too cold — great for hiking and flying kites?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "酷熱嘅夏天",
+                                                          "秋高氣爽嘅秋天",
+                                                          "寒風刺骨嘅冬天"
+                                                      ],
+                                          "en":  [
+                                                     "Scorching summer",
+                                                     "Crisp, breezy autumn",
+                                                     "Freezing winter"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "秋天乾燥又涼爽，微風吹過，去大帽山或者黑沙海灘放風箏就最舒服！",
+                                              "en":  "Autumn brings crisp air and gentle winds, making it the most comfortable time for hiking and kite-flying!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-03",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季與身體散熱）",
+                          "thinkingSkill":  "夏季天氣特徵與保健",
+                          "visualEmoji":  "☀️ 🥵 💦",
+                          "prompt":  {
+                                         "zh-Hant":  "炎炎夏日太陽好猛，小朋友喺操場玩完流晒大汗，最好做邊樣嘢？",
+                                         "en":  "On a hot summer day, after playing hard in the sunshine and sweating, what is best to do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "炎炎夏日太陽好猛，小朋友喺操場玩完流晒大汗，最好做邊樣嘢？",
+                                             "en":  "On a hot summer day, after playing hard in the sunshine and sweating, what is best to do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "著多兩件厚冷衫",
+                                                          "繼續喺太陽底下唔飲水",
+                                                          "去陰涼處休息同飲清水"
+                                                      ],
+                                          "en":  [
+                                                     "Put on two heavy sweaters",
+                                                     "Stay in direct sun without water",
+                                                     "Rest in the shade and drink water"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "夏天流汗會流失好多水分，去陰涼地方抹乾汗同飲清水先唔會中暑！",
+                                              "en":  "Sweating makes your body lose water, so resting in the shade and drinking water keeps you cool and healthy!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-04",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵特性探索）",
+                          "thinkingSkill":  "磁性物質分類預測",
+                          "visualEmoji":  "🧲 📎 🧱 ✏️",
+                          "prompt":  {
+                                         "zh-Hant":  "用一塊小磁鐵分別行近萬字夾、木積木同膠擦，磁鐵可以吸起邊一樣？",
+                                         "en":  "You hold a magnet near a metal paperclip, a wooden block, and a rubber eraser. Which one sticks to the magnet?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "用一塊小磁鐵分別行近萬字夾、木積木同膠擦，磁鐵可以吸起邊一樣？",
+                                             "en":  "You hold a magnet near a metal paperclip, a wooden block, and a rubber eraser. Which one sticks to the magnet?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "鐵製萬字夾",
+                                                          "木積木",
+                                                          "橡皮膠擦"
+                                                      ],
+                                          "en":  [
+                                                     "The steel paperclip",
+                                                     "The wooden block",
+                                                     "The rubber eraser"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "磁鐵會吸引鐵、鋼做嘅物品，好似萬字夾同鐵釘；木頭同橡膠就唔會被吸起！",
+                                              "en":  "Magnets attract objects made of iron or steel, like paperclips, while wood and rubber do not stick!"
+                                          },
+                          "visualImage":  "assets/questions/magnet_paperclip.jpg"
+                      },
+                      {
+                          "id":  "SCI-K3-05",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵日常應用）",
+                          "thinkingSkill":  "日常物體材質與磁性聯繫",
+                          "visualEmoji":  "🧲 🚪 🧸",
+                          "prompt":  {
+                                         "zh-Hant":  "點解可愛嘅磁貼公仔可以「啪」一聲貼實喺屋企雪櫃門上面，但貼唔到喺木門上面？",
+                                         "en":  "Why does a cute fridge magnet stick firmly to the refrigerator door, yet fall right off a wooden bedroom door?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "點解可愛嘅磁貼公仔可以啪一聲貼實喺屋企雪櫃門上面，但貼唔到喺木門上面？",
+                                             "en":  "Why does a cute fridge magnet stick firmly to the refrigerator door, yet fall right off a wooden bedroom door?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "因為雪櫃入面有雪糕",
+                                                          "因為雪櫃門入面有鐵金屬，木門冇",
+                                                          "因為木門太高"
+                                                      ],
+                                          "en":  [
+                                                     "Because there is ice cream inside",
+                                                     "Because the fridge door has steel/iron inside, while wood does not",
+                                                     "Because the wooden door is too tall"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "雪櫃門入面有鐵板，所以磁貼可以吸得實實；木門冇鐵，磁貼就吸唔住會跌落嚟！",
+                                              "en":  "Refrigerator doors contain steel that magnets attract, whereas wooden doors have no magnetic metal!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-06",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁鐵非接觸特性）",
+                          "thinkingSkill":  "隔物磁力觀察",
+                          "visualEmoji":  "🧲 📄 📎",
+                          "prompt":  {
+                                         "zh-Hant":  "將一個鐵萬字夾放喺一張薄薄嘅畫紙上面，用磁鐵貼住畫紙底慢慢移動，萬字夾會點樣？",
+                                         "en":  "Put a steel paperclip on top of a thin sheet of paper and slide a magnet underneath. What happens to the paperclip?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "將一個鐵萬字夾放喺一張薄薄嘅畫紙上面，用磁鐵貼住畫紙底慢慢移動，萬字夾會點樣？",
+                                             "en":  "Put a steel paperclip on top of a thin sheet of paper and slide a magnet underneath. What happens to the paperclip?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "即刻融化",
+                                                          "完全唔會郁",
+                                                          "隔住張紙跟住磁鐵一齊郁"
+                                                      ],
+                                          "en":  [
+                                                     "It melts right away",
+                                                     "It stays completely still",
+                                                     "It follows the magnet right through the paper"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "磁鐵嘅磁力可以穿過薄薄嘅紙張同膠片，所以萬字夾好似跳舞咁跟住郁！",
+                                              "en":  "Magnetic force can pass right through thin paper, pulling the paperclip along like magic!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-07",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（水的三態變化：凝固）",
+                          "thinkingSkill":  "冷熱使水改變形態的觀察",
+                          "visualEmoji":  "💧 ➡️ ❄️ 🧊",
+                          "prompt":  {
+                                         "zh-Hant":  "將裝滿清水嘅冰格放落雪櫃最凍嘅「冰格」入面幾個鐘，啲水會變成咩？",
+                                         "en":  "If you put an ice tray filled with water into the freezer for a few hours, what happens to the water?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "將裝滿清水嘅冰格放落雪櫃最凍嘅冰格入面幾個鐘，啲水會變成咩？",
+                                             "en":  "If you put an ice tray filled with water into the freezer for a few hours, what happens to the water?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "結成硬邦邦嘅冰塊",
+                                                          "變成白飯",
+                                                          "變成熱氣蒸發晒"
+                                                      ],
+                                          "en":  [
+                                                     "It freezes into solid ice cubes",
+                                                     "It turns into cooked rice",
+                                                     "It boils into hot steam"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "水遇冷降到結冰點以下，就會由會流動嘅液體變成硬邦邦嘅冰塊！",
+                                              "en":  "When water gets cold enough in the freezer, liquid water freezes into solid ice cubes!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-08",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（水的變化：蒸發乾衣）",
+                          "thinkingSkill":  "日常蒸發現象觀察",
+                          "visualEmoji":  "👕 💦 ☀️ ➡️ 👕✨",
+                          "prompt":  {
+                                         "zh-Hant":  "媽媽洗完濕漉漉嘅校服晾喺太陽曬到又通風嘅露台，過一陣衫乾咗，啲水去咗邊？",
+                                         "en":  "Mom hangs a wet school uniform on a sunny, breezy balcony. Later the shirt is dry! Where did the water go?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "媽媽洗完濕漉漉嘅校服晾喺太陽曬到又通風嘅露台，過一陣衫乾咗，啲水去咗邊？",
+                                             "en":  "Mom hangs a wet school uniform on a sunny, breezy balcony. Later the shirt is dry! Where did the water go?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "變成石頭跌咗落樓",
+                                                          "變成睇唔到嘅水氣飛入空氣",
+                                                          "俾螞蟻搬走晒"
+                                                      ],
+                                          "en":  [
+                                                     "It turned into rocks",
+                                                     "It turned into invisible water vapor in the air",
+                                                     "Ants carried it away"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "水受暖又遇到風吹，會慢慢蒸發變成睇唔到嘅水氣飄去空氣入面，衫就乾爽啦！",
+                                              "en":  "Warmth and wind help liquid water evaporate into invisible water vapor in the air, leaving clothes dry!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-09",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（三色分類回收）",
+                          "thinkingSkill":  "廢物分類與環保實踐",
+                          "visualEmoji":  "📰 📦 ➡️ ♻️🟦",
+                          "prompt":  {
+                                         "zh-Hant":  "屋企睇完嘅舊報紙同乾淨嘅紙皮盒，應該拎去屋苑邊個顏色嘅三色回收箱？",
+                                         "en":  "Where should old newspapers and clean cardboard boxes go at the Hong Kong or Macau three-color recycling bins?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "屋企睇完嘅舊報紙同乾淨嘅紙皮盒，應該拎去屋苑邊個顏色嘅三色回收箱？",
+                                             "en":  "Where should old newspapers and clean cardboard boxes go at the Hong Kong or Macau three-color recycling bins?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "啡色膠樽箱",
+                                                          "黃色鋁罐箱",
+                                                          "藍色廢紙回收箱"
+                                                      ],
+                                          "en":  [
+                                                     "The brown plastics bin",
+                                                     "The yellow metals bin",
+                                                     "The blue paper recycling bin"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "記住三色回收口訣：「藍廢紙、黃鋁罐、啡膠樽」！紙皮同報紙放藍色箱就可以再造紙張。",
+                                              "en":  "In Hong Kong and Macau, the blue bin is for paper, yellow is for metals, and brown is for plastics!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-10",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（三色分類回收）",
+                          "thinkingSkill":  "塑膠與金屬分類環保意識",
+                          "visualEmoji":  "🥤 🧴 ➡️ ♻️🟫",
+                          "prompt":  {
+                                         "zh-Hant":  "飲完水嘅乾淨塑膠水樽，洗乾淨晾乾後應該放入邊個顏色嘅回收箱？",
+                                         "en":  "After rinsing and drying an empty plastic drink bottle, which color recycling bin does it belong in?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "飲完水嘅乾淨塑膠水樽，洗乾淨晾乾後應該放入邊個顏色嘅回收箱？",
+                                             "en":  "After rinsing and drying an empty plastic drink bottle, which color recycling bin does it belong in?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "啡色塑膠回收箱",
+                                                          "藍色廢紙回收箱",
+                                                          "一般垃圾桶"
+                                                      ],
+                                          "en":  [
+                                                     "The brown plastic recycling bin",
+                                                     "The blue paper recycling bin",
+                                                     "The general rubbish bin"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "塑膠樽乾淨回收要放「啡色」回收箱，等佢有機會循環再造成有用物品！",
+                                              "en":  "Clean plastic bottles go into the brown recycling bin so they can be recycled instead of filling landfills!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-11",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（節約用水與資源愛護）",
+                          "thinkingSkill":  "日常節水好習慣",
+                          "visualEmoji":  "🚰 🧼 🖐️",
+                          "prompt":  {
+                                         "zh-Hant":  "喺洗手間捽番梘洗手果陣，點樣做先係愛護地球又慳水嘅好寶寶？",
+                                         "en":  "When you are lathering soap on your hands in the bathroom, how can you be a water-saving eco-kid?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "喺洗手間捽番梘洗手果陣，點樣做先係愛護地球又慳水嘅好寶寶？",
+                                             "en":  "When you are lathering soap on your hands in the bathroom, how can you be a water-saving eco-kid?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "開到水喉最大慢慢捽",
+                                                          "捽番梘時先關水喉，沖水時再開",
+                                                          "用兩支樽裝水淋手"
+                                                      ],
+                                          "en":  [
+                                                     "Leave the tap running full blast",
+                                                     "Turn off the tap while scrubbing, then rinse",
+                                                     "Pour out two bottled waters to wash"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "捽番梘嘅廿秒先關埋水喉，唔會白白流走清水，係最棒嘅節水習慣！",
+                                              "en":  "Turning off the tap while scrubbing for 20 seconds saves lots of clean water every single day!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-12",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（愛護大自然環境）",
+                          "thinkingSkill":  "郊野環保行為判斷",
+                          "visualEmoji":  "🦋 🌸 🏞️",
+                          "prompt":  {
+                                         "zh-Hant":  "星期日跟爸爸媽媽去郊野公園行山，見到好靚嘅野花同蝴蝶，應該點做？",
+                                         "en":  "On a Sunday family hike in a country park, you see lovely wildflowers and butterflies. What should you do?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "星期日跟爸爸媽媽去郊野公園行山，見到好靚嘅野花同蝴蝶，應該點做？",
+                                             "en":  "On a Sunday family hike in a country park, you see lovely wildflowers and butterflies. What should you do?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "摘晒啲花返屋企",
+                                                          "用網捉走隻蝴蝶",
+                                                          "靜靜欣賞同影相，唔亂摘花亦唔捉小動物"
+                                                      ],
+                                          "en":  [
+                                                     "Pick all the flowers to take home",
+                                                     "Catch the butterflies in a jar",
+                                                     "Admire them gently without picking flowers or harming animals"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "花朵留喺郊野，大家同蜜蜂蝴蝶先可以繼續欣賞到；我哋只帶走自己嘅垃圾就最好！",
+                                              "en":  "Leaving wildflowers for everyone and for bees and butterflies helps keep nature thriving!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-13",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（材料與防水概念）",
+                          "thinkingSkill":  "常見物料性質觀察",
+                          "visualEmoji":  "☔ 🧥 vs 🧻",
+                          "prompt":  {
+                                         "zh-Hant":  "邊一種物料整雨衣最好，因為水滴落去會滑走而唔會滲入去整濕件衫？",
+                                         "en":  "Which material is best for making a raincoat so raindrops slide right off without soaking your clothes?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "邊一種物料整雨衣最好，因為水滴落去會滑走而唔會滲入去整濕件衫？",
+                                             "en":  "Which material is best for making a raincoat so raindrops slide right off without soaking your clothes?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "防水塑膠布料",
+                                                          "廁紙",
+                                                          "厚棉花"
+                                                      ],
+                                          "en":  [
+                                                     "Waterproof plastic fabric",
+                                                     "Tissue paper",
+                                                     "Fluffy cotton"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "塑膠防水布料唔會吸水，雨水會順住滑落嚟；紙巾同棉花就一遇水即刻濕透！",
+                                              "en":  "Waterproof plastic stops water from soaking through, whereas tissue paper and cotton absorb water right away!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-14",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（節約能源好習慣）",
+                          "thinkingSkill":  "生活環保與節能行動",
+                          "visualEmoji":  "💡 📺 🚪",
+                          "prompt":  {
+                                         "zh-Hant":  "全家人準備出街去茶樓飲茶，離開屋企前應該留意邊樣環保習慣？",
+                                         "en":  "Your whole family is heading out for dim sum. Which eco-friendly habit should you check before leaving home?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "全家人準備出街去茶樓飲茶，離開屋企前應該留意邊樣環保習慣？",
+                                             "en":  "Your whole family is heading out for dim sum. Which eco-friendly habit should you check before leaving home?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "開大部冷氣吹住空房",
+                                                          "隨手熄晒冇人用嘅燈同冷氣",
+                                                          "長開水喉滴水"
+                                                      ],
+                                          "en":  [
+                                                     "Leave the air-con running for the empty room",
+                                                     "Switch off lights and air-con no one is using",
+                                                     "Leave the tap dripping"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "無人喺屋企時熄燈同熄冷氣，既慳電費又可以減少浪費能源，幫地球降溫！",
+                                              "en":  "Turning off unused lights and air-conditioning saves electricity and helps protect our planet!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-15",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（金屬回收分類）",
+                          "thinkingSkill":  "日常垃圾材質辨別",
+                          "visualEmoji":  "🥫 🥤 ➡️ ♻️🟨",
+                          "prompt":  {
+                                         "zh-Hant":  "野餐飲完罐裝檸檬茶，洗乾淨個鋁罐之後，應該放入邊個顏色嘅回收箱？",
+                                         "en":  "After finishing a canned lemon tea at a picnic and rinsing the aluminum can, which recycling bin does it go into?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "野餐飲完罐裝檸檬茶，洗乾淨個鋁罐之後，應該放入邊個顏色嘅回收箱？",
+                                             "en":  "After finishing a canned lemon tea at a picnic and rinsing the aluminum can, which recycling bin does it go into?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "藍色箱",
+                                                          "啡色箱",
+                                                          "黃色鋁罐回收箱"
+                                                      ],
+                                          "en":  [
+                                                     "The blue bin",
+                                                     "The brown bin",
+                                                     "The yellow metal/cans bin"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "飲品鋁罐屬於金屬，要放入「黃色」鋁罐回收箱，唔好同膠樽或廢紙撈埋！",
+                                              "en":  "Aluminum drink cans are metal, so they go into the yellow bin for recycling!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-16",
+                          "tier":  "basic",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（四季變化：春天）",
+                          "thinkingSkill":  "季節觀察（春天萬物生長與潮濕）",
+                          "visualEmoji":  "🌱 🌸 🌫️",
+                          "prompt":  {
+                                         "zh-Hant":  "春天嚟到香港同澳門，天氣回暖又帶啲潮濕，公園嘅花草樹木會點樣呀？",
+                                         "en":  "When spring arrives in Hong Kong and Macau, the weather turns warmer and a bit damp. What happens to park trees and plants?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "春天嚟到香港同澳門，天氣回暖又帶啲潮濕，公園嘅花草樹木會點樣呀？",
+                                             "en":  "When spring arrives in Hong Kong and Macau, the weather turns warmer and a bit damp. What happens to park trees and plants?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "抽出新芽同開出五顏六色嘅花",
+                                                          "樹葉全部凍到落晒雪",
+                                                          "所有草木即刻枯萎"
+                                                      ],
+                                          "en":  [
+                                                     "They sprout new green leaves and bloom with flowers",
+                                                     "They freeze under deep snow",
+                                                     "All plants dry up at once"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "春天溫暖又濕潤，最啱植物發芽生長，成個公園都生氣勃勃！",
+                                              "en":  "Warm, damp spring weather helps plants sprout fresh leaves and bright blossoms!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-17",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（因果觀察：空氣水氣凝結）",
+                          "thinkingSkill":  "生活因果觀察與推理",
+                          "visualEmoji":  "🥤 🧊 💦",
+                          "prompt":  {
+                                         "zh-Hant":  "夏天喺便利店買咗支凍冰冰嘅樽裝水，擺喺枱面一陣，樽外面多咗好多細水珠，啲水珠係邊度嚟？",
+                                         "en":  "In summer, you place an ice-cold water bottle on the table and tiny water drops soon form on the outside. Where do they come from?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "夏天喺便利店買咗支凍冰冰嘅樽裝水，擺喺枱面一陣，樽外面多咗好多細水珠，啲水珠係邊度嚟？",
+                                             "en":  "In summer, you place an ice-cold water bottle on the table and tiny water drops soon form on the outside. Where do they come from?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "個膠樽穿咗窿漏水",
+                                                          "空氣入面睇唔到嘅水氣遇到凍樽身變返做小水珠",
+                                                          "冷氣機噴出嚟嘅口水"
+                                                      ],
+                                          "en":  [
+                                                     "The plastic bottle has tiny holes leaking water",
+                                                     "Invisible water vapor in warm air cooled on the cold bottle into drops",
+                                                     "Water jumped out of the bottle cap"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "空氣入面其實有睇唔到嘅水氣，當暖水氣撞到凍冰冰嘅水樽外面，就會變返一粒粒小水珠！",
+                                              "en":  "Warm air holds invisible water vapor! When it touches the cold bottle surface, it cools into tiny water droplets."
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-18",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（磁力解難應用）",
+                          "thinkingSkill":  "運用科學工具解決生活問題",
+                          "visualEmoji":  "🍚 📎 🧲",
+                          "prompt":  {
+                                         "zh-Hant":  "一盒鐵萬字夾唔小心倒瀉落一碗乾白米同木鈕扣入面，用咩方法可以最快又唔整污糟咁揀晒啲萬字夾出嚟？",
+                                         "en":  "A box of steel paperclips spilled into a bowl of dry rice and wooden buttons! What is the quickest way to pick out all the paperclips cleanly?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "一盒鐵萬字夾唔小心倒瀉落一碗乾白米同木鈕扣入面，用咩方法可以最快又唔整污糟咁揀晒啲萬字夾出嚟？",
+                                             "en":  "A box of steel paperclips spilled into a bowl of dry rice and wooden buttons! What is the quickest way to pick out all the paperclips cleanly?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "倒水落碗度洗",
+                                                          "用風筒吹走白米",
+                                                          "用一塊磁鐵喺上面掃一掃吸起萬字夾"
+                                                      ],
+                                          "en":  [
+                                                     "Pour water into the bowl",
+                                                     "Blow the rice away with a hairdryer",
+                                                     "Sweep a magnet over the bowl to lift the paperclips"
+                                                 ]
+                                      },
+                          "correctIndex":  2,
+                          "explanation":  {
+                                              "zh-Hant":  "磁鐵只會吸鐵製嘅萬字夾，唔會吸白米同木鈕扣，一掃就輕鬆分開晒！",
+                                              "en":  "A magnet attracts only the steel paperclips while leaving the rice and wooden buttons behind — super smart and clean!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-19",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（影響蒸發快慢條件）",
+                          "thinkingSkill":  "簡單因果對比推論",
+                          "visualEmoji":  "🧺 ☀️💨 vs 🧺 🚪",
+                          "prompt":  {
+                                         "zh-Hant":  "兩條一樣濕嘅手巾：一條攤開晾喺有太陽又有風嘅窗邊，另一條摺埋放喺冇風嘅陰暗角落。邊條會乾得快好多？",
+                                         "en":  "Two equally wet towels: one is spread out by a sunny, breezy window, and the other is folded in a dark, still corner. Which dries much faster?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "兩條一樣濕嘅手巾：一條攤開晾喺有太陽又有風嘅窗邊，另一條摺埋放喺冇風嘅陰暗角落。邊條會乾得快好多？",
+                                             "en":  "Two equally wet towels: one is spread out by a sunny, breezy window, and the other is folded in a dark, still corner. Which dries much faster?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "攤開喺陽光同微風窗邊果條",
+                                                          "摺埋喺陰暗角落果條",
+                                                          "兩條乾得一樣快"
+                                                      ],
+                                          "en":  [
+                                                     "The one spread out in the sun and breeze",
+                                                     "The folded one in the dark corner",
+                                                     "Both dry at the exact same speed"
+                                                 ]
+                                      },
+                          "correctIndex":  0,
+                          "explanation":  {
+                                              "zh-Hant":  "攤大啲、有陽光加熱加上有風吹，會令水分更快變成水氣走入空氣，所以乾得快好多！",
+                                              "en":  "Spreading the towel out in warm sunshine and moving air helps water evaporate much faster!"
+                                          },
+                          "visualImage":  ""
+                      },
+                      {
+                          "id":  "SCI-K3-20",
+                          "tier":  "bonus",
+                          "subject":  "science",
+                          "grade":  "K3",
+                          "gradeLabel":  {
+                                             "zh-Hant":  "K3（幼高班・5–6歲）",
+                                             "en":  "K3 / Kindergarten (Age 5–6)"
+                                         },
+                          "curriculumStandard":  "HK EDB 大自然與生活 / MO DSEDJ 幼兒基本學力（環保減廢實踐）",
+                          "thinkingSkill":  "源頭減廢與重複使用比較",
+                          "visualEmoji":  "🍼 🥤 vs 🚮",
+                          "prompt":  {
+                                         "zh-Hant":  "為咗減少塑膠垃圾保護海洋生物，每日返幼稚園帶水飲，邊個做法最環保？",
+                                         "en":  "To cut down plastic waste and protect sea animals, which habit is most eco-friendly for bringing water to school?"
+                                     },
+                          "speechText":  {
+                                             "zh-Hant":  "為咗減少塑膠垃圾保護海洋生物，每日返幼稚園帶水飲，邊個做法最環保？",
+                                             "en":  "To cut down plastic waste and protect sea animals, which habit is most eco-friendly for bringing water to school?"
+                                         },
+                          "options":  {
+                                          "zh-Hant":  [
+                                                          "每日買兩支即棄膠樽水飲完即掉",
+                                                          "自己帶可重用水壺裝水",
+                                                          "日日用新膠袋裝膠樽"
+                                                      ],
+                                          "en":  [
+                                                     "Buy two disposable plastic bottles daily",
+                                                     "Bring your own reusable water bottle",
+                                                     "Wrap bottles in a new plastic bag every day"
+                                                 ]
+                                      },
+                          "correctIndex":  1,
+                          "explanation":  {
+                                              "zh-Hant":  "自備水壺「源頭減廢」，每日都唔使製造新膠樽垃圾，比回收仲更環保呀！",
+                                              "en":  "Using your own reusable bottle stops plastic waste before it even starts — even better than recycling!"
+                                          },
+                          "visualImage":  ""
+                      }
+                  ]
 }

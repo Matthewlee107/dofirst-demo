@@ -1,0 +1,9 @@
+# 本地高解析原圖備份（嚴禁打包進入正式 App Bundle、Demo 或 GitHub Pages）
+assets/questions/raw/
+**/raw/
+
+# 本地備份壓縮檔與系統暫存檔
+DoFirst_Deploy_Upload.zip
+.DS_Store
+Thumbs.db
+desktop.ini

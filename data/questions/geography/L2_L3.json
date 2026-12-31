@@ -49,7 +49,8 @@
                           "explanation":  {
                                               "zh-Hant":  "香港、澳門、中國內地同日本都位於「亞洲」，佢係地球面積最大、人口最多嘅大洲！",
                                               "en":  "Hong Kong, Macau, and much of our region are in Asia — the largest continent on Earth!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-02",
@@ -90,7 +91,8 @@
                           "explanation":  {
                                               "zh-Hant":  "北極熊住喺地球最北面嘅北極，而皇帝企鵝住喺地球最南面嘅南極洲，兩隻動物隔住整個地球，野外係唔會相遇㗎！",
                                               "en":  "Polar bears live in the far north Arctic, while Emperor penguins live in far south Antarctica — at opposite ends of our planet!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/polar_bear_vs_penguin.jpg"
                       },
                       {
                           "id":  "GEO-L2-03",
@@ -131,7 +133,8 @@
                           "explanation":  {
                                               "zh-Hant":  "撒哈拉沙漠位於「非洲」北部，橫跨好大片土地，日頭非常炎熱乾燥，夜晚溫度會急降，係地球最大嘅熱帶沙漠！",
                                               "en":  "The Sahara Desert stretches across northern Africa — it is the biggest hot desert on Earth!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/sahara_desert.jpg"
                       },
                       {
                           "id":  "GEO-L2-04",
@@ -172,7 +175,8 @@
                           "explanation":  {
                                               "zh-Hant":  "珠穆朗瑪峰位於亞洲嘅「喜馬拉雅山脈」，海拔超過八千八百米，高過香港大帽山差唔多九倍，係世界屋脊！",
                                               "en":  "Mount Everest stands in the Himalayas in Asia — over 8,848 metres above sea level, nearly nine times taller than Hong Kong\u0027s Tai Mo Shan!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-05",
@@ -213,7 +217,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「亞馬遜熱帶雨林」係全球最大嘅熱帶雨林，樹木通過光合作用吸收二氧化碳、釋放氧氣，保護雨林就等於保護地球！",
                                               "en":  "The Amazon Rainforest is Earth\u0027s largest tropical rainforest — its trees produce oxygen and shelter millions of species!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/amazon_rainforest.jpg"
                       },
                       {
                           "id":  "GEO-L2-06",
@@ -254,7 +259,8 @@
                           "explanation":  {
                                               "zh-Hant":  "日本係由多個島嶼組成，位於地殼板塊活躍帶，地底熱力形成壯觀嘅火山（好似富士山），仲將地下水加熱變成暖笠笠嘅溫泉！",
                                               "en":  "Japan is an island country along active underground plates. Volcanic heat creates peaks like Mount Fuji and warms groundwater into relaxing hot springs!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/japan_fuji_onsen.jpg"
                       },
                       {
                           "id":  "GEO-L2-07",
@@ -295,7 +301,8 @@
                           "explanation":  {
                                               "zh-Hant":  "東同西係相反方向，南同北係相反方向！面向太陽升起嘅「東方」，背後就一定係太陽落山嘅「西方」啦。",
                                               "en":  "East and West are opposite directions! When you face East toward the sunrise, West — where the sun sets — is right behind you."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-08",
@@ -336,7 +343,8 @@
                           "explanation":  {
                                               "zh-Hant":  "四面環海嘅係「島嶼」（例如大嶼山、氹仔同路環）；三面環海、一面連住陸地嘅就叫「半島」（例如九龍半島、澳門半島）！",
                                               "en":  "Land surrounded by water on all sides is an island (like Lantau), while land surrounded on three sides is a peninsula — like Kowloon Peninsula and the Macau Peninsula!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-09",
@@ -377,7 +385,8 @@
                           "explanation":  {
                                               "zh-Hant":  "澳門同香港地方細、山多平地少，所以會喺淺海「填海造地」，將氹仔同路環之間嘅海域變成路氹城，亦擴闊咗香港海旁同機場嘅土地！",
                                               "en":  "Because Hong Kong and Macau have limited flat land, engineers use land reclamation in shallow waters — joining Taipa and Coloane into Cotai and creating flat land for Hong Kong\u0027s airport!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/macau_cotai_reclaim.jpg"
                       },
                       {
                           "id":  "GEO-L2-10",
@@ -418,7 +427,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「大洋洲」（包括澳洲、新西蘭同多個太平洋島嶼）係七大洲之中陸地面積最細嘅大洲，因為四週被大片海洋包圍，孕育咗袋鼠同樹熊等獨特動物！",
                                               "en":  "Oceania (which includes Australia, New Zealand, and Pacific islands) is the smallest continent by land area — and its isolation created unique animals like kangaroos and koalas!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-11",
@@ -459,7 +469,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「印度洋」位於印度半島南面，係世界第三大洋，海水溫暖，好多由亞洲去非洲同歐洲嘅貨船都會經過呢度！",
                                               "en":  "The Indian Ocean lies south of India between Asia, Africa, and Australia — it is the third-largest ocean and a busy sea route!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-12",
@@ -500,7 +511,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「格陵蘭」（Greenland）面積比其他所有島嶼都大，四面環海，唔算大洲但係世界第一大島，上面住住愛斯基摩／因紐特人同北極動物！",
                                               "en":  "Greenland is the largest island on Earth (since Australia counts as a continent), covered mostly by a vast sheet of ice!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-13",
@@ -541,7 +553,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「馬達加斯加」係非洲東面嘅第四大島，因為好耐以前已經同非洲大陸分開，島上嘅狐猴同猴麵包樹自己演化出獨一無二嘅模樣！",
                                               "en":  "Madagascar separated from Africa long ago, so its lemurs and giant baobab trees evolved in isolation into creatures you cannot find wild anywhere else!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-14",
@@ -582,7 +595,8 @@
                           "explanation":  {
                                               "zh-Hant":  "呢種定時噴出熱水同蒸氣嘅自然奇觀叫「間歇泉」（Geyser），正因為地底火山岩漿將地下水加熱到沸騰、壓力大到沖出地面！",
                                               "en":  "It is called a geyser! Underground volcanic heat boils trapped water until pressure blasts it skyward — in fact, the English word \u0027geyser\u0027 comes from Iceland!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/iceland_geyser.jpg"
                       },
                       {
                           "id":  "GEO-L2-15",
@@ -623,7 +637,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「桂林山水甲天下」！呢帶以前係海底石灰岩，升上地面後，幾百萬年嘅雨水同河水慢慢溶解石頭，彫刻出似竹筍嘅喀斯特奇峰同七彩溶洞！",
                                               "en":  "Over millions of years, rainwater and rivers slowly dissolved soft limestone rock, carving Guilin\u0027s famous karst peaks and underground caves!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/guilin_karst.jpg"
                       },
                       {
                           "id":  "GEO-L2-16",
@@ -664,7 +679,8 @@
                           "explanation":  {
                                               "zh-Hant":  "烏魯魯平時乾爽火紅，但落大雨時，平滑砂岩頂收集雨水，石壁即刻化作幾條瀑布直沖而下，岩石變深紫黑色，好快就喚醒沙漠植物同青蛙！",
                                               "en":  "When rare desert storms hit Uluru, rainwater pours off its giant sandstone dome as shimmering waterfalls, filling pools at the base that bring desert wildlife to life!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/uluru_rock.jpg"
                       },
                       {
                           "id":  "GEO-L2-17",
@@ -706,7 +722,8 @@
                                               "zh-Hant":  "「尼亞加拉大瀑布」位於加拿大同美國交界，由馬蹄瀑布等組成，水量澎湃而且好適合發電同觀光，係北美洲最有名嘅瀑布！",
                                               "en":  "Niagara Falls sits between Canada and the USA — famous for its horseshoe curve, roaring mist, and clean hydroelectric power!"
                                           },
-                          "visualAsset":  "question-visuals/geo_niagara_3d.jpg"
+                          "visualAsset":  "question-visuals/geo_niagara_3d.jpg",
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-18",
@@ -747,7 +764,8 @@
                           "explanation":  {
                                               "zh-Hant":  "別睇小流動嘅河水！科羅拉多河幾百萬年嚟不斷帶住泥沙向前流，慢慢將高原岩層愈切愈深，令我哋今日睇到幾億年歷史嘅岩石層！",
                                               "en":  "Never underestimate flowing water! Over millions of years, the Colorado River carried sand and gravel that slowly carved through rock layers to create the Grand Canyon!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-19",
@@ -788,7 +806,8 @@
                           "explanation":  {
                                               "zh-Hant":  "沙漠嘅真正意思係「極少落雨」而唔一定係「熱」！戈壁沙漠好多地方鋪滿礫石，雖然夏天熱，但冬天溫度跌到零下仲會結霜落雪，雙峰駱駝都要長出厚毛保暖！",
                                               "en":  "A desert simply means very little rain — not always hot! Much of the Gobi is rocky gravel, and in winter it gets icy cold with snow, so Bactrian camels grow thick coats!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-20",
@@ -829,7 +848,8 @@
                           "explanation":  {
                                               "zh-Hant":  "港澳位於亞洲東南部季候風區！夏天風由南海海面吹向陸地，帶嚟大量水氣同大雨；冬天風由北方大陸吹向海洋，令我哋享受乾爽清涼嘅秋天同冬天！",
                                               "en":  "Hong Kong and Macau sit in a monsoon zone! Summer winds blow off warm seas bringing moisture and rain, while winter winds blow from cool northern inland areas bringing crisp, dry weather."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-21",
@@ -870,7 +890,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「尼羅河」由南向北流過非洲東部同埃及，帶嚟珍貴食水同肥沃泥土，所以古人先至可以喺沙漠旁邊耕田同生活！",
                                               "en":  "The Nile River flows north through eastern Africa and Egypt, bringing fresh water and rich soil that let farms and towns thrive next to the desert!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-22",
@@ -911,7 +932,8 @@
                           "explanation":  {
                                               "zh-Hant":  "珊瑚並唔係石頭，而係由細小珊瑚蟲組成嘅活生物！保護珊瑚礁唔單止靠唔好踩踏同減塑，減少浪費能源減緩海水升溫都好重要！",
                                               "en":  "Corals are living animals, not rocks! Keeping oceans clean, not touching reefs, and caring for our climate all help keep coral reefs colourful and alive."
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/great_barrier_reef.jpg"
                       },
                       {
                           "id":  "GEO-L2-23",
@@ -952,7 +974,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地球自轉軸係斜斜哋！六月時北極一直傾近太陽，就算地球自轉到夜晚時段，太陽依然唔會落到地平線下面，形成神奇嘅極晝「午夜太陽」！（相反十二月就整日黑夜呀！）",
                                               "en":  "Because Earth tilts toward the Sun in June at the North Pole, the Arctic Circle stays lit all 24 hours as Earth turns — creating the amazing Midnight Sun!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/norway_midnight_sun.jpg"
                       },
                       {
                           "id":  "GEO-L2-24",
@@ -993,7 +1016,8 @@
                           "explanation":  {
                                               "zh-Hant":  "亞馬遜河位於赤道熱帶雨林區，差唔多日日落大雨，加上沿途有超過一千條支流把雨水集中一齊，令河口闊到望唔到對岸！",
                                               "en":  "Sitting in a huge rainy equatorial basin and fed by over a thousand tributaries, the Amazon gathers enormous rainfall — making its mouth wider than the eye can see!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L2-25",
@@ -1034,7 +1058,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地理有個好有用嘅規律：海拔每升高約一千米，氣溫就會下降約六度！所以就算喺赤道附近，只要爬上幾千米高嘅安第斯山脈，山頂依然會好凍甚至終年積雪，好似去香港大帽山亦總係比市區涼快咁！",
                                               "en":  "The higher you climb above sea level, the colder the air gets! That is why snowy peaks stand right in the Andes near the Equator — and why Tai Mo Shan is cooler than downtown Hong Kong!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-01",
@@ -1075,7 +1100,8 @@
                           "explanation":  {
                                               "zh-Hant":  "亞洲東面同美洲西面之間係「太平洋」，佢佔咗地球表面差不多三分之一面積，係最大最深嘅大洋！",
                                               "en":  "The Pacific Ocean stretches between Asia and the Americas — it is the biggest and deepest ocean on Earth!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-02",
@@ -1116,7 +1142,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地球中間嘅「赤道」一年四季都接近太陽直射，熱力最集中，所以形成熱帶氣候，全年溫暖炎熱又多雨！",
                                               "en":  "Because Earth\u0027s Equator receives strong, nearly direct sunlight in every season, regions near it stay warm and tropical all year!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-03",
@@ -1157,7 +1184,8 @@
                           "explanation":  {
                                               "zh-Hant":  "因為地球係斜斜哋圍住太陽公轉！十二月時南半球傾近太陽（夏天），北半球傾離太陽（冬天），所以澳洲過緊熱辣辣聖誕，港澳就係冬天！",
                                               "en":  "Earth tilts on its axis as it orbits the Sun! In December, the Southern Hemisphere tilts toward the Sun (summer in Australia) while the Northern Hemisphere tilts away (winter in HK and Macau)."
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/december_hk_vs_sydney.jpg"
                       },
                       {
                           "id":  "GEO-L3-04",
@@ -1198,7 +1226,8 @@
                           "explanation":  {
                                               "zh-Hant":  "中國地勢西高東低，所以「黃河」同「長江」都由西向東流！黃河水流經黃土高原帶起黃色泥沙，而長江全長約六千三百公里，係亞洲第一長河！",
                                               "en":  "Because China\u0027s land is higher in the west and lower in the east, both the Yellow River and the Yangtze River flow eastward — with the Yangtze being Asia\u0027s longest river!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-05",
@@ -1239,7 +1268,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地球外殼分成一塊塊「板塊」。太平洋周圍正正係多個大板塊互相碰撞同擠壓嘅交界處，所以容易有火山同地震，當地小朋友亦從小學習地震避難知識！",
                                               "en":  "Earth\u0027s outer shell is made of moving tectonic plates. Where the Pacific plate grinds against neighbouring plates, volcanoes and earthquakes happen more often!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-06",
@@ -1280,7 +1310,8 @@
                           "explanation":  {
                                               "zh-Hant":  "死海其實係一個內陸鹹水湖，天氣乾燥令水分不斷蒸發，留低超高濃度嘅鹽分（比一般海水鹹差不多十倍），密度變高自然托起人體！",
                                               "en":  "The Dead Sea is a salty inland lake where dry heat evaporates water, leaving nearly ten times the salt of normal oceans — making the water dense enough to hold swimmers up!"
-                                          }
+                                          },
+                          "visualImage":  "assets/questions/dead_sea_float.jpg"
                       },
                       {
                           "id":  "GEO-L3-07",
@@ -1321,7 +1352,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「阿爾卑斯山脈」係歐洲最大、最著名嘅山脈，雪水融化後仲匯聚成多條歐洲重要河流，風景好似明信片咁靚！",
                                               "en":  "The Alps are Europe\u0027s grandest mountain range — their melting snow feeds major European rivers and creates postcard-pretty valleys!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-08",
@@ -1362,7 +1394,8 @@
                           "explanation":  {
                                               "zh-Hant":  "香港喺珠江口東岸、澳門喺珠江口西岸！珠江帶來大量淡水同泥沙入海，形成獨特嘅鹹淡水交界生態，仲養育咗中華白海豚同紅樹林濕地！",
                                               "en":  "Hong Kong sits on the east side and Macau on the west side of the Pearl River Estuary! Mixing fresh river water, silt, and ocean water creates rich brackish habitats for Chinese white dolphins and mangroves."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-09",
@@ -1403,7 +1436,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「大西洋」呈好似英文字母 S 形，位於歐洲與非洲西面、美洲東面，係地球面積第二大嘅大洋，跨大西洋航班同郵輪非常繁忙！",
                                               "en":  "The S-shaped Atlantic Ocean lies between Europe/Africa and the Americas — it is Earth\u0027s second-largest ocean!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-10",
@@ -1444,7 +1478,8 @@
                           "explanation":  {
                                               "zh-Hant":  "山脈就似屋頂斜坡，呢條決定河水流向邊一個海洋嘅高地脊線叫做「分水嶺」（Divide / Watershed），喺北美洲洛磯山脈叫做大陸分水嶺！",
                                               "en":  "Just like a roof directs rainwater into different gutters, a ridge separating river basins flowing to opposite oceans is called a watershed or continental divide!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-11",
@@ -1485,7 +1520,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「維多利亞瀑布」橫跨超過一千七百米，係世界三大瀑布之一！水霧喺陽光下經常出現雙彩虹，景色非常震撼！",
                                               "en":  "Victoria Falls spans over 1.7 kilometres wide! Its thundering spray creates shimmering rainbows and even feeds a miniature rainforest right beside the cliff."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-12",
@@ -1526,7 +1562,8 @@
                           "explanation":  {
                                               "zh-Hant":  "當濕氣吹過高山，水氣會喺迎風坡落晒雨，去到山脈另一邊嘅「雨影區」就變得乾爽！阿塔卡馬沙漠正正被安第斯山脈擋住水氣，乾燥到科學家用佢嚟模擬火星環境！",
                                               "en":  "Mountains force moist winds upward to drop rain on one side, leaving the sheltered \u0027rain shadow\u0027 side super dry! The Atacama is so dry that scientists even test Mars rovers there."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-13",
@@ -1567,7 +1604,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「緯線」好似打橫圍住地球嘅腰帶，赤道係 0°，越行向南北兩極度數越大（去到 90°）！睇下一個城市幾多緯度，就大約估到嗰度熱唔熱啦！",
                                               "en":  "Lines of latitude circle the Earth horizontally like belts from 0° at the Equator to 90° at the poles — helping us quickly guess how warm or cold a place\u0027s climate might be!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-14",
@@ -1608,7 +1646,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「本初子午線」（Prime Meridian）就係 0° 經線！佢向東去係東經（包括香港東經 114°、澳門東經 113°），向西去係西經，仲係全球格林威治標準時間嘅起點！",
                                               "en":  "The Prime Meridian is the 0° line of longitude! Moving east gives East longitudes (like HK at 114°E and Macau at 113°E), and it serves as the starting reference for world time."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-15",
@@ -1649,7 +1688,8 @@
                           "explanation":  {
                                               "zh-Hant":  "好有趣呀！地中海地區「夏乾冬雨」，而港澳屬於亞熱帶季候風氣候，係「夏雨冬乾」！所以七月去意大利好少撞正大暴雨，而七月喺港澳就要準備雨傘同留意雷暴警告！",
                                               "en":  "Mediterranean regions have dry summers and rainy winters, whereas Hong Kong and Macau\u0027s monsoon climate brings rain in summer and dry sunshine in winter!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-16",
@@ -1690,7 +1730,8 @@
                           "explanation":  {
                                               "zh-Hant":  "位於熱帶同寒帶之間中緯度嘅「溫帶氣候」，四季溫度變化明顯，所以樹葉會喺秋天變紅黃色然後落葉休眠，準備迎接寒冷冬天同春天新芽！",
                                               "en":  "Temperate climates sit in the middle latitudes between the tropics and the poles, creating four clear seasons — which is why deciduous trees turn vibrant autumn colours before winter!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-17",
@@ -1731,7 +1772,8 @@
                           "explanation":  {
                                               "zh-Hant":  "溫暖嘅熱帶海水係颱風嘅「燃料庫」！熱水蒸發上升放出熱量令颱風旋轉加速，所以一旦登陸失去海面水氣，加上山坡同大廈阻力，風力好快減弱，但仲會帶嚟大雨要小心水浸呀！",
                                               "en":  "Warm tropical ocean water is a typhoon\u0027s fuel! Once the storm moves over land, it is cut off from warm moisture and slowed by hills and buildings — though heavy rain can still follow."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-18",
@@ -1772,7 +1814,8 @@
                           "explanation":  {
                                               "zh-Hant":  "「海峽」（Strait）係兩塊陸地之間連接兩個海或大洋嘅狹窄水道，而馬六甲海峽正正係全球最繁忙嘅海上通道之一，日日都有無數貨船經過！",
                                               "en":  "A strait is a narrow natural sea passage between two landmasses connecting two larger bodies of water — and the Strait of Malacca is one of the busiest shipping lanes on Earth!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-19",
@@ -1813,7 +1856,8 @@
                           "explanation":  {
                                               "zh-Hant":  "珊瑚蟲同細小共生藻係好拍檔！共生藻靠陽光進行光合作用提供養分畀珊瑚，又令珊瑚有靚靚色彩；所以水質清澈、陽光穿透到嘅海灣（例如香港東面海下灣）最啱珊瑚生長！",
                                               "en":  "Corals partner with tiny algae living inside them! The algae use sunlight for photosynthesis to feed the corals and give them colour — which is why clear, sunlit bays like Sai Kung\u0027s Hoi Ha Wan support rich coral communities!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-20",
@@ -1854,7 +1898,8 @@
                           "explanation":  {
                                               "zh-Hant":  "熱帶雨林高樹爭取陽光，令「樹冠層」成為全個森林最光猛、食物最豐富嘅樓層！上面開滿花朵同果實，吸引大量昆蟲、雀鳥同靈長類動物喺樹梢生活！",
                                               "en":  "Because the canopy catches the bright tropical sun, it produces the most flowers, fruits, leaves, and insects — turning the high treetops into the busiest neighbourhood in the rainforest!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-21",
@@ -1895,7 +1940,8 @@
                           "explanation":  {
                                               "zh-Hant":  "蘇伊士運河連接地中海同紅海，巴拿馬運河連接大西洋同太平洋！兩條運河令船隻唔使繞過成個大洲，大大縮短全球貿易航程同減省能源！",
                                               "en":  "The Suez Canal links the Mediterranean and Red Seas, while the Panama Canal links the Atlantic and Pacific Oceans — saving ships thousands of kilometres of sailing around entire continents!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-22",
@@ -1936,7 +1982,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地球由西向東轉，東邊地方會比西邊更早迎向太陽！所以東邊嘅東京時間比香港快一小時，西邊嘅倫敦就要等幾個鐘先至到夜晚，打電話前記得諗下時差呀！",
                                               "en":  "Because Earth spins from West to East, places further east greet the morning sun earlier! So Tokyo (east of HK) is ahead in time, while London (west of HK) is still in the afternoon."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-23",
@@ -1977,7 +2024,8 @@
                           "explanation":  {
                                               "zh-Hant":  "喺太平洋中央（大約 180° 經線）有一條「國際換日線」，幫全世界對齊日曆！由亞洲向東飛過換日線去美洲，日曆要減返一日，加上兩地相差十幾個鐘時差，就會出現「未出發先到達」嘅有趣鐘面現象！",
                                               "en":  "Running down the middle of the Pacific (near 180° longitude) is the International Date Line! Flying east across it subtracts a day on the calendar — which explains why you can land on the \u0027same morning\u0027 even after a 12-hour flight!"
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-24",
@@ -2018,7 +2066,8 @@
                           "explanation":  {
                                               "zh-Hant":  "冰島正正喺歐亞板塊同北美板塊拉開嘅大西洋中脊之上，地底熱力源源不絕！人類善用呢種乾淨無污染嘅「地熱能」，唔單止冬天暖笠笠，仲大大減少燒煤燒油帶嚟嘅碳排放！",
                                               "en":  "Iceland straddles the Mid-Atlantic Ridge where two tectonic plates pull apart! By tapping that natural volcanic heat for clean geothermal energy and electricity, Iceland heats homes and greenhouses with very little pollution."
-                                          }
+                                          },
+                          "visualImage":  ""
                       },
                       {
                           "id":  "GEO-L3-25",
@@ -2059,7 +2108,8 @@
                           "explanation":  {
                                               "zh-Hant":  "地球嘅海洋唔係靜止㗎！大西洋嘅暖洋流好似一條巨型海底暖氣管，將熱帶溫暖海水不斷送到歐洲西岸，幫英國同北歐港口感溫，好多港口甚至冬天都唔會結冰，真係地球神奇嘅氣候調節器！",
                                               "en":  "Oceans are always on the move! Warm currents like the Gulf Stream carry tropical heat across the Atlantic toward Western Europe, keeping coastal air milder and ports ice-free in winter."
-                                          }
+                                          },
+                          "visualImage":  ""
                       }
                   ]
 }
