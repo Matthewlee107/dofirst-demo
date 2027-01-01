@@ -43,7 +43,7 @@
   },
   "quiz": {
     "basicHeader": "Basic Quest · Question {current} / {total}",
-    "bonusHeader": "Bonus Challenge · Stage {current} / 3 (Year-End)",
+    "bonusHeader": "Bonus Challenge · Stage {current} / 3 (Advanced)",
     "readAloud": "Read Aloud",
     "replayAudioBtn": "🔊 Replay",
     "showPromptBtn": "📄 Question",

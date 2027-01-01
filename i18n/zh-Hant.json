@@ -43,7 +43,7 @@
   },
   "quiz": {
     "basicHeader": "基礎任務・第 {current} / {total} 題",
-    "bonusHeader": "追加挑戰・第 {current} / 3 關（期末應用）",
+    "bonusHeader": "追加挑戰・第 {current} / 3 關（進階應用）",
     "readAloud": "朗讀題目",
     "replayAudioBtn": "🔊 重聽",
     "showPromptBtn": "📄 顯示題目",

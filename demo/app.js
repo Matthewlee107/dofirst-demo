@@ -1,8 +1,25 @@
 /* 做完先玩 / DoFirst V2 — 小魔王一家五口系統 ＋ 答題回饋過場動畫 ＋ 5 項體驗修正 */
 (() => {
   const STORAGE_KEY = "dofirst_local_state_v2";
-  const DAILY_QUOTA_MAX = 3;
-  const COOLDOWN_SECONDS = 30 * 60;
+  const DEFAULT_DAILY_QUOTA_MAX = 3;
+  const DEFAULT_MAX_ROUND_MIN = 45;
+  const FREE_MAX_ROUND_MIN = 30;
+  const DEFAULT_DAILY_MAX_MIN = 90;
+  const DEFAULT_COOLDOWN_MIN = 30;
+  const MIN_PLAY_FOR_STAR_SEC = 5 * 60;
+  const ROUND_CAP_OPTIONS = [20, 30, 45, 60];
+  const DAILY_CAP_OPTIONS = [30, 60, 90, 120];
+  const COOLDOWN_OPTIONS = [15, 30, 45, 60];
+  const DAILY_QUOTA_OPTIONS = [1, 2, 3, 4, 5];
+  const REWARD_ICON_CHOICES = ["🍔", "🍦", "🎡", "🎁", "🎬", "🧸", "🎨", "⚽", "🚲", "📚", "🍕", "🍰", "🌟", "🏖️", "🎮", "🦕"];
+  const DEFAULT_CUSTOM_REWARDS = [
+    { id: 1, icon: "🍔", text: "" },
+    { id: 2, icon: "🍦", text: "" },
+    { id: 3, icon: "🎡", text: "" },
+    { id: 4, icon: "🎁", text: "" },
+    { id: 5, icon: "🎬", text: "" },
+    { id: 6, icon: "🧸", text: "" }
+  ];
   const BASIC_FLOOR_MIN = 10;
   const BASIC_PER_CORRECT = 5;
   const BONUS_PER_CORRECT = 10;
@@ -96,9 +113,58 @@
     const weekNum = Math.ceil((days + firstJan.getDay() + 1) / 7);
     return `${d.getFullYear()}-W${weekNum}`;
   }
+  function parseHHMMToMin(hhmm, fallbackMin) {
+    if (typeof hhmm !== "string" || !/^\d{1,2}:\d{2}$/.test(hhmm)) return fallbackMin;
+    const [h, m] = hhmm.split(":").map(Number);
+    if (Number.isNaN(h) || Number.isNaN(m)) return fallbackMin;
+    return h * 60 + m;
+  }
   function isRealBedtimeNow() {
-    const h = new Date().getHours();
-    return h >= 21 || h < 7;
+    const now = new Date();
+    const curMin = now.getHours() * 60 + now.getMinutes();
+    const startMin = parseHHMMToMin(state?.bedtimeStart || "21:00", 21 * 60);
+    const endMin = parseHHMMToMin(state?.bedtimeEnd || "07:00", 7 * 60);
+    if (startMin === endMin) return false;
+    if (startMin > endMin) return curMin >= startMin || curMin < endMin;
+    return curMin >= startMin && curMin < endMin;
+  }
+  function isProPlan() {
+    return (state?.planTier || "pro") === "pro";
+  }
+  function getEffectiveDailyQuotaMax(s = state) {
+    const pro = (s?.planTier || "pro") === "pro";
+    if (!pro) return 1;
+    const q = parseInt(s?.dailyQuotaMax, 10);
+    return Number.isFinite(q) ? Math.min(5, Math.max(1, q)) : DEFAULT_DAILY_QUOTA_MAX;
+  }
+  function getMaxRoundMinutes(s = state) {
+    if ((s?.planTier || "pro") !== "pro") return FREE_MAX_ROUND_MIN;
+    const m = parseInt(s?.maxRoundMinutes, 10);
+    return ROUND_CAP_OPTIONS.includes(m) ? m : DEFAULT_MAX_ROUND_MIN;
+  }
+  function getDailyMaxMinutes(s = state) {
+    const m = parseInt(s?.dailyMaxMinutes, 10);
+    return DAILY_CAP_OPTIONS.includes(m) ? m : DEFAULT_DAILY_MAX_MIN;
+  }
+  function getRemainingDailyMinutes(s = state) {
+    const maxD = getDailyMaxMinutes(s);
+    const used = Math.max(0, parseInt(s?.dailyMinutesUsed, 10) || 0);
+    return Math.max(0, maxD - used);
+  }
+  function getEffectiveRoundCapNow(s = state) {
+    return Math.min(getMaxRoundMinutes(s), getRemainingDailyMinutes(s));
+  }
+  function getCooldownMinutes(s = state) {
+    const m = parseInt(s?.cooldownMinutes, 10);
+    return COOLDOWN_OPTIONS.includes(m) ? m : DEFAULT_COOLDOWN_MIN;
+  }
+  function getCustomRewardLabel(slot, idx, lang = state.lang) {
+    const txt = (slot?.text || "").trim();
+    if (txt) return txt;
+    return lang === "zh-Hant" ? `獎勵${idx + 1}` : `Reward ${idx + 1}`;
+  }
+  function cloneDefaultCustomRewards() {
+    return DEFAULT_CUSTOM_REWARDS.map(r => ({ ...r }));
   }
   function ageToGrade(age) {
     const map = { 3: "K1", 4: "K2", 5: "K3", 6: "P1", 7: "P2", 8: "P3", 9: "P4", 10: "P5" };
@@ -124,12 +190,23 @@
     };
   }
 
-  // ---------- Local Storage ----------
+  // ---------- Local Storage (1-to-1 Mirror for Future SwiftUI UserDefaults / @AppStorage) ----------
   function defaultState() {
     return {
       lang: "zh-Hant",
       soundOn: true,
       voicePref: { "zh-Hant": "auto", en: "auto" },
+      planTier: "pro",
+      maxRoundMinutes: DEFAULT_MAX_ROUND_MIN,
+      dailyMaxMinutes: DEFAULT_DAILY_MAX_MIN,
+      dailyQuotaMax: DEFAULT_DAILY_QUOTA_MAX,
+      cooldownMinutes: DEFAULT_COOLDOWN_MIN,
+      bedtimeStart: "21:00",
+      bedtimeEnd: "07:00",
+      customRewards: cloneDefaultCustomRewards(),
+      customLegendaryText: "",
+      customDelightText: "",
+      vouchers: [],
       baseAge: 7,
       ageSetDate: todayKey(),
       simulatedYearsElapsed: 0,
@@ -139,7 +216,10 @@
       bedtimeEnabled: true,
       bedtimeManualOverride: null,
       quotaDate: todayKey(),
-      quotaLeft: DAILY_QUOTA_MAX,
+      quotaUsedToday: 0,
+      quotaLeft: DEFAULT_DAILY_QUOTA_MAX,
+      dailyPlayedDate: todayKey(),
+      dailyMinutesUsed: 0,
       stars: 0,
       cooldownUntil: 0,
       delightDate: todayKey(),
@@ -152,16 +232,49 @@
 
   let state = loadState();
 
+  function syncQuotaLeft(s) {
+    const effMax = getEffectiveDailyQuotaMax(s);
+    const used = Math.max(0, parseInt(s.quotaUsedToday, 10) || 0);
+    s.quotaUsedToday = used;
+    s.quotaLeft = Math.max(0, effMax - used);
+  }
+
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      const merged = Object.assign(defaultState(), raw ? JSON.parse(raw) : {});
+      const parsed = raw ? JSON.parse(raw) : {};
+      const merged = Object.assign(defaultState(), parsed);
       if (!Array.isArray(merged.enabledSubjects) || merged.enabledSubjects.length === 0) {
         merged.enabledSubjects = [...ALL_SUBJECTS];
       }
       if (!Array.isArray(merged.seenQuestionIds)) merged.seenQuestionIds = [];
       if (!merged.voicePref || typeof merged.voicePref !== "object") {
         merged.voicePref = { "zh-Hant": "auto", en: "auto" };
+      }
+      if (merged.planTier !== "free" && merged.planTier !== "pro") merged.planTier = "pro";
+      if (!ROUND_CAP_OPTIONS.includes(Number(merged.maxRoundMinutes))) merged.maxRoundMinutes = DEFAULT_MAX_ROUND_MIN;
+      if (!DAILY_CAP_OPTIONS.includes(Number(merged.dailyMaxMinutes))) merged.dailyMaxMinutes = DEFAULT_DAILY_MAX_MIN;
+      if (!COOLDOWN_OPTIONS.includes(Number(merged.cooldownMinutes))) merged.cooldownMinutes = DEFAULT_COOLDOWN_MIN;
+      if (!DAILY_QUOTA_OPTIONS.includes(Number(merged.dailyQuotaMax))) merged.dailyQuotaMax = DEFAULT_DAILY_QUOTA_MAX;
+      if (!Array.isArray(merged.vouchers)) merged.vouchers = [];
+      if (typeof merged.dailyMinutesUsed !== "number" || merged.dailyMinutesUsed < 0) merged.dailyMinutesUsed = 0;
+      if (typeof merged.bedtimeStart !== "string" || !/^\d{2}:\d{2}$/.test(merged.bedtimeStart)) merged.bedtimeStart = "21:00";
+      if (typeof merged.bedtimeEnd !== "string" || !/^\d{2}:\d{2}$/.test(merged.bedtimeEnd)) merged.bedtimeEnd = "07:00";
+      if (!Array.isArray(merged.customRewards) || merged.customRewards.length !== 6) {
+        merged.customRewards = cloneDefaultCustomRewards().map((def, idx) => {
+          const prev = Array.isArray(merged.customRewards) ? merged.customRewards[idx] : null;
+          return {
+            id: idx + 1,
+            icon: prev?.icon || def.icon,
+            text: typeof prev?.text === "string" ? prev.text : ""
+          };
+        });
+      }
+      if (typeof merged.customLegendaryText !== "string") merged.customLegendaryText = "";
+      if (typeof merged.customDelightText !== "string") merged.customDelightText = "";
+      // Migrate legacy quotaLeft -> quotaUsedToday seamlessly
+      if (typeof parsed.quotaUsedToday !== "number" && typeof parsed.quotaLeft === "number") {
+        merged.quotaUsedToday = Math.max(0, DEFAULT_DAILY_QUOTA_MAX - parsed.quotaLeft);
       }
       return rollOverCalendars(merged);
     } catch {
@@ -171,7 +284,9 @@
 
   function rollOverCalendars(s) {
     const t = todayKey();
-    if (s.quotaDate !== t) { s.quotaDate = t; s.quotaLeft = DAILY_QUOTA_MAX; }
+    if (s.quotaDate !== t) { s.quotaDate = t; s.quotaUsedToday = 0; }
+    if (s.dailyPlayedDate !== t) { s.dailyPlayedDate = t; s.dailyMinutesUsed = 0; }
+    syncQuotaLeft(s);
     if (s.delightDate !== t) { s.delightDate = t; s.delightCountToday = 0; }
     const w = weekKey();
     if (s.legendaryWeek !== w) { s.legendaryWeek = w; s.legendaryCountThisWeek = 0; }
@@ -472,32 +587,50 @@
   }
 
   // ---------- Core Flows ----------
+  function getUnlockedBonusCount(basicCorrect) {
+    // 2基=1進, 3基=2進, 4基=3進 (+ Mystery Chest eligibility), 0-1基=0進
+    if (basicCorrect >= 4) return 3;
+    if (basicCorrect === 3) return 2;
+    if (basicCorrect === 2) return 1;
+    return 0;
+  }
+
   function startBasicQuest() {
     rollOverCalendars(state);
-    if (isBedtimeActive() || getCooldownLeftSec() > 0 || state.quotaLeft <= 0) return;
+    if (isBedtimeActive() || getCooldownLeftSec() > 0 || state.quotaLeft <= 0 || getRemainingDailyMinutes() <= 0) return;
     const info = getAgeInfo(state);
     const basicQuestions = drawQuestions(info.grade, info.level, "basic", 4);
-    const bonusQuestions = drawQuestions(info.grade, info.level, "bonus", 2);
-    // Preload ALL 6 upcoming question SVGs right away to prevent Q3 IQ blank load or white flashes
-    preloadSessionAssets([...basicQuestions, ...bonusQuestions]);
+    const bonusPool = drawQuestions(info.grade, info.level, "bonus", 3);
+    // Preload ALL upcoming question visuals right away to prevent blank load or white flashes
+    preloadSessionAssets([...basicQuestions, ...bonusPool]);
 
+    const initialFloor = Math.min(BASIC_FLOOR_MIN, getEffectiveRoundCapNow());
     session = {
       level: info.level,
       grade: info.grade,
       basicQuestions,
-      bonusQuestions,
+      bonusPool,
+      bonusQuestions: [],
+      bonusTargetCount: 0,
+      chestEligible: false,
+      hiddenChestQIndex: -1,
+      chestFound: false,
       qIndex: 0,
       answered: false,
       selectedIdx: null,
       basicCorrect: 0,
       bonusCorrect: 0,
       correctStreak: 0,
-      earnedMinutes: BASIC_FLOOR_MIN,
+      earnedMinutes: Math.max(1, initialFloor),
       actionCard: null,
       chestResult: null,
       chestOpened: false,
       isPityRedeemOnly: false,
+      playInitialSec: 0,
       playRemainingSec: 0,
+      playElapsedSec: 0,
+      playMinutesCommitted: false,
+      handBackStarAwarded: false,
       warned5Min: false
     };
     view = "quiz_basic";
@@ -506,9 +639,17 @@
     speak(loc(session.basicQuestions[0].speechText));
   }
 
+  function addEarnedMinutes(add) {
+    const cap = getEffectiveRoundCapNow();
+    const before = session.earnedMinutes || 0;
+    session.earnedMinutes = Math.min(cap, before + add);
+    return Math.max(0, session.earnedMinutes - before);
+  }
+
   function abandonCurrentRound() {
     openConfirmModal(t("quiz.abandonBtn"), t("quiz.abandonConfirm"), () => {
-      state.quotaLeft = Math.max(0, state.quotaLeft - 1);
+      state.quotaUsedToday = (state.quotaUsedToday || 0) + 1;
+      syncQuotaLeft(state);
       saveState();
       session = null;
       hideFeedbackOverlay();
@@ -526,31 +667,61 @@
     session.selectedIdx = idx;
     const isCorrect = idx === q.correctIndex;
     const addMin = isBonus ? BONUS_PER_CORRECT : BASIC_PER_CORRECT;
+    let actualAdded = 0;
+
+    let foundHiddenChestNow = false;
 
     if (isCorrect) {
-      if (isBonus) session.bonusCorrect++;
-      else session.basicCorrect++;
+      if (isBonus) {
+        session.bonusCorrect++;
+        if (session.chestEligible && !session.chestFound && session.qIndex === session.hiddenChestQIndex) {
+          session.chestFound = true;
+          foundHiddenChestNow = true;
+        }
+      } else {
+        session.basicCorrect++;
+      }
       session.correctStreak = (session.correctStreak || 0) + 1;
-      session.earnedMinutes += addMin;
+      actualAdded = addEarnedMinutes(addMin);
       const speechKey = session.correctStreak >= 2 ? "quiz.correctSpeechStreak" : "quiz.correctSpeechFirst";
-      speak(t(speechKey, { add: addMin }));
-      launchConfetti(26);
+      if (foundHiddenChestNow) {
+        speak(state.lang === "zh-Hant"
+          ? "嘩！搵到神秘寶箱啦！完成埋剩低題目就可以打開！"
+          : "Wow! You found the Mystery Chest! Finish the remaining stages to open it!");
+        launchConfetti(48);
+      } else {
+        speak(t(speechKey, { add: actualAdded }));
+        launchConfetti(26);
+      }
+      if (actualAdded < addMin) {
+        const roundCap = getMaxRoundMinutes();
+        const dailyLeft = getRemainingDailyMinutes();
+        const reason = dailyLeft < roundCap
+          ? (state.lang === "zh-Hant" ? `已達今日剩餘上限 ${dailyLeft} 分鐘！` : `Daily remaining cap (${dailyLeft} min) reached!`)
+          : (state.lang === "zh-Hant" ? `已達單輪上限 ${roundCap} 分鐘！` : `Round cap (${roundCap} min) reached!`);
+        showToast(`⏱️ ${reason}`);
+      }
     } else {
       session.correctStreak = 0;
+      // If child missed the randomly hidden chest question on a 4/4 run, gently slide hidden chest to next remaining question so they still get a fair surprise shot
+      if (isBonus && session.chestEligible && !session.chestFound && session.qIndex === session.hiddenChestQIndex && session.qIndex < list.length - 1) {
+        session.hiddenChestQIndex = session.qIndex + 1;
+      }
       speak(t("quiz.wrongFeedback"));
     }
 
     // Highlight answer on quiz card behind, then immediately show animated character feedback interstitial!
     render();
-    showFeedbackOverlay(q, isCorrect, addMin, isBonus);
+    showFeedbackOverlay(q, isCorrect, isCorrect ? actualAdded : addMin, isBonus, foundHiddenChestNow);
   }
 
   // ---------- Part 三: Answer Feedback Interstitial Transition ----------
-  function showFeedbackOverlay(q, isCorrect, addMin, isBonus) {
+  function showFeedbackOverlay(q, isCorrect, addMin, isBonus, foundHiddenChestNow = false) {
     const overlay = document.getElementById("feedbackOverlay");
     const list = isBonus ? session.bonusQuestions : session.basicQuestions;
     const isLast = session.qIndex === list.length - 1;
     const nextLabel = isLast ? t("quiz.seeResultBtn") : t("quiz.nextBtn");
+    const isZh = state.lang === "zh-Hant";
 
     // Current Level assigned character (Level 1 -> sister, Level 2 -> hero, Level 3 -> brother)
     const roleId = getRoleIdForLevel(session.level);
@@ -566,6 +737,10 @@
       ? `<span class="fb-sparkle s1">✨</span><span class="fb-sparkle s2">⭐</span><span class="fb-sparkle s3">👍</span>`
       : `<span class="fb-sparkle s1">💛</span><span class="fb-sparkle s2">🤗</span>`;
 
+    const hiddenChestBanner = foundHiddenChestNow
+      ? `<div class="fb-chest-found">🎁 ${isZh ? "✨ 搵到神秘寶箱啦！完成埋剩低題目就可以打開！" : "✨ You found the Mystery Chest! Finish the remaining stages to open it!"}</div>`
+      : "";
+
     overlay.innerHTML = `
       <div class="feedback-sheet ${isCorrect ? "is-correct" : "is-wrong"}">
         <div class="fb-char-stage">
@@ -573,6 +748,7 @@
           <img class="fb-char-img ${isCorrect ? "anim-correct" : "anim-wrong"}" src="${imgSrc}" width="168" height="168" decoding="sync" alt="${charName}" />
         </div>
         <span class="fb-role-pill ${isCorrect ? "ok" : "hug"}">${charName}</span>
+        ${hiddenChestBanner}
         <h3 class="fb-title ${isCorrect ? "ok" : "hug"}">
           ${isCorrect ? t("quiz.correctTitle", { add: addMin }) : t("quiz.wrongTitle")}
         </h3>
@@ -615,20 +791,41 @@
       render();
       speak(loc(list[session.qIndex].speechText));
     } else if (!isBonus) {
-      state.quotaLeft = Math.max(0, state.quotaLeft - 1);
+      // Cumulative Basic -> Advanced Unlock: 2基=1進, 3基=2進, 4基=3進 + chestEligible
+      const unlocked = getUnlockedBonusCount(session.basicCorrect);
+      session.bonusTargetCount = unlocked;
+      session.chestEligible = session.basicCorrect >= 4;
+      const pool = session.bonusPool && session.bonusPool.length > 0 ? session.bonusPool : session.bonusQuestions;
+      session.bonusQuestions = pool.slice(0, unlocked);
+      session.hiddenChestQIndex = session.chestEligible && unlocked > 0
+        ? Math.floor(Math.random() * unlocked)
+        : -1;
+      session.chestFound = false;
+
+      state.quotaUsedToday = (state.quotaUsedToday || 0) + 1;
+      syncQuotaLeft(state);
       saveState();
       view = "basic_summary";
       render();
       launchConfetti(28);
-    } else {
+    } else if (session.chestEligible) {
+      // Only 4/4 basic + completed all 3 advanced proceeds to Real-Life Action Card -> Parent Confirm -> Mystery Chest!
       pickActionCard();
       view = "action_card";
       render();
       speak(loc(session.actionCard.speechText));
+    } else {
+      // 2/4 (1 advanced) or 3/4 (2 advanced) finishes directly into Play Timer!
+      launchConfetti(32);
+      startPlayTimer();
     }
   }
 
   function startBonusChallenge() {
+    if (!session.bonusQuestions || session.bonusQuestions.length === 0) {
+      startPlayTimer();
+      return;
+    }
     session.qIndex = 0;
     session.answered = false;
     session.selectedIdx = null;
@@ -688,43 +885,271 @@
     }
 
     const tierObj = cfg.tiers[tierKey];
-    const reward = tierObj.rewards[Math.floor(Math.random() * tierObj.rewards.length)];
+    let reward = tierObj.rewards[Math.floor(Math.random() * tierObj.rewards.length)];
+    // Apply parent custom Legendary / Delight text if configured (fallback to default examples when blank)
+    if (tierKey === "legendary" && state.customLegendaryText && state.customLegendaryText.trim()) {
+      const txt = state.customLegendaryText.trim();
+      reward = {
+        ...reward,
+        title: { "zh-Hant": `👑 ${txt}`, en: `👑 ${txt}` },
+        desc: { "zh-Hant": "家長預設嘅傳說大獎，快啲搵爸爸媽媽兌現啦！", en: "Your parent's custom Legendary Prize — show Mom or Dad to claim!" }
+      };
+    } else if (tierKey === "delight" && state.customDelightText && state.customDelightText.trim()) {
+      const txt = state.customDelightText.trim();
+      reward = {
+        ...reward,
+        title: { "zh-Hant": `💝 ${txt}`, en: `💝 ${txt}` },
+        desc: { "zh-Hant": "家長預設嘅親子小確幸，今日一齊享受！", en: "Your parent's custom Little Delight — enjoy together today!" }
+      };
+    }
 
     if (tierKey === "legendary" && !pityTriggered) state.legendaryCountThisWeek++;
     if (tierKey === "delight") state.delightCountToday++;
-    if (reward.effect === "add_minutes") session.earnedMinutes += reward.value;
-    else if (reward.effect === "add_stars" || reward.effect === "cheer_and_star") state.stars = Math.min(10, state.stars + reward.value);
+    let hitRoundCap = false;
+    if (reward.effect === "add_minutes") {
+      const added = addEarnedMinutes(reward.value);
+      if (added < reward.value) hitRoundCap = true;
+    } else if (reward.effect === "add_stars" || reward.effect === "cheer_and_star") {
+      state.stars = (state.stars || 0) + reward.value;
+    }
 
     state.rewardLog.unshift({ date: todayKey(), tier: tierKey, title: reward.title });
     state.rewardLog = state.rewardLog.slice(0, 12);
     saveState();
 
     session.chestOpened = true;
-    session.chestResult = { tierKey, tierObj, reward, capShifted, pityTriggered };
+    session.chestResult = { tierKey, tierObj, reward, capShifted, pityTriggered, hitRoundCap };
     render();
     launchConfetti(tierKey === "legendary" ? 65 : 35);
     speak(`${loc(tierObj.label)}！${loc(reward.title)}`);
   }
 
-  // ---------- Play Timer & Cooldown ----------
+  // ---------- 10-Star Auto-Redemption Modal (Links to Parent Custom Rewards) ----------
+  function openTenStarRedeemModal() {
+    if ((state.stars || 0) < 10) return;
+    const isZh = state.lang === "zh-Hant";
+    const overflow = Math.max(0, state.stars - 10);
+    const backdrop = document.getElementById("modalBackdrop");
+    const card = document.getElementById("modalCard");
+    backdrop.classList.add("blur-bg");
+    card.className = "modal-card star-redeem-modal";
+
+    let selectedIdx = 0;
+    const rewards = state.customRewards || cloneDefaultCustomRewards();
+
+    function renderRedeemBody() {
+      const cardsHtml = rewards.map((slot, idx) => {
+        const label = getCustomRewardLabel(slot, idx, state.lang);
+        const sel = idx === selectedIdx ? "selected" : "";
+        return `
+          <button type="button" class="reward-pick-card ${sel}" data-ridx="${idx}">
+            <span class="reward-pick-check">${idx === selectedIdx ? "✓" : ""}</span>
+            <span class="reward-pick-icon">${slot.icon || "🎁"}</span>
+            <span class="reward-pick-label">${label}</span>
+          </button>
+        `;
+      }).join("");
+
+      const chosenSlot = rewards[selectedIdx] || rewards[0];
+      const chosenLabel = getCustomRewardLabel(chosenSlot, selectedIdx, state.lang);
+      const overflowHint = overflow > 0
+        ? (isZh ? `目前 ${state.stars} 粒星，兌換扣 10 粒後保留 ${overflow} 粒星！` : `${state.stars} stars collected — ${overflow} star(s) kept after redeeming!`)
+        : (isZh ? "你儲滿 10 粒閃閃星星啦！揀一份最想要嘅獎勵：" : "You collected 10 shiny stars! Pick your reward:");
+
+      card.innerHTML = `
+        <div class="modal-scroll">
+          <div class="star-redeem-head">
+            <img src="${getCharImg("hero", "correct_thumbsup")}" alt="celebrate" />
+            <div>
+              <h3>⭐ ${isZh ? "滿 10 粒星星！自動兌換獎勵" : "10 Stars Full! Pick Your Reward"}</h3>
+              <p>${overflowHint}</p>
+            </div>
+          </div>
+
+          <div class="reward-pick-grid">${cardsHtml}</div>
+
+          <div style="display:grid;grid-template-columns:1fr 1.6fr;gap:8px;margin-top:12px">
+            <button type="button" class="btn btn-soft" id="btnStarRedeemLater" style="font-size:13px">${isZh ? "稍後再揀" : "Later"}</button>
+            <button type="button" class="btn btn-gold" id="btnStarRedeemConfirm" style="border-radius:9999px">
+              🎁 ${isZh ? `確認兌換「${chosenLabel}」` : `Claim "${chosenLabel}"`}
+            </button>
+          </div>
+        </div>
+      `;
+
+      card.querySelectorAll(".reward-pick-card").forEach(btn => {
+        btn.onclick = () => {
+          selectedIdx = parseInt(btn.dataset.ridx, 10);
+          renderRedeemBody();
+        };
+      });
+      document.getElementById("btnStarRedeemLater").onclick = closeModal;
+      document.getElementById("btnStarRedeemConfirm").onclick = () => {
+        const slot = rewards[selectedIdx] || rewards[0];
+        const zhLbl = getCustomRewardLabel(slot, selectedIdx, "zh-Hant");
+        const enLbl = getCustomRewardLabel(slot, selectedIdx, "en");
+        const icon = slot.icon || "🎁";
+        state.stars = Math.max(0, (state.stars || 0) - 10);
+        const voucher = {
+          id: `V-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+          icon,
+          labelZh: zhLbl,
+          labelEn: enLbl,
+          createdDate: todayKey(),
+          redeemed: false,
+          redeemedDate: null
+        };
+        if (!Array.isArray(state.vouchers)) state.vouchers = [];
+        state.vouchers.unshift(voucher);
+        state.vouchers = state.vouchers.slice(0, 20);
+        state.rewardLog.unshift({
+          date: todayKey(),
+          tier: "star_pity",
+          title: {
+            "zh-Hant": `🎫 ${icon} ${zhLbl}（10星兌換券）`,
+            en: `🎫 ${icon} ${enLbl} (10-Star Voucher)`
+          }
+        });
+        state.rewardLog = state.rewardLog.slice(0, 15);
+        saveState();
+        render();
+        launchConfetti(60);
+
+        const chosenShow = isZh ? zhLbl : enLbl;
+        const remainNote = isZh
+          ? `已扣減 10 粒星，目前保留 ${state.stars} / 10 粒星！`
+          : `10 stars used — ${state.stars} / 10 star(s) kept!`;
+        card.innerHTML = `
+          <div class="modal-scroll" style="text-align:center">
+            <div class="voucher-issued-badge">🎫 ${isZh ? "已生成兌換券（等爸爸媽媽安排時間）" : "Voucher Issued (Mom & Dad will schedule!)"}</div>
+            <div class="voucher-ticket-card">
+              <div class="voucher-ticket-icon">${icon}</div>
+              <div class="voucher-ticket-name">${chosenShow}</div>
+              <div class="voucher-ticket-sub">${isZh ? "已存入「家長設定 → 待兌換券」，等爸爸媽媽得閒同你安排兌現！" : "Saved under Parent Settings → Pending Vouchers for Mom & Dad to fulfill!"}</div>
+            </div>
+            <div style="font-size:12.5px;font-weight:800;color:#047857;margin:10px 0 14px">⭐ ${remainNote}</div>
+            <button type="button" class="btn btn-primary" id="btnVoucherDone" style="border-radius:9999px">${isZh ? "太好啦！收好兌換券" : "Yay! Keep Voucher"}</button>
+          </div>
+        `;
+        document.getElementById("btnVoucherDone").onclick = closeModal;
+        speak(isZh
+          ? `太好啦！已經生成${zhLbl}兌換券，等爸爸媽媽得閒同你安排時間啦！`
+          : `Awesome! Your ${enLbl} voucher is ready — Mom and Dad will schedule it for you!`);
+      };
+    }
+
+    renderRedeemBody();
+    backdrop.classList.remove("hidden");
+    backdrop.onclick = e => { if (e.target === backdrop) closeModal(); };
+    launchConfetti(45);
+    speak(isZh ? "嘩！你儲滿十粒星星啦！快啲揀一份心水獎勵啦！" : "Wow! You collected 10 stars! Pick your favorite reward!");
+  }
+
+  // ---------- Mock Free -> Pro Upgrade Modal (UI Concept Only · No Real Billing) ----------
+  function openMockUpgradeModal(returnToSettings = false) {
+    const isZh = state.lang === "zh-Hant";
+    const backdrop = document.getElementById("modalBackdrop");
+    const card = document.getElementById("modalCard");
+    backdrop.classList.add("blur-bg");
+    card.className = "modal-card upgrade-modal";
+
+    card.innerHTML = `
+      <div class="modal-scroll">
+        <div class="modal-header-char">
+          <img src="${getCharImg("hero", "idle")}" alt="Pro" />
+          <div>
+            <h3>👑 ${isZh ? "升級做完先玩 Pro" : "Upgrade to DoFirst Pro"}</h3>
+            <p>${isZh ? "解鎖每日 1–5 次、單輪／每日時間上限、自訂宵禁與 6 款獎勵兌換券" : "Unlock 1–5 daily quests, custom time caps, bedtime & 6 reward vouchers"}</p>
+          </div>
+        </div>
+
+        <div class="upgrade-mock-note">🧪 ${isZh ? "純 UI 概念測試視窗 · 不會連接真實付款或扣費" : "Mock UI preview only · No real payment or billing"}</div>
+
+        <div class="upgrade-plan-card recommended">
+          <div class="upgrade-badge">${isZh ? "最受家長歡迎" : "MOST POPULAR"}</div>
+          <div class="upgrade-plan-title">🌟 ${isZh ? "年費訂閱（含 7 日免費試用）" : "Annual Plan (7-Day Free Trial)"}</div>
+          <div class="upgrade-plan-desc">${isZh ? "完整解鎖每日 1–5 次任務、單輪 20–60 分／每日 30–120 分上限、自訂宵禁起止時間及 6 款親子兌換券，並包日後新題庫更新。" : "Full access to 1–5 daily quests, custom round & daily limits, bedtime hours, 6 reward vouchers & future content updates."}</div>
+          <button type="button" class="btn btn-primary" id="btnMockAnnual" style="border-radius:9999px;margin-top:8px">
+            ${isZh ? "模擬開始 7 日免費試用 → 切換 Pro" : "Mock 7-Day Trial → Switch to Pro"}
+          </button>
+        </div>
+
+        <div class="upgrade-plan-card">
+          <div class="upgrade-plan-title">💎 ${isZh ? "終身買斷（一次付費永久解鎖）" : "Lifetime Unlock (One-Time Purchase)"}</div>
+          <div class="upgrade-plan-desc">${isZh ? "零月費壓力，永久解鎖全部 Pro 家長時間規則、自訂獎勵清單與小魔王一家主題。" : "Pay once, unlock all Pro rules, custom rewards & Little Demon family forever."}</div>
+          <button type="button" class="btn btn-gold" id="btnMockLifetime" style="border-radius:9999px;margin-top:8px">
+            ${isZh ? "模擬終身買斷 → 切換 Pro" : "Mock Lifetime Unlock → Switch to Pro"}
+          </button>
+        </div>
+
+        <button type="button" class="btn btn-soft" id="btnMockClose" style="margin-top:4px">${isZh ? "先繼續用免費版（每日 1 次 · 單輪 30 分鐘）" : "Keep Free Plan (1/day · 30 min max)"}</button>
+      </div>
+    `;
+    backdrop.classList.remove("hidden");
+    backdrop.onclick = e => { if (e.target === backdrop) closeModal(); };
+
+    const activateMockPro = (label) => {
+      state.planTier = "pro";
+      syncQuotaLeft(state);
+      saveState();
+      closeModal();
+      render();
+      launchConfetti(36);
+      showToast(isZh ? `👑 已模擬啟用「${label}」（Pro 付費版）！` : `👑 Mock "${label}" activated (Pro Plan)!`);
+      if (returnToSettings) openParentSettingsModal();
+    };
+    document.getElementById("btnMockAnnual").onclick = () => activateMockPro(isZh ? "年費訂閱" : "Annual Plan");
+    document.getElementById("btnMockLifetime").onclick = () => activateMockPro(isZh ? "終身買斷" : "Lifetime");
+    document.getElementById("btnMockClose").onclick = () => {
+      closeModal();
+      if (returnToSettings) openParentSettingsModal();
+    };
+  }
+
+  // ---------- Play Timer & Cooldown (With 5-Min Anti-Gaming Floor + Daily Cap Commit) ----------
   function startPlayTimer() {
-    session.playRemainingSec = Math.max(1, session.earnedMinutes) * 60;
+    rollOverCalendars(state);
+    const capNow = getEffectiveRoundCapNow();
+    const cappedMin = Math.min(capNow, Math.max(1, session.earnedMinutes));
+    session.earnedMinutes = cappedMin;
+    if (!session.playMinutesCommitted) {
+      session.playMinutesCommitted = true;
+      state.dailyMinutesUsed = (state.dailyMinutesUsed || 0) + cappedMin;
+      saveState();
+    }
+    session.playInitialSec = cappedMin * 60;
+    session.playRemainingSec = cappedMin * 60;
+    session.playElapsedSec = 0;
+    session.handBackStarAwarded = false;
     session.warned5Min = session.playRemainingSec <= 300;
     view = "play_timer";
     render();
   }
 
   function triggerHandBackEarly() {
-    state.stars = Math.min(10, state.stars + 1);
-    saveState();
+    const playedSec = session?.playElapsedSec || 0;
+    const earnedStar = playedSec >= MIN_PLAY_FOR_STAR_SEC;
+    session.handBackStarAwarded = earnedStar;
+    if (earnedStar) {
+      state.stars = (state.stars || 0) + 1;
+      saveState();
+    }
     view = "handback_proud";
     render();
-    launchConfetti(40);
-    speak(t("playTimer.handBackSuccess"));
+    launchConfetti(earnedStar ? 42 : 20);
+    if (earnedStar && state.stars >= 10) {
+      openTenStarRedeemModal();
+    } else if (earnedStar) {
+      speak(t("playTimer.handBackSuccess"));
+    } else {
+      speak(state.lang === "zh-Hant"
+        ? "你咁乖提早交還手機呀！下次玩滿五分鐘再主動收機就會獲得閃閃星星！"
+        : "Great job putting it away early! Play at least 5 minutes before handing back to earn a shiny star!");
+    }
   }
 
   function finishPlayAndStartCooldown() {
-    state.cooldownUntil = Date.now() + COOLDOWN_SECONDS * 1000;
+    state.cooldownUntil = Date.now() + getCooldownMinutes() * 60 * 1000;
     saveState();
     session = null;
     view = "home";
@@ -786,19 +1211,67 @@
   function openParentSettingsModal() {
     rollOverCalendars(state);
     const info = getAgeInfo(state);
+    const isZh = state.lang === "zh-Hant";
+    const pro = isProPlan();
+    const effQuotaMax = getEffectiveDailyQuotaMax();
+    const curRoundCap = getMaxRoundMinutes();
+    const curDailyCap = getDailyMaxMinutes();
+    const dailyUsed = state.dailyMinutesUsed || 0;
+    const curCooldown = getCooldownMinutes();
     const backdrop = document.getElementById("modalBackdrop");
     const card = document.getElementById("modalCard");
     backdrop.classList.add("blur-bg");
     card.className = "modal-card";
 
+    const escAttr = (str) => String(str || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+
     const agesHtml = [3,4,5,6,7,8,9,10].map(age =>
-      `<button class="age-btn ${state.baseAge === age ? "active" : ""}" data-age="${age}">${age}${state.lang === "zh-Hant" ? " 歲" : "y"} (${ageToGrade(age)})</button>`
+      `<button class="age-btn ${state.baseAge === age ? "active" : ""}" data-age="${age}">${age}${isZh ? " 歲" : "y"} (${ageToGrade(age)})</button>`
     ).join("");
 
     const allowedSubjs = availableSubjectsForLevel(info.level);
     const subjectsHtml = allowedSubjs.map(subj => {
       const active = state.enabledSubjects.includes(subj);
       return `<button class="subj-chip ${active ? "active" : ""}" data-subj="${subj}">${SUBJECT_EMOJI[subj]} ${t(`subjects.${subj}`)}</button>`;
+    }).join("");
+
+    const roundCapBtnsHtml = ROUND_CAP_OPTIONS.map(m => {
+      const isActive = curRoundCap === m;
+      const isLocked = !pro && m !== FREE_MAX_ROUND_MIN;
+      return `<button type="button" class="rule-opt-btn ${isActive ? "active" : ""} ${isLocked ? "pro-locked" : ""}" data-roundcap="${m}">${m}${isZh ? " 分" : "m"}${isLocked ? " 🔒" : ""}</button>`;
+    }).join("");
+
+    const dailyCapBtnsHtml = DAILY_CAP_OPTIONS.map(m => {
+      const isActive = curDailyCap === m;
+      const isLocked = !pro && m !== DEFAULT_DAILY_MAX_MIN;
+      return `<button type="button" class="rule-opt-btn ${isActive ? "active" : ""} ${isLocked ? "pro-locked" : ""}" data-dailycap="${m}">${m}${isZh ? " 分" : "m"}${isLocked ? " 🔒" : ""}</button>`;
+    }).join("");
+
+    const quotaBtnsHtml = DAILY_QUOTA_OPTIONS.map(q => {
+      const isActive = effQuotaMax === q;
+      const isLocked = !pro && q > 1;
+      return `<button type="button" class="rule-opt-btn ${isActive ? "active" : ""} ${isLocked ? "pro-locked" : ""}" data-quota="${q}">${q}${isZh ? " 次" : "×"}${isLocked ? " 🔒" : ""}</button>`;
+    }).join("");
+
+    const cooldownBtnsHtml = COOLDOWN_OPTIONS.map(m => {
+      const isActive = curCooldown === m;
+      const isLocked = !pro && m !== DEFAULT_COOLDOWN_MIN;
+      return `<button type="button" class="rule-opt-btn ${isActive ? "active" : ""} ${isLocked ? "pro-locked" : ""}" data-cooldown="${m}">${m}${isZh ? " 分" : "m"}${isLocked ? " 🔒" : ""}</button>`;
+    }).join("");
+
+    const rewardsList = state.customRewards || cloneDefaultCustomRewards();
+    const rewardSlotsHtml = rewardsList.map((slot, idx) => {
+      const ph = isZh ? `留空顯示「獎勵${idx + 1}」` : `Blank → "Reward ${idx + 1}"`;
+      const iconOpts = REWARD_ICON_CHOICES.map(ic =>
+        `<option value="${ic}" ${slot.icon === ic ? "selected" : ""}>${ic}</option>`
+      ).join("");
+      return `
+        <div class="reward-edit-row ${!pro ? "pro-locked-row" : ""}">
+          <span class="reward-slot-num">${idx + 1}</span>
+          <select class="reward-icon-sel" data-ridx="${idx}" ${!pro ? "disabled" : ""}>${iconOpts}</select>
+          <input type="text" class="reward-text-inp" data-ridx="${idx}" maxlength="24" value="${escAttr(slot.text)}" placeholder="${ph}" ${!pro ? "disabled" : ""} />
+        </div>
+      `;
     }).join("");
 
     const voiceCandidates = getCandidateVoices(state.lang);
@@ -814,10 +1287,37 @@
           }).join("")}
         </select>`;
 
+    const vouchers = Array.isArray(state.vouchers) ? state.vouchers : [];
+    const pendingVouchers = vouchers.filter(v => !v.redeemed);
+    const redeemedVouchers = vouchers.filter(v => v.redeemed).slice(0, 4);
+
+    const vouchersHtml = vouchers.length === 0
+      ? `<div class="setting-hint" style="margin-top:4px">${isZh ? "暫未有 10 星兌換券；儲滿 10 粒星後會自動生成待安排兌換券。" : "No 10-star vouchers yet — they appear here once your child collects 10 stars."}</div>`
+      : [
+          ...pendingVouchers.map(v => `
+            <div class="voucher-row pending">
+              <div class="voucher-row-info">
+                <span class="voucher-row-title">${v.icon || "🎁"} ${isZh ? v.labelZh : v.labelEn}</span>
+                <span class="voucher-row-date">${isZh ? "待安排 · " : "Pending · "}${v.createdDate}</span>
+              </div>
+              <button type="button" class="voucher-mark-btn" data-vid="${v.id}">✅ ${isZh ? "標記已兌現" : "Mark Done"}</button>
+            </div>
+          `),
+          ...redeemedVouchers.map(v => `
+            <div class="voucher-row done">
+              <div class="voucher-row-info">
+                <span class="voucher-row-title">${v.icon || "🎁"} ${isZh ? v.labelZh : v.labelEn}</span>
+                <span class="voucher-row-date">${isZh ? "已兌現 · " : "Redeemed · "}${v.redeemedDate || v.createdDate}</span>
+              </div>
+              <span class="voucher-done-pill">✓ ${isZh ? "已兌現" : "Done"}</span>
+            </div>
+          `)
+        ].join("");
+
     const logsHtml = state.rewardLog.length === 0
       ? `<div class="setting-hint">${t("parentSettings.rewardLogEmpty")}</div>`
-      : state.rewardLog.slice(0, 5).map(item =>
-          `<div class="reward-log-item"><span>${loc(item.title)}</span><span style="color:var(--muted)">${item.date}</span></div>`
+      : state.rewardLog.slice(0, 6).map(item =>
+          `<div class="reward-log-item"><span>${loc(item.title)}</span><span style="color:var(--muted);white-space:nowrap">${item.date}</span></div>`
         ).join("");
 
     card.innerHTML = `
@@ -829,6 +1329,106 @@
             <p>${getCharName("dad")} · ${loc(getCharObj("dad")?.roleTitle)}</p>
           </div>
         </div>
+        <div class="ps-help-note top-gate">🛡️ ${isZh ? "家長專區驗證保護：需由大人計數解鎖，防止小朋友自行改動規則與時間上限。" : "Parental Gate protection: requires an adult math check so kids cannot alter rules or limits."}</div>
+
+        <!-- Demo Plan Switcher (Free vs Pro) -->
+        <div class="setting-group plan-switch-box ${pro ? "is-pro" : "is-free"}">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px">
+            <span style="font-size:13.5px;font-weight:800">${pro ? "💎" : "🆓"} ${isZh ? "方案測試切換" : "Plan Mode (Demo)"}</span>
+            ${!pro ? `<button type="button" class="chip-btn" id="psOpenUpgradeTop" style="padding:3px 10px;font-size:11px;background:#FEF3C7;border-color:#F59E0B;color:#92400E">👑 ${isZh ? "睇升級方案" : "View Pro"}</button>` : `<span style="font-size:11px;font-weight:800;color:#047857;background:#D1FAE5;padding:2px 8px;border-radius:999px">PRO ${isZh ? "已解鎖" : "Active"}</span>`}
+          </div>
+          <div class="plan-pill-row">
+            <button type="button" class="plan-pill-btn ${!pro ? "active" : ""}" id="psPlanFree">🆓 ${isZh ? "免費版 (1次·30分)" : "Free (1× · 30m)"}</button>
+            <button type="button" class="plan-pill-btn ${pro ? "active" : ""}" id="psPlanPro">💎 ${isZh ? "付費版 Pro (全開)" : "Pro (Full)"}</button>
+          </div>
+          <div class="ps-help-note">${isZh ? "免費版鎖定每日 1 次、單輪 30 分鐘及預設宵禁／獎勵；Pro 完整解鎖全部彈性設定。" : "Free locks 1 quest/day, 30-min round cap & default bedtime/rewards; Pro unlocks all customization."}</div>
+        </div>
+
+        <!-- Time & Rules Settings -->
+        <div class="setting-group">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px">
+            <div style="font-size:14px;font-weight:800">⏱️ ${isZh ? "時間與規則設定" : "Time & Rules"}</div>
+            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:#FFFBEB;border-color:#FCD34D;color:#B45309">🔒 ${isZh ? "升級自訂" : "Unlock Pro"}</button>` : ""}
+          </div>
+
+          <div class="rule-sub-label">${isZh ? "單輪最高遊玩上限" : "Max Playtime Per Round"} ${!pro ? `<span style="color:#B45309;font-size:11px">(${isZh ? "免費版鎖定 30 分鐘" : "Free locked to 30m"})</span>` : ""}</div>
+          <div class="rule-opt-grid cols-4">${roundCapBtnsHtml}</div>
+
+          <div class="rule-sub-label" style="margin-top:10px">${isZh ? `每日總遊玩上限（今日已用 ${dailyUsed} / ${curDailyCap} 分鐘）` : `Daily Total Cap (Used ${dailyUsed} / ${curDailyCap} min today)`}</div>
+          <div class="rule-opt-grid cols-4">${dailyCapBtnsHtml}</div>
+          <div class="ps-help-note">${isZh ? "單輪上限＋每日總上限雙重把關，防止小朋友答得好就無上限狂玩，超出自動鎖定喺剩餘額度內。" : "Dual round + daily caps prevent unlimited bingeing even on perfect scores, auto-clamping to remaining daily time."}</div>
+
+          <div class="rule-sub-label" style="margin-top:10px">${isZh ? "每日任務上限（1–5 次）" : "Daily Quests Limit (1–5)"} ${!pro ? `<span style="color:#B45309;font-size:11px">(${isZh ? "免費版鎖定 1 次" : "Free locked to 1"})</span>` : ""}</div>
+          <div class="rule-opt-grid cols-5">${quotaBtnsHtml}</div>
+
+          <div class="rule-sub-label" style="margin-top:10px">${isZh ? "每次玩完冷卻時間" : "Cooldown After Play"}</div>
+          <div class="rule-opt-grid cols-4">${cooldownBtnsHtml}</div>
+          <div class="ps-help-note">${isZh ? "每日次數與冷卻時間幫家長自然分隔遊玩時段、讓眼睛休息，由 App 代做醜人減少爭執。" : "Daily attempts and cooldown breaks naturally space out screen sessions and rest eyes with fewer arguments."}</div>
+
+          <div class="setting-row" style="margin-top:12px;padding-top:10px;border-top:1px dashed #E2E8F0">
+            <span>🌙 ${isZh ? "睡前宵禁" : "Bedtime Lock"} (${state.bedtimeStart}–${state.bedtimeEnd})</span>
+            <button type="button" class="toggle-switch ${isBedtimeActive() ? "on" : ""}" id="psToggleBedtime"></button>
+          </div>
+          <div class="bedtime-range-row ${!pro ? "pro-locked-zone" : ""}" id="psBedtimeZone">
+            <label>
+              <span>${isZh ? "開始" : "Start"}</span>
+              <input type="time" id="psBedStart" value="${state.bedtimeStart}" ${!pro ? "disabled" : ""} />
+            </label>
+            <span style="color:var(--muted);font-weight:800">→</span>
+            <label>
+              <span>${isZh ? "結束" : "End"}</span>
+              <input type="time" id="psBedEnd" value="${state.bedtimeEnd}" ${!pro ? "disabled" : ""} />
+            </label>
+          </div>
+          <div class="ps-help-note">${isZh ? "設定時段內 App 自動拒絕派任務，交由魔王媽媽準時熄燈陪瞓。" : "During bedtime hours the app automatically stops issuing quests so Mom Demon handles lights-out."}</div>
+        </div>
+
+        <!-- Custom Rewards List (For 10-Star Voucher & Chest Reference) -->
+        <div class="setting-group">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px">
+            <div style="font-size:14px;font-weight:800">⭐ ${isZh ? "自訂獎勵清單（滿 10 星自動出兌換券）" : "Custom Rewards (10-Star Auto-Voucher)"}</div>
+            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:#FFFBEB;border-color:#FCD34D;color:#B45309">🔒 Pro</button>` : ""}
+          </div>
+          <div class="ps-help-note" style="margin-top:0;margin-bottom:8px">${isZh ? "玩滿 5 分鐘主動收機獎 1 粒星；滿 10 星自動變成待安排「兌換券」（可填低成本親子互動如多講故事、揀早餐，唔會造成即時追債壓力）；留空自動顯示「獎勵1」、「獎勵2」…" : "Play ≥5 min & hand back early for +1 star; 10 stars auto-issue a schedulable voucher (great for zero-cost family perks); blank slots display Reward 1, Reward 2..."}</div>
+
+          <div class="${!pro ? "pro-locked-zone" : ""}" id="psRewardsZone">
+            <div class="reward-edit-list">${rewardSlotsHtml}</div>
+
+            <div class="chest-custom-box">
+              <div class="rule-sub-label" style="margin-top:0">👑 ${isZh ? "寶箱「傳說大獎」自訂（留空用預設）" : "Custom Legendary Chest Prize (optional)"}</div>
+              <input type="text" class="reward-text-inp full" id="psCustomLegendary" maxlength="32" value="${escAttr(state.customLegendaryText)}" placeholder="${isZh ? "例如：週末食麥當勞／買心水貼紙" : "e.g. Weekend treat / favorite sticker pack"}" ${!pro ? "disabled" : ""} />
+
+              <div class="rule-sub-label" style="margin-top:8px">💝 ${isZh ? "寶箱「小確幸」自訂（留空用預設）" : "Custom Little Delight Prize (optional)"}</div>
+              <input type="text" class="reward-text-inp full" id="psCustomDelight" maxlength="32" value="${escAttr(state.customDelightText)}" placeholder="${isZh ? "例如：聽日揀早餐／多講 1 個故事" : "e.g. Pick tomorrow's breakfast / +1 bedtime story"}" ${!pro ? "disabled" : ""} />
+            </div>
+          </div>
+        </div>
+
+        <!-- Pending Vouchers & Reward History -->
+        <div class="setting-group">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px">
+            <div style="font-size:14px;font-weight:800">🎫 ${isZh ? `待兌換券（${pendingVouchers.length} 張待安排）` : `Pending Vouchers (${pendingVouchers.length})`}</div>
+          </div>
+          ${vouchersHtml}
+          <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #E2E8F0">
+            <div style="font-size:12.5px;font-weight:800;margin-bottom:4px">🎁 ${t("parentSettings.rewardLogTitle")}</div>
+            ${logsHtml}
+          </div>
+        </div>
+
+        <!-- Mystery Chest Odds & Unlock Conditions -->
+        <div class="setting-group" style="font-size:13px">
+          <div style="font-size:14px;font-weight:800;margin-bottom:6px">📦 ${isZh ? "神秘寶箱規則與本週統計" : "Mystery Chest Rules & Weekly Caps"}</div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+            <span>👑 ${t("parentSettings.weeklyLegendaryStatus")}</span>
+            <strong>${state.legendaryCountThisWeek} / 1</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between">
+            <span>💝 ${t("parentSettings.dailyDelightStatus")}</span>
+            <strong>${state.delightCountToday} / 1</strong>
+          </div>
+          <div class="ps-help-note">${isZh ? "出箱率：普通 70%／小確幸 25%／傳說 5%（每週強制上限 1 次，防家長爆表）。解鎖條件：基礎 4 題全中並完成全部 3 題進階題＋現實行動卡＋家長驗證確認後開啟（2基=1進、3基=2進、4基=3進）。" : "Drop odds: Common 70% / Delight 25% / Legendary 5% (hard cap 1/week). Unlock condition: 4/4 Basic + finish all 3 Advanced questions + Real-Life Action Card + Parent confirmation."}</div>
+        </div>
 
         <div class="setting-group">
           <div style="font-size:14px;font-weight:800">🎂 ${t("parentSettings.ageSetting")}</div>
@@ -836,7 +1436,7 @@
           <div class="setting-hint" style="color:#047857;font-weight:700;margin-top:8px">
             ${t("parentSettings.ageStatusLabel", { baseAge: info.baseAge, years: info.elapsedYears, effectiveAge: info.effectiveAge, grade: info.grade, level: info.level })}
           </div>
-          <div class="setting-hint">${t("parentSettings.ageAutoHint")}</div>
+          <div class="ps-help-note">${isZh ? "按實際使用年數自動隨歲數進階題目難度；若重新修改歲數會重置自動升級計時。" : "Difficulty automatically advances each year of use; editing the child's age resets auto-progression."}</div>
           <button class="btn btn-soft" id="psSimYear" style="margin-top:8px">⏩ ${t("parentSettings.simulateYearBtn")}</button>
         </div>
 
@@ -861,32 +1461,10 @@
 
         <div class="setting-group">
           <div class="setting-row">
-            <span>🌙 ${t("parentSettings.bedtimeSetting")}</span>
-            <button class="toggle-switch ${isBedtimeActive() ? "on" : ""}" id="psToggleBedtime"></button>
-          </div>
-        </div>
-
-        <div class="setting-group">
-          <div class="setting-row">
             <span>🎉 ${t("parentSettings.weekendSetting")}</span>
             <button class="toggle-switch ${state.weekendMode ? "on" : ""}" id="psToggleWeekend"></button>
           </div>
-        </div>
-
-        <div class="setting-group" style="font-size:13px">
-          <div style="display:flex;justify-content:space-between;margin-bottom:4px">
-            <span>👑 ${t("parentSettings.weeklyLegendaryStatus")}</span>
-            <strong>${state.legendaryCountThisWeek} / 1</strong>
-          </div>
-          <div style="display:flex;justify-content:space-between">
-            <span>💝 ${t("parentSettings.dailyDelightStatus")}</span>
-            <strong>${state.delightCountToday} / 1</strong>
-          </div>
-        </div>
-
-        <div class="setting-group">
-          <div style="font-size:13px;font-weight:800;margin-bottom:4px">🎁 ${t("parentSettings.rewardLogTitle")}</div>
-          ${logsHtml}
+          <div class="ps-help-note">${isZh ? "開啟後才會出現週末限定長任務卡，把週末親子互動與平日返學分開，減少平日忙亂。" : "Separates weekend-only action cards from busy school days to keep weekday routines calm."}</div>
         </div>
 
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
@@ -898,6 +1476,143 @@
       </div>
     `;
     backdrop.classList.remove("hidden");
+
+    // Plan switchers inside Parent Settings
+    document.getElementById("psPlanFree").onclick = () => {
+      state.planTier = "free";
+      syncQuotaLeft(state);
+      saveState();
+      openParentSettingsModal();
+      render();
+      showToast(isZh ? "🆓 已切換為「免費版 Free」（每日 1 次 · 單輪 30 分鐘）" : "🆓 Switched to Free Plan (1/day · 30m cap)");
+    };
+    document.getElementById("psPlanPro").onclick = () => {
+      state.planTier = "pro";
+      syncQuotaLeft(state);
+      saveState();
+      openParentSettingsModal();
+      render();
+      showToast(isZh ? "💎 已切換為「付費版 Pro」（完整解鎖）" : "💎 Switched to Pro Plan (Full Unlock)");
+    };
+    const topUpBtn = document.getElementById("psOpenUpgradeTop");
+    if (topUpBtn) topUpBtn.onclick = () => openMockUpgradeModal(true);
+    card.querySelectorAll(".ps-unlock-pro").forEach(b => {
+      b.onclick = () => openMockUpgradeModal(true);
+    });
+    if (!pro) {
+      const bedZone = document.getElementById("psBedtimeZone");
+      if (bedZone) bedZone.onclick = () => openMockUpgradeModal(true);
+      const rewZone = document.getElementById("psRewardsZone");
+      if (rewZone) rewZone.onclick = () => openMockUpgradeModal(true);
+    }
+
+    // Time & Rules bindings
+    card.querySelectorAll("[data-roundcap]").forEach(btn => {
+      btn.onclick = () => {
+        const val = parseInt(btn.dataset.roundcap, 10);
+        if (!pro && val !== FREE_MAX_ROUND_MIN) { openMockUpgradeModal(true); return; }
+        state.maxRoundMinutes = val;
+        saveState();
+        openParentSettingsModal();
+        render();
+        showToast(isZh ? `⏱️ 單輪遊玩上限已設為 ${val} 分鐘` : `⏱️ Round cap set to ${val} min`);
+      };
+    });
+    card.querySelectorAll("[data-dailycap]").forEach(btn => {
+      btn.onclick = () => {
+        const val = parseInt(btn.dataset.dailycap, 10);
+        if (!pro && val !== DEFAULT_DAILY_MAX_MIN) { openMockUpgradeModal(true); return; }
+        state.dailyMaxMinutes = val;
+        saveState();
+        openParentSettingsModal();
+        render();
+        showToast(isZh ? `📅 每日總遊玩上限已設為 ${val} 分鐘` : `📅 Daily total cap set to ${val} min`);
+      };
+    });
+    card.querySelectorAll("[data-quota]").forEach(btn => {
+      btn.onclick = () => {
+        const val = parseInt(btn.dataset.quota, 10);
+        if (!pro && val > 1) { openMockUpgradeModal(true); return; }
+        state.dailyQuotaMax = val;
+        syncQuotaLeft(state);
+        saveState();
+        openParentSettingsModal();
+        render();
+        showToast(isZh ? `⚡ 每日任務上限已設為 ${val} 次` : `⚡ Daily limit set to ${val}`);
+      };
+    });
+    card.querySelectorAll("[data-cooldown]").forEach(btn => {
+      btn.onclick = () => {
+        const val = parseInt(btn.dataset.cooldown, 10);
+        if (!pro && val !== DEFAULT_COOLDOWN_MIN) { openMockUpgradeModal(true); return; }
+        state.cooldownMinutes = val;
+        saveState();
+        openParentSettingsModal();
+        render();
+        showToast(isZh ? `💤 玩完冷卻時間已設為 ${val} 分鐘` : `💤 Cooldown set to ${val} min`);
+      };
+    });
+    const bedStartInp = document.getElementById("psBedStart");
+    const bedEndInp = document.getElementById("psBedEnd");
+    if (bedStartInp && pro) {
+      bedStartInp.onchange = () => {
+        state.bedtimeStart = bedStartInp.value || "21:00";
+        state.bedtimeManualOverride = null;
+        saveState();
+        render();
+      };
+    }
+    if (bedEndInp && pro) {
+      bedEndInp.onchange = () => {
+        state.bedtimeEnd = bedEndInp.value || "07:00";
+        state.bedtimeManualOverride = null;
+        saveState();
+        render();
+      };
+    }
+
+    // Voucher Mark-Redeemed buttons
+    card.querySelectorAll(".voucher-mark-btn").forEach(btn => {
+      btn.onclick = () => {
+        const vid = btn.dataset.vid;
+        const target = (state.vouchers || []).find(v => v.id === vid);
+        if (target && !target.redeemed) {
+          target.redeemed = true;
+          target.redeemedDate = todayKey();
+          saveState();
+          openParentSettingsModal();
+          showToast(isZh ? `✅ 已標記「${target.labelZh}」為已兌現！` : `✅ Marked "${target.labelEn}" as redeemed!`);
+        }
+      };
+    });
+
+    // Custom Rewards bindings (live persist to localStorage)
+    card.querySelectorAll(".reward-icon-sel").forEach(sel => {
+      sel.onchange = () => {
+        const idx = parseInt(sel.dataset.ridx, 10);
+        if (state.customRewards[idx]) {
+          state.customRewards[idx].icon = sel.value;
+          saveState();
+        }
+      };
+    });
+    card.querySelectorAll(".reward-text-inp[data-ridx]").forEach(inp => {
+      inp.oninput = () => {
+        const idx = parseInt(inp.dataset.ridx, 10);
+        if (state.customRewards[idx]) {
+          state.customRewards[idx].text = inp.value;
+          saveState();
+        }
+      };
+    });
+    const custLeg = document.getElementById("psCustomLegendary");
+    if (custLeg) {
+      custLeg.oninput = () => { state.customLegendaryText = custLeg.value; saveState(); };
+    }
+    const custDel = document.getElementById("psCustomDelight");
+    if (custDel) {
+      custDel.oninput = () => { state.customDelightText = custDel.value; saveState(); };
+    }
 
     card.querySelectorAll(".age-btn").forEach(btn => {
       btn.onclick = () => {
@@ -974,11 +1689,13 @@
       render();
     };
     document.getElementById("psResetToday").onclick = () => {
-      state.quotaLeft = DAILY_QUOTA_MAX;
+      state.quotaUsedToday = 0;
+      state.dailyMinutesUsed = 0;
+      syncQuotaLeft(state);
       state.cooldownUntil = 0;
       state.bedtimeManualOverride = false;
       saveState();
-      showToast(state.lang === "zh-Hant" ? "已重置今日次數與冷卻！" : "Daily quota & cooldown reset!");
+      showToast(isZh ? "已重置今日次數、遊玩時長與冷卻！" : "Daily quota, minutes & cooldown reset!");
       openParentSettingsModal();
       render();
     };
@@ -990,7 +1707,7 @@
       session = null;
       view = "home";
       render();
-      showToast(state.lang === "zh-Hant" ? "已清空所有本地紀錄" : "All local data cleared");
+      showToast(isZh ? "已清空所有本地紀錄" : "All local data cleared");
     };
     document.getElementById("psClose").onclick = () => {
       if (state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0) {
@@ -1073,6 +1790,16 @@
     document.getElementById("dtToggleBedtime").textContent = `🌙 ${t("demoTools.toggleBedtime")}`;
     document.getElementById("dtAddStars").textContent = `⭐ ${t("demoTools.add3Stars")}`;
     document.getElementById("dtAddYear").textContent = `🎂 ${t("demoTools.add1Year")}`;
+    const planBtn = document.getElementById("dtTogglePlan");
+    if (planBtn) {
+      const pro = isProPlan();
+      planBtn.textContent = pro
+        ? "💎 方案切換：付費版 Pro（點切免費版 Free）"
+        : "🆓 方案切換：免費版 Free（點切付費版 Pro）";
+      planBtn.style.background = pro ? "rgba(245,158,11,0.22)" : "rgba(148,163,184,0.22)";
+      planBtn.style.borderColor = pro ? "rgba(251,191,36,0.6)" : "rgba(148,163,184,0.55)";
+      planBtn.style.color = pro ? "#FEF08A" : "#E2E8F0";
+    }
   }
 
   function render() {
@@ -1101,7 +1828,11 @@
     screen.classList.add("is-home");
     const bedtime = isBedtimeActive();
     const cooldownSec = getCooldownLeftSec();
-    const canStart = !bedtime && cooldownSec === 0 && state.quotaLeft > 0;
+    const pro = isProPlan();
+    const effMax = getEffectiveDailyQuotaMax();
+    const dailyLeftMin = getRemainingDailyMinutes();
+    const canStart = !bedtime && cooldownSec === 0 && state.quotaLeft > 0 && dailyLeftMin > 0;
+    const isZh = state.lang === "zh-Hant";
 
     let greeting = t("home.greetingIdle");
     let greetMode = "idle";
@@ -1113,16 +1844,29 @@
       greeting = t("home.greetingCooldown");
       greetMode = "cooldown";
       shell.classList.add("mode-sleep");
+    } else if (dailyLeftMin <= 0) {
+      greeting = isZh
+        ? "今日總遊玩時間已經達標啦！休息下聽日再一齊闖關！"
+        : "Today's total playtime limit is reached! Rest up and play again tomorrow!";
+      greetMode = "dailycap";
+      shell.classList.add("mode-sleep");
     } else if (state.quotaLeft <= 0) {
       greeting = t("home.greetingNoQuota");
       greetMode = "noquota";
     }
 
-    // Top-left: 3 lightning icons ONLY (no text / no "3/3")
-    const boltSvgs = [0, 1, 2].map(i => {
-      const active = i < state.quotaLeft;
+    // Top-left: Lightning icons ONLY (no text / no "3/3")
+    // Pro: displays effMax (1..5, default 3) bolts. Free: 1 usable bolt + 2 dim locked Pro bolts with tiny lock icon!
+    const displaySlots = pro ? effMax : 3;
+    const boltSvgs = Array.from({ length: displaySlots }, (_, i) => {
+      const isLockedSlot = !pro && i >= 1;
+      const active = !isLockedSlot && i < state.quotaLeft;
+      const cls = isLockedSlot ? "locked" : (active ? "active" : "used");
+      const lockBadge = isLockedSlot
+        ? `<span class="hud-bolt-lock" aria-hidden="true"><svg viewBox="0 0 16 16" width="11" height="11"><path d="M5 7V5a3 3 0 0 1 6 0v2h1a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1zm1.5 0h3V5a1.5 1.5 0 0 0-3 0v2z" fill="#64748B"/></svg></span>`
+        : "";
       return `
-        <span class="hud-bolt ${active ? "active" : "used"}" aria-hidden="true">
+        <span class="hud-bolt ${cls}" ${isLockedSlot ? 'data-locked-bolt="1"' : ""} aria-hidden="true">
           <svg viewBox="0 0 24 24" width="24" height="24">
             <path d="M13.2 2L4.5 13.2h6.1L9.6 22l9.9-12.1h-6.3L13.2 2z"
               fill="${active ? "#FACC15" : "none"}"
@@ -1131,12 +1875,13 @@
               stroke-linejoin="round"
               stroke-linecap="round"/>
           </svg>
+          ${lockBadge}
         </span>`;
     }).join("");
 
     // Top-right: 10 stars in 2 rows x 5 cols ONLY (no text / no "7/10")
     const starSvgs = Array.from({ length: 10 }, (_, i) => {
-      const filled = i < state.stars;
+      const filled = i < Math.min(10, state.stars || 0);
       return `
         <span class="hud-star ${filled ? "filled" : "empty"}" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18">
@@ -1151,22 +1896,30 @@
 
     let lockBlock = "";
     if (bedtime) {
-      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13.5px;font-weight:800;color:#4338CA">🌙 ${t("home.bedtimeNotice")}</div></div>`;
+      const bedLabel = isZh
+        ? `睡前宵禁中（${state.bedtimeStart}–${state.bedtimeEnd} 不派任務）`
+        : `Bedtime Lock Active (${state.bedtimeStart}–${state.bedtimeEnd})`;
+      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13.5px;font-weight:800;color:#4338CA">🌙 ${bedLabel}</div></div>`;
     } else if (cooldownSec > 0) {
       lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:12px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")} <span class="lock-time-inline" id="cooldownClock">${fmtMMSS(cooldownSec)}</span></div></div>`;
+    } else if (dailyLeftMin <= 0) {
+      const capLabel = isZh
+        ? `今日總遊玩上限（${getDailyMaxMinutes()} 分鐘）已達標，聽日再玩啦！`
+        : `Daily playtime cap (${getDailyMaxMinutes()} min) reached — see you tomorrow!`;
+      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13px;font-weight:800;color:#4338CA">⏳ ${capLabel}</div></div>`;
     }
 
     const pityBtn = state.stars >= 10
-      ? `<button class="btn btn-gold btn-capsule-pity" id="btnRedeemStars">👑 ${t("home.redeemStarBtn")}</button>`
+      ? `<button class="btn btn-gold btn-capsule-pity" id="btnRedeemStars">⭐ ${isZh ? "儲滿 10 粒星！撳我揀自訂獎勵" : "10 Stars Full! Pick Custom Reward"}</button>`
       : "";
 
-    const startLabel = state.lang === "zh-Hant" ? "開始" : "Start";
+    const startLabel = isZh ? "開始" : "Start";
 
     // SwiftUI-ready VStack layout: HUD HStack -> Center scaledToFit Hero -> Capsule Start CTA
     screen.innerHTML = `
       <div class="home-stage">
         <div class="home-hud-row">
-          <div class="hud-bolts" role="img" aria-label="${t("home.quotaLabel")}: ${state.quotaLeft}/${DAILY_QUOTA_MAX}">
+          <div class="hud-bolts ${!pro ? "has-locked" : ""}" id="hudBolts" role="${!pro ? "button" : "img"}" aria-label="${t("home.quotaLabel")}: ${state.quotaLeft}/${effMax}">
             ${boltSvgs}
           </div>
           <div class="hud-stars ${state.stars >= 10 ? "pity-ready" : ""}" id="hudStars" role="${state.stars >= 10 ? "button" : "img"}" aria-label="${t("home.starsLabel")}: ${state.stars}/10">
@@ -1192,10 +1945,14 @@
     const startBtn = document.getElementById("btnStartTask");
     if (startBtn && canStart) startBtn.onclick = startBasicQuest;
     const redeemBtn = document.getElementById("btnRedeemStars");
-    if (redeemBtn) redeemBtn.onclick = () => prepareChest(true);
+    if (redeemBtn) redeemBtn.onclick = openTenStarRedeemModal;
     const hudStars = document.getElementById("hudStars");
     if (hudStars && state.stars >= 10) {
-      hudStars.onclick = () => prepareChest(true);
+      hudStars.onclick = openTenStarRedeemModal;
+    }
+    const hudBolts = document.getElementById("hudBolts");
+    if (hudBolts && !pro) {
+      hudBolts.onclick = () => openMockUpgradeModal(false);
     }
 
     // Auto-speak welcome greeting via Web Speech API (with automatic first-tap fallback if browser blocks autoplay)
@@ -1319,7 +2076,9 @@
     const q = list[session.qIndex];
     const opts = loc(q.options);
     const header = isBonus
-      ? t("quiz.bonusHeader", { current: session.qIndex + 1 })
+      ? (state.lang === "zh-Hant"
+          ? `追加挑戰・第 ${session.qIndex + 1} / ${list.length} 關（進階應用）`
+          : `Bonus Challenge · Stage ${session.qIndex + 1} / ${list.length} (Advanced)`)
       : t("quiz.basicHeader", { current: session.qIndex + 1, total: list.length });
 
     // Preload next question's 3D visualImage or asset proactively too
@@ -1397,9 +2156,37 @@
 
   function renderBasicSummary(screen) {
     const levelRoleId = getRoleIdForLevel(session.level);
+    const isZh = state.lang === "zh-Hant";
+    const unlockedCount = session.bonusTargetCount || 0;
+    const roundCap = getMaxRoundMinutes();
+    const dailyLeft = getRemainingDailyMinutes();
+    const capNow = getEffectiveRoundCapNow();
     const floorNotice = session.basicCorrect === 0
       ? `<div style="background:#FFFBEB;color:#B45309;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin-top:8px">💛 ${t("basicSummary.floorApplied")}</div>`
       : "";
+
+    let bonusBlock = "";
+    if (unlockedCount > 0) {
+      const potentialAdd = unlockedCount * BONUS_PER_CORRECT;
+      const bonusBtnLabel = isZh
+        ? (unlockedCount === 3
+            ? `✨ 挑戰 ${unlockedCount} 題進階應用（隨時有神秘驚喜！）`
+            : `🚀 挑戰 ${unlockedCount} 題進階應用（再賺最高 +${potentialAdd} 分鐘）`)
+        : (unlockedCount === 3
+            ? `✨ Try ${unlockedCount} Advanced Questions (Mystery Surprise!)`
+            : `🚀 Try ${unlockedCount} Advanced Questions (Up to +${potentialAdd} min)`);
+      const bonusSubDesc = isZh
+        ? `已解鎖 ${unlockedCount} 題進階應用題，每答中 1 題 +10 分鐘（上限 ${capNow} 分鐘）`
+        : `${unlockedCount} advanced question(s) unlocked — +10 min each (capped at ${capNow} min)`;
+      bonusBlock = `
+        <button class="btn btn-gold" id="btnGoBonus">${bonusBtnLabel}</button>
+        <div style="font-size:12px;color:var(--muted);text-align:center;margin-top:-6px;text-wrap:balance">${bonusSubDesc}</div>
+      `;
+    }
+
+    const capHint = isZh
+      ? `單輪上限 ${roundCap} 分鐘 ｜ 今日剩餘額度 ${dailyLeft} 分鐘`
+      : `Round cap ${roundCap} min | Daily left ${dailyLeft} min`;
 
     screen.innerHTML = `
       <div class="hero-box">
@@ -1412,15 +2199,16 @@
       <div class="stat-card" style="text-align:center;border:2px solid #A7F3D0;background:#ECFDF5">
         <div style="font-size:13px;color:#047857;font-weight:700">${t("basicSummary.totalMinutes", { minutes: session.earnedMinutes })}</div>
         <div style="font-size:38px;font-weight:900;color:#047857;margin-top:2px">${fmtMinutes(session.earnedMinutes)}</div>
+        <div style="font-size:11.5px;color:#0F766E;font-weight:700;margin-top:2px">${capHint}</div>
       </div>
 
-      <button class="btn btn-gold" id="btnGoBonus">🎁 ${t("basicSummary.tryBonusBtn")}</button>
-      <div style="font-size:12px;color:var(--muted);text-align:center;margin-top:-6px;text-wrap:balance">${t("basicSummary.bonusDesc")}</div>
+      ${bonusBlock}
 
       <button class="btn btn-primary" id="btnPlayNow">🎮 ${t("basicSummary.startPlayBtn", { minutes: session.earnedMinutes })}</button>
     `;
 
-    document.getElementById("btnGoBonus").onclick = startBonusChallenge;
+    const bonusBtn = document.getElementById("btnGoBonus");
+    if (bonusBtn) bonusBtn.onclick = startBonusChallenge;
     document.getElementById("btnPlayNow").onclick = startPlayTimer;
   }
 
@@ -1462,6 +2250,11 @@
   }
 
   function renderChest(screen) {
+    const isZh = state.lang === "zh-Hant";
+    const tenStarHint = isZh
+      ? "⭐ 儲滿 10 粒星星可自動獲得自訂獎勵兌換券"
+      : "⭐ Collect 10 stars to auto-earn a custom reward voucher";
+
     if (!session.chestOpened) {
       screen.innerHTML = `
         <div class="chest-stage">
@@ -1470,13 +2263,14 @@
           <p style="font-size:14px;color:var(--muted);margin:0 0 12px">${t("chest.readyHint")}</p>
           <img class="chest-img wobble" id="imgChestTap" src="${assetChest("ready")}" alt="ready chest" />
           <button class="btn btn-gold" id="btnOpenChest">✨ ${t("chest.tapToOpen")}</button>
-          <p style="font-size:11px;color:var(--muted);margin-top:12px">${t("chest.ratesHint")}</p>
+          <p style="font-size:11px;color:var(--muted);margin:12px 0 4px">${t("chest.ratesHint")}</p>
+          <p class="chest-star-hint">${tenStarHint}</p>
         </div>
       `;
       document.getElementById("imgChestTap").onclick = openMysteryChest;
       document.getElementById("btnOpenChest").onclick = openMysteryChest;
     } else {
-      const { tierKey, tierObj, reward, capShifted, pityTriggered } = session.chestResult;
+      const { tierKey, tierObj, reward, capShifted, pityTriggered, hitRoundCap } = session.chestResult;
       const tierCls = tierKey === "legendary" ? "tier-legendary" : (tierKey === "delight" ? "tier-delight" : "tier-common");
       const btnText = session.isPityRedeemOnly
         ? t("chest.collectOnlyBtn")
@@ -1489,15 +2283,23 @@
             <span class="tier-badge ${tierCls}">${loc(tierObj.label)}</span>
             <h2 style="margin:4px 0 8px;font-size:20px">${loc(reward.title)}</h2>
             <p style="margin:0;font-size:14px;color:#475569;line-height:1.5">${loc(reward.desc)}</p>
+            ${hitRoundCap ? `<div style="margin-top:8px;font-size:12px;color:#047857;font-weight:700">⏱️ ${isZh ? `已達單輪上限 ${getMaxRoundMinutes()} 分鐘` : `Capped at ${getMaxRoundMinutes()} min round max`}</div>` : ""}
             ${pityTriggered ? `<div style="margin-top:8px;font-size:12px;color:#B45309;font-weight:700">${t("chest.pityBanner")}</div>` : ""}
             ${capShifted ? `<div style="margin-top:8px;font-size:11px;color:#64748B">${t("chest.capShiftedNotice")}</div>` : ""}
           </div>
-          <button class="btn btn-primary" id="btnCollectChest" style="margin-top:16px">🎉 ${btnText}</button>
+          <p class="chest-star-hint" style="margin-top:10px">${tenStarHint}</p>
+          <button class="btn btn-primary" id="btnCollectChest" style="margin-top:12px">🎉 ${btnText}</button>
         </div>
       `;
       document.getElementById("btnCollectChest").onclick = () => {
-        if (session.isPityRedeemOnly) { session = null; view = "home"; render(); }
-        else startPlayTimer();
+        if (session.isPityRedeemOnly) {
+          session = null;
+          view = "home";
+          render();
+        } else {
+          startPlayTimer();
+        }
+        if (state.stars >= 10) openTenStarRedeemModal();
       };
     }
   }
@@ -1558,12 +2360,22 @@
           </div>
         </div>
 
-        <!-- Stop Button Pinned at Very Bottom -->
+        <!-- Stop Button Pinned at Very Bottom (5-Min Anti-Gaming Floor for +1 Star) -->
         <div class="play-bottom-dock">
           ${isWarn ? `<div class="warn-banner">⏳ ${t("playTimer.gentleWarnBanner")}</div>` : ""}
-          <button class="btn ${isWarn ? "btn-gold" : "btn-green"}" id="btnReadyStop">
-            🌟 ${t("playTimer.readyToStopBtn")}
-          </button>
+          ${(() => {
+            const elapsed = session.playElapsedSec || 0;
+            const leftForStar = Math.max(0, MIN_PLAY_FOR_STAR_SEC - elapsed);
+            const isZh = state.lang === "zh-Hant";
+            const readyStar = leftForStar <= 0;
+            const subNote = readyStar
+              ? ""
+              : `<div class="star-floor-note" id="starFloorNote">🔒 ${isZh ? `玩滿 5 分鐘主動收機先獎 ⭐ +1 星（仲差 ${fmtMMSS(leftForStar)}）` : `Play 5 min to unlock ⭐ +1 star (${fmtMMSS(leftForStar)} left)`}</div>`;
+            const btnLabel = readyStar
+              ? `🌟 ${t("playTimer.readyToStopBtn")}`
+              : (isZh ? "📱 我準備好收機啦！（未滿 5 分鐘不計星）" : "📱 Ready to Put Away! (< 5 min: no star)");
+            return `${subNote}<button class="btn ${isWarn ? "btn-gold" : "btn-green"}" id="btnReadyStop">${btnLabel}</button>`;
+          })()}
         </div>
       </div>
     `;
@@ -1573,19 +2385,29 @@
 
   function renderHandBackProud(screen) {
     const levelRoleId = getRoleIdForLevel(session.level);
+    const isZh = state.lang === "zh-Hant";
+    const gotStar = Boolean(session.handBackStarAwarded);
+    const msg = gotStar
+      ? `⭐ ${t("playTimer.handBackSuccess")}`
+      : (isZh
+          ? "👍 你好乖提早交還手機！下次玩滿 5 分鐘後主動收機，就會額外獲得 ⭐ +1 粒閃閃星星喔！"
+          : "👍 Great job handing the device back early! Play at least 5 minutes next time to unlock the ⭐ +1 bonus star!");
+    const cdMin = getCooldownMinutes();
+    const backBtn = isZh ? `交還手機（進入 ${cdMin} 分鐘冷卻）` : `Hand Back Device (${cdMin}-Min Cooldown)`;
+
     screen.innerHTML = `
       <div class="hero-box" style="margin-top:12px">
         <img class="mascot-img" src="${getCharImg(levelRoleId, "correct_thumbsup")}" alt="proud" />
         <div class="mascot-role-tag">${getCharName(levelRoleId)}</div>
-        <div class="speech-bubble" style="border-color:#FDE68A;background:#FFFBEB">
-          ⭐ ${t("playTimer.handBackSuccess")}
+        <div class="speech-bubble" style="border-color:${gotStar ? "#FDE68A" : "#A7F3D0"};background:${gotStar ? "#FFFBEB" : "#ECFDF5"}">
+          ${msg}
         </div>
       </div>
       <div class="stat-card" style="text-align:center">
         <div class="stat-label" style="justify-content:center">⭐ ${t("home.starsLabel")}</div>
         <div class="stat-value">${state.stars} / 10</div>
       </div>
-      <button class="btn btn-primary" id="btnProudDone">🌙 ${t("playTimer.backHomeBtn")}</button>
+      <button class="btn btn-primary" id="btnProudDone">🌙 ${backBtn}</button>
     `;
     document.getElementById("btnProudDone").onclick = finishPlayAndStartCooldown;
   }
@@ -1603,6 +2425,11 @@
         }
       } else if (view === "play_timer" && session && session.playRemainingSec > 0) {
         session.playRemainingSec--;
+        session.playElapsedSec = (session.playElapsedSec || 0) + 1;
+        if (session.playElapsedSec === MIN_PLAY_FOR_STAR_SEC) {
+          render();
+          return;
+        }
         if (session.playRemainingSec === 300 && !session.warned5Min) {
           session.warned5Min = true;
           speak(t("playTimer.gentleWarnBanner"));
@@ -1616,6 +2443,13 @@
         }
         const clock = document.getElementById("playClock");
         if (clock) clock.textContent = fmtMMSS(session.playRemainingSec);
+        const floorEl = document.getElementById("starFloorNote");
+        if (floorEl) {
+          const leftForStar = Math.max(0, MIN_PLAY_FOR_STAR_SEC - session.playElapsedSec);
+          floorEl.textContent = state.lang === "zh-Hant"
+            ? `🔒 玩滿 5 分鐘主動收機先獎 ⭐ +1 星（仲差 ${fmtMMSS(leftForStar)}）`
+            : `🔒 Play 5 min to unlock ⭐ +1 star (${fmtMMSS(leftForStar)} left)`;
+        }
       }
     }, 1000);
   }
@@ -1655,6 +2489,19 @@
       renderTopBar();
       showToast(state.soundOn ? "🔊 語音朗讀已開啟" : "🔇 語音朗讀已靜音");
     };
+
+    const planBtn = document.getElementById("dtTogglePlan");
+    if (planBtn) {
+      planBtn.onclick = () => {
+        state.planTier = isProPlan() ? "free" : "pro";
+        syncQuotaLeft(state);
+        saveState();
+        render();
+        showToast(isProPlan()
+          ? "💎 已切換為「付費版 Pro」（每日額度＋時間與獎勵自訂全開）"
+          : "🆓 已切換為「免費版 Free」（每日鎖定 1 次，點鎖頭閃電睇升級窗）");
+      };
+    }
 
     const viewportBtn = document.getElementById("dtToggleViewport");
     if (viewportBtn) {
@@ -1748,25 +2595,34 @@
         }
         const shuffled = shuffle(pool);
         const picked = shuffled.slice(0, 4);
-        const pickedBonus = shuffled.slice(4, 6);
+        const pickedBonus = shuffled.slice(4, 7);
         preloadSessionAssets([...picked, ...pickedBonus]);
         const info = getAgeInfo(state);
         session = {
           grade: info.grade,
           level: info.level,
           basicQuestions: picked,
-          bonusQuestions: pickedBonus,
+          bonusPool: pickedBonus,
+          bonusQuestions: [],
+          bonusTargetCount: 0,
+          chestEligible: false,
+          hiddenChestQIndex: -1,
+          chestFound: false,
           qIndex: 0,
           basicCorrect: 0,
           bonusCorrect: 0,
           correctStreak: 0,
-          earnedMinutes: BASIC_FLOOR_MIN,
+          earnedMinutes: Math.min(BASIC_FLOOR_MIN, Math.max(1, getEffectiveRoundCapNow())),
           answered: false,
           selectedIdx: null,
           actionCard: null,
           chestResult: null,
           chestOpened: false,
+          playInitialSec: 0,
           playRemainingSec: 0,
+          playElapsedSec: 0,
+          playMinutesCommitted: false,
+          handBackStarAwarded: false,
           warned5Min: false
         };
         view = "quiz_basic";
@@ -1822,15 +2678,17 @@
       state.cooldownUntil = 0;
       saveState();
       if (view === "home") render();
-      showToast(state.lang === "zh-Hant" ? "⏩ 已跳過 30 分鐘冷卻！" : "⏩ 30-min cooldown skipped!");
+      const cdm = getCooldownMinutes();
+      showToast(state.lang === "zh-Hant" ? `⏩ 已跳過 ${cdm} 分鐘冷卻！` : `⏩ ${cdm}-min cooldown skipped!`);
     };
     document.getElementById("dtJump5Min").onclick = () => {
       if (view === "play_timer" && session) {
         session.playRemainingSec = 300;
+        session.playElapsedSec = Math.max(session.playElapsedSec || 0, MIN_PLAY_FOR_STAR_SEC);
         session.warned5Min = true;
         speak(t("playTimer.gentleWarnBanner"));
         render();
-        showToast(state.lang === "zh-Hant" ? "⏱️ 已快轉至剩餘 5 分鐘溫柔預告！" : "⏱️ Jumped to 5-min gentle warning!");
+        showToast(state.lang === "zh-Hant" ? "⏱️ 已快轉至剩餘 5 分鐘（已滿 5 分鐘可測試主動收機得星！）" : "⏱️ Jumped to 5-min left (5-min star floor unlocked!)");
       } else {
         showToast(state.lang === "zh-Hant" ? "請先完成任務進入「遊戲倒數畫面」再用此掣" : "Start playtime first to test 5-min warning");
       }
@@ -1838,6 +2696,7 @@
     document.getElementById("dtJump10Sec").onclick = () => {
       if (view === "play_timer" && session) {
         session.playRemainingSec = 10;
+        session.playElapsedSec = Math.max(session.playElapsedSec || 0, MIN_PLAY_FOR_STAR_SEC);
         session.warned5Min = true;
         render();
       } else {
@@ -1852,10 +2711,14 @@
       showToast(isBedtimeActive() ? "🌙 睡前宵禁：已開啟（魔王媽媽登場）" : "☀️ 睡前宵禁：已解除");
     };
     document.getElementById("dtAddStars").onclick = () => {
-      state.stars = Math.min(10, state.stars + 3);
+      state.stars = (state.stars || 0) + 3;
       saveState();
       render();
-      showToast(`⭐ 目前星星：${state.stars} / 10`);
+      if (state.stars >= 10) {
+        openTenStarRedeemModal();
+      } else {
+        showToast(`⭐ 目前星星：${state.stars} / 10`);
+      }
     };
     document.getElementById("dtAddYear").onclick = () => {
       state.simulatedYearsElapsed = (state.simulatedYearsElapsed || 0) + 1;
