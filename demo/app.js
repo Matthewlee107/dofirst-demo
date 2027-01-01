@@ -64,6 +64,10 @@
     });
     urls.push(
       "assets/family_hero_login.jpg",
+      "assets/little_sister_cooldown.jpg",
+      "assets/middle_brother_cooldown.jpg",
+      "assets/big_brother_cooldown.jpg",
+      "assets/family_bedtime_lock.jpg",
       "assets/characters/play_sister.jpg",
       "assets/characters/play_hero.jpg",
       "assets/characters/play_brother.jpg"
@@ -143,6 +147,7 @@
     return ROUND_CAP_OPTIONS.includes(m) ? m : DEFAULT_MAX_ROUND_MIN;
   }
   function getDailyMaxMinutes(s = state) {
+    if ((s?.planTier || "pro") !== "pro") return DEFAULT_DAILY_MAX_MIN;
     const m = parseInt(s?.dailyMaxMinutes, 10);
     return DAILY_CAP_OPTIONS.includes(m) ? m : DEFAULT_DAILY_MAX_MIN;
   }
@@ -155,6 +160,7 @@
     return Math.min(getMaxRoundMinutes(s), getRemainingDailyMinutes(s));
   }
   function getCooldownMinutes(s = state) {
+    if ((s?.planTier || "pro") !== "pro") return DEFAULT_COOLDOWN_MIN;
     const m = parseInt(s?.cooldownMinutes, 10);
     return COOLDOWN_OPTIONS.includes(m) ? m : DEFAULT_COOLDOWN_MIN;
   }
@@ -492,6 +498,7 @@
 
   // ---------- Home Greeting Auto-Play + Gesture Fallback (Web Speech API -> Future SwiftUI AVSpeechSynthesizer) ----------
   let lastHomeGreetingKey = "";
+  let lastHomeHeroSrc = "";
   let lastHomeGreetingText = "";
   let pendingGreetingGestureHandler = null;
   let pendingGreetingTimer = null;
@@ -1027,7 +1034,7 @@
               <div class="voucher-ticket-name">${chosenShow}</div>
               <div class="voucher-ticket-sub">${isZh ? "已存入「家長設定 → 待兌換券」，等爸爸媽媽得閒同你安排兌現！" : "Saved under Parent Settings → Pending Vouchers for Mom & Dad to fulfill!"}</div>
             </div>
-            <div style="font-size:12.5px;font-weight:800;color:#047857;margin:10px 0 14px">⭐ ${remainNote}</div>
+            <div style="font-size:12.5px;font-weight:800;color:var(--state-focus);margin:10px 0 14px">⭐ ${remainNote}</div>
             <button type="button" class="btn btn-primary" id="btnVoucherDone" style="border-radius:9999px">${isZh ? "太好啦！收好兌換券" : "Yay! Keep Voucher"}</button>
           </div>
         `;
@@ -1183,7 +1190,7 @@
         </div>
         <div class="gate-math">${a} × ${b} = ?</div>
         <input type="number" inputmode="numeric" class="input-box" id="gateInput" placeholder="${t("parentGate.placeholder")}" />
-        <div id="gateErr" style="color:#BE123C;font-size:12px;font-weight:700;min-height:18px;margin-bottom:8px;text-align:center"></div>
+        <div id="gateErr" style="color:var(--state-danger);font-size:12px;font-weight:700;min-height:18px;margin-bottom:8px;text-align:center"></div>
         <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:8px">
           <button class="btn btn-soft" id="gateCancel">${t("parentGate.cancelBtn")}</button>
           <button class="btn ${isAction ? "btn-green" : "btn-primary"}" id="gateOk">${btnText}</button>
@@ -1208,7 +1215,7 @@
     inp.onkeydown = e => { if (e.key === "Enter") verify(); };
   }
 
-  function openParentSettingsModal() {
+  function openParentSettingsModal(preserveScroll = false) {
     rollOverCalendars(state);
     const info = getAgeInfo(state);
     const isZh = state.lang === "zh-Hant";
@@ -1220,8 +1227,13 @@
     const curCooldown = getCooldownMinutes();
     const backdrop = document.getElementById("modalBackdrop");
     const card = document.getElementById("modalCard");
+    const prevScrollEl = (!backdrop.classList.contains("hidden") && card.dataset.modalType === "parentSettings")
+      ? card.querySelector(".modal-scroll")
+      : null;
+    const savedScrollTop = (preserveScroll && prevScrollEl) ? prevScrollEl.scrollTop : 0;
     backdrop.classList.add("blur-bg");
     card.className = "modal-card";
+    card.dataset.modalType = "parentSettings";
 
     const escAttr = (str) => String(str || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
@@ -1278,7 +1290,7 @@
     const curVoiceUri = state.voicePref?.[state.lang] || "auto";
     const voiceSelectHtml = voiceCandidates.length === 0
       ? `<div class="setting-hint">${t("parentSettings.voiceNone")}</div>`
-      : `<select id="psVoiceSelect" style="width:100%;margin-top:8px;padding:9px 10px;border-radius:10px;border:1.5px solid #CBD5E1;font-size:13px;font-weight:700;background:#fff;color:#1E293B">
+      : `<select id="psVoiceSelect" style="width:100%;margin-top:8px;padding:9px 10px;border-radius:10px;border:1px solid var(--border-subtle);font-size:13px;font-weight:700;background:var(--bg-surface);color:var(--text-primary)">
           <option value="auto" ${curVoiceUri === "auto" ? "selected" : ""}>${t("parentSettings.voiceAuto")}</option>
           ${voiceCandidates.map(c => {
             const star = c.score >= 150 ? "⭐ " : "";
@@ -1335,7 +1347,7 @@
         <div class="setting-group plan-switch-box ${pro ? "is-pro" : "is-free"}">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px">
             <span style="font-size:13.5px;font-weight:800">${pro ? "💎" : "🆓"} ${isZh ? "方案測試切換" : "Plan Mode (Demo)"}</span>
-            ${!pro ? `<button type="button" class="chip-btn" id="psOpenUpgradeTop" style="padding:3px 10px;font-size:11px;background:#FEF3C7;border-color:#F59E0B;color:#92400E">👑 ${isZh ? "睇升級方案" : "View Pro"}</button>` : `<span style="font-size:11px;font-weight:800;color:#047857;background:#D1FAE5;padding:2px 8px;border-radius:999px">PRO ${isZh ? "已解鎖" : "Active"}</span>`}
+            ${!pro ? `<button type="button" class="chip-btn" id="psOpenUpgradeTop" style="padding:3px 10px;font-size:11px;background:var(--state-reward-soft);border-color:var(--state-reward);color:var(--state-reward-deep)">👑 ${isZh ? "睇升級方案" : "View Pro"}</button>` : `<span style="font-size:11px;font-weight:800;color:var(--state-focus);background:var(--state-focus-soft);padding:2px 8px;border-radius:999px">PRO ${isZh ? "已解鎖" : "Active"}</span>`}
           </div>
           <div class="plan-pill-row">
             <button type="button" class="plan-pill-btn ${!pro ? "active" : ""}" id="psPlanFree">🆓 ${isZh ? "免費版 (1次·30分)" : "Free (1× · 30m)"}</button>
@@ -1348,24 +1360,24 @@
         <div class="setting-group">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px">
             <div style="font-size:14px;font-weight:800">⏱️ ${isZh ? "時間與規則設定" : "Time & Rules"}</div>
-            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:#FFFBEB;border-color:#FCD34D;color:#B45309">🔒 ${isZh ? "升級自訂" : "Unlock Pro"}</button>` : ""}
+            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:var(--state-reward-soft);border-color:var(--state-reward-border);color:var(--state-reward-deep)">🔒 ${isZh ? "升級自訂" : "Unlock Pro"}</button>` : ""}
           </div>
 
-          <div class="rule-sub-label">${isZh ? "單輪最高遊玩上限" : "Max Playtime Per Round"} ${!pro ? `<span style="color:#B45309;font-size:11px">(${isZh ? "免費版鎖定 30 分鐘" : "Free locked to 30m"})</span>` : ""}</div>
+          <div class="rule-sub-label"><span>${isZh ? "單輪最高遊玩上限" : "Max Playtime Per Round"}</span>${!pro ? `<span class="ps-free-lock-tag">(${isZh ? "免費版鎖定 30 分鐘" : "Free locked to 30m"})</span>` : ""}</div>
           <div class="rule-opt-grid cols-4">${roundCapBtnsHtml}</div>
 
-          <div class="rule-sub-label" style="margin-top:10px">${isZh ? `每日總遊玩上限（今日已用 ${dailyUsed} / ${curDailyCap} 分鐘）` : `Daily Total Cap (Used ${dailyUsed} / ${curDailyCap} min today)`}</div>
+          <div class="rule-sub-label" style="margin-top:10px"><span>${isZh ? `每日總遊玩上限（今日已用 ${dailyUsed} / ${curDailyCap} 分鐘）` : `Daily Total Cap (Used ${dailyUsed} / ${curDailyCap} min today)`}</span>${!pro ? `<span class="ps-free-lock-tag">(${isZh ? "免費版鎖定 90 分鐘" : "Free locked to 90m"})</span>` : ""}</div>
           <div class="rule-opt-grid cols-4">${dailyCapBtnsHtml}</div>
           <div class="ps-help-note">${isZh ? "單輪上限＋每日總上限雙重把關，防止小朋友答得好就無上限狂玩，超出自動鎖定喺剩餘額度內。" : "Dual round + daily caps prevent unlimited bingeing even on perfect scores, auto-clamping to remaining daily time."}</div>
 
-          <div class="rule-sub-label" style="margin-top:10px">${isZh ? "每日任務上限（1–5 次）" : "Daily Quests Limit (1–5)"} ${!pro ? `<span style="color:#B45309;font-size:11px">(${isZh ? "免費版鎖定 1 次" : "Free locked to 1"})</span>` : ""}</div>
+          <div class="rule-sub-label" style="margin-top:10px"><span>${isZh ? "每日任務上限（1–5 次）" : "Daily Quests Limit (1–5)"}</span>${!pro ? `<span class="ps-free-lock-tag">(${isZh ? "免費版鎖定 1 次" : "Free locked to 1"})</span>` : ""}</div>
           <div class="rule-opt-grid cols-5">${quotaBtnsHtml}</div>
 
-          <div class="rule-sub-label" style="margin-top:10px">${isZh ? "每次玩完冷卻時間" : "Cooldown After Play"}</div>
+          <div class="rule-sub-label" style="margin-top:10px"><span>${isZh ? "每次玩完冷卻時間" : "Cooldown After Play"}</span>${!pro ? `<span class="ps-free-lock-tag">(${isZh ? "免費版鎖定 30 分鐘" : "Free locked to 30m"})</span>` : ""}</div>
           <div class="rule-opt-grid cols-4">${cooldownBtnsHtml}</div>
           <div class="ps-help-note">${isZh ? "每日次數與冷卻時間幫家長自然分隔遊玩時段、讓眼睛休息，由 App 代做醜人減少爭執。" : "Daily attempts and cooldown breaks naturally space out screen sessions and rest eyes with fewer arguments."}</div>
 
-          <div class="setting-row" style="margin-top:12px;padding-top:10px;border-top:1px dashed #E2E8F0">
+          <div class="setting-row" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--border-subtle)">
             <span>🌙 ${isZh ? "睡前宵禁" : "Bedtime Lock"} (${state.bedtimeStart}–${state.bedtimeEnd})</span>
             <button type="button" class="toggle-switch ${isBedtimeActive() ? "on" : ""}" id="psToggleBedtime"></button>
           </div>
@@ -1374,7 +1386,7 @@
               <span>${isZh ? "開始" : "Start"}</span>
               <input type="time" id="psBedStart" value="${state.bedtimeStart}" ${!pro ? "disabled" : ""} />
             </label>
-            <span style="color:var(--muted);font-weight:800">→</span>
+            <span class="bedtime-arrow">→</span>
             <label>
               <span>${isZh ? "結束" : "End"}</span>
               <input type="time" id="psBedEnd" value="${state.bedtimeEnd}" ${!pro ? "disabled" : ""} />
@@ -1385,9 +1397,9 @@
 
         <!-- Custom Rewards List (For 10-Star Voucher & Chest Reference) -->
         <div class="setting-group">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px">
-            <div style="font-size:14px;font-weight:800">⭐ ${isZh ? "自訂獎勵清單（滿 10 星自動出兌換券）" : "Custom Rewards (10-Star Auto-Voucher)"}</div>
-            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:#FFFBEB;border-color:#FCD34D;color:#B45309">🔒 Pro</button>` : ""}
+          <div class="ps-section-head">
+            <div class="ps-section-title">⭐ ${isZh ? "自訂獎勵清單（10星兌換券）" : "Custom Rewards (10-Star Voucher)"}</div>
+            ${!pro ? `<button type="button" class="chip-btn ps-unlock-pro" style="padding:3px 8px;font-size:11px;background:var(--state-reward-soft);border-color:var(--state-reward-border);color:var(--state-reward-deep)">🔒 Pro</button>` : ""}
           </div>
           <div class="ps-help-note" style="margin-top:0;margin-bottom:8px">${isZh ? "玩滿 5 分鐘主動收機獎 1 粒星；滿 10 星自動變成待安排「兌換券」（可填低成本親子互動如多講故事、揀早餐，唔會造成即時追債壓力）；留空自動顯示「獎勵1」、「獎勵2」…" : "Play ≥5 min & hand back early for +1 star; 10 stars auto-issue a schedulable voucher (great for zero-cost family perks); blank slots display Reward 1, Reward 2..."}</div>
 
@@ -1410,7 +1422,7 @@
             <div style="font-size:14px;font-weight:800">🎫 ${isZh ? `待兌換券（${pendingVouchers.length} 張待安排）` : `Pending Vouchers (${pendingVouchers.length})`}</div>
           </div>
           ${vouchersHtml}
-          <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #E2E8F0">
+          <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border-subtle)">
             <div style="font-size:12.5px;font-weight:800;margin-bottom:4px">🎁 ${t("parentSettings.rewardLogTitle")}</div>
             ${logsHtml}
           </div>
@@ -1433,7 +1445,7 @@
         <div class="setting-group">
           <div style="font-size:14px;font-weight:800">🎂 ${t("parentSettings.ageSetting")}</div>
           <div class="age-grid">${agesHtml}</div>
-          <div class="setting-hint" style="color:#047857;font-weight:700;margin-top:8px">
+          <div class="setting-hint" style="color:var(--state-focus);font-weight:700;margin-top:8px">
             ${t("parentSettings.ageStatusLabel", { baseAge: info.baseAge, years: info.elapsedYears, effectiveAge: info.effectiveAge, grade: info.grade, level: info.level })}
           </div>
           <div class="ps-help-note">${isZh ? "按實際使用年數自動隨歲數進階題目難度；若重新修改歲數會重置自動升級計時。" : "Difficulty automatically advances each year of use; editing the child's age resets auto-progression."}</div>
@@ -1444,12 +1456,12 @@
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
             <div style="font-size:14px;font-weight:800">📚 ${t("parentSettings.subjectSetting")}</div>
             <div style="display:flex;gap:6px">
-              <button class="chip-btn" id="psSubjAll" style="padding:4px 10px;font-size:11px;color:#047857;border-color:#A7F3D0;background:#ECFDF5">${t("parentSettings.subjectSelectAll")}</button>
-              <button class="chip-btn" id="psSubjNone" style="padding:4px 10px;font-size:11px;color:#BE123C;border-color:#FECDD3;background:#FFF1F2">${t("parentSettings.subjectClearAll")}</button>
+              <button class="chip-btn" id="psSubjAll" style="padding:4px 10px;font-size:11px;color:var(--state-focus);border-color:var(--state-focus-border);background:var(--state-focus-soft)">${t("parentSettings.subjectSelectAll")}</button>
+              <button class="chip-btn" id="psSubjNone" style="padding:4px 10px;font-size:11px;color:var(--state-danger);border-color:var(--state-danger-border);background:var(--state-danger-soft)">${t("parentSettings.subjectClearAll")}</button>
             </div>
           </div>
           <div class="subject-grid">${subjectsHtml}</div>
-          ${state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0 ? `<div class="setting-hint" style="color:#BE123C;font-weight:700">⚠️ ${t("parentSettings.subjectMinWarn")}</div>` : ""}
+          ${state.enabledSubjects.filter(s => allowedSubjs.includes(s)).length === 0 ? `<div class="setting-hint" style="color:var(--state-danger);font-weight:700">⚠️ ${t("parentSettings.subjectMinWarn")}</div>` : ""}
         </div>
 
         <div class="setting-group">
@@ -1476,13 +1488,20 @@
       </div>
     `;
     backdrop.classList.remove("hidden");
+    if (preserveScroll && savedScrollTop > 0) {
+      const newScrollEl = card.querySelector(".modal-scroll");
+      if (newScrollEl) {
+        newScrollEl.scrollTop = savedScrollTop;
+        requestAnimationFrame(() => { newScrollEl.scrollTop = savedScrollTop; });
+      }
+    }
 
     // Plan switchers inside Parent Settings
     document.getElementById("psPlanFree").onclick = () => {
       state.planTier = "free";
       syncQuotaLeft(state);
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
       showToast(isZh ? "🆓 已切換為「免費版 Free」（每日 1 次 · 單輪 30 分鐘）" : "🆓 Switched to Free Plan (1/day · 30m cap)");
     };
@@ -1490,7 +1509,7 @@
       state.planTier = "pro";
       syncQuotaLeft(state);
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
       showToast(isZh ? "💎 已切換為「付費版 Pro」（完整解鎖）" : "💎 Switched to Pro Plan (Full Unlock)");
     };
@@ -1513,7 +1532,7 @@
         if (!pro && val !== FREE_MAX_ROUND_MIN) { openMockUpgradeModal(true); return; }
         state.maxRoundMinutes = val;
         saveState();
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
         showToast(isZh ? `⏱️ 單輪遊玩上限已設為 ${val} 分鐘` : `⏱️ Round cap set to ${val} min`);
       };
@@ -1524,7 +1543,7 @@
         if (!pro && val !== DEFAULT_DAILY_MAX_MIN) { openMockUpgradeModal(true); return; }
         state.dailyMaxMinutes = val;
         saveState();
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
         showToast(isZh ? `📅 每日總遊玩上限已設為 ${val} 分鐘` : `📅 Daily total cap set to ${val} min`);
       };
@@ -1536,7 +1555,7 @@
         state.dailyQuotaMax = val;
         syncQuotaLeft(state);
         saveState();
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
         showToast(isZh ? `⚡ 每日任務上限已設為 ${val} 次` : `⚡ Daily limit set to ${val}`);
       };
@@ -1547,7 +1566,7 @@
         if (!pro && val !== DEFAULT_COOLDOWN_MIN) { openMockUpgradeModal(true); return; }
         state.cooldownMinutes = val;
         saveState();
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
         showToast(isZh ? `💤 玩完冷卻時間已設為 ${val} 分鐘` : `💤 Cooldown set to ${val} min`);
       };
@@ -1580,7 +1599,7 @@
           target.redeemed = true;
           target.redeemedDate = todayKey();
           saveState();
-          openParentSettingsModal();
+          openParentSettingsModal(true);
           showToast(isZh ? `✅ 已標記「${target.labelZh}」為已兌現！` : `✅ Marked "${target.labelEn}" as redeemed!`);
         }
       };
@@ -1622,7 +1641,7 @@
         state.simulatedYearsElapsed = 0;
         saveState();
         showToast(t("parentSettings.ageResetToast", { age: newAge, grade: ageToGrade(newAge), level: ageToLevel(newAge) }));
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
       };
     });
@@ -1630,13 +1649,13 @@
     document.getElementById("psSubjAll").onclick = () => {
       state.enabledSubjects = [...allowedSubjs];
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     document.getElementById("psSubjNone").onclick = () => {
       state.enabledSubjects = [];
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     card.querySelectorAll(".subj-chip").forEach(btn => {
@@ -1645,7 +1664,7 @@
         if (state.enabledSubjects.includes(s)) state.enabledSubjects = state.enabledSubjects.filter(x => x !== s);
         else state.enabledSubjects.push(s);
         saveState();
-        openParentSettingsModal();
+        openParentSettingsModal(true);
         render();
       };
     });
@@ -1672,20 +1691,20 @@
       saveState();
       const updated = getAgeInfo(state);
       showToast(t("parentSettings.ageStatusLabel", { baseAge: updated.baseAge, years: updated.elapsedYears, effectiveAge: updated.effectiveAge, grade: updated.grade, level: updated.level }));
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     document.getElementById("psToggleBedtime").onclick = () => {
       state.bedtimeEnabled = true;
       state.bedtimeManualOverride = !isBedtimeActive();
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     document.getElementById("psToggleWeekend").onclick = () => {
       state.weekendMode = !state.weekendMode;
       saveState();
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     document.getElementById("psResetToday").onclick = () => {
@@ -1696,7 +1715,7 @@
       state.bedtimeManualOverride = false;
       saveState();
       showToast(isZh ? "已重置今日次數、遊玩時長與冷卻！" : "Daily quota, minutes & cooldown reset!");
-      openParentSettingsModal();
+      openParentSettingsModal(true);
       render();
     };
     document.getElementById("psResetAll").onclick = () => {
@@ -1725,7 +1744,7 @@
     card.className = "modal-card hint-popup";
     card.innerHTML = `
       <div class="modal-scroll">
-        <h3 style="margin:0;color:#047857">${t("quiz.promptModalTitle")}</h3>
+        <h3 style="margin:0;color:var(--state-focus)">${t("quiz.promptModalTitle")}</h3>
         <div class="hint-popup-text">${promptText}</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
           <button class="btn btn-soft" id="btnSpeakPromptModal" style="font-size:13px">🔊 ${t("quiz.readAloud")}</button>
@@ -1750,10 +1769,10 @@
     card.innerHTML = `
       <div class="modal-scroll">
         <h3 style="margin:0 0 8px">${title}</h3>
-        <p style="font-size:14px;line-height:1.55;color:#475569;margin:0 0 14px">${message}</p>
+        <p style="font-size:14px;line-height:1.55;color:var(--text-secondary);margin:0 0 14px">${message}</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
           <button class="btn btn-soft" id="cfCancel">${t("parentGate.cancelBtn")}</button>
-          <button class="btn btn-danger-outline" id="cfOk" style="background:#FFF1F2;font-weight:800">${title}</button>
+          <button class="btn btn-danger-outline" id="cfOk" style="background:var(--state-danger-soft);font-weight:800">${title}</button>
         </div>
       </div>
     `;
@@ -1769,6 +1788,7 @@
     backdrop.classList.remove("blur-bg");
     backdrop.onclick = null;
     card.className = "modal-card";
+    card.dataset.modalType = "";
   }
 
   // ---------- Render Views ----------
@@ -1777,6 +1797,10 @@
     document.getElementById("appSub").textContent = t("app.subtitle");
     document.getElementById("btnLangToggle").textContent = t("app.switchLang");
     document.getElementById("lblParentBtn").textContent = t("home.parentZoneBtn");
+    const nightOn = isBedtimeActive();
+    document.body.classList.toggle("night-active", nightOn);
+    const brandDot = document.querySelector(".brand-dot");
+    if (brandDot) brandDot.textContent = nightOn ? "🌙" : "✓";
     const soundBtn = document.getElementById("btnSoundToggle");
     soundBtn.textContent = state.soundOn ? "🔊" : "🔇";
     soundBtn.title = view === "home"
@@ -1807,8 +1831,9 @@
     renderTopBar();
     const shell = document.getElementById("phoneShell");
     const screen = document.getElementById("screen");
-    shell.classList.remove("mode-warn", "mode-sleep");
+    shell.classList.remove("mode-warn", "mode-sleep", "mode-rest", "mode-night");
     screen.classList.remove("is-home");
+    if (isBedtimeActive()) shell.classList.add("mode-night");
 
     if (view === "home") renderHome(screen, shell);
     else {
@@ -1839,38 +1864,42 @@
     if (bedtime) {
       greeting = t("home.greetingBedtime");
       greetMode = "bedtime";
-      shell.classList.add("mode-sleep");
+      shell.classList.add("mode-night");
     } else if (cooldownSec > 0) {
       greeting = t("home.greetingCooldown");
       greetMode = "cooldown";
-      shell.classList.add("mode-sleep");
+      shell.classList.add("mode-rest");
     } else if (dailyLeftMin <= 0) {
       greeting = isZh
         ? "今日總遊玩時間已經達標啦！休息下聽日再一齊闖關！"
         : "Today's total playtime limit is reached! Rest up and play again tomorrow!";
       greetMode = "dailycap";
-      shell.classList.add("mode-sleep");
+      shell.classList.add("mode-rest");
     } else if (state.quotaLeft <= 0) {
       greeting = t("home.greetingNoQuota");
       greetMode = "noquota";
+      shell.classList.add("mode-rest");
     }
 
     // Top-left: Lightning icons ONLY (no text / no "3/3")
-    // Pro: displays effMax (1..5, default 3) bolts. Free: 1 usable bolt + 2 dim locked Pro bolts with tiny lock icon!
+    // Warm Amber Gold (#E09F3E) for active; Low-Contrast Warm Gray (#DDD4C6) for used/locked (muted twilight gray in night mode)
+    const inactiveStroke = bedtime ? "#475569" : "#DDD4C6";
+    const activeFill = bedtime ? "#F6C177" : "#E09F3E";
+    const activeStroke = bedtime ? "#E09F3E" : "#C48324";
     const displaySlots = pro ? effMax : 3;
     const boltSvgs = Array.from({ length: displaySlots }, (_, i) => {
       const isLockedSlot = !pro && i >= 1;
       const active = !isLockedSlot && i < state.quotaLeft;
       const cls = isLockedSlot ? "locked" : (active ? "active" : "used");
       const lockBadge = isLockedSlot
-        ? `<span class="hud-bolt-lock" aria-hidden="true"><svg viewBox="0 0 16 16" width="11" height="11"><path d="M5 7V5a3 3 0 0 1 6 0v2h1a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1zm1.5 0h3V5a1.5 1.5 0 0 0-3 0v2z" fill="#64748B"/></svg></span>`
+        ? `<span class="hud-bolt-lock" aria-hidden="true"><svg viewBox="0 0 16 16" width="11" height="11"><path d="M5 7V5a3 3 0 0 1 6 0v2h1a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1zm1.5 0h3V5a1.5 1.5 0 0 0-3 0v2z" fill="${bedtime ? "#94A3B8" : "#6E6A63"}"/></svg></span>`
         : "";
       return `
         <span class="hud-bolt ${cls}" ${isLockedSlot ? 'data-locked-bolt="1"' : ""} aria-hidden="true">
           <svg viewBox="0 0 24 24" width="24" height="24">
             <path d="M13.2 2L4.5 13.2h6.1L9.6 22l9.9-12.1h-6.3L13.2 2z"
-              fill="${active ? "#FACC15" : "none"}"
-              stroke="${active ? "#D97706" : "#64748B"}"
+              fill="${active ? activeFill : "none"}"
+              stroke="${active ? activeStroke : inactiveStroke}"
               stroke-width="2"
               stroke-linejoin="round"
               stroke-linecap="round"/>
@@ -1886,8 +1915,8 @@
         <span class="hud-star ${filled ? "filled" : "empty"}" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18">
             <path d="M12 2.4l2.85 5.77 6.37.93-4.61 4.49 1.09 6.35L12 16.95l-5.7 2.99 1.09-6.35-4.61-4.49 6.37-.93L12 2.4z"
-              fill="${filled ? "#FACC15" : "none"}"
-              stroke="${filled ? "#D97706" : "#94A3B8"}"
+              fill="${filled ? activeFill : "none"}"
+              stroke="${filled ? activeStroke : inactiveStroke}"
               stroke-width="1.9"
               stroke-linejoin="round"/>
           </svg>
@@ -1899,14 +1928,14 @@
       const bedLabel = isZh
         ? `睡前宵禁中（${state.bedtimeStart}–${state.bedtimeEnd} 不派任務）`
         : `Bedtime Lock Active (${state.bedtimeStart}–${state.bedtimeEnd})`;
-      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13.5px;font-weight:800;color:#4338CA">🌙 ${bedLabel}</div></div>`;
+      lockBlock = `<div class="lock-card home-lock-card is-bedtime"><div style="font-size:13.5px;font-weight:800;color:var(--text-night-primary)"><span class="night-amber-dot" aria-hidden="true"></span>🌙 ${bedLabel}</div></div>`;
     } else if (cooldownSec > 0) {
-      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:12px;font-weight:700;color:#4338CA">💤 ${t("home.cooldownRemaining")} <span class="lock-time-inline" id="cooldownClock">${fmtMMSS(cooldownSec)}</span></div></div>`;
+      lockBlock = `<div class="lock-card home-lock-card is-rest"><div style="font-size:12.5px;font-weight:800;color:var(--state-rest)">💤 ${t("home.cooldownRemaining")} <span class="lock-time-inline" id="cooldownClock">${fmtMMSS(cooldownSec)}</span></div></div>`;
     } else if (dailyLeftMin <= 0) {
       const capLabel = isZh
         ? `今日總遊玩上限（${getDailyMaxMinutes()} 分鐘）已達標，聽日再玩啦！`
         : `Daily playtime cap (${getDailyMaxMinutes()} min) reached — see you tomorrow!`;
-      lockBlock = `<div class="lock-card home-lock-card"><div style="font-size:13px;font-weight:800;color:#4338CA">⏳ ${capLabel}</div></div>`;
+      lockBlock = `<div class="lock-card home-lock-card is-rest"><div style="font-size:13px;font-weight:800;color:var(--state-rest)">⏳ ${capLabel}</div></div>`;
     }
 
     const pityBtn = state.stars >= 10
@@ -1914,6 +1943,29 @@
       : "";
 
     const startLabel = isZh ? "開始" : "Start";
+
+    // Home Hero Visual Priority: Bedtime Lock > Cooldown Rest (by Level 1/2/3) > Daytime Family Hero
+    const ageInfo = getAgeInfo(state);
+    let heroSrc = "assets/family_hero_login.jpg";
+    let heroCardCls = "";
+    let heroAlt = "DoFirst Family";
+    if (bedtime) {
+      heroSrc = "assets/family_bedtime_lock.jpg";
+      heroCardCls = "is-bedtime-scene";
+      heroAlt = isZh ? "睡前宵禁：爸爸媽媽望住三兄妹熟睡" : "Bedtime Lock: Parents watching the kids sleep";
+    } else if (cooldownSec > 0) {
+      const cooldownArtMap = {
+        1: { src: "assets/little_sister_cooldown.jpg", altZh: "妹妹黃昏冷卻休息中", altEn: "Little Sister resting at sunset" },
+        2: { src: "assets/middle_brother_cooldown.jpg", altZh: "二哥清晨冷卻休息中", altEn: "Middle Brother resting in the morning" },
+        3: { src: "assets/big_brother_cooldown.jpg", altZh: "大哥日間冷卻休息中", altEn: "Big Brother resting during daytime" }
+      };
+      const pickedArt = cooldownArtMap[ageInfo.level] || cooldownArtMap[2];
+      heroSrc = pickedArt.src;
+      heroCardCls = "is-cooldown-scene";
+      heroAlt = isZh ? pickedArt.altZh : pickedArt.altEn;
+    }
+    const heroFadeCls = (lastHomeHeroSrc && lastHomeHeroSrc !== heroSrc) ? " scene-fade" : "";
+    lastHomeHeroSrc = heroSrc;
 
     // SwiftUI-ready VStack layout: HUD HStack -> Center scaledToFit Hero -> Capsule Start CTA
     screen.innerHTML = `
@@ -1928,7 +1980,9 @@
         </div>
 
         <div class="home-hero-frame">
-          <img class="home-hero-img" src="assets/family_hero_login.jpg" decoding="sync" loading="eager" alt="DoFirst Family" />
+          <div class="home-hero-card ${heroCardCls}">
+            <img class="home-hero-img${heroFadeCls}" src="${heroSrc}" decoding="sync" loading="eager" alt="${heroAlt}" />
+          </div>
         </div>
 
         ${lockBlock}
@@ -2108,10 +2162,15 @@
 
     const shortSubjName = t(`subjects.${q.subject}`).replace(/[（(]L2[–-]3[）)]/g, "").trim();
 
+    const pct = Math.round(((session.qIndex + 1) / Math.max(1, list.length)) * 100);
+
     screen.innerHTML = `
       <div class="quiz-top">
         <span class="progress-pill ${isBonus ? "bonus" : ""}">${header}</span>
         <span class="earned-pill">⏱️ ${fmtMinutes(session.earnedMinutes)}</span>
+      </div>
+      <div class="quiz-progress-track" aria-hidden="true">
+        <div class="quiz-progress-fill ${isBonus ? "bonus" : ""}" style="width:${pct}%"></div>
       </div>
 
       <div class="q-card">
@@ -2127,8 +2186,8 @@
       </div>
 
       <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4px">
-        <span style="font-size:11px;color:var(--muted)">${isBonus ? "" : t("quiz.floorHint")}</span>
-        ${!isBonus ? `<button class="chip-btn" id="btnAbandon" style="color:#BE123C;border-color:#FDA4AF">${t("quiz.abandonBtn")}</button>` : ""}
+        <span style="font-size:11px;color:var(--text-secondary)">${isBonus ? "" : t("quiz.floorHint")}</span>
+        ${!isBonus ? `<button class="chip-btn abandon-chip" id="btnAbandon">${t("quiz.abandonBtn")}</button>` : ""}
       </div>
     `;
 
@@ -2162,7 +2221,7 @@
     const dailyLeft = getRemainingDailyMinutes();
     const capNow = getEffectiveRoundCapNow();
     const floorNotice = session.basicCorrect === 0
-      ? `<div style="background:#FFFBEB;color:#B45309;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin-top:8px">💛 ${t("basicSummary.floorApplied")}</div>`
+      ? `<div style="background:var(--state-reward-soft);color:var(--state-reward-deep);border:1px solid var(--state-reward-border);padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin-top:8px">💛 ${t("basicSummary.floorApplied")}</div>`
       : "";
 
     let bonusBlock = "";
@@ -2196,10 +2255,10 @@
         ${floorNotice}
       </div>
 
-      <div class="stat-card" style="text-align:center;border:2px solid #A7F3D0;background:#ECFDF5">
-        <div style="font-size:13px;color:#047857;font-weight:700">${t("basicSummary.totalMinutes", { minutes: session.earnedMinutes })}</div>
-        <div style="font-size:38px;font-weight:900;color:#047857;margin-top:2px">${fmtMinutes(session.earnedMinutes)}</div>
-        <div style="font-size:11.5px;color:#0F766E;font-weight:700;margin-top:2px">${capHint}</div>
+      <div class="stat-card focus-highlight" style="text-align:center">
+        <div style="font-size:13px;color:var(--state-focus);font-weight:700">${t("basicSummary.totalMinutes", { minutes: session.earnedMinutes })}</div>
+        <div style="font-size:38px;font-weight:900;color:var(--state-focus);margin-top:2px">${fmtMinutes(session.earnedMinutes)}</div>
+        <div style="font-size:11.5px;color:var(--text-secondary);font-weight:700;margin-top:2px">${capHint}</div>
       </div>
 
       ${bonusBlock}
@@ -2227,14 +2286,14 @@
       <div class="action-card-box">
         ${card.weekendOnly ? `<div class="weekend-tag">🎉 ${t("actionCard.weekendBadge")}</div>` : ""}
         <img src="${getCharImg(guideRole, "idle")}" width="110" height="110" decoding="sync" style="display:block;margin:0 auto 4px;object-fit:contain" alt="${getCharName(guideRole)}" />
-        <div style="font-size:12px;font-weight:800;color:#B45309;margin-bottom:4px">${cat.emoji} ${loc(cat)} · ${getCharName(guideRole)}</div>
+        <div style="font-size:12px;font-weight:800;color:var(--state-reward-deep);margin-bottom:4px">${cat.emoji} ${loc(cat)} · ${getCharName(guideRole)}</div>
         <div class="action-title">${loc(card.title)}</div>
         <div class="action-desc">${loc(card.instruction)}</div>
         <button class="meta-action-btn replay" id="btnSpeakAct">🔊 ${t("quiz.readAloud")}</button>
       </div>
 
-      <div style="background:#F0F9FF;border:1.5px solid #BAE6FD;border-radius:16px;padding:12px;text-align:center">
-        <div style="font-size:13px;font-weight:700;color:#0369A1;margin-bottom:10px;text-wrap:balance">👨‍👩‍👧 ${t("actionCard.parentPrompt")}</div>
+      <div style="background:var(--state-rest-soft);border:1px solid var(--state-rest-border);border-radius:16px;padding:12px;text-align:center">
+        <div style="font-size:13px;font-weight:700;color:var(--state-rest);margin-bottom:10px;text-wrap:balance">👨‍👩‍👧 ${t("actionCard.parentPrompt")}</div>
         <button class="btn btn-green" id="btnParentConfirmAct">✅ ${t("actionCard.parentConfirmBtn")}</button>
       </div>
 
@@ -2282,10 +2341,10 @@
           <div class="reward-banner">
             <span class="tier-badge ${tierCls}">${loc(tierObj.label)}</span>
             <h2 style="margin:4px 0 8px;font-size:20px">${loc(reward.title)}</h2>
-            <p style="margin:0;font-size:14px;color:#475569;line-height:1.5">${loc(reward.desc)}</p>
-            ${hitRoundCap ? `<div style="margin-top:8px;font-size:12px;color:#047857;font-weight:700">⏱️ ${isZh ? `已達單輪上限 ${getMaxRoundMinutes()} 分鐘` : `Capped at ${getMaxRoundMinutes()} min round max`}</div>` : ""}
-            ${pityTriggered ? `<div style="margin-top:8px;font-size:12px;color:#B45309;font-weight:700">${t("chest.pityBanner")}</div>` : ""}
-            ${capShifted ? `<div style="margin-top:8px;font-size:11px;color:#64748B">${t("chest.capShiftedNotice")}</div>` : ""}
+            <p style="margin:0;font-size:14px;color:var(--text-secondary);line-height:1.5">${loc(reward.desc)}</p>
+            ${hitRoundCap ? `<div style="margin-top:8px;font-size:12px;color:var(--state-focus);font-weight:700">⏱️ ${isZh ? `已達單輪上限 ${getMaxRoundMinutes()} 分鐘` : `Capped at ${getMaxRoundMinutes()} min round max`}</div>` : ""}
+            ${pityTriggered ? `<div style="margin-top:8px;font-size:12px;color:var(--state-reward-deep);font-weight:700">${t("chest.pityBanner")}</div>` : ""}
+            ${capShifted ? `<div style="margin-top:8px;font-size:11px;color:var(--text-secondary)">${t("chest.capShiftedNotice")}</div>` : ""}
           </div>
           <p class="chest-star-hint" style="margin-top:10px">${tenStarHint}</p>
           <button class="btn btn-primary" id="btnCollectChest" style="margin-top:12px">🎉 ${btnText}</button>
@@ -2399,7 +2458,7 @@
       <div class="hero-box" style="margin-top:12px">
         <img class="mascot-img" src="${getCharImg(levelRoleId, "correct_thumbsup")}" alt="proud" />
         <div class="mascot-role-tag">${getCharName(levelRoleId)}</div>
-        <div class="speech-bubble" style="border-color:${gotStar ? "#FDE68A" : "#A7F3D0"};background:${gotStar ? "#FFFBEB" : "#ECFDF5"}">
+        <div class="speech-bubble" style="border-color:${gotStar ? "var(--state-reward-border)" : "var(--state-focus-border)"};background:${gotStar ? "var(--state-reward-soft)" : "var(--state-focus-soft)"}">
           ${msg}
         </div>
       </div>
@@ -2671,6 +2730,33 @@
           3: "🎮 預覽：小魔王大哥（Level 3 · 公園戶外倒數）— 再撳返回 Level 1！"
         };
         showToast(toastMap[useLv] || toastMap[2]);
+      };
+    }
+
+    const previewCooldownBtn = document.getElementById("dtPreviewCooldown");
+    if (previewCooldownBtn) {
+      let nextCdLevel = 1;
+      previewCooldownBtn.onclick = () => {
+        hideFeedbackOverlay();
+        closeModal();
+        const useLv = nextCdLevel;
+        nextCdLevel = useLv === 1 ? 2 : useLv === 2 ? 3 : 1;
+        state.bedtimeManualOverride = false;
+        state.baseAge = useLv === 1 ? 4 : useLv === 2 ? 7 : 10;
+        state.ageSetDate = todayKey();
+        state.simulatedYearsElapsed = 0;
+        state.cooldownUntil = Date.now() + getCooldownMinutes() * 60 * 1000;
+        saveState();
+        session = null;
+        view = "home";
+        render();
+        document.getElementById("phoneShell")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        const cdToastMap = {
+          1: "🌅 冷卻休息預覽：L1 妹妹（黃昏斜陽）— 再撳切換 L2 清晨二哥！",
+          2: "🌤️ 冷卻休息預覽：L2 二哥（清晨飛鳥）— 再撳切換 L3 日間大哥！",
+          3: "☀️ 冷卻休息預覽：L3 大哥（日間窗紗）— 再撳返回 L1 妹妹（或按「跳過冷卻」回日間合照）！"
+        };
+        showToast(cdToastMap[useLv] || cdToastMap[2]);
       };
     }
 
