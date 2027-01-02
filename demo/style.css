@@ -114,14 +114,28 @@ body.night-active .v2-banner {
   transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
 }
 
+.phone-shell.mode-day-home { background: linear-gradient(180deg, #FBF4E6 0%, #F4E6CE 100%); }
 .phone-shell.mode-warn { background: linear-gradient(180deg, #FDF7EA 0%, #FBF0D9 100%); }
 .phone-shell.mode-rest { background: linear-gradient(180deg, #F4F7FA 0%, var(--state-rest-soft) 100%); }
+.phone-shell.mode-rest-morning { background: linear-gradient(180deg, #F3F8F5 0%, #E3EEF0 100%); }
+.phone-shell.mode-rest-day { background: linear-gradient(180deg, #FBF5EA 0%, #EFE2CC 100%); }
+.phone-shell.mode-rest-sunset { background: linear-gradient(180deg, #F9ECE7 0%, #EED9D4 100%); }
 .phone-shell.mode-sleep { background: linear-gradient(180deg, #F4F7FA 0%, var(--state-rest-soft) 100%); }
 .phone-shell.mode-night {
   background: var(--bg-night-canvas);
   color: var(--text-night-primary);
   border-color: #0F172A;
   box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42);
+}
+
+.phone-shell.mode-day-home .topbar,
+.phone-shell.mode-rest-morning .topbar,
+.phone-shell.mode-rest-day .topbar,
+.phone-shell.mode-rest-sunset .topbar {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom-color: rgba(234, 225, 211, 0.65);
 }
 
 @media (max-width: 480px) {
@@ -922,8 +936,72 @@ body.night-active .v2-banner {
 .play-scene-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+}
+
+/* Handover Device Screen — Pure 4:3 Storybook Illustration (object-fit: contain) + Single Bottom CTA */
+.handover-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+.handover-hero-frame {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 6px 0;
+}
+.handover-hero-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  background: transparent;
+  border: none;
+  box-shadow: 0 12px 32px rgba(176, 134, 82, 0.14), 0 0 24px rgba(251, 244, 230, 0.55);
+}
+.handover-hero-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  pointer-events: none;
+  box-shadow: inset 0 0 16px 4px rgba(246, 234, 212, 0.55);
+}
+.handover-hero-img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
+  background: transparent;
+}
+.btn-capsule-handover {
+  border-radius: 9999px;
+  min-height: 52px;
+  font-size: 16px;
+}
+.stage.preview-ipad .handover-hero-card,
+.stage.preview-ipad .handover-hero-img {
+  max-height: 520px;
+}
+.stage.preview-ipad .btn-capsule-handover {
+  max-width: 360px;
+  margin: 0 auto;
 }
 .play-screen-overlay {
   position: absolute;
@@ -1307,10 +1385,10 @@ body.night-active .v2-banner {
   max-height: 100%;
   border-radius: 24px;
   overflow: hidden;
-  background: var(--bg-canvas);
-  border: 1px solid rgba(234, 225, 211, 0.85);
-  box-shadow: 0 10px 28px rgba(108, 86, 62, 0.12), 0 2px 6px rgba(108, 86, 62, 0.05);
-  transition: box-shadow 0.4s ease, border-color 0.4s ease, background 0.4s ease;
+  background: transparent;
+  border: none;
+  box-shadow: 0 12px 32px rgba(176, 134, 82, 0.14), 0 0 24px rgba(251, 244, 230, 0.55);
+  transition: box-shadow 0.4s ease, background 0.4s ease;
 }
 .home-hero-card::after {
   content: "";
@@ -1318,8 +1396,9 @@ body.night-active .v2-banner {
   inset: 0;
   border-radius: 24px;
   pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 62%, rgba(250, 245, 236, 0.26) 100%);
-  transition: background 0.4s ease, opacity 0.4s ease;
+  background: none;
+  box-shadow: inset 0 0 16px 4px rgba(246, 234, 212, 0.6);
+  transition: box-shadow 0.4s ease, background 0.4s ease, opacity 0.4s ease;
 }
 .home-hero-img {
   width: auto;
@@ -1329,18 +1408,30 @@ body.night-active .v2-banner {
   aspect-ratio: 4 / 3;
   object-fit: contain;
   display: block;
-  background: var(--bg-canvas);
+  background: transparent;
   transition: filter 0.4s ease, opacity 0.35s ease;
 }
 .home-hero-img.scene-fade {
   animation: heroSceneFade 0.38s ease-out;
 }
 .home-hero-card.is-cooldown-scene {
-  border-color: rgba(74, 101, 131, 0.24);
+  border: none;
+  background: transparent;
+  box-shadow: 0 12px 28px rgba(108, 86, 62, 0.11);
 }
 .home-hero-card.is-cooldown-scene::after {
   background: none;
-  opacity: 0;
+  box-shadow: inset 0 0 16px 4px rgba(245, 238, 226, 0.48);
+  opacity: 1;
+}
+.phone-shell.mode-rest-morning .home-hero-card.is-cooldown-scene::after {
+  box-shadow: inset 0 0 16px 4px rgba(232, 242, 241, 0.52);
+}
+.phone-shell.mode-rest-day .home-hero-card.is-cooldown-scene::after {
+  box-shadow: inset 0 0 16px 4px rgba(245, 234, 214, 0.52);
+}
+.phone-shell.mode-rest-sunset .home-hero-card.is-cooldown-scene::after {
+  box-shadow: inset 0 0 16px 4px rgba(242, 223, 217, 0.52);
 }
 .home-lock-card {
   width: 100%;
@@ -1976,6 +2067,303 @@ body.night-active .v2-banner {
 }
 
 /* =====================================================================
+   Parent Settings Two-Tier NavigationStack (SwiftUI NavigationStack 1:1)
+   ===================================================================== */
+.modal-card.parent-nav-modal {
+  max-height: 92%;
+}
+.ps-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 15px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+.ps-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.ps-nav-brand img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  padding: 2px;
+  flex-shrink: 0;
+}
+.ps-nav-brand-title {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+.ps-nav-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: none;
+  background: var(--state-rest-soft);
+  color: var(--state-rest);
+  border-radius: 9999px;
+  padding: 6px 11px 6px 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+.ps-nav-back:active { transform: scale(0.95); }
+.ps-nav-title {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ps-nav-close {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--state-rest);
+  border-radius: 9999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+.ps-nav-close:active { transform: scale(0.95); }
+.modal-scroll.ps-nav-body {
+  padding: 14px 18px 18px 15px;
+  background: var(--bg-canvas);
+}
+
+/* Tier 1: Compact Today Overview Card */
+.ps-overview-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  padding: 10px 8px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-warm);
+}
+.ps-ov-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  min-width: 0;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+.ps-ov-item:hover { background: var(--bg-canvas); }
+.ps-ov-item:active { transform: scale(0.96); }
+.ps-ov-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+.ps-ov-val {
+  font-size: 12.5px;
+  font-weight: 900;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+.ps-ov-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11.5px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+.ps-ov-pill.is-pro { background: var(--state-focus-soft); color: var(--state-focus); }
+.ps-ov-pill.is-free { background: var(--state-reward-soft); color: var(--state-reward-deep); }
+.ps-ov-pill.is-voucher { background: var(--state-reward); color: #FFFFFF; box-shadow: 0 2px 6px rgba(224, 159, 62, 0.3); }
+.ps-ov-pill.is-zero { background: var(--state-rest-soft); color: var(--text-secondary); }
+
+/* Tier 1: 5 Category Rows */
+.ps-cat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ps-cat-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 11px 12px;
+  cursor: pointer;
+  box-shadow: var(--shadow-warm-sm);
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.ps-cat-row:hover { border-color: #D9CCB8; }
+.ps-cat-row:active { transform: scale(0.98); }
+.ps-cat-row.is-muted {
+  background: rgba(255, 255, 255, 0.58);
+  border-style: dashed;
+  box-shadow: none;
+  margin-top: 4px;
+}
+.ps-cat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+  background: var(--bg-canvas);
+}
+.ps-cat-icon.cat-child { background: var(--state-focus-soft); }
+.ps-cat-icon.cat-time { background: var(--state-rest-soft); }
+.ps-cat-icon.cat-rewards { background: var(--state-reward-soft); }
+.ps-cat-icon.cat-rules { background: #F1F5F9; }
+.ps-cat-icon.cat-advanced { background: var(--bg-canvas); opacity: 0.85; }
+.ps-cat-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ps-cat-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+.ps-cat-row.is-muted .ps-cat-title {
+  color: var(--text-secondary);
+  font-size: 13.5px;
+}
+.ps-cat-sub {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.35;
+}
+.ps-cat-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 9999px;
+  background: var(--state-reward);
+  color: #FFFFFF;
+  font-size: 11.5px;
+  font-weight: 900;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(224, 159, 62, 0.34);
+}
+.ps-cat-chevron {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--icon-inactive);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Tier 2: Sub-page Cards, Rules Manual & Collapsible History */
+.ps-nav-body .setting-group {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-warm-sm);
+}
+.ps-nav-body .setting-group.danger-zone {
+  background: var(--state-danger-soft);
+  border-color: var(--state-danger-border);
+}
+.ps-rule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+.ps-rule-item {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 9px 11px;
+}
+.ps-rule-item-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+.ps-rule-item-desc {
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+.ps-details-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 11px 12px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow-warm-sm);
+}
+.ps-details-card summary {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--text-primary);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ps-details-card summary::-webkit-details-marker { display: none; }
+.ps-details-chevron {
+  font-size: 12px;
+  color: var(--text-secondary);
+  transition: transform 0.2s ease;
+}
+.ps-details-card[open] .ps-details-chevron {
+  transform: rotate(180deg);
+}
+.ps-details-body {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+/* =====================================================================
    Bedtime Night Mode (21:00–07:00) — Eye-Friendly Deep Twilight Blue
    Smooth 0.4s ease transition across canvas, surfaces, typography & hero
    ===================================================================== */
@@ -2026,17 +2414,20 @@ body.night-active .v2-banner {
 .phone-shell.mode-night .home-hero-card::after {
   background: radial-gradient(ellipse at center, rgba(246, 193, 119, 0.04) 48%, rgba(15, 23, 42, 0.48) 100%);
 }
-/* Bedtime illustration preserves its natural warm doorway glow & moonlit sky with zero dark veil */
+/* Bedtime illustration seamlessly melts outer dark-blue hallway walls into #1E293B while keeping interior doorway light vivid */
 .phone-shell.mode-night .home-hero-card.is-bedtime-scene {
-  border-color: rgba(246, 193, 119, 0.28);
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+  background: #1E293B;
+  border: none;
+  box-shadow: none;
 }
 .phone-shell.mode-night .home-hero-card.is-bedtime-scene .home-hero-img {
+  background: #1E293B;
   filter: none;
 }
 .phone-shell.mode-night .home-hero-card.is-bedtime-scene::after {
   background: none;
-  opacity: 0;
+  opacity: 1;
+  box-shadow: inset 0 0 26px 10px #1E293B;
 }
 .phone-shell.mode-night .btn-capsule-start:disabled {
   background: var(--bg-night-surface);
@@ -2147,6 +2538,63 @@ body.night-active .v2-banner {
 }
 .phone-shell.mode-night .reward-log-item {
   border-bottom-color: var(--night-border);
+}
+/* Night Mode Two-Tier Parent Settings NavigationStack */
+.phone-shell.mode-night .ps-nav-bar {
+  background: var(--bg-night-surface);
+  border-bottom-color: var(--night-border);
+}
+.phone-shell.mode-night .ps-nav-brand img {
+  background: var(--bg-night-canvas);
+  border-color: var(--night-border);
+}
+.phone-shell.mode-night .ps-nav-brand-title,
+.phone-shell.mode-night .ps-nav-title,
+.phone-shell.mode-night .ps-ov-val,
+.phone-shell.mode-night .ps-cat-title,
+.phone-shell.mode-night .ps-rule-item-title,
+.phone-shell.mode-night .ps-details-card summary {
+  color: var(--text-night-primary);
+}
+.phone-shell.mode-night .ps-ov-label,
+.phone-shell.mode-night .ps-cat-sub,
+.phone-shell.mode-night .ps-rule-item-desc,
+.phone-shell.mode-night .ps-details-chevron,
+.phone-shell.mode-night .ps-cat-chevron {
+  color: var(--text-night-secondary);
+}
+.phone-shell.mode-night .ps-nav-back,
+.phone-shell.mode-night .ps-nav-close {
+  background: var(--bg-night-canvas);
+  border-color: var(--night-border);
+  color: var(--text-night-primary);
+}
+.phone-shell.mode-night .modal-scroll.ps-nav-body {
+  background: var(--bg-night-canvas);
+}
+.phone-shell.mode-night .ps-overview-card,
+.phone-shell.mode-night .ps-cat-row,
+.phone-shell.mode-night .ps-nav-body .setting-group,
+.phone-shell.mode-night .ps-details-card {
+  background: var(--bg-night-surface);
+  border-color: var(--night-border);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+}
+.phone-shell.mode-night .ps-cat-row.is-muted {
+  background: rgba(40, 53, 72, 0.55);
+}
+.phone-shell.mode-night .ps-ov-item:hover,
+.phone-shell.mode-night .ps-rule-item,
+.phone-shell.mode-night .ps-cat-icon {
+  background: rgba(30, 41, 59, 0.72);
+  border-color: var(--night-border);
+}
+.phone-shell.mode-night .ps-nav-body .setting-group.danger-zone {
+  background: rgba(192, 86, 74, 0.16);
+  border-color: rgba(232, 194, 188, 0.35);
+}
+.phone-shell.mode-night .ps-details-body {
+  border-top-color: var(--night-border);
 }
 
 @keyframes floatBob {
